@@ -1,0 +1,49 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    <Text style={{ position: 'absolute', top: 60, left: 64, fontSize: 14, color: '#5E7B7C' }}>04 / 补充：计划 · 质量 · 合规 · 展望</Text>
+    <Box style={{ position: 'absolute', top: 86, left: 64, width: 1152, height: 1, background: '#C8DFD9' }} />
+    <Text style={{ position: 'absolute', top: 106, left: 64, fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 33, color: '#1D3739' }}>项目计划与落地保障</Text>
+    <Text style={{ position: 'absolute', top: 160, left: 64, fontSize: 16, color: '#5E7B7C' }}>在三大主题之外，补充进度、质量、合规与演进路径，形成可落地的完整方案</Text>
+
+    {/* 24周阶段时间轴 */}
+    <Box style={{ position: 'absolute', top: 206, left: 64, width: 1152, height: 138, background: '#F5FAF9', borderRadius: 10, border: '1px solid #C8DFD9', padding: 16 }}>
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#087F80' }}>24 周开发计划 · 四阶段并行推进</Text>
+      <Box style={{ flexDirection: 'row', gap: 10, marginTop: 10 }}>
+        {[
+          { t: '数据治理与标注', w: 'W1–W16', c: '#4E8C89', f: 6 },
+          { t: '模型训练', w: 'W16–W21', c: '#6B5FB5', f: 2 },
+          { t: '工程开发（并行）', w: 'W8–W22', c: '#087F80', f: 5 },
+          { t: '集成验收', w: 'W22–W24', c: '#C96A53', f: 1 },
+        ].map((s, i) => (
+          <Box key={i} style={{ flex: s.f, background: s.c, borderRadius: 6, padding: '10px 14px' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#FFFFFF' }}>{s.t}</Text>
+            <Text style={{ fontSize: 13, color: '#EAF5F3', marginTop: 2 }}>{s.w}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+
+    {/* 2×2 补充矩阵 */}
+    <Box style={{ position: 'absolute', top: 358, left: 64, width: 1152, height: 284, flexDirection: 'row', gap: 20, flexWrap: 'wrap' }}>
+      {[
+        { icon: 'shield', t: '质量保障', c: '#087F80', d: 'OCR 置信度阈值 + NLP F1 门禁 + 映射冲突人工复核，三重关卡确保结构化结果可信。' },
+        { icon: 'lock', t: '合规安全', c: '#4E8C89', d: '去标识化、RBAC 最小权限、传输存储加密；满足 21 CFR Part 11、ICH GCP 与个人信息保护法。' },
+        { icon: 'project-diagram', t: '标准互通', c: '#22837E', d: '结构化结果对齐 CDISC SDTM / ADaM 导出，术语映射 OMOP CDM，便于多中心研究与数据复用。' },
+        { icon: 'chart-line', t: '后续演进', c: '#C96A53', d: '持续扩充标注样本迭代模型；引入主动学习降低标注成本；扩展多病种模板与外部数据接入。' },
+      ].map((s, i) => (
+        <Box key={i} style={{ width: 566, height: 132, background: '#FFFFFF', borderRadius: 10, border: '1px solid #C8DFD9', padding: 18, flexDirection: 'row', gap: 16 }}>
+          <Box style={{ width: 48, height: 48, borderRadius: 10, background: s.c, justifyContent: 'center', alignItems: 'center', flexShrink: 0 }}>
+            <FAIcon name={s.icon} style={{ fill: '#FFFFFF', width: 26, height: 26 }} />
+          </Box>
+          <Box>
+            <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1D3739' }}>{s.t}</Text>
+            <Text style={{ fontSize: 14, color: '#5E7B7C', lineHeight: 1.6, marginTop: 6 }}>{s.d}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+
+    <Text style={{ position: 'absolute', bottom: 24, left: 64, fontSize: 14, color: '#5E7B7C' }}>OCR + LNLP · 电子病历结构化</Text>
+    <Text style={{ position: 'absolute', bottom: 24, right: 64, fontSize: 14, color: '#5E7B7C' }}>12</Text>
+  </Box>
+</Slide>

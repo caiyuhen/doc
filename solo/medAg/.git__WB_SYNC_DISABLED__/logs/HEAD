@@ -1,0 +1,22 @@
+0000000000000000000000000000000000000000 34d74116416ae03bb81cd7457e29145b14f4d7a7 caiyuhen <caiyuhen@example.com> 1788929463 +0800	commit (initial): chore: 建立仓库基线提交（含 Phase 1-5 全部修复）
+34d74116416ae03bb81cd7457e29145b14f4d7a7 e0523b1831643e846e61d0a92715095f0fdd546a caiyuhen <caiyuhen@example.com> 1789372698 +0800	commit: feat(auth): 新增医院/科室表与三类身份列及存量迁移
+e0523b1831643e846e61d0a92715095f0fdd546a 0c004cddbc9edcb0a4f1adfa96fcb4011c959c95 caiyuhen <caiyuhen@example.com> 1789373325 +0800	commit: feat(auth): 三类身份不变式、注册分流与医院授权会员判定
+0c004cddbc9edcb0a4f1adfa96fcb4011c959c95 a064d0a81cd5cda2df0fb455d90b761b41130945 caiyuhen <caiyuhen@example.com> 1789373947 +0800	commit: feat(auth): 三类身份守卫、医院越权校验与个人支付互斥
+a064d0a81cd5cda2df0fb455d90b761b41130945 6be5916000fda603b1d85120e4bef207f8859f1a caiyuhen <caiyuhen@example.com> 1789374345 +0800	commit: feat(auth): 系统管理员医院管理端点
+6be5916000fda603b1d85120e4bef207f8859f1a bb8e4b668e4fb36e98f7843863aa4b99400d8f7e caiyuhen <caiyuhen@example.com> 1789375507 +0800	commit: feat(auth): 医院管理员科室与本院用户管理端点
+bb8e4b668e4fb36e98f7843863aa4b99400d8f7e e995687b404e4c8c7c81d5ae2e40059192ffaf65 caiyuhen <caiyuhen@example.com> 1789377361 +0800	commit: feat(frontend): 三类账号前端分流与医院管理界面
+e995687b404e4c8c7c81d5ae2e40059192ffaf65 407f041c760dee53d3bf5d0d3cc88a6b295c9856 caiyuhen <caiyuhen@example.com> 1789436993 +0800	commit: fix(前端): 修复空科室/空用户列表时工具栏按钮点击无反应
+407f041c760dee53d3bf5d0d3cc88a6b295c9856 505bc2c38c2711843fbd09a027d4f6bb06cad1c7 caiyuhen <caiyuhen@example.com> 1789443189 +0800	commit: build(packaging): 支持 PyInstaller 打包 Windows/macOS 桌面可执行文件
+505bc2c38c2711843fbd09a027d4f6bb06cad1c7 5aa016f994fb7b569d1dbc7aa955c5b80ac51496 caiyuhen <caiyuhen@example.com> 1789443651 +0800	commit (amend): build(packaging): 支持 PyInstaller 打包 Windows/macOS 桌面可执行文件
+5aa016f994fb7b569d1dbc7aa955c5b80ac51496 2ddc4482dfdd27c0b7b9df9c3a4c4f5176947a9b caiyuhen <caiyuhen@example.com> 1789445796 +0800	commit: fix(desktop): 升级 pywebview 3.4->5.4 修复打包后 GUI 启动即崩溃
+2ddc4482dfdd27c0b7b9df9c3a4c4f5176947a9b d59010d8eda0936804cb6be0198ad50dd5a21785 caiyuhen <caiyuhen@example.com> 1789450805 +0800	commit: fix(desktop): persist WebView2 storage, bring window to front, add timestamped shown/closed logs
+d59010d8eda0936804cb6be0198ad50dd5a21785 2d1a9d8df9b71b0650613148f9b2a764e41fffa5 caiyuhen <caiyuhen@example.com> 1789452295 +0800	commit: fix(desktop): 修复窗口白屏未响应及关窗后进程残留
+2d1a9d8df9b71b0650613148f9b2a764e41fffa5 a7feccf9a0ba0d0ad905ef2396ca98268cb4d188 caiyuhen <caiyuhen@example.com> 1789454157 +0800	commit: feat(desktop): 新增纯客户端模式，可直接连接远程后端
+a7feccf9a0ba0d0ad905ef2396ca98268cb4d188 d682165f7994ad8ed967c098f052f74b1399eceb caiyuhen <caiyuhen@example.com> 1789467213 +0800	commit: feat(desktop): 界面内设置后台地址——登录页入口、独立设置窗、失败引导重启
+d682165f7994ad8ed967c098f052f74b1399eceb 326f23a8a664700070268c18a36f6400b143554b caiyuhen <caiyuhen@example.com> 1789469384 +0800	commit: fix(desktop): 远程探活改用20s时间预算，避免主机丢SYN时长时间无失败引导
+326f23a8a664700070268c18a36f6400b143554b 447d11b81328fce845fde08360acb32c2f5091ce caiyuhen <caiyuhen@example.com> 1789544278 +0800	commit: feat(paper-diagnosis): 新增论文质量诊断与期刊推荐模块
+447d11b81328fce845fde08360acb32c2f5091ce ecc9b96c9a388750c198d04312dbd4d0f4d6726d caiyuhen <caiyuhen@example.com> 1789560186 +0800	commit: feat(llm): 用户间大模型配置按账号隔离并内置维塔大模型
+ecc9b96c9a388750c198d04312dbd4d0f4d6726d 141d9cf628bf58762b6664c9e74e270edff494d8 caiyuhen <caiyuhen@example.com> 1789610921 +0800	commit: fix(llm): 启动时把旧版全局大模型配置一次性迁移到管理员名下
+141d9cf628bf58762b6664c9e74e270edff494d8 e2884145bab254a596f226cdca8cf67dfc9468d0 caiyuhen <caiyuhen@example.com> 1789613926 +0800	commit: feat(auth): 登录页 Logo 替换为九都佳德品牌图
+e2884145bab254a596f226cdca8cf67dfc9468d0 6f69fde8b649ca8ebd4d7ef887494f907b3f4e1f caiyuhen <caiyuhen@example.com> 1789633403 +0800	commit: docs(readme): 更新至 v1.3.0 并同步版本号
+6f69fde8b649ca8ebd4d7ef887494f907b3f4e1f 72f7320ff018b8b2094d33f4cf9e7a4d1ad88c87 caiyuhen <caiyuhen@example.com> 1789638662 +0800	commit: docs(readme): 数据治理计划术语 DGP -> DCP

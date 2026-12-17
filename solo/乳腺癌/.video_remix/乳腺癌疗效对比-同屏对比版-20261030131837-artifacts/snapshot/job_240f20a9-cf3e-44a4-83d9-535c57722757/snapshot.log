@@ -1,0 +1,28 @@
+$ /opt/hf-worker/node_modules/.bin/hyperframes snapshot --at "0.5,4.75,5.4,9,12.96,13.25,17.5"
+exitCode=0 signal=none timedOut=false
+durationMs=31832
+
+--- stdout ---
+◆  Capturing 7 frames at [0.5s, 4.75s, 5.4s, 9s, 12.96s, 13.25s, 17.5s] from project
+
+   Fonts: 3 loaded
+
+◇  7 snapshots saved to snapshots/
+   snapshots/frame-00-at-0.5s.png
+   snapshots/frame-01-at-4.75s.png
+   snapshots/frame-02-at-5.4s.png
+   snapshots/frame-03-at-9s.png
+   snapshots/frame-04-at-12.96s.png
+   snapshots/frame-05-at-13.25s.png
+   snapshots/frame-06-at-17.5s.png
+   contact-sheet.jpg (grid view for AI review)
+   --describe: GEMINI_API_KEY not set, skipping
+
+
+--- stderr ---
+[SystemMemory] cgroup memory limit detected: 240640 MiB — it governs memory-adaptive render behaviour instead of host RAM.
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+   ⚠ 4/4 active <video> frame(s) could not be extracted at 13.0s — those videos will appear black/stale in this snapshot
+   ⚠ 4/4 active <video> frame(s) could not be extracted at 13.3s — those videos will appear black/stale in this snapshot
+   ⚠ 4/4 active <video> frame(s) could not be extracted at 17.5s — those videos will appear black/stale in this snapshot
+

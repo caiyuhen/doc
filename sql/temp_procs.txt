@@ -1,0 +1,2 @@
+python.exe                    5908 Console                    1     75,700 K
+python.exe                   27148 Console                    1     20,856 K

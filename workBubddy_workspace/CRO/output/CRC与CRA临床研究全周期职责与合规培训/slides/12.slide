@@ -1,0 +1,36 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Box style={{ flexDirection: 'row', gap: 28, marginTop: 4, alignItems: 'stretch' }}>
+    <Box style={{ width: 330, background: '#5A7CB7', borderRadius: 6, padding: 28, justifyContent: 'space-between' }}>
+      <Box>
+        <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#D9E2F0' }}>04　关键注意事项</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 38, fontWeight: 'bold', color: '#FFFFFF', marginTop: 14, lineHeight: 1.25 }}>CRA<br />六条红线</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#E8EEF8', marginTop: 18, lineHeight: 1.5 }}>独立是监查的生命线：发现问题并如实上报，而不是替中心把问题“抹平”。</Text>
+      </Box>
+      <Box style={{ borderTop: '1px solid #B5C4DF', paddingTop: 16 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#FFFFFF', lineHeight: 1.5 }}>监查报告如实记录：不掩盖、不淡化、不替中心补记录。</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column' }}>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 30, fontWeight: 'bold', color: '#253649', marginBottom: 16 }}>监查要到位，边界要守住</Text>
+      {[
+        ['01', '独立监查', '代表申办方核实真实性与依从性；不受中心指令，不替中心执行。'],
+        ['02', '关键数据', '知情同意时间、入排、主要终点、AE/SAE 等关键数据 100% 源核查。'],
+        ['03', '偏离上报', '方案偏离/违背及时识别、记录并按 SOP 升级，不自行判定“无关紧要”。'],
+        ['04', 'SAE 时效', '核查 24 小时上报与随访完整性；DB 与安全性库一致性逐例比对。'],
+        ['05', '沟通留痕', '与中心的关键沟通形成书面记录与行动项，闭环可查。'],
+        ['06', '不越权', '不指挥中心改数据、不代签文件、不承诺结果掩盖问题。'],
+      ].map((it, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', padding: '9px 0', borderBottom: '1px solid #E0E3E6' }}>
+          <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 17, fontWeight: 'bold', color: '#5A7CB7', width: 30 }}>{it[0]}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, fontWeight: 'bold', color: '#253649', width: 110 }}>{it[1]}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#3B4A5B', flex: 1, lineHeight: 1.4 }}>{it[2]}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 20 }}>
+    监查是以风险相称为原则的核查活动；具体核查比例与升级时限以项目监查计划与 SOP 为准。
+  </Text>
+</Slide>

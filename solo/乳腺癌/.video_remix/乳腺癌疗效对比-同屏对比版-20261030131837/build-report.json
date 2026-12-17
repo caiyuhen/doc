@@ -1,0 +1,117 @@
+{
+  "ok": true,
+  "adapter": "scene-composer-v2",
+  "kit": "data-drift",
+  "fps": 30,
+  "duration": 18.0,
+  "scenes": 1,
+  "resolvedScenes": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "duration": 18.0,
+      "transition": 0.0,
+      "previous": null,
+      "reveals": [],
+      "count": null,
+      "bars": [],
+      "animateBars": false,
+      "transitionKind": "cut",
+      "camera": "none",
+      "entryMotion": "rise",
+      "media": [
+        {
+          "id": "S01-media-1",
+          "src": "assets/video/shot_1.mp4",
+          "data-start": 0.0,
+          "data-duration": 18.0,
+          "data-media-start": 0.0,
+          "data-playback-rate": 0.5,
+          "data-track-index": 31,
+          "data-clip-id": "clip-01",
+          "container": "S01-media-1-box",
+          "box": [
+            72,
+            168,
+            874,
+            342
+          ],
+          "fit": "cover"
+        },
+        {
+          "id": "S01-media-2",
+          "src": "assets/video/shot_2.mp4",
+          "data-start": 0.0,
+          "data-duration": 18.0,
+          "data-media-start": 0.0,
+          "data-playback-rate": 0.5,
+          "data-track-index": 32,
+          "data-clip-id": "clip-02",
+          "container": "S01-media-2-box",
+          "box": [
+            974,
+            168,
+            874,
+            342
+          ],
+          "fit": "cover"
+        },
+        {
+          "id": "S01-media-3",
+          "src": "assets/video/shot_3.mp4",
+          "data-start": 0.0,
+          "data-duration": 18.0,
+          "data-media-start": 0.0,
+          "data-playback-rate": 0.5,
+          "data-track-index": 33,
+          "data-clip-id": "clip-03",
+          "container": "S01-media-3-box",
+          "box": [
+            72,
+            536,
+            874,
+            342
+          ],
+          "fit": "cover"
+        },
+        {
+          "id": "S01-media-4",
+          "src": "assets/video/shot_4.mp4",
+          "data-start": 0.0,
+          "data-duration": 18.0,
+          "data-media-start": 0.0,
+          "data-playback-rate": 0.5,
+          "data-track-index": 34,
+          "data-clip-id": "clip-04",
+          "container": "S01-media-4-box",
+          "box": [
+            974,
+            536,
+            874,
+            342
+          ],
+          "fit": "cover"
+        }
+      ],
+      "visibleDuration": 18.0
+    }
+  ],
+  "captionCount": 0,
+  "motionProfile": null,
+  "templateScope": "native-video",
+  "storyboardSha256": "3adf3182f04dc72c62a89924024ec5faefe053089c28770e2018b976e113ea5f",
+  "sourceHashes": {
+    "STORYBOARD.md": "3adf3182f04dc72c62a89924024ec5faefe053089c28770e2018b976e113ea5f",
+    "clip-plan.json": "932322c96300c6a83de3748381038257be53a9633e954f95b5ee9653af23910d",
+    "scenes/S01.css": "d73e8b8aae2aa73cde793ce88b46ed6faef2c00669f1f8c04745db8968e618b2",
+    "scenes/S01.html": "53f09b25dce71e2a9d1893640dc5fa655b858924e9b522ad749f71a219c060a0",
+    "scenes/S01.js": "afa49bfc24bde9b5870944d5be358fc5e8ffc41d2263c95073a72ca955d3ee97"
+  },
+  "fontFallbacks": [
+    "--font-display:\"HF-display\",sans-serif;",
+    "--font-body:\"HF-body\",sans-serif;",
+    "--font-mono:\"HF-mono\",monospace;"
+  ],
+  "cloudVerified": false,
+  "reviewRequired": true
+}

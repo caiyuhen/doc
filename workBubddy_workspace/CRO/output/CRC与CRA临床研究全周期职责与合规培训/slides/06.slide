@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>02　全周期职责与产出物</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>职责分工矩阵：谁负责、谁批准、谁被咨询、谁知悉</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', gap: 12, marginTop: 20 }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}><Box style={{ width: 14, height: 14, background: '#5A7CB7', borderRadius: 3 }} /><Text style={{ fontSize: 15, color: '#425C86' }}>R 负责执行</Text></Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}><Box style={{ width: 14, height: 14, background: '#171F2E', borderRadius: 3 }} /><Text style={{ fontSize: 15, color: '#425C86' }}>A 最终批准</Text></Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}><Box style={{ width: 14, height: 14, background: '#237584', borderRadius: 3 }} /><Text style={{ fontSize: 15, color: '#425C86' }}>C 咨询核查</Text></Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}><Box style={{ width: 14, height: 14, background: '#B5C4DF', borderRadius: 3 }} /><Text style={{ fontSize: 15, color: '#425C86' }}>I 知悉</Text></Box>
+  </Box>
+
+  <Box style={{ marginTop: 16, height: 388 }}>
+    <Table
+      style={{ width: '100%', height: '100%' }}
+      defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#3B4A5B' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E0E3E6' }, right: { width: 1, color: '#E0E3E6' }, top: { width: 1, color: '#E0E3E6' }, bottom: { width: 1, color: '#E0E3E6' } } }}
+      cells={[
+        [
+          { text: '阶段 / 关键活动', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+          { text: 'CRC', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#237584' } } },
+          { text: 'CRA', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#5A7CB7' } } },
+          { text: 'PI / 机构', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+          { text: '申办方 / DM', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+        ],
+        ['立项 / 伦理 / 合同', { text: 'R 递交与跟进', cellStyle: { background: { color: '#F4F7FB' } } }, 'R 调研核查', 'A 签署', 'A / C 批准'],
+        ['知情同意与筛选', 'R 协调与记录', { text: 'C 核查', cellStyle: { background: { color: '#F4F7FB' } } }, { text: 'A 亲自签署', textStyle: { bold: true, color: '#B91C1C' } }, 'I'],
+        ['入排判定与随机', 'R 汇总资料', { text: 'C 资格核查', cellStyle: { background: { color: '#F4F7FB' } } }, { text: 'A 逐条判定', textStyle: { bold: true, color: '#1F3A5F' } }, 'R 随机执行'],
+        ['给药 / 随访 / AE', 'R 协调记录', 'C 监查核查', 'A 医疗判断', 'I / C 安全性'],
+        ['数据录入与质疑', { text: 'R 录入 / 回复', cellStyle: { background: { color: '#F4F7FB' } } }, 'C SDV 核对', 'I', 'A 数据审核'],
+        ['SAE 上报', 'R 协助收集', 'C 一致性核查', 'A 报告签署', 'R 24h 上报'],
+        ['锁库 / 关中心 / 归档', 'R 文件归档', { text: 'R 关中心核查', cellStyle: { background: { color: '#F4F7FB' } } }, 'A 确认', 'A 锁库批准'],
+      ]}
+    />
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 14 }}>
+    责任分级依据项目 SOP 与授权表；RACI 为简化示意，实际以授权分工与“谁签字谁负责”为准。知情同意与入排判定不得由 CRC 或 CRA 代行。
+  </Text>
+</Slide>

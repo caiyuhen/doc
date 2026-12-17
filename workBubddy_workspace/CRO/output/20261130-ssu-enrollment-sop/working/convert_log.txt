@@ -1,0 +1,112 @@
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\01-SSU-SOP\\stage3\\SSU中心启动标准操作规程.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-01-feasibility\\stage3\\中心可行性调研表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-02-institution-submission\\stage3\\机构立项资料递交清单.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-03-ethics-checklist\\stage3\\伦理递交资料核对清单.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-04-contract-tracker\\stage3\\合同谈判与签署进度表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-05-genetic-resource\\stage3\\人类遗传资源申报材料清单.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-06-prestart-checklist\\stage3\\中心启动前准备核查表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-07-siv-checklist\\stage3\\启动访视(SIV)执行核查表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\02-SSU-交付物\\ssu-08-milestone-ledger\\stage3\\SSU关键里程碑与文档交付台账.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\03-Enrollment-SOP\\stage3\\受试者入组标准操作规程.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-01-prescreen\\stage3\\受试者预筛登记表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-02-icf\\stage3\\知情同意过程记录表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-03-screening-check\\stage3\\筛选期检查执行核对表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-04-eligibility\\stage3\\入排标准判定表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-08-monitor-check\\stage3\\入组资格监查核查表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-06-randomization\\stage3\\随机化申请与确认表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-07-baseline-data\\stage3\\入组关键数据核查表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-ssu-enrollment-sop\\docs\\04-Enrollment-交付物\\enroll-09-enrollment-ledger\\stage3\\入组进度与筛选失败台账.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+=== CONVERT SUMMARY ===
+[
+  {
+    "slug": "ssu-sop",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-01-feasibility",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-02-institution-submission",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-03-ethics-checklist",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-04-contract-tracker",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-05-genetic-resource",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-06-prestart-checklist",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-07-siv-checklist",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "ssu-08-milestone-ledger",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-sop",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-01-prescreen",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-02-icf",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-03-screening-check",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-04-eligibility",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-08-monitor-check",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-06-randomization",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-07-baseline-data",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "enroll-09-enrollment-ledger",
+    "success": false,
+    "error": "SystemExit 0"
+  }
+]
+OK=0/18

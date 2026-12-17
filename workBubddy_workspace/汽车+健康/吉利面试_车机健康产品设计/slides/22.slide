@@ -1,0 +1,45 @@
+const eco = [
+  ['医疗 / 中医', '互联网医院、中医药大学、体检机构', '定标准、建知识库、转诊'],
+  ['传感器 Tier1', 'DMS、方向盘 / 座椅接触式、环境', '前装接入，低压域安全'],
+  ['出行 / 车队', '曹操、滴滴、租赁与物流车队', '福利采购、SaaS、试点落地'],
+  ['保险 / 康养', '人保、平安、泰康、EAP', '风险减量分成、数据隔离'],
+  ['云与可穿戴', '云厂商、手环 / 手表厂商', '模型托管、数据接入'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#071E46', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>06 / 生态、合规与表达</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>合作商家与生态资源</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 30 }}>
+      <Box style={{ width: 820, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 15, color: '#FFFFFF', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.25 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#2E6FB7' } }, padding: 10 }}
+          cells={[
+            [
+              { text: '伙伴类别', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '代表资源', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '合作方式', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            ],
+            ...eco,
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, background: '#0B3C8C', borderRadius: 10, padding: 20, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF' }}>生态定位</Text>
+        <Text style={{ fontSize: 16, color: '#D6E4F7', lineHeight: 1.7 }}>五类伙伴补齐"车机之外"的专业能力，但服务入口与交付仍在车机内完成。</Text>
+        <Text style={{ fontSize: 15, color: '#AFC8E8', lineHeight: 1.6 }}>医院不当地推渠道，只做标准与转诊背书。</Text>
+        <Text style={{ fontSize: 13, color: '#8FB3E8' }}>【可替换：全部伙伴名称按实际合作替换】</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>22 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,181 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:#fff;}svg{display:block;width:1400px;height:880px;font-family:"Microsoft YaHei","PingFang SC",sans-serif;}</style></head><body><svg viewBox="0 0 1400 880" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L9,3 L0,6 Z" fill="#94a3b8"/>
+        </marker>
+        <marker id="arPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L9,3 L0,6 Z" fill="#7c3aed"/>
+        </marker>
+      </defs>
+
+      <!-- 标题 -->
+      <text x="700" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">电子病历影像 → 结构化数据 → eCRF 落库 · 全流程</text>
+      <text x="700" y="66" text-anchor="middle" font-size="13" fill="#64748b">训练流水线（离线）产出模型，在线推理流水线调用模型完成结构化</text>
+
+      <!-- 训练区背景 -->
+      <rect x="30" y="92" width="1340" height="208" rx="16" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+      <text x="52" y="122" font-size="15" font-weight="700" fill="#6b21a8">① NLP 模型训练流水线（离线 · 一次性构建）</text>
+      <text x="1348" y="122" text-anchor="end" font-size="12" fill="#9333ea">约 3 万份标注病历</text>
+
+      <!-- 训练节点 -->
+      <g font-family="inherit">
+        <!-- n1 -->
+        <g>
+          <rect x="55" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
+          <rect x="55" y="150" width="6" height="128" rx="3" fill="#0ea5e9"/>
+          <circle cx="84" cy="181" r="14" fill="#0ea5e9"/><text x="84" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+          <text x="106" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据采集</text>
+          <text x="69" y="220" font-size="12.5" fill="#334155">院内采集约 3 万份</text>
+          <text x="69" y="240" font-size="12.5" fill="#334155">电子病历（HIS/EMR/</text>
+          <text x="69" y="258" font-size="12.5" fill="#334155">LIS/PACS），伦理审批</text>
+        </g>
+        <!-- n2 -->
+        <g>
+          <rect x="268" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#0284c7" stroke-width="2"/>
+          <rect x="268" y="150" width="6" height="128" rx="3" fill="#0284c7"/>
+          <circle cx="297" cy="181" r="14" fill="#0284c7"/><text x="297" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+          <text x="319" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据清洗治理</text>
+          <text x="282" y="220" font-size="12.5" fill="#334155">去重 · 去噪 · 格式统一</text>
+          <text x="282" y="240" font-size="12.5" fill="#334155">隐私脱敏 · 文本规范化</text>
+          <text x="282" y="258" font-size="12.5" fill="#334155">质量评分与过滤</text>
+        </g>
+        <!-- n3 -->
+        <g>
+          <rect x="481" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+          <rect x="481" y="150" width="6" height="128" rx="3" fill="#6366f1"/>
+          <circle cx="510" cy="181" r="14" fill="#6366f1"/><text x="510" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+          <text x="532" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据标注</text>
+          <text x="495" y="220" font-size="12.5" fill="#334155">实体 / 关系 / 属性标注</text>
+          <text x="495" y="240" font-size="12.5" fill="#334155">BIOES 标注体系</text>
+          <text x="495" y="258" font-size="12.5" fill="#334155">双人标注 + 仲裁质检</text>
+        </g>
+        <!-- n4 -->
+        <g>
+          <rect x="694" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+          <rect x="694" y="150" width="6" height="128" rx="3" fill="#8b5cf6"/>
+          <circle cx="723" cy="181" r="14" fill="#8b5cf6"/><text x="723" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+          <text x="745" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据集划分</text>
+          <text x="708" y="218" font-size="12.5" fill="#334155">分层抽样：</text>
+          <text x="708" y="238" font-size="12.5" font-weight="700" fill="#7c3aed">60% 训练</text>
+          <text x="708" y="256" font-size="12.5" font-weight="700" fill="#7c3aed">20% 测试 / 20% 验证</text>
+        </g>
+        <!-- n5 -->
+        <g>
+          <rect x="907" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#a855f7" stroke-width="2"/>
+          <rect x="907" y="150" width="6" height="128" rx="3" fill="#a855f7"/>
+          <circle cx="936" cy="181" r="14" fill="#a855f7"/><text x="936" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+          <text x="958" y="186" font-size="14.5" font-weight="700" fill="#0f172a">模型训练调优</text>
+          <text x="921" y="220" font-size="12.5" fill="#334155">分词 / NER / 关系抽取</text>
+          <text x="921" y="240" font-size="12.5" fill="#334155">实体归一化映射</text>
+          <text x="921" y="258" font-size="12.5" fill="#334155">超参搜索 · 版本管理</text>
+        </g>
+        <!-- n6 产出模型 -->
+        <g>
+          <rect x="1120" y="150" width="185" height="128" rx="13" fill="#7c3aed" stroke="#5b21b6" stroke-width="2.5"/>
+          <circle cx="1149" cy="181" r="14" fill="#fff"/><text x="1149" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">6</text>
+          <text x="1171" y="186" font-size="14.5" font-weight="700" fill="#fff">NLP 模型产出</text>
+          <text x="1135" y="220" font-size="12.5" fill="#ede9fe">评估达标后冻结</text>
+          <text x="1135" y="240" font-size="12.5" fill="#ede9fe">F1 ≥ 0.90，可部署</text>
+          <text x="1135" y="258" font-size="12.5" fill="#ede9fe">模型注册 / 灰度发布</text>
+        </g>
+        <!-- 训练箭头 -->
+        <line x1="240" y1="214" x2="266" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="453" y1="214" x2="479" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="666" y1="214" x2="692" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="879" y1="214" x2="905" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="1092" y1="214" x2="1118" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+      </g>
+
+      <!-- 模型下发曲线箭头 -->
+      <path d="M1212 278 C1212 360, 786 350, 786 429" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arPurple)"/>
+      <rect x="966" y="333" width="150" height="26" rx="13" fill="#faf5ff" stroke="#e9d5ff"/>
+      <text x="1041" y="351" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">模型下发 / 加载</text>
+
+      <!-- 主流程区背景 -->
+      <rect x="30" y="432" width="1340" height="208" rx="16" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+      <text x="52" y="462" font-size="15" font-weight="700" fill="#0f766e">② 在线结构化流水线（推理 · 每份病历执行）</text>
+      <text x="1348" y="462" text-anchor="end" font-size="12" fill="#0d9488">端到端自动化 + 人工复核兜底</text>
+
+      <g font-family="inherit">
+        <!-- n1 upload -->
+        <g>
+          <rect x="55" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#f59e0b" stroke-width="2"/>
+          <rect x="55" y="490" width="6" height="128" rx="3" fill="#f59e0b"/>
+          <circle cx="84" cy="521" r="14" fill="#f59e0b"/><text x="84" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+          <text x="106" y="526" font-size="14.5" font-weight="700" fill="#0f172a">客户端上传</text>
+          <text x="69" y="560" font-size="12.5" fill="#334155">电子病历影像上传</text>
+          <text x="69" y="580" font-size="12.5" fill="#334155">JPG/PNG/PDF/DICOM</text>
+          <text x="69" y="598" font-size="12.5" fill="#334155">分片上传·断点续传</text>
+        </g>
+        <!-- n2 clean -->
+        <g>
+          <rect x="268" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#f97316" stroke-width="2"/>
+          <rect x="268" y="490" width="6" height="128" rx="3" fill="#f97316"/>
+          <circle cx="297" cy="521" r="14" fill="#f97316"/><text x="297" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+          <text x="319" y="526" font-size="14.5" font-weight="700" fill="#0f172a">数据清洗</text>
+          <text x="282" y="560" font-size="12.5" fill="#334155">图像预处理：去噪</text>
+          <text x="282" y="580" font-size="12.5" fill="#334155">纠偏·二值化·增强</text>
+          <text x="282" y="598" font-size="12.5" fill="#334155">版面分析与切分</text>
+        </g>
+        <!-- n3 ocr -->
+        <g>
+          <rect x="481" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#06b6d4" stroke-width="2"/>
+          <rect x="481" y="490" width="6" height="128" rx="3" fill="#06b6d4"/>
+          <circle cx="510" cy="521" r="14" fill="#06b6d4"/><text x="510" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+          <text x="532" y="526" font-size="14.5" font-weight="700" fill="#0f172a">OCR 文字提取</text>
+          <text x="495" y="560" font-size="12.5" fill="#334155">文本检测 + 识别</text>
+          <text x="495" y="580" font-size="12.5" fill="#334155">输出文字与坐标</text>
+          <text x="495" y="598" font-size="12.5" fill="#334155">置信度阈值判定</text>
+        </g>
+        <!-- n4 nlp -->
+        <g>
+          <rect x="694" y="490" width="185" height="128" rx="13" fill="#0d9488" stroke="#115e59" stroke-width="2.5"/>
+          <circle cx="723" cy="521" r="14" fill="#fff"/><text x="723" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">4</text>
+          <text x="745" y="526" font-size="14.5" font-weight="700" fill="#fff">NLP 分词结构化</text>
+          <text x="708" y="560" font-size="12.5" fill="#ccfbf1">调用已训练 NLP 模型</text>
+          <text x="708" y="580" font-size="12.5" fill="#ccfbf1">分词·NER·关系抽取</text>
+          <text x="708" y="598" font-size="12.5" fill="#ccfbf1">实体标准编码归一</text>
+        </g>
+        <!-- n5 template -->
+        <g>
+          <rect x="907" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+          <rect x="907" y="490" width="6" height="128" rx="3" fill="#3b82f6"/>
+          <circle cx="936" cy="521" r="14" fill="#3b82f6"/><text x="936" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+          <text x="958" y="526" font-size="14.5" font-weight="700" fill="#0f172a">医院模板 Mapping</text>
+          <text x="921" y="560" font-size="12.5" fill="#334155">结构化文字与院内</text>
+          <text x="921" y="580" font-size="12.5" fill="#334155">模板字段映射</text>
+          <text x="921" y="598" font-size="12.5" fill="#334155">值域 / 术语归一</text>
+        </g>
+        <!-- n6 ecrf -->
+        <g>
+          <rect x="1120" y="490" width="185" height="128" rx="13" fill="#10b981" stroke="#047857" stroke-width="2.5"/>
+          <circle cx="1149" cy="521" r="14" fill="#fff"/><text x="1149" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#10b981">6</text>
+          <text x="1171" y="526" font-size="14.5" font-weight="700" fill="#fff">eCRF 映射落库</text>
+          <text x="1135" y="560" font-size="12.5" fill="#d1fae5">映射至 eCRF 字段</text>
+          <text x="1135" y="580" font-size="12.5" fill="#d1fae5">写入对应数据表</text>
+          <text x="1135" y="598" font-size="12.5" fill="#d1fae5">审计追踪·SDTM 导出</text>
+        </g>
+        <!-- 主流程箭头 -->
+        <line x1="240" y1="554" x2="266" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="453" y1="554" x2="479" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="666" y1="554" x2="692" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="879" y1="554" x2="905" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="1092" y1="554" x2="1118" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+      </g>
+
+      <!-- 合规贯穿条 -->
+      <rect x="30" y="672" width="1340" height="58" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="62" cy="701" r="11" fill="#64748b"/><text x="62" y="706" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">§</text>
+      <text x="86" y="697" font-size="13.5" font-weight="700" fill="#334155">全程合规与安全基线</text>
+      <text x="86" y="718" font-size="12.5" fill="#475569">数据脱敏与去标识化 · 最小权限与访问控制 · 传输/存储加密 · 全链路审计追踪（21 CFR Part 11 / ICH GCP）· 结构化结果支持 CDISC SDTM 导出</text>
+
+      <!-- 图例 -->
+      <g font-size="12" fill="#475569">
+        <text x="52" y="772" font-weight="700" fill="#0f172a">图例：</text>
+        <rect x="110" y="760" width="16" height="16" rx="4" fill="#e9d5ff" stroke="#7c3aed"/><text x="134" y="773">训练流水线</text>
+        <rect x="248" y="760" width="16" height="16" rx="4" fill="#ccfbf1" stroke="#0d9488"/><text x="272" y="773">在线推理流水线</text>
+        <line x1="430" y1="768" x2="470" y2="768" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4"/><text x="480" y="773">模型下发 / 依赖</text>
+        <rect x="650" y="760" width="16" height="16" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="674" y="773">合规与安全贯穿</text>
+      </g>
+      <text x="700" y="846" text-anchor="middle" font-size="11.5" fill="#94a3b8">OCR + LNLP 电子病历结构化方案 · 训练/推理双流水线视图</text>
+    </svg></body></html>

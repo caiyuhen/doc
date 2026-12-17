@@ -1,0 +1,45 @@
+const layers = [
+  { t: '感知层', c: '#0B3C8C', items: ['DMS 摄像头', '方向盘 HRV', '座椅接触式体征', '座舱麦克风声纹', '环境传感器', '可穿戴接入'] },
+  { t: '理解层', c: '#2E6FB7', items: ['端侧多模态推理', '疲劳 / 情绪 / 体征', '云端 RAG 知识脑', '问答 / 辨证'] },
+  { t: '服务层', c: '#168A9C', items: ['健康档案', '趋势报告', '问诊转诊', '慢病管理', 'EAP 服务'] },
+  { t: '交互层', c: '#B9742E', items: ['中控 / 仪表 / HUD', '语音 HMI', '香氛 / 座椅按摩通风', '空调 / 氛围灯 / 震动'] },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#071E46', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>02 / 产品形态与用户</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>产品形态与核心功能：车机四层闭环</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, justifyContent: 'center', gap: 14 }}>
+      <Box style={{ flexDirection: 'row', gap: 14, height: 212 }}>
+        {layers.map((l, i) => (
+          <Box key={i} style={{ flex: 1, background: l.c, borderRadius: 8, padding: 14, justifyContent: 'flex-start' }}>
+            <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF', marginBottom: 8 }}>{l.t}</Text>
+            {l.items.map((it, j) => (
+              <Text key={j} style={{ fontSize: 13, color: '#EAF0F8', lineHeight: 1.42 }}>· {it}</Text>
+            ))}
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ background: '#0B3C8C', borderRadius: 8, padding: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
+        <Text style={{ fontSize: 16, color: '#C9D9EF' }}>感知</Text>
+        <Text style={{ fontSize: 18, color: '#FFFFFF' }}>→</Text>
+        <Text style={{ fontSize: 16, color: '#C9D9EF' }}>理解</Text>
+        <Text style={{ fontSize: 18, color: '#FFFFFF' }}>→</Text>
+        <Text style={{ fontSize: 16, color: '#C9D9EF' }}>服务</Text>
+        <Text style={{ fontSize: 18, color: '#FFFFFF' }}>→</Text>
+        <Text style={{ fontSize: 16, color: '#C9D9EF' }}>交互 / 执行</Text>
+      </Box>
+      <Box style={{ background: '#0B3C8C', borderRadius: 8, padding: 16, flexDirection: 'row', alignItems: 'center', gap: 20 }}>
+        <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#E8B46A' }}>关键差异</Text>
+        <Text style={{ fontSize: 15, color: '#FFFFFF', flex: 1, lineHeight: 1.5 }}>座舱执行器就是"干预动作"——香氛、座椅、新风、语音都是现成的健康出口，所有环节都在车机内闭合，无需额外硬件或场地。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>06 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

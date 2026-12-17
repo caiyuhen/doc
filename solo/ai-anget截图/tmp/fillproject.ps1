@@ -1,0 +1,3 @@
+$code = 'var t=document.querySelector("textarea,input[placeholder*=\u0027二甲双胍\u0027]");if(!t){var ins=document.querySelectorAll("textarea,input");for(var i=0;i<ins.length;i++){var p=(ins[i].placeholder||"");if(p.indexOf(\u0027二甲双胍\u0027)>=0){t=ins[i];break;}}if(!t) t=document.querySelector("textarea");} t.value="二甲双胍联合SGLT2抑制剂对2型糖尿病合并慢性心衰患者主要不良心血管事件（MACE）的随机、双盲、安慰剂对照临床研究：一项前瞻性、多中心、优效性设计方案（总周期24个月，含12个月核心治疗及12个月随访，拟覆盖4家研究中心，包含立项、伦理审查、预启动、启动期、入组期、访视期、数据库锁定、统计分析、报告撰写与结题验收全流程）"; var evs=["input","change","blur"]; evs.forEach(function(n){t.dispatchEvent(new Event(n,{bubbles:true}));}); JSON.stringify({found:!!t,len:t.value.length,t:t.value.slice(0,120)})'
+$b64=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($code))
+agent-browser eval -b $b64

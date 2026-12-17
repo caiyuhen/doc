@@ -1,0 +1,42 @@
+const services = ['院前急救', '诊断检查', '慢病管理', '康复', '预防', '心理', '中医特色'];
+const bounds = [
+  { t: '车机可做', c: '#168A9C', d: '健康提示、趋势监测、筛查转诊、养生调理、日常管理' },
+  { t: '需转诊', c: '#D98A2B', d: '疑似症状、异常趋势 → 互联网医院 / 线下就医' },
+  { t: '车机禁止', c: '#C0392B', d: '出具诊断、开具处方、替代急救决策' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>06 / 生态、合规与表达</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>医疗服务供给与服务边界</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, justifyContent: 'space-between' }}>
+      <Box>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 12 }}>七类服务供给</Text>
+        <Box style={{ flexDirection: 'row', gap: 8 }}>
+          {services.map((s, i) => (
+            <Box key={i} style={{ flex: 1, height: 60, background: i % 2 === 0 ? '#0B3C8C' : '#2E6FB7', borderRadius: 6, justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#FFFFFF' }}>{s}</Text>
+            </Box>
+          ))}
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 16, color: '#5B6B7B' }}>车机定位为"入口与触点"：可连接的医疗服务很广，但车机自身的能力边界必须清晰。</Text>
+      <Box style={{ flexDirection: 'row', gap: 20 }}>
+        {bounds.map((b, i) => (
+          <Box key={i} style={{ flex: 1, height: 180, background: '#FFFFFF', borderRadius: 8, padding: 18, borderTop: '5px solid ' + b.c, justifyContent: 'space-between' }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: b.c }}>{b.t}</Text>
+            <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.6 }}>{b.d}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>涉及诊疗的服务必须由持证机构提供；【可替换：合作医疗机构清单】</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>23 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

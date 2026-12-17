@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>03　全周期会议与交付准备</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>数据、安全与关中心：盲态要守住，锁库要签字</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ marginTop: 18, height: 396 }}>
+    <Table
+      style={{ width: '100%', height: '100%' }}
+      defaultTextStyle={{ fontSize: 14, textAlign: 'left', color: '#3B4A5B' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E0E3E6' }, right: { width: 1, color: '#E0E3E6' }, top: { width: 1, color: '#E0E3E6' }, bottom: { width: 1, color: '#E0E3E6' } } }}
+      cells={[
+        [
+          { text: '会议', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+          { text: '核心目的', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+          { text: 'CRC 会前准备', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#237584' } } },
+          { text: 'CRA / DM 会前准备', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#5A7CB7' } } },
+          { text: '会后交付物（编号对齐模板）', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+        ],
+        ['数据审核会\nData Review', '关键数据、质疑与缺失复核', '质疑回复、缺失确认、源数据备查', '数据核查（A-DC-07）、质疑台账（A-DC-08）', '数据审核纪要、质疑关闭清单'],
+        ['盲态数据审核会\nBDR', '盲态下审核数据、识别离群', '不接触分组信息，仅按盲态口径备料', { text: '盲态审核清单、分组隔离确认', cellStyle: { background: { color: '#F4F7FB' } } }, { text: '盲态审核记录、计划外揭盲事件（0）', cellStyle: { background: { color: '#F4F7FB' } } }],
+        ['安全性审查会\nSAE / DSMB', '安全性信号与获益风险评估', 'SAE 资料收集、上报回执归档', '一致性核查、上报时效核查', '安全性审阅记录、决策与行动项'],
+        ['锁库前准备会\nPre-lock', '确认质疑清零、编码完成、SDV 关闭', 'PI 签字确认、缺失数据确认', { text: 'SDV 记录（A-DC-10）、编码核对（A-DC-09）', cellStyle: { background: { color: '#F4F7FB' } } }, { text: '数据审核与锁库确认表（A-DC-11）', cellStyle: { background: { color: '#F4F7FB' } } }],
+        ['关中心会\nClose-out', '药品返还、伦理结题、文件归档', 'ISF 清册、药品返还、受试者随访交接', '关中心核查、文档完整性核对', '关中心纪要、药品返还回执、伦理/机构结束通知回执'],
+      ]}
+    />
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 12 }}>
+    盲态会议不得讨论分组信息；锁库前未决质疑、未编码术语、未确认缺失数据必须为零。归档去向：签署版入 ISF，核查件随报告入 TMF。
+  </Text>
+</Slide>

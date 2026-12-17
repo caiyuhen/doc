@@ -1,0 +1,42 @@
+const phases = [
+  { t: '0–3 个月', s: 'Pretotype 验证', w: 330, c: '#2E6FB7', d: ['选 1 个快充站 + 1 个车型', '触摸体征 + 中医问答 + 纸质报告', '验证：充电用户愿意停留多久'] },
+  { t: '3–9 个月', s: '试点闭环', w: 380, c: '#0B3C8C', d: ['接入车端 DMS 与家充数据', '上线 M0–M3 消息分级与留痕', '验证：服务闭环率与复访率'] },
+  { t: '9–18 个月', s: '平台化与 OTA', w: 420, c: '#168A9C', d: ['G0–G3 健康包下沉多车型', 'B 端车队看板与保险隔离试点', '验证：跨车型复用率与合规审计通过'] },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>05 / 落地方案</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>技术落地方案：三阶段路线</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', gap: 0, alignItems: 'stretch' }}>
+        {phases.map((p, i) => (
+          <Box key={i} style={{ flexDirection: 'row', alignItems: 'stretch' }}>
+            <Box style={{ width: p.w, height: 350, background: p.c, padding: 22, justifyContent: 'space-between' }}>
+              <Box>
+                <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#FFFFFF' }}>{p.t}</Text>
+                <Text style={{ fontSize: 18, color: '#EAF0F8', marginTop: 6 }}>{p.s}</Text>
+              </Box>
+              <Box style={{ gap: 12 }}>
+                {p.d.map((d, j) => (
+                  <Text key={j} style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.45 }}>· {d}</Text>
+                ))}
+              </Box>
+            </Box>
+            {i < phases.length - 1 ? (
+              <Box style={{ width: 15 }} />
+            ) : null}
+          </Box>
+        ))}
+      </Box>
+      <Text style={{ fontSize: 16, color: '#5B6B7B', marginTop: 24, lineHeight: 1.5 }}>门槛：每阶段先过合规与医学评审，再进入车型 OTA；P0 试点不与 P2 愿景同时承诺。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>19 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

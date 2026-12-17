@@ -1,0 +1,70 @@
+request_id: "20261109-project-paper-archive-volume-tpl"
+created_at: 2026-11-09T15:22:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 28
+genre: paper-archive-volume-specification
+topic: "项目文档管理 / 纸质归档卷宗（模板，元层第四份、双轨制纸质轨）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-paper-archive-volume-tpl\\stage3\\项目纸质归档卷宗模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T15:22:00+08:00
+    completed_at: 2026-11-09T15:25:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "元层第四份，与第十四份《完整电子文档归档包》构成双轨制：电子包管数字实体（manifest / SHA-256 / 可读性 / 封存哈希锁），本卷管纸张实体（卷皮 / 卷内目录 / 逐页页码 / 备考表 / 装订封卷 / 库房与借阅）。1.2 七者边界表写死两轨互不替代、ISF 现场文件夹不等于已归档卷宗、本卷不是台账/放行/稽查结论/销毁授权；归档对象为签署后实例而非空白模板族；归档不终止受试者随访与 SUSAR/SAE 义务。10 章正文 + 4 附录：1.x 卷宗控制（1.4 生效十项判定唯一口径、1.3 触发码 P1-P7 / 范围码 PLN~VEN、1.5 书写工具与关键字段禁止划线更正）/ 2.x 12 类依据（条款号留填写位）、RACI 与八项权限互斥、2.3 卷号规则（版本段不入固定档号）、2.4 保存期限取最长者与四类冻结、2.5 复核周期 / 3.x 分卷规则（阶段/中心/年度/密级/载体、M3-M4 必须独立分卷）、3.2 卷皮十二要素与禁止项、3.3 卷脊标签、3.4 卷内排列、**3.5 纸质正本判定 O-1~O-5**（电子签名打印件须附审计追踪编号，不得冒充手签原件）、3.6 排除项与隔离件登记 / **4.x 核心**：4.1 卷内目录主表（14 列，含页号起止、正本判定码、电子包条目号）、4.2 件号与页码编制规则（正面右上角/背面左上角、空白页划斜线仍编页）、4.3 N-1~N-6 六条必闭合算式（禁止调平、按缺失报告）、4.4 清单—卷内目录—实物三方核对、**4.5 备考表**（缺页/破损/褪色/补充/移出逐项说明并签署）、4.6 装订前复核 / 5.x 装订（无金属件、不压字）、5.2 T1/T2/T3 三轮独立逐页核验须 100%、5.3 页码连续性校验、5.4 脱敏与盲态核查、5.5 骑缝章/一次性编号封签双人封卷、5.6 封卷后九项禁止 / 6.x 库房双人双锁与环境日志、6.3 受损处置（禁止重写描补原字迹）、6.4 账卷相符巡检、**6.5 纸质—电子双轨一致性核对**（两轨分别闭合、差异不调平、正本归属唯一） / 7.x 借阅审批与逐页归还清点、7.3 八项禁止、7.4 稽查调卷记录（调卷≠稽查结论）、7.5 复制件副本章与编号、7.6 逾期遗失 / 8.x 再开启触发码 R1-R7、**8.2 拆卷九步**（双人监拆、重制目录、新卷号新封签、旧卷完整留存）、8.3 八类禁止变更、8.4 补充件追加卷末不得插入中间重排、8.5 台账同步 / 9.x 移交与七类随附文件、9.2 接收四级判定 AC-1~AC-4（AC-2/AC-3 不得视同接收）、9.3 差异偏差 CAPA、9.4 eTMF 定位、9.5 入库签署 / 10.x 28 项合规核查、NC-1~NC-9 不符合项、QA 独立复核、维护预警、五级签署七日期时序、分发隔离、三句适用边界；附录 A 代码速查 + 六条算式 + 三条红线 + A.3 迎检八步回查链 + A.4 写法对照、B 28 项自查、C 术语、D 三句声明 + **15 类跨文件引用索引**"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T15:25:00+08:00
+    completed_at: 2026-11-09T15:26:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目纸质归档卷宗模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: no real signature / page numbers", "HTML 620 KB"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T15:26:00+08:00
+    completed_at: 2026-11-09T15:27:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目纸质归档卷宗模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    note: "HTML 620620 字节，沿用 working/convert_long.py 长超时驱动（tools/call 300s），一次转换成功 success:true / aigc_tag:true，未触发 30s 超时。未改官方脚本。补丁 16/4/4/3 全部命中。"
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T15:27:00+08:00
+  verified:
+    tables: 88
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 62
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 25937
+    fill_slots: 831
+    wide_table_font_cells: { "8.5pt": 315, "9pt": 466, "10pt": 1906 }
+    source_table_rows: 744
+    source_lines: 1105
+    document_tail_intact: true
+  errors: []

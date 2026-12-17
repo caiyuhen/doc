@@ -1,0 +1,951 @@
+====================================================================================================
+### docDefaults
+====================================================================================================
+rPrDefault: {'rFonts': {'asciiTheme': 'minorHAnsi', 'eastAsiaTheme': 'minorEastAsia', 'hAnsiTheme': 'minorHAnsi', 'cstheme': 'minorBidi'}, 'sz': 22, 'szCs': 22}
+pPrDefault: {'spacing': {'after': '200', 'line': '276', 'lineRule': 'auto'}}
+
+total styles: 164
+
+----------------------------------------------------------------------------------------------------
+styleId=Normal | type=paragraph | name=Normal | default=1 | custom=None
+  basedOn=None next=None link=None
+  qFormat: yes
+  pPr: {'spacing': {'line': '326', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'ascii': '微软雅黑', 'hAnsi': '微软雅黑', 'eastAsia': '微软雅黑'}, 'sz': 18, 'color': '212121'}
+----------------------------------------------------------------------------------------------------
+styleId=Header | type=paragraph | name=header | default=None | custom=None
+  basedOn=Normal next=None link=HeaderChar
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}, 'tabs': [{'val': 'center', 'pos': '4680'}, {'val': 'right', 'pos': '9360'}]}
+----------------------------------------------------------------------------------------------------
+styleId=HeaderChar | type=character | name=Header Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Header
+----------------------------------------------------------------------------------------------------
+styleId=Footer | type=paragraph | name=footer | default=None | custom=None
+  basedOn=Normal next=None link=FooterChar
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}, 'tabs': [{'val': 'center', 'pos': '4680'}, {'val': 'right', 'pos': '9360'}]}
+----------------------------------------------------------------------------------------------------
+styleId=FooterChar | type=character | name=Footer Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Footer
+----------------------------------------------------------------------------------------------------
+styleId=Heading1 | type=paragraph | name=heading 1 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading1Char
+  qFormat: yes
+  pPr: {'spacing': {'before': '480', 'after': '0'}, 'outlineLvl': 0, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 28, 'szCs': 28, 'b': '1', 'bCs': '1', 'color': '365F91'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading2 | type=paragraph | name=heading 2 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading2Char
+  qFormat: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 1, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 26, 'szCs': 26, 'b': '1', 'bCs': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading3 | type=paragraph | name=heading 3 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading3Char
+  qFormat: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 2, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'b': '1', 'bCs': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading4 | type=paragraph | name=heading 4 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading4Char
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 3, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'b': '1', 'bCs': '1', 'i': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading5 | type=paragraph | name=heading 5 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading5Char
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 4, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '243F60'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading6 | type=paragraph | name=heading 6 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading6Char
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 5, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'i': '1', 'color': '243F60'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading7 | type=paragraph | name=heading 7 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading7Char
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 6, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'i': '1', 'color': '404040'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading8 | type=paragraph | name=heading 8 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading8Char
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 7, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 20, 'szCs': 20, 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading9 | type=paragraph | name=heading 9 | default=None | custom=None
+  basedOn=Normal next=Normal link=Heading9Char
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'before': '200', 'after': '0'}, 'outlineLvl': 8, 'keepNext': '1', 'keepLines': '1'}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 20, 'szCs': 20, 'i': '1', 'color': '404040'}
+----------------------------------------------------------------------------------------------------
+styleId=DefaultParagraphFont | type=character | name=Default Paragraph Font | default=1 | custom=None
+  basedOn=None next=None link=None
+  semiHidden: yes
+  unhideWhenUsed: yes
+----------------------------------------------------------------------------------------------------
+styleId=TableNormal | type=table | name=Normal Table | default=1 | custom=None
+  basedOn=None next=None link=None
+  semiHidden: yes
+  unhideWhenUsed: yes
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=NoList | type=numbering | name=No List | default=1 | custom=None
+  basedOn=None next=None link=None
+  semiHidden: yes
+  unhideWhenUsed: yes
+----------------------------------------------------------------------------------------------------
+styleId=NoSpacing | type=paragraph | name=No Spacing | default=None | custom=None
+  basedOn=None next=None link=None
+  qFormat: yes
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+----------------------------------------------------------------------------------------------------
+styleId=Heading1Char | type=character | name=Heading 1 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading1
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 28, 'szCs': 28, 'b': '1', 'bCs': '1', 'color': '365F91'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading2Char | type=character | name=Heading 2 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading2
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 26, 'szCs': 26, 'b': '1', 'bCs': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading3Char | type=character | name=Heading 3 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading3
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'b': '1', 'bCs': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Title | type=paragraph | name=Title | default=None | custom=None
+  basedOn=Normal next=Normal link=TitleChar
+  qFormat: yes
+  pPr: {'spacing': {'after': '300', 'line': '240', 'lineRule': 'auto'}, 'pBdr': {'bottom': {'val': 'single', 'sz': '8', 'space': '4', 'color': '4F81BD', 'themeColor': 'accent1'}}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 52, 'szCs': 52, 'color': '17365D', 'rSpacing': {'val': '5'}}
+----------------------------------------------------------------------------------------------------
+styleId=TitleChar | type=character | name=Title Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Title
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 52, 'szCs': 52, 'color': '17365D', 'rSpacing': {'val': '5'}}
+----------------------------------------------------------------------------------------------------
+styleId=Subtitle | type=paragraph | name=Subtitle | default=None | custom=None
+  basedOn=Normal next=Normal link=SubtitleChar
+  qFormat: yes
+  pPr: {'numPr': {'numId': None, 'ilvl': '1'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 24, 'szCs': 24, 'i': '1', 'color': '4F81BD', 'rSpacing': {'val': '15'}}
+----------------------------------------------------------------------------------------------------
+styleId=SubtitleChar | type=character | name=Subtitle Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Subtitle
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 24, 'szCs': 24, 'i': '1', 'color': '4F81BD', 'rSpacing': {'val': '15'}}
+----------------------------------------------------------------------------------------------------
+styleId=ListParagraph | type=paragraph | name=List Paragraph | default=None | custom=None
+  basedOn=Normal next=None link=None
+  qFormat: yes
+  pPr: {'ind': {'left': '720'}}
+----------------------------------------------------------------------------------------------------
+styleId=BodyText | type=paragraph | name=Body Text | default=None | custom=None
+  basedOn=Normal next=None link=BodyTextChar
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '120'}}
+----------------------------------------------------------------------------------------------------
+styleId=BodyTextChar | type=character | name=Body Text Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=BodyText
+----------------------------------------------------------------------------------------------------
+styleId=BodyText2 | type=paragraph | name=Body Text 2 | default=None | custom=None
+  basedOn=Normal next=None link=BodyText2Char
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '120', 'line': '480', 'lineRule': 'auto'}}
+----------------------------------------------------------------------------------------------------
+styleId=BodyText2Char | type=character | name=Body Text 2 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=BodyText2
+----------------------------------------------------------------------------------------------------
+styleId=BodyText3 | type=paragraph | name=Body Text 3 | default=None | custom=None
+  basedOn=Normal next=None link=BodyText3Char
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '120'}}
+  rPr: {'sz': 16, 'szCs': 16}
+----------------------------------------------------------------------------------------------------
+styleId=BodyText3Char | type=character | name=Body Text 3 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=BodyText3
+  rPr: {'sz': 16, 'szCs': 16}
+----------------------------------------------------------------------------------------------------
+styleId=List | type=paragraph | name=List | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'ind': {'left': '360', 'hanging': '360'}}
+----------------------------------------------------------------------------------------------------
+styleId=List2 | type=paragraph | name=List 2 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'ind': {'left': '720', 'hanging': '360'}}
+----------------------------------------------------------------------------------------------------
+styleId=List3 | type=paragraph | name=List 3 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'ind': {'left': '1080', 'hanging': '360'}}
+----------------------------------------------------------------------------------------------------
+styleId=ListBullet | type=paragraph | name=List Bullet | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'numPr': {'numId': '1', 'ilvl': None}}
+----------------------------------------------------------------------------------------------------
+styleId=ListBullet2 | type=paragraph | name=List Bullet 2 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'numPr': {'numId': '2', 'ilvl': None}}
+----------------------------------------------------------------------------------------------------
+styleId=ListBullet3 | type=paragraph | name=List Bullet 3 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'numPr': {'numId': '3', 'ilvl': None}}
+----------------------------------------------------------------------------------------------------
+styleId=ListNumber | type=paragraph | name=List Number | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'numPr': {'numId': '5', 'ilvl': None}}
+----------------------------------------------------------------------------------------------------
+styleId=ListNumber2 | type=paragraph | name=List Number 2 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'numPr': {'numId': '6', 'ilvl': None}}
+----------------------------------------------------------------------------------------------------
+styleId=ListNumber3 | type=paragraph | name=List Number 3 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'numPr': {'numId': '7', 'ilvl': None}}
+----------------------------------------------------------------------------------------------------
+styleId=ListContinue | type=paragraph | name=List Continue | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '120'}, 'ind': {'left': '360'}}
+----------------------------------------------------------------------------------------------------
+styleId=ListContinue2 | type=paragraph | name=List Continue 2 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '120'}, 'ind': {'left': '720'}}
+----------------------------------------------------------------------------------------------------
+styleId=ListContinue3 | type=paragraph | name=List Continue 3 | default=None | custom=None
+  basedOn=Normal next=None link=None
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'after': '120'}, 'ind': {'left': '1080'}}
+----------------------------------------------------------------------------------------------------
+styleId=MacroText | type=paragraph | name=macro | default=None | custom=None
+  basedOn=None next=None link=MacroTextChar
+  unhideWhenUsed: yes
+  pPr: {'tabs': [{'val': 'left', 'pos': '576'}, {'val': 'left', 'pos': '1152'}, {'val': 'left', 'pos': '1728'}, {'val': 'left', 'pos': '2304'}, {'val': 'left', 'pos': '2880'}, {'val': 'left', 'pos': '3456'}, {'val': 'left', 'pos': '4032'}]}
+  rPr: {'rFonts': {'ascii': 'Courier', 'hAnsi': 'Courier'}, 'sz': 20, 'szCs': 20}
+----------------------------------------------------------------------------------------------------
+styleId=MacroTextChar | type=character | name=Macro Text Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=MacroText
+  rPr: {'rFonts': {'ascii': 'Courier', 'hAnsi': 'Courier'}, 'sz': 20, 'szCs': 20}
+----------------------------------------------------------------------------------------------------
+styleId=Quote | type=paragraph | name=Quote | default=None | custom=None
+  basedOn=Normal next=Normal link=QuoteChar
+  qFormat: yes
+  rPr: {'i': '1', 'color': '000000'}
+----------------------------------------------------------------------------------------------------
+styleId=QuoteChar | type=character | name=Quote Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Quote
+  rPr: {'i': '1', 'color': '000000'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading4Char | type=character | name=Heading 4 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading4
+  semiHidden: yes
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'b': '1', 'bCs': '1', 'i': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading5Char | type=character | name=Heading 5 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading5
+  semiHidden: yes
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '243F60'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading6Char | type=character | name=Heading 6 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading6
+  semiHidden: yes
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'i': '1', 'color': '243F60'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading7Char | type=character | name=Heading 7 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading7
+  semiHidden: yes
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'i': '1', 'color': '404040'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading8Char | type=character | name=Heading 8 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading8
+  semiHidden: yes
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 20, 'szCs': 20, 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Heading9Char | type=character | name=Heading 9 Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=Heading9
+  semiHidden: yes
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'sz': 20, 'szCs': 20, 'i': '1', 'color': '404040'}
+----------------------------------------------------------------------------------------------------
+styleId=Caption | type=paragraph | name=caption | default=None | custom=None
+  basedOn=Normal next=Normal link=None
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'spacing': {'line': '240', 'lineRule': 'auto'}}
+  rPr: {'sz': 18, 'szCs': 18, 'b': '1', 'bCs': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=Strong | type=character | name=Strong | default=None | custom=None
+  basedOn=DefaultParagraphFont next=None link=None
+  qFormat: yes
+  rPr: {'b': '1', 'bCs': '1'}
+----------------------------------------------------------------------------------------------------
+styleId=Emphasis | type=character | name=Emphasis | default=None | custom=None
+  basedOn=DefaultParagraphFont next=None link=None
+  qFormat: yes
+  rPr: {'i': '1'}
+----------------------------------------------------------------------------------------------------
+styleId=IntenseQuote | type=paragraph | name=Intense Quote | default=None | custom=None
+  basedOn=Normal next=Normal link=IntenseQuoteChar
+  qFormat: yes
+  pPr: {'spacing': {'before': '200', 'after': '280'}, 'ind': {'left': '936', 'right': '936'}, 'pBdr': {'bottom': {'val': 'single', 'sz': '4', 'space': '4', 'color': '4F81BD', 'themeColor': 'accent1'}}}
+  rPr: {'b': '1', 'bCs': '1', 'i': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=IntenseQuoteChar | type=character | name=Intense Quote Char | default=None | custom=1
+  basedOn=DefaultParagraphFont next=None link=IntenseQuote
+  rPr: {'b': '1', 'bCs': '1', 'i': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=SubtleEmphasis | type=character | name=Subtle Emphasis | default=None | custom=None
+  basedOn=DefaultParagraphFont next=None link=None
+  qFormat: yes
+  rPr: {'i': '1', 'color': '808080'}
+----------------------------------------------------------------------------------------------------
+styleId=IntenseEmphasis | type=character | name=Intense Emphasis | default=None | custom=None
+  basedOn=DefaultParagraphFont next=None link=None
+  qFormat: yes
+  rPr: {'b': '1', 'bCs': '1', 'i': '1', 'color': '4F81BD'}
+----------------------------------------------------------------------------------------------------
+styleId=SubtleReference | type=character | name=Subtle Reference | default=None | custom=None
+  basedOn=DefaultParagraphFont next=None link=None
+  qFormat: yes
+  rPr: {'u': 'single', 'color': 'C0504D'}
+----------------------------------------------------------------------------------------------------
+styleId=IntenseReference | type=character | name=Intense Reference | default=None | custom=None
+  basedOn=DefaultParagraphFont next=None link=None
+  qFormat: yes
+  rPr: {'b': '1', 'bCs': '1', 'u': 'single', 'color': 'C0504D', 'rSpacing': {'val': '5'}}
+----------------------------------------------------------------------------------------------------
+styleId=BookTitle | type=character | name=Book Title | default=None | custom=None
+  basedOn=DefaultParagraphFont next=None link=None
+  qFormat: yes
+  rPr: {'b': '1', 'bCs': '1', 'rSpacing': {'val': '5'}}
+----------------------------------------------------------------------------------------------------
+styleId=TOCHeading | type=paragraph | name=TOC Heading | default=None | custom=None
+  basedOn=Heading1 next=Normal link=None
+  qFormat: yes
+  semiHidden: yes
+  unhideWhenUsed: yes
+  pPr: {'outlineLvl': 9}
+----------------------------------------------------------------------------------------------------
+styleId=TableGrid | type=table | name=Table Grid | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="auto" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="auto" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="auto" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="auto" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightShading | type=table | name=Light Shading | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightShading-Accent1 | type=table | name=Light Shading Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '365F91'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightShading-Accent2 | type=table | name=Light Shading Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '943634'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightShading-Accent3 | type=table | name=Light Shading Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '76923C'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightShading-Accent4 | type=table | name=Light Shading Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '5F497A'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightShading-Accent5 | type=table | name=Light Shading Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '31849B'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightShading-Accent6 | type=table | name=Light Shading Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'E36C0A'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightList | type=table | name=Light List | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightList-Accent1 | type=table | name=Light List Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightList-Accent2 | type=table | name=Light List Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightList-Accent3 | type=table | name=Light List Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightList-Accent4 | type=table | name=Light List Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightList-Accent5 | type=table | name=Light List Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightList-Accent6 | type=table | name=Light List Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightGrid | type=table | name=Light Grid | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightGrid-Accent1 | type=table | name=Light Grid Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightGrid-Accent2 | type=table | name=Light Grid Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightGrid-Accent3 | type=table | name=Light Grid Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightGrid-Accent4 | type=table | name=Light Grid Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightGrid-Accent5 | type=table | name=Light Grid Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=LightGrid-Accent6 | type=table | name=Light Grid Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading1 | type=table | name=Medium Shading 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading1-Accent1 | type=table | name=Medium Shading 1 Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading1-Accent2 | type=table | name=Medium Shading 1 Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading1-Accent3 | type=table | name=Medium Shading 1 Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading1-Accent4 | type=table | name=Medium Shading 1 Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading1-Accent5 | type=table | name=Medium Shading 1 Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading1-Accent6 | type=table | name=Medium Shading 1 Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading2 | type=table | name=Medium Shading 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading2-Accent1 | type=table | name=Medium Shading 2 Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading2-Accent2 | type=table | name=Medium Shading 2 Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading2-Accent3 | type=table | name=Medium Shading 2 Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading2-Accent4 | type=table | name=Medium Shading 2 Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading2-Accent5 | type=table | name=Medium Shading 2 Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumShading2-Accent6 | type=table | name=Medium Shading 2 Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /><ns0:bottom ns0:val="single" ns0:sz="18" ns0:space="0" ns0:color="auto" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList1 | type=table | name=Medium List 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList1-Accent1 | type=table | name=Medium List 1 Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList1-Accent2 | type=table | name=Medium List 1 Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList1-Accent3 | type=table | name=Medium List 1 Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList1-Accent4 | type=table | name=Medium List 1 Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList1-Accent5 | type=table | name=Medium List 1 Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList1-Accent6 | type=table | name=Medium List 1 Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList2 | type=table | name=Medium List 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList2-Accent1 | type=table | name=Medium List 2 Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList2-Accent2 | type=table | name=Medium List 2 Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList2-Accent3 | type=table | name=Medium List 2 Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList2-Accent4 | type=table | name=Medium List 2 Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList2-Accent5 | type=table | name=Medium List 2 Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumList2-Accent6 | type=table | name=Medium List 2 Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid1 | type=table | name=Medium Grid 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="404040" ns0:themeColor="text1" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="C0C0C0" ns0:themeFill="text1" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid1-Accent1 | type=table | name=Medium Grid 1 Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="7BA0CD" ns0:themeColor="accent1" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="D3DFEE" ns0:themeFill="accent1" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid1-Accent2 | type=table | name=Medium Grid 1 Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="CF7B79" ns0:themeColor="accent2" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EFD3D2" ns0:themeFill="accent2" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid1-Accent3 | type=table | name=Medium Grid 1 Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="B3CC82" ns0:themeColor="accent3" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="E6EED5" ns0:themeFill="accent3" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid1-Accent4 | type=table | name=Medium Grid 1 Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9F8AB9" ns0:themeColor="accent4" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="DFD8E8" ns0:themeFill="accent4" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid1-Accent5 | type=table | name=Medium Grid 1 Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="78C0D4" ns0:themeColor="accent5" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="D2EAF1" ns0:themeFill="accent5" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid1-Accent6 | type=table | name=Medium Grid 1 Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F9B074" ns0:themeColor="accent6" ns0:themeTint="BF" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="FDE4D0" ns0:themeFill="accent6" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid2 | type=table | name=Medium Grid 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="C0C0C0" ns0:themeFill="text1" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid2-Accent1 | type=table | name=Medium Grid 2 Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="D3DFEE" ns0:themeFill="accent1" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid2-Accent2 | type=table | name=Medium Grid 2 Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EFD3D2" ns0:themeFill="accent2" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid2-Accent3 | type=table | name=Medium Grid 2 Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="E6EED5" ns0:themeFill="accent3" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid2-Accent4 | type=table | name=Medium Grid 2 Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="DFD8E8" ns0:themeFill="accent4" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid2-Accent5 | type=table | name=Medium Grid 2 Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="D2EAF1" ns0:themeFill="accent5" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid2-Accent6 | type=table | name=Medium Grid 2 Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'rFonts': {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'}, 'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:insideH ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:insideV ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="FDE4D0" ns0:themeFill="accent6" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid3 | type=table | name=Medium Grid 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideH ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="C0C0C0" ns0:themeFill="text1" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid3-Accent1 | type=table | name=Medium Grid 3 Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideH ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="D3DFEE" ns0:themeFill="accent1" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid3-Accent2 | type=table | name=Medium Grid 3 Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideH ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EFD3D2" ns0:themeFill="accent2" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid3-Accent3 | type=table | name=Medium Grid 3 Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideH ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="E6EED5" ns0:themeFill="accent3" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid3-Accent4 | type=table | name=Medium Grid 3 Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideH ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="DFD8E8" ns0:themeFill="accent4" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid3-Accent5 | type=table | name=Medium Grid 3 Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideH ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="D2EAF1" ns0:themeFill="accent5" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=MediumGrid3-Accent6 | type=table | name=Medium Grid 3 Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:left ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:bottom ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:right ns0:val="single" ns0:sz="8" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideH ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="6" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="FDE4D0" ns0:themeFill="accent6" ns0:themeFillTint="3F" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=DarkList | type=table | name=Dark List | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'FFFFFF'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="000000" ns0:themeFill="text1" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=DarkList-Accent1 | type=table | name=Dark List Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'FFFFFF'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="4F81BD" ns0:themeFill="accent1" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=DarkList-Accent2 | type=table | name=Dark List Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'FFFFFF'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="C0504D" ns0:themeFill="accent2" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=DarkList-Accent3 | type=table | name=Dark List Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'FFFFFF'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="9BBB59" ns0:themeFill="accent3" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=DarkList-Accent4 | type=table | name=Dark List Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'FFFFFF'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="8064A2" ns0:themeFill="accent4" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=DarkList-Accent5 | type=table | name=Dark List Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'FFFFFF'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="4BACC6" ns0:themeFill="accent5" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=DarkList-Accent6 | type=table | name=Dark List Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': 'FFFFFF'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F79646" ns0:themeFill="accent6" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulShading | type=table | name=Colorful Shading | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="24" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="000000" ns0:themeColor="text1" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="E6E6E6" ns0:themeFill="text1" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulShading-Accent1 | type=table | name=Colorful Shading Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="24" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="4F81BD" ns0:themeColor="accent1" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EDF2F8" ns0:themeFill="accent1" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulShading-Accent2 | type=table | name=Colorful Shading Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="24" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="C0504D" ns0:themeColor="accent2" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F8EDED" ns0:themeFill="accent2" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulShading-Accent3 | type=table | name=Colorful Shading Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="24" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F5F8EE" ns0:themeFill="accent3" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulShading-Accent4 | type=table | name=Colorful Shading Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="24" ns0:space="0" ns0:color="9BBB59" ns0:themeColor="accent3" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="8064A2" ns0:themeColor="accent4" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F2EFF6" ns0:themeFill="accent4" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulShading-Accent5 | type=table | name=Colorful Shading Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="24" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EDF6F9" ns0:themeFill="accent5" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulShading-Accent6 | type=table | name=Colorful Shading Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:top ns0:val="single" ns0:sz="24" ns0:space="0" ns0:color="4BACC6" ns0:themeColor="accent5" /><ns0:left ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:bottom ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:right ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="F79646" ns0:themeColor="accent6" /><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /><ns0:insideV ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="FEF4EC" ns0:themeFill="accent6" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulList | type=table | name=Colorful List | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="E6E6E6" ns0:themeFill="text1" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulList-Accent1 | type=table | name=Colorful List Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EDF2F8" ns0:themeFill="accent1" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulList-Accent2 | type=table | name=Colorful List Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F8EDED" ns0:themeFill="accent2" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulList-Accent3 | type=table | name=Colorful List Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F5F8EE" ns0:themeFill="accent3" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulList-Accent4 | type=table | name=Colorful List Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F2EFF6" ns0:themeFill="accent4" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulList-Accent5 | type=table | name=Colorful List Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EDF6F9" ns0:themeFill="accent5" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulList-Accent6 | type=table | name=Colorful List Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="FEF4EC" ns0:themeFill="accent6" ns0:themeFillTint="19" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulGrid | type=table | name=Colorful Grid | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="CCCCCC" ns0:themeFill="text1" ns0:themeFillTint="33" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulGrid-Accent1 | type=table | name=Colorful Grid Accent 1 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="DBE5F1" ns0:themeFill="accent1" ns0:themeFillTint="33" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulGrid-Accent2 | type=table | name=Colorful Grid Accent 2 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="F2DBDB" ns0:themeFill="accent2" ns0:themeFillTint="33" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulGrid-Accent3 | type=table | name=Colorful Grid Accent 3 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="EAF1DD" ns0:themeFill="accent3" ns0:themeFillTint="33" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulGrid-Accent4 | type=table | name=Colorful Grid Accent 4 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="E5DFEC" ns0:themeFill="accent4" ns0:themeFillTint="33" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulGrid-Accent5 | type=table | name=Colorful Grid Accent 5 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="DAEEF3" ns0:themeFill="accent5" ns0:themeFillTint="33" /></ns0:tcPr>
+----------------------------------------------------------------------------------------------------
+styleId=ColorfulGrid-Accent6 | type=table | name=Colorful Grid Accent 6 | default=None | custom=None
+  basedOn=TableNormal next=None link=None
+  pPr: {'spacing': {'after': '0', 'line': '240', 'lineRule': 'auto'}}
+  rPr: {'color': '000000'}
+  tblPr: <ns0:tblPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:tblStyleRowBandSize ns0:val="1" /><ns0:tblStyleColBandSize ns0:val="1" /><ns0:tblInd ns0:w="0" ns0:type="dxa" /><ns0:tblBorders><ns0:insideH ns0:val="single" ns0:sz="4" ns0:space="0" ns0:color="FFFFFF" ns0:themeColor="background1" /></ns0:tblBorders><ns0:tblCellMar><ns0:top ns0:w="0" ns0:type="dxa" /><ns0:left ns0:w="108" ns0:type="dxa" /><ns0:bottom ns0:w="0" ns0:type="dxa" /><ns0:right ns0:w="108" ns0:type="dxa" /></ns0:tblCellMar></ns0:tblPr>
+  tcPr: <ns0:tcPr xmlns:ns0="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><ns0:shd ns0:val="clear" ns0:color="auto" ns0:fill="FDE9D9" ns0:themeFill="accent6" ns0:themeFillTint="33" /></ns0:tcPr>

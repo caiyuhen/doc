@@ -1,0 +1,49 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>八步流程，把不确定性挡在规模标注之前</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 334, flexDirection: 'row', gap: 20 }}>
+        {[
+            { phase: '阶段一 · 准备', steps: [['01', '需求澄清', '标签体系、验收口径与样本分布'], ['02', '脱敏校验', 'DICOM 字段清理，权限按人开通']] },
+            { phase: '阶段二 · 定标', steps: [['03', '指南制定', '词表、边界规则与不可判读状态'], ['04', '试标验证', '小批 POC，先做一致性评估']] },
+            { phase: '阶段三 · 生产', steps: [['05', '培训考核', '上岗测试，未通过者复训'], ['06', '规模标注', '医师初标 + 标注时长/一致性监测']] },
+            { phase: '阶段四 · 闭环', steps: [['07', '质控仲裁', '盲审、抽检与争议工单终裁'], ['08', '交付迭代', '数据集、质量报告与错题回流']] },
+        ].map((p, i) => (
+            <Box key={i} style={{ width: 275, height: 334, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 18, flexDirection: 'column' }}>
+                <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 16 }}>
+                    <Box style={{ width: 28, height: 28, background: '#12505A', borderRadius: 14, justifyContent: 'center', alignItems: 'center' }}>
+                        <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, fontWeight: 'bold', color: '#FFFFFF' }}>{i + 1}</Text>
+                    </Box>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#142D33' }}>{p.phase}</Text>
+                </Box>
+                {p.steps.map((s, j) => (
+                    <Box key={j} style={{ borderTop: '1px solid #D5E0DE', paddingTop: 12, marginBottom: 8 }}>
+                        <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, fontWeight: 'bold', color: '#E4763C', lineHeight: 1.2, marginBottom: 4 }}>{s[0]}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, fontWeight: 'bold', color: '#142D33', lineHeight: 1.2, marginBottom: 4 }}>{s[1]}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.35 }}>{s[2]}</Text>
+                    </Box>
+                ))}
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ width: '100%', height: 108, background: '#12505A', borderRadius: 4, marginTop: 20, padding: '18px 28px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#9EC2C2', letterSpacing: 1, marginBottom: 10 }}>阶段产出 / PHASE DELIVERABLES</Text>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+            {['标注指南 vX.X', '一致性评估报告', '结构化标注数据集', '周期质量报告'].map((t, i) => (
+                <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+                    {i > 0 && <Box style={{ width: 1, height: 24, background: '#436169' }} />}
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, color: '#F2F7F6' }}>{t}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>06</Text>
+</Slide>

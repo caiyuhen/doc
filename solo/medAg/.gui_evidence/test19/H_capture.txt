@@ -1,0 +1,3 @@
+﻿CAND hwnd=3804574 2089x1322 proc=pythonw title=科研全流程 AI-Agent - 临床科研智能助手
+attempt 1: PrintWindow=True 2089x1322 colors=152
+SAVED d:\d\solo\medAg\.gui_evidence\test19\H_local_backend.png (135897 bytes)

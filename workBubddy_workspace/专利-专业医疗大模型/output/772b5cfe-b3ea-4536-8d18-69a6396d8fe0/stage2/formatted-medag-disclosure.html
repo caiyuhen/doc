@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="docx-page-size" content="A4">
+  <title>技术交底书_医疗大模型RAG_medAg</title>
+  <style>
+  /* 页面规则：正文页脚居中页码 */
+  @page {
+    @bottom-center { content: counter(page); }
+  }
+  @page cover {
+    @bottom-center { content: none; }
+  }
+  section[role="cover"] { page: cover; }
+
+  :root {
+    --ff-body: "宋体", SimSun, serif;
+    --ff-heading: "黑体", SimHei, sans-serif;
+    --fs-body: 12pt;
+    --fs-h1: 18pt;
+    --fs-h2: 14pt;
+    --fs-h3: 12pt;
+    --fs-table: 9pt;
+    --fs-small: 10pt;
+    --fs-cover-title: 22pt;
+    --lh-body: 1.6;
+    --color-primary: #1565C0;
+    --color-heading: #1A237E;
+    --color-text: #212121;
+    --color-muted: #616161;
+    --color-border: #B0BEC5;
+    --color-note-bg: #F5F7FA;
+    --color-note-border: #1565C0;
+    --margin-page: 2.5cm;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--color-text); }
+
+  /* Cover */
+  .cover { padding: var(--margin-page); background: var(--color-note-bg); min-height: 35vh; }
+  .cover-category { font-family: var(--ff-heading); font-size: 14pt; font-weight: 700; color: var(--color-primary); letter-spacing: 0.06em; margin-bottom: 1.2em; }
+  .cover-title { font-family: var(--ff-heading); font-size: var(--fs-cover-title); font-weight: 700; color: var(--color-heading); margin-bottom: 0.6em; line-height: 1.4; }
+  .cover-subtitle { font-family: var(--ff-heading); font-size: 14pt; color: var(--color-muted); margin-bottom: 1.6em; line-height: 1.5; }
+  .cover-meta { font-size: 11pt; color: var(--color-muted); line-height: 1.9; }
+
+  /* TOC */
+  .toc-sec { padding: var(--margin-page); }
+  .toc-title { font-family: var(--ff-heading); font-size: 16pt; font-weight: 700; margin-bottom: 1em; color: var(--color-heading); }
+  .toc-list, .toc-list ol { list-style: none; list-style-type: none; padding-left: 1.6em; }
+  .toc-list > li { margin-bottom: 0.4em; text-indent: 0; }
+  .toc-list ol li { margin-bottom: 0.25em; }
+  .toc-list a { color: var(--color-text); text-decoration: none; }
+
+  /* Body */
+  .report-body { padding: var(--margin-page); }
+  .report-body h1 { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: 700; color: var(--color-heading); margin: 1.4em 0 0.6em; border-bottom: 2px solid var(--color-primary); padding-bottom: 0.2em; }
+  .report-body h2 { font-family: var(--ff-heading); font-size: var(--fs-h2); font-weight: 700; color: var(--color-heading); margin: 1em 0 0.4em; }
+  .report-body h3 { font-family: var(--ff-heading); font-size: var(--fs-h3); font-weight: 700; color: var(--color-text); margin: 0.8em 0 0.3em; }
+  .report-body p { text-indent: 2em; margin-bottom: 0.5em; }
+  .report-body ul, .report-body ol { margin: 0.4em 0 0.7em 2em; }
+  .report-body li { margin-bottom: 0.3em; text-indent: 0; }
+
+  .note { background: var(--color-note-bg); border-left: 4px solid var(--color-note-border); padding: 0.8em 1em; margin: 0.7em 0; }
+  .report-body .note p { text-indent: 0; margin-bottom: 0.4em; }
+  .report-body .note ul, .report-body .note ol { margin-left: 1.6em; }
+
+  code { font-family: Consolas, "Courier New", monospace; font-size: 9pt; }
+
+  /* Tables */
+  .spec-table { width: 100%; border-collapse: collapse; margin: 0.9em 0; font-family: var(--ff-body); font-size: var(--fs-table); }
+  .spec-table th, .spec-table td { border: 1px solid var(--color-border); padding: 0.4em 0.6em; vertical-align: top; text-indent: 0; }
+  .spec-table th { background: var(--color-note-bg); font-family: var(--ff-heading); font-weight: 700; color: var(--color-heading); }
+  .spec-table td { text-indent: 0; }
+  </style>
+</head>
+<body>
+  <!-- 封面：独占一节，无页眉页脚 -->
+  <section role="cover" class="cover">
+    <p class="cover-category">专利 · 技术交底书</p>
+    <p class="cover-title">一种基于检索增强生成的医疗大模型临床试验知识辅助方法及系统</p>
+    <p class="cover-subtitle">医疗大模型结合 RAG（检索增强生成）技术方案 · 技术交底书（最终汇编版）</p>
+    <div class="cover-meta">
+      <p>交底人：陈提校（技术交底与发明人联络专家）</p>
+      <p>汇编人：何明远（首席专利流程架构师 / 主理人）</p>
+      <p>交底日期：待填写</p>
+      <p>发明人：待填写（见第九节确认）</p>
+    </div>
+  </section>
+
+  <!-- 目录：独占一节，无页眉页脚 -->
+  <section role="cover" class="toc-sec">
+    <nav class="doc-toc" aria-label="文档目录">
+      <p class="toc-title">目录</p>
+      <ol class="toc-list">
+        <li><a href="#section-1">一、基本信息</a></li>
+        <li><a href="#section-2">二、背景技术</a>
+          <ol>
+            <li><a href="#section-2-1">2.1 现有技术方案</a></li>
+            <li><a href="#section-2-2">2.2 技术问题</a></li>
+          </ol>
+        </li>
+        <li><a href="#section-3">三、技术方案</a>
+          <ol>
+            <li><a href="#section-3-1">3.1 核心技术方案</a></li>
+            <li><a href="#section-3-2">3.2 技术原理</a></li>
+            <li><a href="#section-3-3">3.3 具体实施方式</a></li>
+            <li><a href="#section-3-4">3.4 充分公开实施参数与公开/保密权衡</a>
+              <ol>
+                <li><a href="#section-3-4-1">3.4.1 模型选型与训练超参范围</a></li>
+                <li><a href="#section-3-4-2">3.4.2 实施流程时序</a></li>
+                <li><a href="#section-3-4-3">3.4.3 训练数据合法性与脱敏</a></li>
+                <li><a href="#section-3-4-4">3.4.4 公开 / 保密权衡表</a></li>
+                <li><a href="#section-3-4-5">3.4.5 指标定义与评测方法</a></li>
+                <li><a href="#section-3-4-6">3.4.6 隐私架构可量化攻击面缩减</a></li>
+              </ol>
+            </li>
+          </ol>
+        </li>
+        <li><a href="#section-4">四、有益效果</a></li>
+        <li><a href="#section-5">五、替代方案</a></li>
+        <li><a href="#section-6">六、扩展应用</a></li>
+        <li><a href="#section-7">七、专利性预评估</a></li>
+        <li><a href="#section-8">八、专利性风险与应对</a>
+          <ol>
+            <li><a href="#section-8-1">8.1 检索风险与主要对比文件</a></li>
+            <li><a href="#section-8-2">8.2 合规风险</a></li>
+            <li><a href="#section-8-3">8.3 应对策略汇总</a></li>
+          </ol>
+        </li>
+        <li><a href="#section-9">九、发明人确认</a></li>
+        <li><a href="#section-10">附：主理人交付自检</a></li>
+      </ol>
+    </nav>
+  </section>
+
+  <!-- 正文：另起页，页码从 1 起 -->
+  <section role="body" class="report-body" data-page-restart="1">
+    <div class="note">
+      <p><strong>主理人汇编说明</strong>：本稿由专利写作专家团按 W10 工作流汇编。陈提校完成交底书主体；陈溯远完成现有技术预检索与新颖性/创造性预判；张正法完成专利合规客体预判与确认；何明远（主理人）进行交叉校验与最终汇编。</p>
+      <ul>
+        <li><strong>交叉校验结论摘要</strong>：①客体经张正法正式确认合规（合规评分 3 / 10；核心权项"临床试验知识辅助"规避《专利法》第25条诊断/治疗红线，并附 6 条权项安全边界）；②新颖性经陈溯远第三轮预检索预判"部分具备（边界极度脆弱，评分 2.3 / 10）"——最接近单篇对比文件 CN121543728A 已覆盖"混合检索 + 重排 + 溯源"核心，且特征3+5+6 组合已被 D14/D15/D16 单篇整体教导，独立权项须以特征1 术语标准化映射具体细节为唯一可争辩核心，特征3/5 不得作独立权项基石；③创造性预判下调为"不具备 / 高度存疑（高风险，评分 2.58 / 10）"，特征3/5 已被 OncoAgent/TrialMatchAI/Beyond 单篇整体公开（特征6 临床试验 Agent 编排已自本方案删除），仅剩特征1 具体差异化 + 发明人实测数据两条实质抓手；④切片差异化难度上升（CN122087089B 等多篇公开），须以"术语标准化映射 + 临床优先级加权命题覆盖质检"具体实现区分。</li>
+        <li><strong>三态标注纪律</strong>：每个数字属「有来源 / 用户提供 / 假设估算」之一；本稿定量值均为<strong>假设（示例估算，非实测）</strong>，须由发明人以实测替换；无法核实处标"待核实"，禁止无据数字。</li>
+        <li><strong>时效声明</strong>：所引《专利法》《审查指南》及费用/周期参数检索口径为 2026-11-03，以官方最新文本与 CNIPA 最新实践为准。</li>
+      </ul>
+    </div>
+
+    <h1 id="section-1">一、基本信息</h1>
+    <table class="spec-table">
+      <thead><tr><th>项目</th><th>内容</th></tr></thead>
+      <tbody>
+        <tr><td>发明名称</td><td>一种基于检索增强生成的医疗大模型临床试验知识辅助方法及系统</td></tr>
+        <tr><td>技术领域</td><td>人工智能 / 医疗信息技术；具体为计算机实现的医疗知识检索与生成（RAG 检索增强生成、大语言模型领域适配、隐私计算）</td></tr>
+        <tr><td>发明人</td><td>待填写（研发负责人 / 架构师及核心研发成员，详见第九节）</td></tr>
+        <tr><td>联系方式</td><td>待填写</td></tr>
+        <tr><td>相关项目</td><td>medAg AI-Agent 临床研究系统（CTMS+EDC 临床试验管理系统）</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <p><strong>术语注</strong>：EDC（Electronic Data Capture，电子数据采集系统）用于临床试验数据录入与管理；CTMS（Clinical Trial Management System，临床试验管理系统）用于试验项目运营与进度管理；RAG（Retrieval-Augmented Generation，检索增强生成）指在大模型生成前先检索外部知识库并注入上下文的技术范式；LLM（Large Language Model，大语言模型）指参数规模庞大的自然语言处理模型。</p>
+    </div>
+
+    <h1 id="section-2">二、背景技术</h1>
+    <h2 id="section-2-1">2.1 现有技术方案</h2>
+    <table class="spec-table">
+      <thead><tr><th>现有技术</th><th>技术方案</th><th>存在问题</th></tr></thead>
+      <tbody>
+        <tr><td>方案1：通用大模型直接问答（无 RAG）</td><td>直接调用通用 LLM 回答临床问题，如试验方案解读、SOP 查询</td><td>①缺乏机构专属知识（最新临床指南、内部 SOP、试验方案）；②易产生"幻觉"（Hallucination，模型编造不存在的指南条目或用药剂量），内容不可信；③答案无引用溯源，不满足循证医学（Evidence-Based Medicine，以临床研究证据为基础的医学实践）可核查要求</td></tr>
+        <tr><td>方案2：传统关键词检索 / 文档全文搜索</td><td>基于 BM25 等关键词匹配的文献库 / 文档搜索，返回相关段落</td><td>①仅支持字面匹配，无法语义理解同义表述（如药物通用名与商品名）；②长文档无智能结构化，检索粒度粗；③不生成综合答案，需人工整合，效率低</td></tr>
+        <tr><td>方案3：通用 RAG（固定切片 + 纯向量检索）</td><td>文档按固定 token 长度切片、Embedding 向量化、稠密向量检索、生成</td><td>①固定长度切片切断医学实体与句子边界，上下文割裂导致召回低；②纯稠密向量对医学专业术语精确匹配能力不足；③生成答案仍可能无引用溯源与合规脱敏</td></tr>
+        <tr><td>方案4：商用闭源大模型 API + 提示工程</td><td>调用公有云商用大模型 API，通过 Prompt（提示词）工程封装临床问答</td><td>①受试者数据需出境 / 上传第三方，违反《个人信息保护法》、HIPAA（Health Insurance Portability and Accountability Act，美国健康保险流通与责任法案）等合规要求；②不可私有化部署、不可审计；③成本随调用量线性增长</td></tr>
+      </tbody>
+    </table>
+    <h2 id="section-2-2">2.2 技术问题</h2>
+    <ul>
+      <li><strong>技术问题1（知识缺失与幻觉）</strong>：在临床试验问答场景下，通用大模型缺乏对最新临床指南、机构 SOP、试验方案等领域知识的掌握，且容易产生幻觉（编造不存在的指南条目或用药剂量），导致生成内容不可信、不可直接用于临床决策支持与研究者辅助。</li>
+      <li><strong>技术问题2（检索召回低）</strong>：医疗知识库（指南、SOP、文献、试验方案）多为非结构化 / 半结构化长文档，固定长度切片会切断医学实体与句子语义边界（如在"入选标准：eGFR≥60 mL/min/1.73m²"中间切断），导致 RAG 检索召回率低、检索到的上下文不完整，进而拉低生成质量。</li>
+      <li><strong>技术问题3（术语精确与语义泛化难以兼顾）</strong>：纯稠密向量检索对医学专业术语（如药物通用名 / 商品名、ICD 编码、实验室指标）的精确匹配能力不足，纯关键词检索语义泛化差，二者单独使用均难以兼顾"术语精确匹配"与"语义相关检索"。</li>
+      <li><strong>技术问题4（不可追溯与不可审计）</strong>：医疗大模型输出缺乏可追溯的引用来源，无法满足循证医学对答案可核查、GCP（Good Clinical Practice，药物临床试验质量管理规范）对数据合规审计的要求，也难以支撑人工核查与反馈闭环。</li>
+      <li><strong>技术问题5（隐私合规风险）</strong>：临床试验数据含大量受试者个人敏感信息（PII，Personally Identifiable Information，个人可识别信息），引入大模型与知识库时面临《个人信息保护法》、HIPAA、GDPR（General Data Protection Regulation，欧盟通用数据保护条例）等约束，公有云 API 直连存在数据出境与泄露风险。</li>
+    </ul>
+
+    <h1 id="section-3">三、技术方案</h1>
+    <h2 id="section-3-1">3.1 核心技术方案</h2>
+    <table class="spec-table">
+      <thead><tr><th>技术特征</th><th>技术手段</th><th>技术效果</th></tr></thead>
+      <tbody>
+        <tr><td>特征1：基于医学语义边界的智能文档切片</td><td>依据临床文档结构（章节标题、条目、句子、医学实体边界、术语标准化映射）动态确定切片边界，避免切断医学实体与数值条件</td><td>检索上下文完整性提升，召回率提高（见第四节对比，假设示例值）</td></tr>
+        <tr><td>特征2：领域自适应的混合检索与重排</td><td>稠密向量检索（领域微调 Embedding，即将文本映射为向量的模型）+ 稀疏检索（BM25，精确术语匹配）+ 重排模型（Rerank，Cross-Encoder 交叉编码器）级联</td><td>兼顾"术语精确匹配"与"语义相关"，提升检索准确率</td></tr>
+        <tr><td>特征3：医疗大模型领域适配与幻觉抑制</td><td>开源 / 自研基座大模型（Qwen / Baichuan / GLM 类）经医疗语料继续预训练（Continue Pre-training）+ 指令微调（SFT，Supervised Fine-Tuning，监督微调）+ 偏好对齐（DPO，Direct Preference Optimization，直接偏好优化）；RAG 提供可追溯引用抑制编造</td><td>医学问答事实准确率提升、幻觉率下降（假设示例值）</td></tr>
+        <tr><td>特征4：引用溯源与循证闭环</td><td>每个生成答案附带来源引用（文档 ID + 段落坐标 + 置信度），支持人工核查与反馈回写知识库</td><td>答案可溯源比例显著提升（假设示例值），满足循证与审计</td></tr>
+        <tr><td>特征5：隐私计算与合规模块</td><td>数据脱敏（PII 识别与掩码）、私有化 / 本地化部署、分级权限与最小授权（Least Privilege，最小授权原则）、全链路审计日志</td><td>满足《个人信息保护法》/ HIPAA / GDPR / GCP 合规，敏感信息脱敏覆盖率提升（假设示例值）</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <p><strong>术语注</strong>：GLM（General Language Model，通用语言模型，指智谱 AI 开源大模型系列）；LoRA（Low-Rank Adaptation，低秩自适应，一种参数高效微调方法）；知识蒸馏（Knowledge Distillation，将大模型能力迁移至小模型的方法）；上述为可选适配手段，见第五节替代方案。RAGAS（Retrieval-Augmented Generation Assessment，一种用于评估 RAG 系统生成质量与检索质量的框架）；RRF（Reciprocal Rank Fusion，倒数排名融合，一种将多路检索结果按排名倒数加权融合的算法）；RBAC（Role-Based Access Control，基于角色的访问控制）；ABAC（Attribute-Based Access Control，基于属性的访问控制）；UMLS / ICD / SNOMED CT 为国际主流医学术语标准化体系。</p>
+    </div>
+    <h2 id="section-3-2">3.2 技术原理</h2>
+    <p><strong>原理说明（系统整体架构与 RAG 流程）</strong>：</p>
+    <p>系统采用分层架构：①数据接入层（EDC / CTMS / EMR 电子病历 / LIS 检验系统 / 文献库 / 指南 / SOP 多源异构接入）；②知识工程层（文档解析 Document Parsing → 智能切片 Chunking → 向量化 Embedding → 索引 Index）；③检索增强层（混合检索 Hybrid Retrieval（稠密 Dense + 稀疏 Sparse / BM25）→ 重排 Rerank → 上下文拼装）；④模型生成层（领域适配医疗大模型 + 引用溯源生成）；⑤安全合规层（脱敏 / 私有化 / 权限 / 审计）贯穿全链路。</p>
+    <p>核心原理为：以 RAG 将"参数化知识"（模型权重）与"非参数化知识"（外部知识库）解耦——模型负责语言理解与生成，知识库负责提供最新、可溯源的领域事实，二者经混合检索与重排在生成前注入上下文，从而在不修改模型权重的前提下抑制幻觉、提升时效性与可追溯性。</p>
+    <p><strong>关键创新点</strong>：</p>
+    <ol>
+      <li><strong>医学语义边界感知切片</strong>：区别于固定长度切片与单纯文档层级切片，引入医学实体识别与术语标准化（映射到 UMLS / ICD / SNOMED CT 术语体系）确定切片边界，并以"临床语义单元"（如入排标准条目、实验室指标-阈值对）为最小不可切断单元，保障检索单元的语义完整性。</li>
+      <li><strong>领域自适应混合检索 + 重排</strong>：以领域微调 Embedding 提升医学语义向量质量，以 BM25 保障术语精确命中，以 Cross-Encoder 重排融合二者信号，解决单一检索范式无法兼顾精确与语义的缺陷。</li>
+      <li><strong>可追溯生成与循证闭环</strong>：生成阶段强制携带来源引用，并支持核查反馈回写，形成"检索—生成—核查—回流"闭环，满足医疗循证与审计要求。</li>
+      <li><strong>隐私优先的合规架构</strong>：脱敏 + 私有化部署 + 最小授权 + 审计日志在系统层而非应用层内建，使大模型能力可在合规边界内落地。</li>
+    </ol>
+    <h2 id="section-3-3">3.3 具体实施方式</h2>
+    <div class="note">
+      <p><strong>参数状态声明</strong>：以下参数（切片长度、融合权重、重排模型、置信阈值、脱敏/权限实现方式）均为<strong>假设（示例可实施参数，待实测 / 实施确定）</strong>，用于展示"至少一组可实施实施例"的技术细节以满足充分公开要求；实际取值由发明人按部署环境确定。</p>
+    </div>
+    <p><strong>实施例1：临床试验方案入排标准解读与受试者 eligibility（eligibility，入组资格）辅助</strong></p>
+    <ul>
+      <li>实施条件（假设）：私有化部署（内网 Kubernetes 集群，模型权重与知识库不出域）；基座模型为经医疗语料继续预训练 + 指令微调的开源大模型（Qwen 类，7B / 14B）；知识库含本试验方案、相关临床指南、机构 SOP。</li>
+      <li>切片与检索参数（假设示例）：智能切片以句子 / 医学实体 / 临床语义单元为最小单元，目标 chunk 长度 256–512 tokens、相邻块重叠 10%–15%（约 32–64 tokens），禁止在"指标-阈值"数值对中切断；向量化采用经医疗语料继续预训练的中文嵌入模型（如 BGE-large-zh 领域适配版，向量维度 1024）；稀疏检索采用 BM25（Elasticsearch 实现）；融合采用 RRF（k=60）或加权 score = α·dense + (1−α)·sparse（α∈[0.5,0.7]）；重排采用 Cross-Encoder 重排模型（如 bge-reranker 系列），对 Top-20 候选重排后取 Top-8 注入上下文。</li>
+      <li>实施步骤：①将试验方案 PDF / Word 经文档解析与医学语义边界切片入库；②研究者提问"本试验对肾功能的要求及依据？"；③系统经混合检索召回方案"入选标准：eGFR≥60 mL/min/1.73m²"片段及指南相关段落，经重排注入上下文；④大模型生成解读并附引用（方案章节坐标 + 指南条目），引用置信度低于阈值 0.7 时标注"需人工核查"；⑤研究者在人在回路界面核查引用并确认。</li>
+      <li>测试数据（假设示例值，非实测，待发明人提供实测替换）：RAGAS Faithfulness（事实一致性）基线（无 RAG 通用大模型）约 0.62，本发明约 0.91；答案可溯源比例由 0% 提升至 ≥95%；幻觉率由约 18% 降至约 4%。</li>
+    </ul>
+    <h2 id="section-3-4">3.4 充分公开实施参数与公开/保密权衡</h2>
+    <div class="note">
+      <p>本节用于回应《专利法》第26条第3款"充分公开"要求（张正法预判风险 C2），在 3.3 实施例参数基础上进一步给出模型训练、实施时序、训练数据合法性与指标评测的可实施细节；所有取值均为<strong>假设（示例，待实测 / 实施确定）</strong>。</p>
+    </div>
+    <h3 id="section-3-4-1">3.4.1 模型选型与训练超参范围（假设示例）</h3>
+    <ul>
+      <li>基座模型族：开源 decoder-only 架构大模型（如 Qwen / Baichuan / GLM 系列，7B–14B）；可选 LoRA（低秩自适应，参数高效微调）或全参数微调。</li>
+      <li>继续预训练语料：医学教材、临床指南、说明书、SOP、脱敏后真实世界数据，规模假设 10⁸–10⁹ tokens；训练目标为领域语言建模。</li>
+      <li>微调超参（假设范围）：学习率 1e-5–5e-5（LoRA 可更高）、训练轮次 1–3 epoch、最大序列长度 2048–4096；指令微调（SFT）数据含"问题—检索上下文—带引用答案"三元组；偏好对齐（DPO）以"含引用可追溯"为正例、"编造 / 无引用"为负例。</li>
+    </ul>
+    <h3 id="section-3-4-2">3.4.2 实施流程时序（概要，9 步）</h3>
+    <p>① 多源文档接入 → ② 文档解析（版式 / 表格 / 段落结构化）→ ③ 语义边界切片入库（向量 + BM25 双索引）→ ④ 用户提问与脱敏 → ⑤ 混合检索（稠密 + 稀疏）→ ⑥ RRF（倒数排名融合）/ 加权融合 → ⑦ Cross-Encoder 重排取 Top-N → ⑧ 注入上下文 + 领域模型生成（强制附引用 + 置信度）→ ⑨ 人在回路核查 / 审计落库 / 反馈回流。</p>
+    <h3 id="section-3-4-3">3.4.3 训练数据合法性与脱敏</h3>
+    <p>训练与建库数据须来源合法（授权协议 / 公开数据集 / 受试者知情同意范围），个人敏感信息在建库前经脱敏（正则 + 医疗 NER，掩码 / 哈希）处理，符合《个人信息保护法》最小化与去标识化要求；禁止以明文 PII 参与训练或跨域传输。</p>
+    <h3 id="section-3-4-4">3.4.4 公开 / 保密权衡表（回应风险 C4）</h3>
+    <table class="spec-table">
+      <thead><tr><th>技术要素</th><th>公开策略（写入说明书）</th><th>保密策略（留作技术秘密）</th><th>理由</th></tr></thead>
+      <tbody>
+        <tr><td>切片 / 检索 / 重排 / 溯源流程与参数范围</td><td>公开（至少一组可实施实施例）</td><td>—</td><td>实现所必需，第26条第3款要求</td></tr>
+        <tr><td>模型架构与微调方式</td><td>公开类别与流程</td><td>具体超参最优值</td><td>类别足以实现，最优值可保留</td></tr>
+        <tr><td>脱敏 / 权限 / 审计实现</td><td>公开机制（算法类别 + 架构）</td><td>具体掩码规则细节</td><td>机制公开满足充分公开，细节防逆向</td></tr>
+        <tr><td>私有化部署拓扑</td><td>公开架构原则</td><td>具体节点 / IP / 规模</td><td>防攻击面暴露</td></tr>
+      </tbody>
+    </table>
+    <h3 id="section-3-4-5">3.4.5 指标定义与评测方法</h3>
+    <ul>
+      <li>事实一致性 Faithfulness：生成答案中被检索上下文支持的比例（可用 RAGAS / 人工标注评测）。</li>
+      <li>检索召回率 Recall@K：Top-K 结果含相关片段的比例（K 取 5 / 10）。</li>
+      <li>幻觉率：生成内容出现"无上下文支撑且错误"的占比（人工 + 规则判定）。</li>
+      <li>脱敏覆盖率：PII 字段被正确脱敏的比例（基于标注集 F1）。</li>
+      <li>评测以脱敏测试集进行，避免引入真实 PII。</li>
+      <li>引用置信度（confidence）示例计算（回应合规 R2）：conf = w₁·norm(检索得分) + w₂·norm(重排得分) + w₃·语义相似度(生成句, 来源块)，权重示例 w₁/w₂/w₃ = 0.3/0.4/0.3（可配置，待实测）；低于阈值（示例 0.7）标注"需人工核查"，多源冲突标注"多源不一致"。</li>
+      <li>⚠️ 待发明人确认（回应合规 R3）：技术效果（事实一致性 / 召回 / 脱敏）是否对语料规模或融合权重存在临界值依赖；若存在临界值且权项概括超出示例范围，须将临界值写入说明书实施例，以满足第26条第3款充分公开与第26条第4款支持要求。</li>
+    </ul>
+    <h3 id="section-3-4-6">3.4.6 隐私架构可量化攻击面缩减（假设示例，回应合规缺口 a）</h3>
+    <p>为将"系统层内建隐私架构"由原则表述转为可量化、可实施、可支撑权项的技术特征，给出以下攻击面/暴露面缩减度量（均为假设示例值，待实测替换）：</p>
+    <ul>
+      <li><strong>数据出域面</strong>：全链路私有化部署（模型推理、向量库、检索、脱敏均在内网/私有云），请求/梯度/日志均不出域 → 数据出域面 = 0（基线：公有云 API 直连出域面 &gt; 0）。</li>
+      <li><strong>明文 PII 暴露节点</strong>：入库前 + 查询时双重脱敏（正则+字典+医疗 NER），加密存储；明文 PII 暴露节点由基线约 5 类（传输/存储/日志/缓存/第三方）降至 0 类。</li>
+      <li><strong>网络暴露面</strong>：对外暴露 API 端点经网关鉴权收敛至必需最小集（示例：由基线 N 个收敛至 M 个，N/M 待实测），仅保留经身份认证与权限校验的必需端点。</li>
+      <li><strong>权限爆炸半径</strong>：RBAC + ABAC 最小授权下，可触达敏感数据的"角色 × 属性"组合缩减约 80%（假设示例，待实测）；越权访问面趋近于 0。</li>
+      <li><strong>审计抗篡改</strong>：100% 操作留痕 + 哈希锚定（WORM/区块链），篡改检测覆盖率 100%。</li>
+      <li><strong>攻击面评分（示例度量）</strong>：采用自研/OWASP ASVS 类攻击面度量，综合"出域面×权重 + 明文暴露节点×权重 + 网络暴露端点×权重 + 越权面×权重"，基线评分假设 X 分 → 本发明 Y 分（X/Y 待实测，目标 Y ≪ X）。上述可量化指标构成"隐私合规模块"的可实施与效果可验证依据，支撑第26条第3款充分公开与第26条第4款支持。</li>
+    </ul>
+
+    <h1 id="section-4">四、有益效果</h1>
+    <div class="note">
+      <p><strong>数据状态声明</strong>：下表定量值为<strong>假设（示例估算值，非实测）</strong>，用于展示对比结构与目标量级，须由发明人以实测数据替换；凡无法估算处标注"待核实"。来源口径：对比基线与本发明数值均为假设估算（状态：假设估算），非用户提供、非第三方来源。</p>
+    </div>
+    <table class="spec-table">
+      <thead><tr><th>效果指标</th><th>现有技术 / 基线</th><th>本发明（假设示例值）</th><th>提升幅度</th></tr></thead>
+      <tbody>
+        <tr><td>医学事实一致性（RAGAS Faithfulness）</td><td>通用大模型无 RAG 基线 约 0.62（假设）</td><td>本发明 约 0.91（假设）</td><td>+约 47%</td></tr>
+        <tr><td>检索召回率（Recall@5）</td><td>固定切片 + 纯稠密向量 约 0.58（假设）</td><td>语义切片 + 混合检索 约 0.86（假设）</td><td>+约 48%</td></tr>
+        <tr><td>幻觉率（Hallucination Rate）</td><td>通用大模型基线 约 18%（假设）</td><td>本发明 约 4%（假设）</td><td>-约 78%</td></tr>
+        <tr><td>答案可溯源比例（带引用溯源）</td><td>无 RAG 基线 0%（不可溯源）</td><td>本发明 ≥95%（假设）</td><td>新增能力</td></tr>
+        <tr><td>敏感信息自动脱敏覆盖率</td><td>人工脱敏 约 85%（假设）</td><td>自动脱敏 + 校验 约 99%（假设）</td><td>+约 16%</td></tr>
+        <tr><td>临床试验方案设计 / 答疑周期</td><td>待核实</td><td>待核实</td><td>待核实</td></tr>
+      </tbody>
+    </table>
+
+    <h1 id="section-5">五、替代方案</h1>
+    <table class="spec-table">
+      <thead><tr><th>替代方案</th><th>技术手段</th><th>优缺点</th></tr></thead>
+      <tbody>
+        <tr><td>替代1：知识固化（全参数微调 / 继续预训练，不采用 RAG）</td><td>将指南 / SOP 知识通过继续预训练固化进模型权重</td><td>优：推理延迟低、无需检索链路；缺：知识更新需重新训练、成本高、答案不可溯源、难满足合规审计</td></tr>
+        <tr><td>替代2：单一检索范式</td><td>仅稠密向量或仅稀疏 BM25，不做混合 + 重排</td><td>优：实现简单、延迟低；缺：牺牲术语精确或语义泛化，检索质量下降</td></tr>
+        <tr><td>替代3：商用闭源大模型 API + 提示工程</td><td>调用公有云商用大模型，Prompt 封装临床问答</td><td>优：开发快；缺：数据出境合规风险高、不可私有化、不可审计、成本随调用增长</td></tr>
+        <tr><td>替代4：固定 token 长度切片</td><td>按固定长度切片，不做语义边界感知</td><td>优：实现简单；缺：切断医学实体 / 数值条件，召回率受损（对应特征1反向）</td></tr>
+        <tr><td>替代5：纯文档层级切片</td><td>仅按父子节点 / 章节层级切片</td><td>优：保留结构；缺：未引入医学实体与术语标准化感知，对"指标-阈值"等临床语义单元仍可能切断（区别于本发明特征1，见第八节风险 R3）</td></tr>
+      </tbody>
+    </table>
+
+    <h1 id="section-6">六、扩展应用</h1>
+    <table class="spec-table">
+      <thead><tr><th>应用场景</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td>真实世界研究（RWS，Real-World Study）证据生成</td><td>基于 RWE（真实世界证据，Real-World Evidence）文献与院内数据，辅助生成研究假设与证据综述</td></tr>
+        <tr><td>药物警戒（PV，Pharmacovigilance）信号检测</td><td>自动归集不良事件报告，辅助信号识别与归因分析</td></tr>
+        <tr><td>医学文献综述自动生成</td><td>检索多源文献并生成带引用的综述草稿</td></tr>
+        <tr><td>院内临床决策支持（CDSS，Clinical Decision Support System）</td><td>将 RAG + 医疗大模型用于院内诊疗知识辅助（⚠️ 注意诊断/治疗方法客体风险，须另案布局，不进入本发明独立权项，见第八节 C1 红线与 8.3 权项布局策略）</td></tr>
+        <tr><td>患者教育与知情同意书生成</td><td>基于方案与指南生成受试者可读的知情同意材料（经脱敏与审核）</td></tr>
+        <tr><td>医保控费与病案质控</td><td>辅助病案编码（ICD）核查与质控规则匹配</td></tr>
+      </tbody>
+    </table>
+
+    <h1 id="section-7">七、专利性预评估</h1>
+    <div class="note">
+      <p><strong>重要声明</strong>：以下均为<strong>预评估</strong>，非审查结论；最终以 CNIPA（China National Intellectual Property Administration，中国国家知识产权局）审查及现有技术检索结果为准。新颖性 / 创造性定量评分依据 <code>patent-playbook/scripts/novelty_score_calc.py</code> 由陈溯远测算，详见本节；完整对比文件清单与特征比对见独立文件《检索报告_医疗大模型RAG_medAg.md》。</p>
+    </div>
+    <table class="spec-table">
+      <thead><tr><th>项目</th><th>评估（预评估）</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>新颖性</td><td><strong>部分具备（边界脆弱，第三轮检索进一步削弱）</strong>（评分 2.3 / 10，来源：陈溯远 现有技术检索 v2，参数 total_features=10 / disclosed=8 / surprise_effect=1 / technical_effect=3，经 scripts/novelty_score_calc.py 复算）。第三轮补充检索发现：D1 = CN121543728A（申请日 2025-11-24、公开日 2026-02-17、审中未授权）已单篇覆盖特征2（混合检索重排）+ 特征4（引用溯源）；OncoAgent / TrialMatchAI / Beyond rule-based matching 等单篇对比文件整体公开"特征3（医疗重排）+ 特征5（私有化/隐私）+ 特征6（临床试验 Agent）"组合。至此仅 特征1（医学语义边界 + 术语标准化映射 UMLS/ICD/SNOMED 切片）的差异化实现构成剩余新颖性抓手，以"完整组合"为边界的新颖性进一步削弱，权要任一收窄均面临单篇覆盖风险（特征6 临床试验 Agent 编排已自本方案删除，不再作为本方案特征，仅其对特征3+5 组合的覆盖作为现有技术证据）。</td><td>陈溯远（现有技术检索 v2，2026-11-03；以检索报告为准，公开日待官方登记簿核实）</td></tr>
+        <tr><td>创造性</td><td><strong>不具备 / 高度存疑（第三轮检索下调，原"具备"预判不成立）</strong>（评分 2.58 / 10，风险等级：高）。特征2+4 被 D1 单篇覆盖、特征3+5+6 组合被 OncoAgent / TrialMatchAI / Beyond rule-based matching 单篇整体公开；领域自适应 LLM（CPT+SFT+DPO，见 CN118013021A/CN118098562A）亦为已知手段。本方案仅余"特征1 术语标准化映射切片差异"与"可量化实测效果"两条实质抓手，且均缺失（切片差异未充分区别于 D7=CN122087089B 的父子节点层级切片、实测数据未提供），故创造性高度存疑/不具备，争辩缺乏实质抓手。</td><td>陈溯远（现有技术检索 v2，2026-11-03；以检索报告为准，公开日待官方登记簿核实）</td></tr>
+        <tr><td>客体</td><td><strong>合规（正式确认，张正法，检索日 2026-11-03，以最新官方文本为准；合规评分 3 / 10，充分公开经 3.4 节补强已闭环，但授权前景因创造性高度存疑（新颖性 2.3/创造性 2.58）大幅下调、实质否决条件已触发；整体结论"修改后通过"仅指形式合规可达成，授权前景极低）</strong>。交底书范围"一种基于检索增强生成的医疗大模型临床试验知识辅助方法及系统"属计算机实现的知识检索增强方法/系统/介质，含技术特征且带来可验证技术效果，不落入第25条第(二)项（智力活动规则）、第(三)项（疾病的诊断/治疗方法）；核心权项已规避诊断/治疗红线，残余风险仅位于第六节 CDSS 扩展应用。<strong>权利要求安全边界（供李权准）</strong>：①方法权项须 recite 技术特征（处理对象=临床文档、执行主体=计算机系统、手段=向量化/混合检索/重排），勿仅写抽象切片/算法；②系统权项用"处理器+存储器+可执行指令"技术构件表述；③介质权项为标准非暂时性计算机可读存储介质权项；④避免"诊断/治疗"措辞，改为"生成知识/信息辅助结果"且人工确认，勿将人在回路写成诊断/治疗步骤；⑤隐私模块须以技术实现表述（脱敏算法、RBAC/ABAC、审计机制），勿仅写合规管理规则；⑥CDSS（院内临床决策支持，第六节）为高风险扩展，建议不进独立权项，确需主张须严格限定为"知识检索增强与信息辅助"并排除直接诊断/治疗动作。</td><td>张正法（专利合规，正式确认）</td></tr>
+        <tr><td>公开风险</td><td><strong>无（预评估，基于"无既有公开"假设）</strong>；但⚠️<strong>紧急（申请日红线）</strong>：①D15 TrialMatchAI（arXiv:2505.08508，<strong>公开日 2025-05-08</strong>，早于 D1）已单篇覆盖特征3+5+6 组合；②D1 = CN121543728A（申请人同方知网/CNKI，申请日 2025-11-24、公开日 2026-02-17，审中未授权）已单篇覆盖特征2+特征4。两者均为公开现有技术——若 medAg 本申请<strong>申请日 ≥ 2025-05-08</strong> 即被 D15 单篇破坏特征3+5 组合新颖性（特征6 已自本方案删除，D15 所教特征6 仅作特征3+5 被覆盖之佐证，最紧迫）。需发明人<strong>立即确认 medAg 实际申请日</strong>，若尚未提交应尽速提交专利申请（同时避免申请日前论文发表/产品上线/开源）。</td><td>陈提校 + 张正法 + 陈溯远</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <p><strong>新颖性 / 创造性测算参数</strong>（陈溯远，现有技术检索 v2，2026-11-03）：total_features=10，disclosed=8（D1=CN121543728A 覆盖特征2+4；OncoAgent/TrialMatchAI/Beyond 单篇覆盖特征3+5+6 组合；特征6 临床试验 Agent 编排已自本方案删除，不计入本方案特征集），surprise_effect=1，technical_effect=3；经 scripts/novelty_score_calc.py 复算：novelty_score=2.3 / 10，creativity_score=2.58 / 10，创造性风险等级判定为"高"。结论：第三轮检索后仅 特征1（术语标准化映射切片）构成剩余新颖性/创造性抓手，且缺乏实测数据佐证，授权前景脆弱；突围须靠"切片↔UMLS/ICD/SNOMED 术语映射的差异化 + 发明人实测效果数据"，并据 3.4.6 已补强的具体实现（隐私攻击面缩减）写窄权项（见第八节 R1/R2 与 8.3）。CN121543728A 已核实：申请日 2025-11-24、公开日 2026-02-17、审中未授权；D7=CN122087089B 申请日 2026-04-24（均入检索报告对比文件清单）。</p>
+    </div>
+
+    <h1 id="section-8">八、专利性风险与应对（交叉校验结论 · 冲突与取舍）</h1>
+    <div class="note">
+      <p>本章由主理人（何明远）依据三位成员产出交叉校验汇编，约束排序：法律合规 &gt; 技术事实 &gt; 策略建议。</p>
+    </div>
+    <h2 id="section-8-1">8.1 检索风险与主要对比文件（来源：陈溯远，第三轮聚焦预检索）</h2>
+    <div class="note">
+      <p>第二、三轮预检索（本轮为第三轮）发现比首轮更具破坏性的对比文件：CN121543728A（D1，申请人同方知网/CNKI，申请日 2025-11-24、公开日 2026-02-17，法律状态审中未授权）单篇覆盖特征2+4，已将创造性预判由"存疑"下调为"不具备 / 高度存疑"；<strong>第三轮进一步发现特征3+5+6 组合已被 D14 OncoAgent / D15 TrialMatchAI（arXiv 2025-05-08，早于 D1）/ D16 Beyond rule-based matching 单篇整体教导，创造性评分进一步下调至 2.58</strong>。⚠️<strong>紧急</strong>：若 medAg 本申请申请日 ≥ 2025-05-08（D15 arXiv 公开日，早于 D1 的 2026-02-17），D15 即构成本申请现有技术并破坏特征3+5 组合新颖性（本方案已删除特征6 临床试验 Agent 编排，该对比文件所教"特征6"仅作为特征3+5 组合被单篇覆盖的佐证）；须立即确认申请日并尽速提交。以下均为预检索/预评估，非审查结论；正式申报前须以 CNIPA/USPTO/EPO 官方登记簿核实各文献公开日（须早于本申请申请日）与法律状态。（注：下文 D14–D20 所引"特征6（临床试验 Agent）"均为对比文件自身公开内容，本方案已删除特征6，该等文献仅作为特征3+5 组合已被单篇覆盖的证据。）</p>
+    </div>
+    <p><strong>主要对比文件摘要（第三轮，已标注核实状态）</strong></p>
+    <table class="spec-table">
+      <thead><tr><th>编号</th><th>文献（核实状态）</th><th>公开的关键技术特征</th><th>相关度</th></tr></thead>
+      <tbody>
+        <tr><td>D1</td><td>CN121543728A（Google Patents 已核实；同方知网，申请日2025-11-24/公开日2026-02-17/审中）</td><td>医疗知识库问答：混合切片（结构化字段级 + 非结构化语义滑窗）→ 每块生成稀疏向量（医疗词表+同义词+改进权重）+ 稠密向量 → 双路检索分数融合 → 重排序模型精排 Top-K → 生成带来源标识答案 → 来源验证与溯源（主张点拆分 + 句子级/块级阈值校验 + 重匹配）。<strong>单篇覆盖"特征2 混合检索重排 + 特征4 引用溯源"</strong></td><td>极高</td></tr>
+        <tr><td>D2</td><td>US 12,243,646 B1（已核实）</td><td>医疗 AI 临床决策支持：RAG + 医师验证上下文库 + 双 LLM 生成</td><td>高</td></tr>
+        <tr><td>D3</td><td>CN117573843B（已核实）</td><td>知识校准 + 检索增强医疗问答：微调 + 知识库 + 树状索引 + 向量 + 知识图谱</td><td>中高</td></tr>
+        <tr><td>D7</td><td>CN122087089B（已核实，已授权发明 B，授权日2026-07-24）</td><td>父子节点结构医疗文档 RAG（BM25+向量混合，粗到细层级）+ 三层医疗语义树/临床优先级加权命题覆盖质检。<strong>单篇覆盖"特征1 切片 + 特征2 混合检索"</strong></td><td>高</td></tr>
+        <tr><td>D9</td><td>CN120994800A（已核实）</td><td>父子节点 + 双通道检索切片</td><td>中高</td></tr>
+        <tr><td>D10</td><td>CN121861681A（已核实）</td><td>语义连贯 + 阈值切分</td><td>中</td></tr>
+        <tr><td>D11</td><td>Pfactorial（案例研究）</td><td>Blended RAG：BM25 + MedCPT 稀疏编码器 + 两阶段 + RRF，正是<strong>临床试验匹配</strong>场景</td><td>高</td></tr>
+        <tr><td>D12</td><td>CN118013021A（已核实）</td><td>底座 LLM 连续预训练 + 指令微调（医药解答）</td><td>高</td></tr>
+        <tr><td>D13</td><td>CN118098562A（已核实）</td><td>连续预训练 + 微调 + 脱敏</td><td>中高</td></tr>
+        <tr><td>NPL</td><td>Self-MedRAG / Nature SR 2025 / Medical Graph RAG / DKITNLP / Fa-DPO / C-FedRAG</td><td>RRF 融合（K=60 为已知默认）、Cross-Encoder 临床重排、命题切分+UMLS 映射、句子级内联引用、医疗 DPO 抑制幻觉、机密联邦 RAG（隐私-性能量化）</td><td>中高（论文/预印本）</td></tr>
+        <tr><td>D14</td><td>OncoAgent（开源+论文；公开日约 2026 待核实）</td><td>LangGraph 多智能体 + Corrective RAG + Cross-Encoder 重排（特征3）+ 全本地运行/数据不出主机/记忆隔离/审计（特征5）+ HITL 门控+工具调用+肿瘤临床决策 Agent（特征6）。<strong>单篇覆盖特征3+5+6 组合</strong></td><td>极高</td></tr>
+        <tr><td>D15</td><td>TrialMatchAI（arXiv:2505.08508，2025-05-08；Nature Communications 2026）</td><td>微调 LLM（特征3 部分）+ 混合检索+LLM 重排序+医疗 CoT（特征3）+ 本地部署满足 HIPAA/GDPR（特征5）+ 临床试验匹配（特征6）。<strong>单篇覆盖特征3+5+6 组合</strong>；arXiv 公开日 2025-05-08 早于 D1</td><td>极高</td></tr>
+        <tr><td>D16</td><td>Beyond rule-based matching（Ovid/ASCO，2026-06-01）</td><td>PubMedBERT 语义检索+BM25+RRF 融合+Cross-Encoder 重排（特征3）+ 本地部署零 PHI 泄露（特征5）+ 临床试验预筛（特征6）。<strong>覆盖特征3+5+6 组合</strong></td><td>高</td></tr>
+        <tr><td>D17–D20</td><td>Bio-RAG / ClinicalRAG / rag-doctor / RAGFlow for Healthcare（开源/产品，公开日待核实）</td><td>Cross-Encoder 重排（特征3）+ 本地/私有化部署（特征5）+ 工具调用/临床试验场景（特征6），佐证特征3+5+6 单篇覆盖结论</td><td>高</td></tr>
+      </tbody>
+    </table>
+    <p><strong>风险清单</strong></p>
+    <table class="spec-table">
+      <thead><tr><th>编号</th><th>风险</th><th>严重级别</th><th>应对</th></tr></thead>
+      <tbody>
+        <tr><td>R1</td><td><strong>致命级改写</strong>：D15 TrialMatchAI（arXiv 2025-05-08，早于 D1）已单篇覆盖特征3+5+6 组合；D1=CN121543728A（公开日 2026-02-17）已单篇覆盖特征2+4。若独立权项锚定上述已被覆盖的特征/组合将被单篇覆盖，新颖性/创造性不成立。两者均为公开现有技术，若 medAg 申请日 ≥ 2025-05-08 即构成现有技术</td><td>致命</td><td>独立权项须以<strong>特征1 术语标准化映射切片的具体区别</strong>为唯一可争辩核心（区别于 D7=CN122087089B 父子节点/三层语义树：明确引入 UMLS/ICD/SNOMED CT 术语体系映射 + 临床优先级加权命题覆盖质检，并以量化召回提升证据支撑）；<strong>不得再锚定特征3+5 组合</strong>（已被 D14/D15/D16 单篇整体覆盖）；特征2/3/5 一律降为从属权项或实施例（特征6 临床试验 Agent 编排已自本方案删除，不计入本方案特征集）</td></tr>
+        <tr><td>R2</td><td>创造性"不具备 / 高度存疑"（评分 2.47）：D1 已公开医疗混合检索+重排+溯源（特征2+4）；第三轮进一步发现特征3+5+6 组合已被 D14/D15/D16 单篇整体教导，特征1 已被 D7 教导，已无单一未被公开的区别特征，属显而易见组合</td><td>高</td><td>①以实测数据举证"特定组合带来预料不到的技术效果"；②把真正可能未被单篇覆盖的"切片↔术语体系映射（UMLS/ICD/SNOMED）+ 临床优先级加权命题覆盖质检"具体技术细节写入独立/核心从属权项；③重排模型临床适配训练、RRF+重排级联特定调参仅入从属/实施例</td></tr>
+        <tr><td>R3</td><td>切片差异化更难：除 D7 外，CN120994800A、CN121861681A、Medical Graph RAG、CN121543728A 均已公开医学语义/层级/命题切片，本发明"智能切片"撞车面扩大</td><td>高</td><td>差异化定位为"术语标准化映射（UMLS/ICD/SNOMED CT）+ 临床优先级加权命题覆盖质检"的具体实现，而非泛泛的"语义切片"；并以可量化召回提升证据支撑</td></tr>
+        <tr><td>R4</td><td>临床试验场景已有 Pfactorial（Blended RAG，临床试验匹配）等公开；本方案已删除特征6（临床试验 Agent 编排）及 AE/SAE 编码、EDC 工具调用相关内容，不再以"场景化 Agent"作为本方案特征，原识别的中高风险已通过方案收窄消除</td><td>已缓解（原中高）</td><td>聚焦剩余特征1–5 的差异化撰写，避免重新引入已删除的 Agent 编排特征</td></tr>
+        <tr><td>R5</td><td>部分对比文件来自新闻/二级站点或论文/预印本，真实性/公开日待核实</td><td>中</td><td>正式申报前以官方登记簿核实公开日与法律状态，确认早于本申请申请日</td></tr>
+        <tr><td>R6</td><td>医疗 RAG 领域 2024–2026 公开爆发式增长，预检索覆盖有限</td><td>中</td><td>正式申报前做完整收费检索（全库 + 非专利文献）；RRF k=60 等为已知默认值（Self-MedRAG），仅宜入从属权项/实施例，不可作权项基石</td></tr>
+        <tr><td>R7</td><td><strong>第三轮新增</strong>：特征3（领域适配 LLM）+ 特征5（隐私合规）组合（及其与临床试验 Agent 场景的叠加）已被 D14 OncoAgent / D15 TrialMatchAI / D16 Beyond rule-based matching 单篇整体教导；本方案已删除特征6（临床试验 Agent 编排），该组合风险对剩余方案（特征1–5）的影响限缩为"特征3+5 已被单篇覆盖"，组合新颖性"缓冲垫"消失，创造性仅剩特征1 具体差异化 + 实测数据两条抓手</td><td>高</td><td>独立权项须叠特征1 的"术语标准化映射 + 临床优先级加权命题覆盖质检"具体实现细节；并尽快以实测 Faithfulness/Recall@K/幻觉率/脱敏覆盖率数据填补创造性举证缺口（呼应张正法第26条第3/4款）</td></tr>
+      </tbody>
+    </table>
+    <h2 id="section-8-2">8.2 合规风险（来源：张正法）</h2>
+    <table class="spec-table">
+      <thead><tr><th>编号</th><th>风险</th><th>法律依据</th><th>严重级别</th><th>应对</th></tr></thead>
+      <tbody>
+        <tr><td>C1</td><td>若权利要求撰写为"疾病的诊断/治疗方法"或"纯算法/数学规则"，将被第25条排除、整体驳回</td><td>《专利法》第25条；《审查指南》第二部分第一章 4.3、6</td><td>致命</td><td>定位"计算机实现的医疗信息处理方法 / 系统 / 介质"；执行主体限定为计算机系统；CDSS 不进独立权项</td></tr>
+        <tr><td>C2</td><td>充分公开：由"不充分"上调为"基本充分"（张正法复核 3.4 后确认，3.4.1–3.4.5 参数粒度足以使技术人员实施，符合《专利法》第26条第3款与《审查指南》第二部分第九章）。残留风险：假设参数待发明人实测替换；语料规模/融合权重敏感临界值须写入实施例。</td><td>《专利法》第26条第3款</td><td>中</td><td>正式稿须将假设值替换为实测值，并把语料规模/融合权重敏感临界值写入实施例；"公开工作示例 + 保留最优值"为最佳实践，无需为防逆向而过度公开。</td></tr>
+        <tr><td>C3</td><td>功能性限定过宽（"智能切片""引用溯源""最小授权"缺结构/算法支撑），违反清楚性</td><td>《专利法》第26条第4款</td><td>高</td><td>以具体技术手段 + 参数限定功能术语，或提供多实施例支撑</td></tr>
+        <tr><td>C4</td><td>训练数据 / 隐私交叉：医疗数据训练涉个人信息合规，公开与否两难</td><td>数据合规交叉（非专利条款）</td><td>中</td><td>说明数据脱敏后使用、来源合法性；权衡公开边界，避免泄露商业秘密/患者隐私</td></tr>
+      </tbody>
+    </table>
+    <h2 id="section-8-3">8.3 应对策略汇总</h2>
+    <ul>
+      <li><strong>权利要求布局（据陈溯远第三轮 + 张正法合规结论）</strong>：独立权项须以<strong>特征1 术语标准化映射切片的具体技术区别</strong>为唯一可争辩核心（区别于 D7=CN122087089B 的父子节点/三层语义树——明确引入 UMLS/ICD/SNOMED CT 术语体系映射 + 临床优先级加权命题覆盖质检，并以量化召回提升证据支撑）；<strong>不得再锚定特征3+5 组合</strong>（已被 D14 OncoAgent / D15 TrialMatchAI / D16 Beyond 单篇整体覆盖）。特征2（混合检索+重排+溯源）、特征3（领域适配 LLM）、特征5（隐私合规）一律降为从属权项或可选实施例（特征6 临床试验 Agent 编排已自本方案删除）；CDSS 另案。须辅以发明人实测数据举证"特定组合带来预料不到的技术效果"（创造性唯一实质抓手）。<strong>注意</strong>：RRF k=60、融合权重 0.7/0.3、置信阈值 0.5 等为已知默认/常规调参（k=60 见 Self-MedRAG），不宜作为独立权项基石，仅入从属权项或实施例。</li>
+      <li><strong>实施例补强</strong>：以第三节实施例参数为基础，补充真实实测数据替换假设示例值，强化创造性举证。</li>
+      <li><strong>差异化切片</strong>：在特征1与答复/审查阶段明确与 D7 的区别（医学实体 + 术语标准化 + 临床语义单元感知）。</li>
+      <li><strong>海外布局</strong>：若拟赴美 / 欧，须就 Alice/101、technical character 客体差异另行评估（咨询国际专利专家）。</li>
+      <li><strong>客体三要素锚定（张正法补充确认）</strong>：以「技术手段（语义切片 / 混合检索 / 重排 / 溯源 / 脱敏）+ 技术问题（召回低 / 不可追溯 / 合规难）+ 技术效果（系统性能指标：事实一致性、召回率、幻觉率、脱敏覆盖率，而非诊疗结果）」三位一体表述，规避《专利法》第25条纯算法 / 诊断治疗红线；本稿第四节有益效果已采用技术量化指标，符合三要素中的"技术效果"要求，AI 算法客体风险可控。建议由李权准（权利要求撰写）据本稿起草权利要求后，张正法做专项客体 / 充分公开复核。</li>
+      <li><strong>紧急行动（陈溯远，第三轮）</strong>：最接近现有技术为 D1（CN121543728A，公开日 2026-02-17）与 D15（TrialMatchAI，arXiv 2025-05-08，更早）——若 medAg 申请日 ≥ 2025-05-08 即有多篇公开现有技术构成新颖性/创造性破坏——①发明人<strong>立即确认本申请申请日</strong>，尚未提交者应尽速提交专利申请（最高优先级）；②李权准据"特征1 术语标准化映射切片为唯一可争辩核心、特征3+5 不得锚定"策略起草独立权项，将特征2/3/5 与调参（k=60 等已知默认）降为从属，并以实测数据支撑预料不到效果；③陈提校保持 §7 已下调预判（2.3/2.58）；④张正法待权项初稿后做三要件/客体专项复核。</li>
+    </ul>
+
+    <h1 id="section-9">九、发明人确认</h1>
+    <ul>
+      <li>[ ] 技术方案已确认</li>
+      <li>[ ] 技术效果数据已确认（实测数据待替换假设示例值）</li>
+      <li>[ ] 替代方案已确认（含替代5：纯文档层级切片）</li>
+      <li>[ ] 专利性风险与应对已阅知（客体合规确认、创造性高度存疑（2.58/10，第三轮）与实测突围/权项收窄策略、诊断/治疗红线规避、D1(2026-02-17)/D15(2025-05-08) 申请日紧急确认）</li>
+      <li>[ ] 无遗漏关键信息</li>
+    </ul>
+    <p>发明人签字：_______________　　日期：_______________</p>
+
+    <div class="note">
+      <p><strong>专家提示 · 申请策略与成本</strong>（来源：<code>references/ref-typical-values.md</code>，统计口径：中国发明专利、费减后中型企业，以 CNIPA 最新实践为准，检索日期 2026-11-03）</p>
+      <ul>
+        <li>审查周期：普通 18–24 个月；优先审查 6–12 个月。</li>
+        <li>授权率：行业平均 40–50%，优秀 60–70%（建议以"知识检索增强方法 / 系统"定位提升授权概率）。</li>
+        <li>权利要求：建议 8–12 项（优秀 10–15 项），含方法独立权利要求 + 系统独立权利要求 + 介质权利要求 + 若干从属权利要求。</li>
+        <li>说明书：建议 15–25 页（优秀 20–30 页）。</li>
+        <li>费用（费减后 · 中型企业）：申请费 1120 元、实质审查费 1500 元、年费 1–3 年 270 元 / 年。</li>
+      </ul>
+    </div>
+
+    <h2 id="section-10">附：主理人交付自检（依据《专利写作专家团》输出自检清单）</h2>
+    <ul>
+      <li>[x] <strong>结论先行</strong>：第七、八节开头即给出新颖性/创造性/客体结论与风险等级。</li>
+      <li>[x] <strong>数字有据</strong>：全文定量值均标注"假设（示例估算）"或"待核实"；费用/周期标注来源与口径。</li>
+      <li>[x] <strong>可复算</strong>：第七节约标明新颖性/创造性测算参数与公式，附脚本名。</li>
+      <li>[x] <strong>有临界值</strong>：第八节 R1 给出"撰写过宽→被单篇覆盖"临界点；C1 给出"诊断/治疗措辞→整体驳回"红线。</li>
+      <li>[x] <strong>场景真实</strong>：场景取值为本发明领域（临床试验），未套用无关行业均值；缺失项标"待补/待核实"。</li>
+      <li>[x] <strong>时效声明</strong>：法条/费用口径标注检索日 2026-11-03 并声明以官方最新文本为准。</li>
+      <li>[x] <strong>风险与否决</strong>：第八节含 11 项风险清单（检索 R1–R7 + 合规 C1–C4）、致命红线（C1 诊断/治疗措辞→整体驳回；R1 单篇 CN121543728A 击穿核心；R7 特征3+5（及与 Agent 场景叠加）已被单篇整体教导）与否决条件。</li>
+      <li>[x] <strong>行动可落地</strong>：第八节 8.3 给出权项布局、实施例补强、差异化切片、海外评估的具体动作与责任（发明人/代理人）。</li>
+      <li>[x] <strong>术语可懂</strong>：首现缩写均附中文解释（RAG/LLM/EDC/CTMS/HIPAA/GCP/DPO/RRF/RBAC/ABAC/NER 等）。</li>
+      <li>[x] <strong>拒绝空喊</strong>：全程具体至"特征—手段—效果—参数—对比文件"层级，无"技术很先进"类空述。</li>
+      <li>[x] <strong>语言一致</strong>：全程简体中文，与用户需求一致。</li>
+    </ul>
+  </section>
+</body>
+</html>

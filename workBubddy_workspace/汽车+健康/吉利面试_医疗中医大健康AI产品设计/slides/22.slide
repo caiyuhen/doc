@@ -1,0 +1,50 @@
+const services = [
+  ['院前 / 急救', 'eCall、AED 导航、胸痛/卒中先兆提示', '最高责任，提示级'],
+  ['诊断检查', '触摸体征、充电期袖带复测、筛查', '筛查 ≠ 诊断'],
+  ['慢病管理', '血压/血糖日志、用药提醒、复查', '持续粘性最强'],
+  ['康复护理', '术后出行、穴位按摩、康复处方', '辅助不替代治疗'],
+  ['预防保健', '睡眠、运动、饮食、节气香氛', '大健康主阵地'],
+  ['心理健康', '静谧座舱倾诉、情绪分级、EAP', '录音单独同意'],
+  ['中医特色', '五音、香氛、按摩、食疗建议', '不替代辨证论治'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>06 / 服务边界</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>医疗服务供给与三条边界线</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 32 }}>
+      <Box style={{ width: 760, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 14, color: '#1F2933', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.25 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 6 }}
+          cells={[
+            [
+              { text: '服务类别', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '典型供给', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '边界提示', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            ],
+            ...services,
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, height: 470, background: '#EAF0F8', padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C' }}>三条边界线</Text>
+        <Box style={{ gap: 18 }}>
+          <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.55 }}>1. 筛查提示级 ≠ 诊断级：不作疾病结论，不替代医生。</Text>
+          <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.55 }}>2. 中医调理 ≠ 治疗：香氛/按摩/食疗仅作养生建议。</Text>
+          <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.55 }}>3. 场站服务 ≠ 医疗服务：电气安全与场地资质由运营方承担。</Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#5B6B7B', lineHeight: 1.5 }}>所有服务需标注资质、预期用途与转诊路径。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>22 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

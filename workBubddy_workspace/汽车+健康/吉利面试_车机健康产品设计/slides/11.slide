@@ -1,0 +1,49 @@
+const sources = [
+  ['DMS 摄像头', '眼睑闭合 / 头姿 / 打哈欠', '#0B3C8C'],
+  ['方向盘 HRV', '心率变异 / 握持压力', '#2E6FB7'],
+  ['声纹情绪', '语音语调 / 疲劳音色', '#168A9C'],
+];
+const actions = [
+  ['1', '语音提醒', '温和提示 + 建议休息'],
+  ['2', '座椅震动', '方向盘 / 座椅触觉唤醒'],
+  ['3', '外循环新风', '空调换气、提升清醒度'],
+  ['4', '强提示 / eCall', '靠边停车建议 + 紧急联动'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>04 / 场景与消息分级</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>黄金场景：行车疲劳与情绪守护</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 34 }}>
+      <Box style={{ width: 430, justifyContent: 'center', gap: 16 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C' }}>三源融合判定</Text>
+        {sources.map((s, i) => (
+          <Box key={i} style={{ height: 92, background: s[2], borderRadius: 8, padding: 16, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>{s[0]}</Text>
+            <Text style={{ fontSize: 14, color: '#EAF0F8', marginTop: 6 }}>{s[1]}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 13, color: '#5B6B7B' }}>安全判定锁端侧，不等待云端</Text>
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'center', gap: 12 }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C' }}>车机内四级执行</Text>
+        {actions.map((a, i) => (
+          <Box key={i} style={{ height: 84, flexDirection: 'row', gap: 16, alignItems: 'center', background: '#FFFFFF', borderRadius: 8, paddingHorizontal: 16, borderLeft: '5px solid ' + (i === 3 ? '#C0392B' : '#168A9C') }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: i === 3 ? '#C0392B' : '#168A9C', width: 30 }}>{a[0]}</Text>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1F2933' }}>{a[1]}</Text>
+              <Text style={{ fontSize: 14, color: '#5B6B7B', marginTop: 2 }}>{a[2]}</Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>11 / 27　【阈值需医学与安全专家校准】</Text>
+    </Box>
+  </Box>
+</Slide>

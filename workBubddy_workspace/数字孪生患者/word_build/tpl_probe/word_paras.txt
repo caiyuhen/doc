@@ -1,0 +1,40 @@
+﻿P1 | st=正文 | pg=1 | jc=1 | sz=14 | listType=0 listStr='' | hl=0 | spB=0 spA=10.5 | 发明专利申请 · 技术交底书（发明人撰写）
+P2 | st=标题 1 | pg=1 | jc=1 | sz=22 | listType=0 listStr='' | hl=0 | spB=24 spA=16.5 | 一种基于大语言模型的患者院外智能健康管理方法及系统
+P3 | st=正文 | pg=1 | jc=1 | sz=18 | listType=0 listStr='' | hl=0 | spB=0 spA=45 | 院外智能健康管理技术方案 · 发明人自行整理的技术披露
+P4 | st=正文 | pg=1 | jc=1 | sz=8 | listType=0 listStr='' | hl=0 | spB=0 spA=2.4 | 发明人：【蔡宇衡】
+P5 | st=正文 | pg=1 | jc=1 | sz=8 | listType=0 listStr='' | hl=0 | spB=0 spA=2.4 | 实施单位 / 科室：【待填，如：龙华医院 乳腺外科 / medAg 研发团队】
+P6 | st=正文 | pg=1 | jc=1 | sz=8 | listType=0 listStr='' | hl=0 | spB=0 spA=2.4 | 建议申请类型：发明专利
+P7 | st=正文 | pg=1 | jc=1 | sz=8 | listType=0 listStr='' | hl=0 | spB=0 spA=2.4 | 技术领域：智慧医疗 / 健康管理 / 人工智能
+P8 | st=正文 | pg=1 | jc=1 | sz=8 | listType=0 listStr='' | hl=0 | spB=0 spA=2.4 | 撰写日期：2026年9月9日
+P9 | st=正文 | pg=1 | jc=3 | sz=9 | listType=0 listStr='' | hl=0 | spB=0 spA=9 | 发明人声明：本人（蔡宇衡）系上述技术方案的实际提出者与实施参与者，以下正文系本人结合院外随访与健康管理一线（龙华
+P10 | st=正文 | pg=1 | jc=3 | sz=9 | listType=0 listStr='' | hl=0 | spB=0 spA=9 | 目录
+P11 | st=列表编号 | pg=1 | jc=3 | sz=9 | listType=3 listStr='1.' | hl=1 | spB=0 spA=3.6 | 一、基本信息
+P12 | st=列表编号 | pg=1 | jc=3 | sz=9 | listType=3 listStr='2.' | hl=1 | spB=0 spA=3.6 | 二、技术领域
+P13 | st=列表编号 | pg=1 | jc=3 | sz=9 | listType=3 listStr='3.' | hl=1 | spB=0 spA=3.6 | 三、背景技术
+P14 | st=列表编号 | pg=1 | jc=3 | sz=9 | listType=3 listStr='4.' | hl=1 | spB=0 spA=3.6 | 四、发明目的
+P15 | st=列表编号 | pg=1 | jc=3 | sz=9 | listType=3 listStr='5.' | hl=1 | spB=0 spA=10 | 五、技术方案
+P16 | st=列表项目符号 2 | pg=1 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.11 信息采集数据逻辑及流程图
+P17 | st=列表项目符号 2 | pg=1 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.12 有效性判断（判断有效性与干预有效性）及流程图
+P18 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.13 服务包匹配逻辑及流程图
+P19 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.14 推送与执行评估逻辑及流程图
+P20 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.15 动态监测预警逻辑及流程图
+P21 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.16 综合评估与闭环干预评估逻辑及流程图
+P22 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.17 患者服务细则与服务标准
+P23 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.18 大语言模型生成管理计划的具体公开（充分性支撑）
+P24 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.19 全病程管理的 AI-Agent 管理流程及从数据调取到管理的全流程
+P25 | st=列表项目符号 2 | pg=2 | jc=3 | sz=9 | listType=2 listStr='' | hl=1 | spB=0 spA=2.4 | 5.19.8 全角色全流程泳道图（图11）
+P26 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='1.' | hl=1 | spB=0 spA=3.6 | 六、有益效果
+P27 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='2.' | hl=1 | spB=0 spA=3.6 | 七、附图说明
+P28 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='3.' | hl=1 | spB=0 spA=3.6 | 八、具体实施方式
+P29 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='4.' | hl=1 | spB=0 spA=3.6 | 九、关键点及欲保护点（发明人建议）
+P30 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='5.' | hl=1 | spB=0 spA=3.6 | 十、术语与缩略语
+P31 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='6.' | hl=1 | spB=0 spA=3.6 | 十一、发明人注记
+P32 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='7.' | hl=1 | spB=0 spA=3.6 | 十二、创造性支撑与效果验证（发明人理解）
+P33 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='8.' | hl=1 | spB=0 spA=3.6 | 十三、数据安全与隐私合规
+P34 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='9.' | hl=1 | spB=0 spA=3.6 | 十四、专利查新建议（发明人建议方向）
+P35 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='10.' | hl=0 | spB=0 spA=3.6 | 附件一、权利要求书建议稿（供专利代理人参考，非发明人定稿）
+P36 | st=列表编号 | pg=2 | jc=3 | sz=9 | listType=3 listStr='11.' | hl=0 | spB=0 spA=3.6 | 附件二、说明书摘要草稿（供专利代理人参考）
+P37 | st=正文 | pg=2 | jc=3 | sz=10 | listType=0 listStr='' | hl=0 | spB=0 spA=7.5 | 交底要点摘要
+P38 | st=正文 | pg=2 | jc=3 | sz=9 | listType=0 listStr='' | hl=0 | spB=0 spA=9 |   下面把整套做法用一段话先讲清楚：我们通过六类通道把患者信息汇成统一的"患者整体信息"，校验管理有效期、匹配服
+P39 | st=正文 | pg=2 | jc=1 | sz=8 | listType=0 listStr='' | hl=0 | spB=2 spA=2 | 信息采集通道
+P40 | st=正文 | pg=2 | jc=1 | sz=8 | listType=0 listStr='' | hl=0 | spB=2 spA=2 | 功能模块

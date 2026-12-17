@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="docx-page-size" content="A4">
+<title>OCR + LNLP 电子病历结构化端到端方案</title>
+<style>
+:root{
+  --typography-fontFamily-heading:"Microsoft YaHei";
+  --typography-fontFamily-body:"SimSun";
+  --typography-fontSize-h1:18pt;
+  --typography-fontSize-h2:15pt;
+  --typography-fontSize-h3:13.5pt;
+  --typography-fontSize-body:12pt;
+  --typography-fontSize-small:10.5pt;
+  --typography-lineHeight-body:1.7;
+  --typography-lineHeight-heading:1.35;
+  --typography-fontWeight-bold:700;
+  --typography-fontWeight-normal:400;
+  --fs-h1:var(--typography-fontSize-h1);
+  --fs-h2:var(--typography-fontSize-h2);
+  --fs-h3:var(--typography-fontSize-h3);
+  --fs-body:var(--typography-fontSize-body);
+  --fs-small:var(--typography-fontSize-small);
+  --ff-heading:var(--typography-fontFamily-heading);
+  --ff-body:var(--typography-fontFamily-body);
+  --lh-body:var(--typography-lineHeight-body);
+  --lh-heading:var(--typography-lineHeight-heading);
+  --fw-bold:var(--typography-fontWeight-bold);
+  --fw-normal:var(--typography-fontWeight-normal);
+  --color-primary:#0F766E;
+  --color-primary-dark:#115E59;
+  --color-secondary:#7C3AED;
+  --color-text:#1F2937;
+  --color-muted:#6B7280;
+  --color-border:#CBD5E1;
+  --color-bg:#F1F5F9;
+  --color-callout-bg:#F0FDFA;
+  --color-on-primary:#FFFFFF;
+  --fs-cover-title:30pt;
+  --spacing-paragraph:0.8em;
+  --spacing-section:1.6em;
+  --spacing-block:1em;
+  --margin-page:2.54cm;
+  --page-content-width:var(--layout-contentWidth,15.6cm);
+}
+@page { margin: var(--margin-page); @bottom-center { content: counter(page); } }
+@page cover { @bottom-center { content: none; } }
+section[role="cover"] { page: cover; }
+body{ max-width:var(--page-content-width); margin-left:auto; margin-right:auto;
+  font-family:var(--ff-body); font-size:var(--fs-body); color:var(--color-text); line-height:var(--lh-body); }
+h1,h2,h3{ font-family:var(--ff-heading); line-height:var(--lh-heading); color:var(--color-primary-dark); }
+h1{ font-size:var(--fs-h1); font-weight:var(--fw-bold); margin-top:var(--spacing-section); margin-bottom:var(--spacing-block); }
+h2{ font-size:var(--fs-h2); font-weight:var(--fw-bold); margin-top:var(--spacing-block); margin-bottom:0.5em; }
+h3{ font-size:var(--fs-h3); font-weight:var(--fw-bold); margin-top:var(--spacing-block); margin-bottom:0.4em; }
+p{ text-indent:2em; margin-top:0; margin-bottom:var(--spacing-paragraph); text-align:justify; }
+ul,ol{ margin-top:0; margin-bottom:var(--spacing-paragraph); }
+li{ margin-bottom:0.35em; text-align:justify; }
+table{ width:100%; border-collapse:collapse; margin-top:0.5em; margin-bottom:var(--spacing-block); font-size:var(--fs-small); }
+th,td{ border:1px solid var(--color-border); padding:7px 9px; vertical-align:top; text-align:left; }
+th{ background:var(--color-primary); color:var(--color-on-primary); font-family:var(--ff-heading); font-weight:var(--fw-bold); }
+caption{ text-align:left; font-family:var(--ff-heading); font-weight:var(--fw-bold); color:var(--color-primary-dark); margin-bottom:0.4em; }
+.toc-title{ text-indent:0; text-align:center; font-family:var(--ff-heading); font-size:var(--fs-h2); font-weight:var(--fw-bold); color:var(--color-primary-dark); }
+.toc-list, .toc-list ol, .toc-list ul{ list-style:none; }
+.toc-list{ padding-left:0; }
+.toc-list ol{ padding-left:1.6em; }
+.cover-title{ text-align:center; font-family:var(--ff-heading); font-size:var(--fs-cover-title); font-weight:var(--fw-bold); color:var(--color-primary-dark); line-height:1.35; margin-top:5.5cm; }
+.cover-subtitle{ text-align:center; text-indent:0; font-family:var(--ff-heading); font-size:var(--fs-h3); color:var(--color-muted); margin-top:1.2cm; }
+.cover-meta{ text-align:center; text-indent:0; font-size:var(--fs-body); color:var(--color-muted); margin-top:3.5cm; }
+.img-wrap{ text-align:center; text-indent:0; margin-top:0.6em; margin-bottom:0.3em; }
+.img-cap{ text-align:center; text-indent:0; font-size:var(--fs-small); color:var(--color-muted); margin-top:0; margin-bottom:var(--spacing-block); }
+.callout{ border-left:3px solid var(--color-primary); background:var(--color-callout-bg); padding:9px 12px; text-indent:0; }
+.landscape-img{ width:100%; }
+</style>
+</head>
+<body>
+
+<section role="cover">
+  <p class="cover-title">OCR + LNLP<br>电子病历结构化端到端方案</p>
+  <p class="cover-subtitle">从影像上传、OCR 识别、NLP 结构化，到医院模板映射与 eCRF 数据落库</p>
+  <p class="cover-meta">技术方案文档<br>2026 年 12 月</p>
+</section>
+
+<section role="cover">
+  <nav class="doc-toc" aria-label="文档目录">
+    <p class="toc-title">目 录</p>
+    <ol class="toc-list">
+      <li><a href="#section-1">一、端到端流程图</a></li>
+      <li><a href="#section-2">二、流程技术说明</a>
+        <ol>
+          <li><a href="#section-2-1">（一）数据治理与模型训练（离线）</a></li>
+          <li><a href="#section-2-2">（二）在线结构化流水线（推理）</a></li>
+          <li><a href="#section-2-3">（三）合规与安全基线</a></li>
+          <li><a href="#section-2-4">（四）建议技术栈</a></li>
+        </ol>
+      </li>
+      <li><a href="#section-3">三、开发工作计划（甘特图）</a></li>
+    </ol>
+  </nav>
+</section>
+
+<section role="body" data-page-restart="1">
+  <h1 id="section-1">一、端到端流程图</h1>
+  <p>本方案采用"离线训练 + 在线推理"双流水线架构。上半部分为离线模型训练流水线（一次性构建），基于约 3 万份标注电子病历训练形成 NLP 模型；下半部分为在线结构化流水线（每份病历执行时运行），加载已训练模型完成从影像到结构化数据的转换。训练产出的模型通过"模型下发 / 加载"通道供给在线推理环节，实现训练与推理解耦。</p>
+
+  <p class="img-wrap"><img src="D:/d/workBubddy_workspace/OCR+NLP/output/20261215_ocrlnlp_docx/assets/flow.png" alt="端到端流程图" width="560"></p>
+  <p class="img-cap">图 1　电子病历影像 → 结构化数据 → eCRF 落库端到端流程（训练 / 推理双流水线）</p>
+
+  <p class="callout">关键设计：训练与推理解耦——模型离线训练、评估达标（F1 ≥ 0.90）后冻结并注册下发；在线服务仅加载模型做推理，保证低时延与可追溯。低置信度 OCR/NLP 结果与映射冲突项进入人工复核队列，复核结果回流标注库用于模型迭代。</p>
+
+  <h1 id="section-2">二、流程技术说明</h1>
+  <p>按两条流水线展开，逐环节说明关键活动、技术选型与交付物。</p>
+
+  <h2 id="section-2-1">（一）数据治理与模型训练（离线）</h2>
+  <table>
+    <thead><tr><th>环节</th><th>技术要点</th><th>输出</th></tr></thead>
+    <tbody>
+      <tr><td>数据采集</td><td>对接 HIS / EMR / LIS / PACS，采集门诊、住院、检验、检查、处方等文本；伦理审批与院内脱敏后入湖；按患者去重，避免同一患者跨数据集泄漏。</td><td>约 3 万份原始病历语料</td></tr>
+      <tr><td>清洗与治理</td><td>格式统一（HTML/PDF/纯文本→规范化文本）、噪声与重复段落过滤、命名实体占位替换（姓名/证件/电话）、文本规范化（全半角、繁简、错别字），质量评分分级。</td><td>高质量训练语料库</td></tr>
+      <tr><td>数据标注</td><td>定义实体体系：症状体征、疾病诊断、药品、检验检查、手术操作、时间、解剖部位、数值单位等；采用 BIOES 标注；双人独立标注 + 仲裁，标注一致性 Kappa ≥ 0.85。</td><td>BIOES 标注数据集</td></tr>
+      <tr><td>数据集划分</td><td>按病种与来源分层抽样，严格划分为 60% 训练集 / 20% 测试集 / 20% 验证集；患者级隔离，确保无数据泄漏。</td><td>train / test / val 三集</td></tr>
+      <tr><td>模型训练</td><td>分词：医疗词典 + jieba / HanLP；实体识别：BERT / RoBERTa + BiLSTM-CRF；关系抽取；实体归一化映射至 ICD-10、ICD-9-CM-3、ATC、LOINC、SNOMED CT / OMOP CDM；超参搜索与版本管理。</td><td>NLP 模型（可部署）</td></tr>
+      <tr><td>评估验证</td><td>按实体类别评估 Precision / Recall / F1；测试集盲评，总体 F1 门槛 ≥ 0.90；验证集用于早停与超参选择；模型冻结、注册与灰度发布。</td><td>评估报告 + 冻结模型</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="section-2-2">（二）在线结构化流水线（推理）</h2>
+  <table>
+    <thead><tr><th>环节</th><th>技术要点</th><th>输出</th></tr></thead>
+    <tbody>
+      <tr><td>客户端上传</td><td>支持 JPG/PNG/TIFF/PDF/DICOM；对象存储分片上传、断点续传、MD5 哈希去重；格式与大小校验、病毒扫描；上传即分配唯一影像 ID。</td><td>标准化影像对象</td></tr>
+      <tr><td>数据清洗（图像）</td><td>去噪、透视纠偏、二值化、对比度增强、倾斜校正；版面分析与表格/文本区域切分；低质量影像触发重传或人工介入。</td><td>高质量待识别图像</td></tr>
+      <tr><td>OCR 文字提取</td><td>文本检测 + 识别（PaddleOCR / 领域微调模型）；输出文字、坐标框与行/段落结构；置信度阈值判定，低置信片段进入人工复核。</td><td>带坐标的文本 + 置信度</td></tr>
+      <tr><td>NLP 分词结构化</td><td>加载已训练模型，执行分词、命名实体识别、关系抽取与实体标准化编码；输出结构化 JSON（实体文本、类别、位置、标准编码、置信度）。</td><td>结构化 JSON 结果</td></tr>
+      <tr><td>医院模板 Mapping</td><td>医院模板字段字典 + 映射规则引擎（精确匹配 + 相似度 + 词典）；本地术语→标准术语值域映射；缺失值、多值冲突按规则处理或转人工复核。</td><td>模板字段对齐数据</td></tr>
+      <tr><td>eCRF 映射落库</td><td>eCRF 字段映射表；按 CDISC 映射至 SDTM 域（DM/AE/EX/LB 等）；写入 EDC 对应数据表（Prisma/PostgreSQL）；电子签名与审计追踪，支持 SDTM/ADaM 导出。</td><td>eCRF 数据 + 审计日志</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="section-2-3">（三）合规与安全基线</h2>
+  <ul>
+    <li><b>隐私</b>：去标识化处理，符合《个人信息保护法》与 GDPR 要求。</li>
+    <li><b>权限</b>：RBAC 最小权限，操作按角色隔离与留痕。</li>
+    <li><b>审计</b>：全链路审计日志与电子签名，满足 FDA 21 CFR Part 11 与 ICH GCP。</li>
+    <li><b>标准</b>：结构化结果支持 CDISC SDTM 导出，术语对齐 OMOP CDM。</li>
+    <li><b>可控</b>：模型版本可回溯，低置信结果与冲突项人工复核闭环。</li>
+  </ul>
+
+  <h2 id="section-2-4">（四）建议技术栈</h2>
+  <ul>
+    <li><b>前端/上传</b>：React + 对象存储分片上传 SDK。</li>
+    <li><b>后端/服务</b>：Node.js(Express/TS) 或 Python(FastAPI)，任务队列异步编排。</li>
+    <li><b>图像/OCR</b>：OpenCV 预处理 + PaddleOCR / 领域 OCR 服务。</li>
+    <li><b>NLP</b>：PyTorch + Transformers（BERT/RoBERTa-CRF）、HanLP/jieba、MLflow。</li>
+    <li><b>存储/数据</b>：PostgreSQL + Prisma，对象存储，向量库（术语相似匹配）。</li>
+    <li><b>标准映射</b>：CDISC SDTM/ADaM、OMOP CDM、ICD/ATC/LOINC 术语服务。</li>
+  </ul>
+</section>
+
+<section role="schedule" data-orientation="landscape">
+  <h1 id="section-3">三、开发工作计划（甘特图 · 24 周）</h1>
+  <p>四阶段推进：数据治理与标注 → 模型训练 → 工程开发（与数据阶段并行）→ 集成验收。里程碑以菱形 ◆ 标注。</p>
+
+  <p class="img-wrap"><img src="D:/d/workBubddy_workspace/OCR+NLP/output/20261215_ocrlnlp_docx/assets/gantt.png" alt="24周开发计划甘特图" width="960"></p>
+  <p class="img-cap">图 2　OCR + LNLP 电子病历结构化 24 周开发计划甘特图（16 项任务 / 4 阶段 / 4 里程碑）</p>
+
+  <p class="callout">并行策略：数据清洗治理（W6–W12）与图像预处理 / OCR 工程开发（W8–W14）并行推进，缩短总周期；标注数据集完成（W16）后立即进入模型训练，推理服务开发在数据阶段后期启动，最终于 W22–W24 完成集成与验收。</p>
+
+  <table>
+    <thead><tr><th>阶段</th><th>任务</th><th>周期</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>一、数据治理与标注</td><td>需求调研与方案设计 / 数据合规审批与脱敏 / 病历采集（约 3 万份）/ 数据清洗治理 / 标注规范与培训 / 数据标注与质检</td><td>W1–W16</td><td>构建高质量标注数据集</td></tr>
+      <tr><td>二、模型训练</td><td>数据集划分（60/20/20）与基线 / NLP 模型训练与调优 / 模型评估验证与冻结</td><td>W16–W21</td><td>产出 F1 ≥ 0.90 的可部署模型</td></tr>
+      <tr><td>三、工程开发</td><td>图像预处理 / OCR 集成调优 / 医院模板 Mapping / NLP 推理服务 / eCRF 映射落库</td><td>W8–W22</td><td>与数据阶段并行推进</td></tr>
+      <tr><td>四、集成验收</td><td>端到端系统集成与联调 / 试点验证与项目验收</td><td>W22–W24</td><td>上线交付</td></tr>
+    </tbody>
+  </table>
+</section>
+
+</body>
+</html>

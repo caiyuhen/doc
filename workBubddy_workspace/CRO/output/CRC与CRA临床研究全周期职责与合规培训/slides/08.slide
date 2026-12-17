@@ -1,0 +1,64 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>02　全周期职责与产出物 · 阶段二</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>入组与执行：知情同意是强制前置，入排由 PI 逐条判定</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 28, gap: 18, alignItems: 'stretch' }}>
+    <Box style={{ width: 500, border: '1px solid #E0E3E6', borderRadius: 6, padding: 22 }}>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 21, fontWeight: 'bold', color: '#237584' }}>CRC：协调与记录主线</Text>
+      {[
+        '预筛与登记，签 ICF 前单独留存记录',
+        '安排知情会面与见证，确认版本为现行批准版',
+        '协调筛选检查与结果回写，汇总资料供判定',
+        '随机化申请提交与登记，回填入组系统',
+        '基线/随访数据采集录入，维护进度与筛选失败台账',
+      ].map((t, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 12, marginTop: 14, alignItems: 'flex-start' }}>
+          <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#237584' }}>{String(i + 1).padStart(2, '0')}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#3B4A5B', flex: 1, lineHeight: 1.4 }}>{t}</Text>
+        </Box>
+      ))}
+      <Box style={{ marginTop: 16, borderTop: '1px solid #E0E3E6', paddingTop: 12 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#237584', lineHeight: 1.5 }}>产出 → 预筛登记表 · 知情同意过程记录 · 筛选检查核对表 · 随机化申请表 · 入组进度台账</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ width: 330, border: '1px solid #E0E3E6', borderRadius: 6, padding: 22 }}>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 21, fontWeight: 'bold', color: '#5A7CB7' }}>CRA：核查与把关</Text>
+      {[
+        '核查知情同意过程与签署时点',
+        '入组资格监查核查（源文件）',
+        '方案偏离识别与上报',
+        '访视窗口与主数据逻辑核查',
+        '稽查准备与文件齐备性检查',
+      ].map((t, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 12, marginTop: 14, alignItems: 'flex-start' }}>
+          <Box style={{ width: 8, height: 8, background: '#5A7CB7', borderRadius: 4, marginTop: 8 }} />
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#3B4A5B', flex: 1, lineHeight: 1.4 }}>{t}</Text>
+        </Box>
+      ))}
+      <Box style={{ marginTop: 16, borderTop: '1px solid #E0E3E6', paddingTop: 12 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#5A7CB7', lineHeight: 1.5 }}>产出 → 入组资格监查核查表 · 监查报告</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, background: '#141E28', borderRadius: 6, padding: 22 }}>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 21, fontWeight: 'bold', color: '#FFFFFF' }}>PI：不可代行</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#D9E2F0', marginTop: 16, lineHeight: 1.55 }}>
+        本人签署知情同意、逐条判定入排、签署入组结论、承担医疗判断与最终责任。
+      </Text>
+      <Box style={{ marginTop: 20, borderTop: '1px solid #425C86', paddingTop: 16 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#8FB0D6', lineHeight: 1.5, fontWeight: 'bold' }}>
+          CRC / CRA 不得代签 ICF，不得代替 PI 作入排判定。
+        </Text>
+      </Box>
+      <Box style={{ marginTop: 20, borderTop: '1px solid #425C86', paddingTop: 14 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#B5C4DF', lineHeight: 1.5 }}>知情同意必须早于任何筛选检查与试验操作。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 20 }}>
+    产出物名称与编号对应项目 SOP 及配套模板；判定为“否”的受试者进入筛选失败流程并登记原因，不进入后续步骤。
+  </Text>
+</Slide>

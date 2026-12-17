@@ -1,0 +1,37 @@
+{
+  "llm_provider": "openai",
+  "deepseek_api_key": "",
+  "deepseek_model": "deepseek-chat",
+  "llm_models": [
+    {
+      "id": "578cfe79-398e-412d-9c60-599733fcffe7",
+      "name": "Qwen3.5",
+      "provider": "qwen",
+      "api_key": "sk-CPr7YYC385ekBEAC2lh4MBGkwzD5ut4OPQmXgNIIbi23o3S7",
+      "base_url": "https://open.cherryin.ai/v1/",
+      "model": "qwen/qwen3.5-35b-a3b(free)",
+      "enabled": true
+    },
+    {
+      "id": "4db3b470-3ddd-4405-840b-15f49963acd0",
+      "name": "bytedance",
+      "provider": "custom",
+      "api_key": "sk-CPr7YYC385ekBEAC2lh4MBGkwzD5ut4OPQmXgNIIbi23o3S7",
+      "base_url": "https://open.cherryin.ai/v1/",
+      "model": "bytedance/seed-oss-36b-instruct(free)",
+      "enabled": true
+    },
+    {
+      "id": "9418f843-7959-4d3f-b4a6-270c1e8fd56f",
+      "name": "元宝",
+      "provider": "openai",
+      "api_key": "sk-CPr7YYC385ekBEAC2lh4MBGkwzD5ut4OPQmXgNIIbi23o3S7",
+      "base_url": "https://open.cherryin.ai/v1/",
+      "model": "tencent/hunyuan-mt-7b(free)",
+      "enabled": true
+    }
+  ],
+  "active_model_id": "4db3b470-3ddd-4405-840b-15f49963acd0",
+  "secret_key": "c3tu9lsHJzG0H-N3pOexgM1uWjtzozFgocHi2Z9ZpcruOpz2g9zcIWp4L5nM31Iv",
+  "llm_models_migrated": true
+}

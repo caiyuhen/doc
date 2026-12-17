@@ -1,0 +1,39 @@
+request_id: 20261130-tmf-management-sop
+title: 临床试验主文件（TMF）管理 SOP 及角色交付物模板套件
+created: 2026-11-30
+status: completed
+deliverables:
+  count: 14
+  location: D:\d\workBubddy_workspace\CRO\output\20261130-tmf-management-sop\交付
+  groups:
+    - 00-index: TMF管理SOP及交付物模板总索引 (1)
+    - 01-TMF-SOP: 临床试验主文件（TMF）管理标准操作规程 (1, 含图4-1内嵌流程图)
+    - 02-TMF-交付物: 12 份角色交付物模板 (A-TMF-01~12)
+pipeline:
+  source: stage1/final_draft.md
+  layout: stage2/formatted-*.html + design_tokens.json
+  docx: stage3/*.docx
+  scripts: working/ (config.py, build_html.py, convert_all.py, verify_all.py, gen_flowcharts.py, crop_png.py, inject_flow.py, gen_templates.py, render_base.py)
+  reused_from: 20261130-data-collection-sop
+flowchart:
+  file: working/flow_tmf_crop.png (3000x4128, cropped from 3000x6400)
+  injected_at: SOP 第4节 id=section-4 标题后
+  caption: 图 4-1 TMF 管理流程泳道图（角色×步骤，含完整性放行决策）
+  steps: 12
+  lanes: 7 (申办方/PM, TMF管理员, 文档管理员, CRA, CRC/PI, QC/QA, 各职能)
+  decision: 完整性放行判定（缺失清零/签署齐全/版本受控/轨迹完整）
+compliance:
+  - ICH E6(R3) 第5节 (TMF/记录)
+  - 现行 GCP（2026 修订）
+  - 21 CFR Part 11 (电子记录/电子签名/审计轨迹)
+  - ALCOA+
+  - TMF Reference Model (DIA)
+verification:
+  - 13/13 SOP+模板 xml_ok, 3 节, 目录域/页码域齐全, IVRS=0
+  - SOP 21 表, 内嵌 image1.png (5.8x7.9 in), 图4-1 图注齐全
+  - 12 模板各 4-5 表, 填写位 48~128
+  - 索引 5 表, 3 节, 角色—交付物映射齐全
+notes:
+  - 交付物编号 A-TMF-01~12，签署版为正本归入 TMF
+  - 归档时限/保存期限/质量门槛为建议基线，须写入项目 TMF 计划与申办方 SOP 后生效
+  - 与 A-DC（数据采集）/ A-SSU / A-ENR 三套交付物体系衔接

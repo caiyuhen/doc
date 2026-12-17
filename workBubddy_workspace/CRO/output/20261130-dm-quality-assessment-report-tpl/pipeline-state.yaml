@@ -1,0 +1,61 @@
+request_id: 20261130-dm-quality-assessment-report-tpl
+title: DM数据质量评估报告
+doc_type: 评估报告模板/执行层
+created: 2026-11-30
+pipeline: full_pipeline (S1→S2→S3)
+companion: 20261126-dm-data-quality-metrics-tpl (指标口径清单母版)
+
+stage1:
+  status: completed
+  draft: stage1/final_draft.md
+  h1_count: 13
+  h2_count: 27
+  table_rows: 186
+
+stage2:
+  status: completed
+  html: stage2/formatted-DM数据质量评估报告.html
+  html_bytes: 261603
+  theme: business-modern / clinical-dm-quality-assessment
+  genre: dm-quality-assessment-report
+  wide_table_font: 8列8.5pt / 6列9pt / 4列10pt
+
+stage3:
+  status: completed
+  docx: stage3/DM数据质量评估报告.docx
+  root_copy: ../DM数据质量评估报告.docx
+  size_bytes: 26934
+
+verification:
+  xml_wellformed: true
+  sections: 3  # 封面+目录+正文
+  tables: 30
+  paragraphs: 1207
+  fill_slots: 613
+  toc_field: true
+  page_field: true
+  update_fields: true
+  has_cover_title: true
+  key_sections_all_present: true
+  closing_intact: true
+
+content_scope:
+  - 报告控制与基本信息
+  - 评估目的范围依据与职责分工
+  - 评估口径登记与数据来源证据链
+  - 启动/进行阶段指标评估表
+  - 结束阶段/R3治理项评估表
+  - 分层评估(申办方月会/中心/PI中心/CRA-CRC)
+  - 三色判定汇总与关键发现
+  - 问题偏差与CAPA跟踪
+  - 评估结论限制与签署
+  - 附录A-D(口径登记/证据索引/CAPA汇总/版本记录)
+
+key_design:
+  - 每条评估项8列: 编号/指标/阈值/实际值/判定/责任人/证据编号/备注
+  - 口径引用指标清单母版, 报告不自行改写口径
+  - 实际值必须回链证据编号; 同一导出件与口径可复算
+  - 关键数据不设黄区容忍
+  - 缺失不按无处理; 禁止倒签与调平
+  - 达标不等于数据真实, 不构成申报/稽查承诺
+  - 本模板与指标清单配套: 清单定口径, 报告填结果

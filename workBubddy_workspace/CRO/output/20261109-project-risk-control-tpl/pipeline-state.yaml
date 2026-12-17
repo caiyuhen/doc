@@ -1,0 +1,62 @@
+request_id: "20261109-project-risk-control-tpl"
+created_at: 2026-11-09T11:05:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 21
+genre: business-report
+topic: "临床试验项目风险控制报告（模板）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-risk-control-tpl\\stage3\\项目风险控制报告模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T11:05:00+08:00
+    completed_at: 2026-11-09T11:09:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "10 章正文 + 4 附录的周期性风险控制报告模板，含分级口径、风险台账、措施有效性评价、剩余风险接受与升级决策"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T11:09:00+08:00
+    completed_at: 2026-11-09T11:11:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目风险控制报告模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T11:11:00+08:00
+    completed_at: 2026-11-09T11:13:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目风险控制报告模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T11:13:00+08:00
+  verified:
+    tables: 45
+    sections: 3
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 13250
+    fill_slots: 886
+  errors: []

@@ -1,0 +1,39 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>为什么选择临床医生主导的标注团队</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 16 }} />
+    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', marginBottom: 16 }}>
+        每个差异都落到可核对的机制或数字，而不是"更专业、更可靠"这样的形容词。
+    </Text>
+
+    <Box style={{ width: '100%', height: 400, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 6 }}>
+        <Table
+            style={{ width: '100%', height: '100%' }}
+            defaultTextStyle={{ fontSize: 16, textAlign: 'left', color: '#33535B' }}
+            defaultCellStyle={{ border: { bottom: { width: 1, color: '#D5E0DE' } } }}
+            cells={[
+                [
+                    { text: '对比轴', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                    { text: '行业常见做法', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                    { text: '我方能力（示例口径）', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                ],
+                ['标注主体', '通用众包，医学背景不可核验', { text: '临床医师参与率 60%+，资质可核验', textStyle: { bold: true, color: '#12505A' }, cellStyle: { background: { color: '#F0F6F5' } } }],
+                ['复核机制', '按比例抽检，漏检依赖运气', { text: '100% 双人交叉盲审', textStyle: { bold: true, color: '#12505A' }, cellStyle: { background: { color: '#F0F6F5' } } }],
+                ['争议处理', '标注员自行判断或简单取多数', { text: '专家仲裁工单，结论与理由可追溯', textStyle: { bold: true, color: '#12505A' }, cellStyle: { background: { color: '#F0F6F5' } } }],
+                ['一致性评估', '只报一个总体均值', { text: '按字段类型分层，Kappa ≥ 0.80', textStyle: { bold: true, color: '#12505A' }, cellStyle: { background: { color: '#F0F6F5' } } }],
+                ['过程留痕', '仅保存最终标注值', { text: '指南版本、修改理由、审核轨迹全留存', textStyle: { bold: true, color: '#12505A' }, cellStyle: { background: { color: '#F0F6F5' } } }],
+            ]}
+        />
+    </Box>
+
+    <Box style={{ width: '100%', height: 64, background: '#12505A', borderRadius: 4, marginTop: 20, padding: '0 28px', justifyContent: 'center' }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#FFFFFF' }}>结论：先用一个 POC 验证口径，再谈规模交付</Text>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>11</Text>
+</Slide>

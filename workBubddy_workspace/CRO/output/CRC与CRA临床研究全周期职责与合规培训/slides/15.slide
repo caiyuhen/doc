@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>04　关键注意事项 · 场景复盘</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>三个高发违规场景：当时“省事”，检查时致命</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 26, gap: 18, alignItems: 'stretch' }}>
+    {[
+      { n: '01', t: '代签知情同意', s: 'CRC 代 PI 在 ICF 上签字，或让受试者家属代签', c: '#B91C1C',
+        cons: '直接违背 GCP：该受试者数据剔除，中心与责任人被记录 major 发现。',
+        right: 'ICF 由 PI 本人对受试者当面告知并签署；CRC 仅安排与见证。' },
+      { n: '02', t: '倒签监查记录', s: '访视结束数日后补写监查记录，日期写成访视当天', c: '#B45309',
+        cons: '审计轨迹与系统时间戳不符，记录可信度整体受损，牵连既往数据。',
+        right: '访视当日实时记录；发现错误走更正流程并保留原值与原因。' },
+      { n: '03', t: '漏报 SAE', s: 'CRC 知悉 SAE 未即时上报，CRA 核查时未发现', c: '#B91C1C',
+        cons: '受试者安全风险被掩盖，构成严重违背，监管检查重点问题。',
+        right: '知悉即报（24 小时内），CRA 逐例核查上报时效与一致性。' },
+    ].map((it, i) => (
+      <Box key={i} style={{ flex: i === 0 ? 1.25 : 1, border: '1px solid #E0E3E6', borderRadius: 6, overflow: 'hidden' }}>
+        <Box style={{ background: it.c, padding: '12px 18px', flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#FFFFFF' }}>{it.n}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 19, fontWeight: 'bold', color: '#FFFFFF' }}>{it.t}</Text>
+        </Box>
+        <Box style={{ padding: 18 }}>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#3B4A5B', lineHeight: 1.5 }}>{it.s}</Text>
+          <Box style={{ marginTop: 14, paddingTop: 12, borderTop: '1px solid #E0E3E6' }}>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, fontWeight: 'bold', color: it.c }}>后果</Text>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#3B4A5B', marginTop: 5, lineHeight: 1.45 }}>{it.cons}</Text>
+          </Box>
+          <Box style={{ marginTop: 14, paddingTop: 12, borderTop: '1px solid #E0E3E6', background: '#F4F7FB', padding: 12, borderRadius: 4 }}>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, fontWeight: 'bold', color: '#15803D' }}>正确做法</Text>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#253649', marginTop: 5, lineHeight: 1.45 }}>{it.right}</Text>
+          </Box>
+        </Box>
+      </Box>
+    ))}
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 18 }}>
+    场景为合规培训示意，具体处置以现行法规、方案、SOP 与伦理要求为准。
+  </Text>
+</Slide>

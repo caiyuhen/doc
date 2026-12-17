@@ -1,0 +1,40 @@
+const values = [
+  { n: '01', t: '用户价值', d: '把被动等待变成可感知的恢复与筛查；从“开车不打扰”转向“驻车可服务”。' },
+  { n: '02', t: '商业价值', d: '充电窗口形成新履约场；平台福利、车队 SaaS、保险与驿站分账四条变现路径。' },
+  { n: '03', t: '差异化', d: '吉利独有全品牌矩阵 + 全域 AI + 中医药大学合作基础，可做“车—人—场”闭环。' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#0B3C8C', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>ONE-PAGE OVERVIEW</Text>
+      <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>一页看懂</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 56 }}>
+      <Box style={{ width: 520, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.28 }}>把每次充电</Text>
+        <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#E8B46A', lineHeight: 1.28 }}>变成一次</Text>
+        <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.28 }}>健康服务触点</Text>
+        <Box style={{ width: 90, height: 2, background: '#168A9C', marginTop: 30, marginBottom: 24 }} />
+        <Text style={{ fontSize: 18, color: '#C9D9EF', lineHeight: 1.6 }}>北极星指标：月度健康服务触达人次 × 服务闭环率</Text>
+        <Text style={{ fontSize: 14, color: '#8FB3E8', marginTop: 10 }}>【可替换：按吉利试点口径校准】</Text>
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'space-between', paddingTop: 10, paddingBottom: 10 }}>
+        {values.map((v, i) => (
+          <Box key={i} style={{ flexDirection: 'row', gap: 20, height: 130, alignItems: 'flex-start' }}>
+            <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#168A9C', width: 56 }}>{v.n}</Text>
+            <Box style={{ flex: 1, borderBottom: i < 2 ? '1px solid #2E6FB7' : 'none', paddingBottom: 14 }}>
+              <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#FFFFFF', marginBottom: 8 }}>{v.t}</Text>
+              <Text style={{ fontSize: 17, color: '#C9D9EF', lineHeight: 1.55 }}>{v.d}</Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>03 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

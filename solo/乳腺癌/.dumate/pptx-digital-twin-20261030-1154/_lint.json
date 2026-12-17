@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.0",
+  "tool": "xml_lint",
+  "file": "D:/d/solo/乳腺癌/.dumate/pptx-digital-twin-20261030-1154/custom_slides/slides.xml",
+  "slide_size": {
+    "width": 960,
+    "height": 540
+  },
+  "summary": {
+    "slide_count": 1,
+    "error_count": 0,
+    "warning_count": 1,
+    "info_count": 0,
+    "status": "needs_screenshot_review",
+    "release_ready": true,
+    "screenshot_review_required": true
+  },
+  "document": {
+    "errors": [],
+    "warnings": [],
+    "infos": []
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "status": "needs_screenshot_review",
+      "element_count": 39,
+      "errors": [],
+      "warnings": [
+        {
+          "level": "warning",
+          "code": "sparse_container_content",
+          "target": {
+            "slide_number": 1,
+            "container_xml_path": "slide[1]/data/shape[33]",
+            "container_type": "rect",
+            "bbox": {
+              "x": 495,
+              "y": 172,
+              "width": 425,
+              "height": 239
+            }
+          },
+          "rule": {
+            "name": "large_container_visible_content_coverage",
+            "threshold": 0.15,
+            "comparison": "content_coverage_ratio < threshold",
+            "id": "sparse_container_content"
+          },
+          "measurement": {
+            "container_area": 101575,
+            "visible_content_area": 0,
+            "content_coverage_ratio": 0.0,
+            "content_element_count": 0
+          },
+          "elements": [
+            "slide[1]/data/shape[33]"
+          ],
+          "schema_version": "2.0",
+          "element_ids": [],
+          "related_objects": [
+            {
+              "kind": "shape",
+              "type": "rect",
+              "bbox": {
+                "x": 495,
+                "y": 172,
+                "width": 425,
+                "height": 239
+              },
+              "xml_path": "slide[1]/data/shape[33]"
+            }
+          ],
+          "message": "large card slide[1]/data/shape[33] content coverage 0.0% is below 15.0%",
+          "hint": "Locate via related_objects[].xml_path. Use the scripts/validate_output.py report and source layout, not Read on output images, to review this risk; add or enlarge meaningful content if the whitespace is not intentional."
+        }
+      ],
+      "infos": [],
+      "issues": [
+        {
+          "level": "warning",
+          "code": "sparse_container_content",
+          "target": {
+            "slide_number": 1,
+            "container_xml_path": "slide[1]/data/shape[33]",
+            "container_type": "rect",
+            "bbox": {
+              "x": 495,
+              "y": 172,
+              "width": 425,
+              "height": 239
+            }
+          },
+          "rule": {
+            "name": "large_container_visible_content_coverage",
+            "threshold": 0.15,
+            "comparison": "content_coverage_ratio < threshold",
+            "id": "sparse_container_content"
+          },
+          "measurement": {
+            "container_area": 101575,
+            "visible_content_area": 0,
+            "content_coverage_ratio": 0.0,
+            "content_element_count": 0
+          },
+          "elements": [
+            "slide[1]/data/shape[33]"
+          ],
+          "schema_version": "2.0",
+          "element_ids": [],
+          "related_objects": [
+            {
+              "kind": "shape",
+              "type": "rect",
+              "bbox": {
+                "x": 495,
+                "y": 172,
+                "width": 425,
+                "height": 239
+              },
+              "xml_path": "slide[1]/data/shape[33]"
+            }
+          ],
+          "message": "large card slide[1]/data/shape[33] content coverage 0.0% is below 15.0%",
+          "hint": "Locate via related_objects[].xml_path. Use the scripts/validate_output.py report and source layout, not Read on output images, to review this risk; add or enlarge meaningful content if the whitespace is not intentional."
+        }
+      ]
+    }
+  ]
+}

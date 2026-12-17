@@ -1,0 +1,409 @@
+===== PAGE 0 shapes 11 =====
+  000036 shape [0,0,960,540] szNone colNone fill0B2E33 :: |
+  000037 picture [0,0,960,540] fillNone aNone borderNone
+  000038 shape [0,0,570,540] szNone colNone fill061C20 :: |
+  000039 shape [795,488,165,53] szNone colNone fill0B2E33 :: |
+  00003a shape [63,114,525,17] sz13.5 col7FD1C9 fillNone :: 医保合规 · 离线智能 · 数据不出院 |
+  00003b shape [63,149,525,62] sz45.0 colFFFFFF fillNone :: 医盾 MedShield |
+  00003c shape [63,223,525,26] sz21.0 colD9EFEC fillNone :: 医保合规自查自纠离线智能系统 |
+  00003d shape [63,272,120,1] szNone colNone fill7FD1C9 :: |
+  00003e shape [63,294,525,30] sz16.5 colFFFFFF fillNone :: 把检查压力，变成可管理的日常闭环 |
+  00003f shape [63,360,525,17] sz13.5 colA9C7C4 fillNone :: 汇报：九都佳德 ｜ 医疗软件项目验收专家 |
+  000040 shape [63,386,525,15] sz12.0 col7FA5A2 fillNone :: 2026 年 12 月 |
+===== PAGE 1 shapes 15 =====
+  000041 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000042 shape [45,45,870,29] sz24.0 col16292C fillNone :: 目录 |
+  000043 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  000044 shape [45,116,870,74] szNone colNone fillD7E2E0 :: |
+  000045 shape [45,116,83,51] sz42.0 col0E5C63 fillNone :: 01 |
+  000046 shape [155,119,308,24] sz19.5 col16292C fillNone :: 痛点与方案 |
+  000047 shape [155,149,308,15] sz12.0 col5C7375 fillNone :: 医院面临什么 · 解决哪些问题 · 产品形态 · 系统框架与流程 |
+  000048 shape [45,212,870,74] szNone colNone fillD7E2E0 :: |
+  000049 shape [45,212,83,51] sz42.0 col0E5C63 fillNone :: 02 |
+  00004a shape [155,215,299,24] sz19.5 col16292C fillNone :: 能力与闭环 |
+  00004b shape [155,245,299,15] sz12.0 col5C7375 fillNone :: AI Agent 八步闭环 · 三套角色看板 · 规则体系与地区差异 |
+  00004c shape [45,309,870,74] szNone colNone fillD7E2E0 :: |
+  00004d shape [45,309,83,51] sz42.0 col0E5C63 fillNone :: 03 |
+  00004e shape [155,312,250,24] sz19.5 col16292C fillNone :: 服务与合作 |
+  00004f shape [155,342,250,15] sz12.0 col5C7375 fillNone :: 季度咨询内容 · 服务流程与交付 · 科室参与方式 |
+===== PAGE 2 shapes 5 =====
+  000050 shape [0,0,960,540] szNone colNone fill0B2E33 :: |
+  000051 shape [72,147,345,87] sz72.0 col2E7C80 fillNone :: 01 |
+  000052 shape [72,252,345,47] sz39.0 colFFFFFF fillNone :: 痛点与方案 |
+  000053 shape [72,320,165,1] szNone colNone fill7FD1C9 :: |
+  000054 shape [72,339,345,18] sz15.0 colA9C7C4 fillNone :: 检查压力、自查缺口，以及一套可以离线运行的答案 |
+===== PAGE 3 shapes 19 =====
+  000055 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000056 shape [45,45,870,29] sz24.0 col16292C fillNone :: 检查压力正在变成日常 |
+  000057 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  000058 shape [45,111,183,303] szNone colNone fill0E5C63 :: |
+  000059 shape [66,132,141,71] sz19.5 colFFFFFF fillNone :: 三重压力 | 同时压到信息科 |
+  00005a shape [66,237,141,156] sz13.5 colC8E3E0 fillNone :: 检查前不知道哪里会出问题 | 检查中拿不出完整证据链 | 检查后整改无跟踪、易复发 |
+  00005b shape [258,111,657,66] szNone colNone fillD7E2E0 :: |
+  00005c shape [258,111,657,20] sz16.5 col0E5C63 fillNone :: 检查常态化 |
+  00005d shape [258,137,657,26] sz13.5 col16292C fillNone :: 飞行检查、专项检查、日常稽核并行，问题往往在结算数据、病历与收费的交叉处被发现。 |
+  00005e shape [258,190,657,66] szNone colNone fillD7E2E0 :: |
+  00005f shape [258,190,657,20] sz16.5 col0E5C63 fillNone :: 后果不止是扣款 |
+  000060 shape [258,216,657,26] sz13.5 col16292C fillNone :: 除拒付与扣款外，还可能带来通报、暂停结算等管理后果，影响科室绩效与医院声誉。 |
+  000061 shape [258,269,657,20] sz16.5 col0E5C63 fillNone :: 人工自查跟不上 |
+  000062 shape [258,295,657,26] sz13.5 col16292C fillNone :: 靠经验抽样，覆盖有限、口径不一；数据分散在 HIS、EMR、医保结算与病案系统，核对一次耗时数周。 |
+  000063 shape [45,426,870,38] szNone colNone fillE6F1EF :: |
+  000064 shape [56,437,27,17] sz13.5 col0E5C63 fillNone :: 结论 |
+  000065 shape [95,437,392,17] sz13.5 col16292C fillNone :: 人工抽查覆盖不了全量数据；在线工具又过不了数据出院这一关。 |
+  000066 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000067 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 04 |
+===== PAGE 4 shapes 32 =====
+  000068 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000069 shape [45,45,870,29] sz24.0 col16292C fillNone :: 解决医院的六个问题 |
+  00006a shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  00006b shape [45,105,870,35] szNone colNone fillD7E2E0 :: |
+  00006c shape [45,105,38,24] sz19.5 col0E5C63 fillNone :: 01 |
+  00006d shape [98,107,158,20] sz16.5 col16292C fillNone :: 从事后到事前 |
+  00006e shape [270,109,645,17] sz13.5 col5C7375 fillNone :: 检查前先自查，减少拒付、扣款与通报风险。 |
+  00006f shape [45,139,870,44] szNone colNone fillD7E2E0 :: |
+  000070 shape [45,148,38,24] sz19.5 col0E5C63 fillNone :: 02 |
+  000071 shape [98,150,158,20] sz16.5 col16292C fillNone :: 全量替代抽样 |
+  000072 shape [270,152,645,17] sz13.5 col5C7375 fillNone :: 覆盖全量结算与收费数据，不再依赖科室抽查。 |
+  000073 shape [45,182,870,44] szNone colNone fillD7E2E0 :: |
+  000074 shape [45,191,38,24] sz19.5 col0E5C63 fillNone :: 03 |
+  000075 shape [98,193,158,20] sz16.5 col16292C fillNone :: 打通数据孤岛 |
+  000076 shape [270,194,645,17] sz13.5 col5C7375 fillNone :: 把 HIS、EMR、结算与病案拉到同一视图核对。 |
+  000077 shape [45,224,870,44] szNone colNone fillD7E2E0 :: |
+  000078 shape [45,233,38,24] sz19.5 col0E5C63 fillNone :: 04 |
+  000079 shape [98,236,158,20] sz16.5 col16292C fillNone :: 统一判定口径 |
+  00007a shape [270,237,645,17] sz13.5 col5C7375 fillNone :: 规则版本化、可追溯，不同科室用同一把尺子。 |
+  00007b shape [45,267,870,44] szNone colNone fillD7E2E0 :: |
+  00007c shape [45,276,38,24] sz19.5 col0E5C63 fillNone :: 05 |
+  00007d shape [98,278,158,20] sz16.5 col16292C fillNone :: 留下合规证据 |
+  00007e shape [270,280,645,17] sz13.5 col5C7375 fillNone :: 自查、复核、整改全程留痕，迎检时拿得出材料。 |
+  00007f shape [45,310,870,44] szNone colNone fillD7E2E0 :: |
+  000080 shape [45,319,38,24] sz19.5 col0E5C63 fillNone :: 06 |
+  000081 shape [98,321,158,20] sz16.5 col16292C fillNone :: 应对 DRG/DIP |
+  000082 shape [270,323,645,17] sz13.5 col5C7375 fillNone :: 把病案质量与结算风险纳入日常管控。 |
+  000083 shape [45,366,870,38] szNone colNone fillE6F1EF :: |
+  000084 shape [56,377,54,17] sz13.5 col0E5C63 fillNone :: 共同结果 |
+  000085 shape [122,377,324,17] sz13.5 col16292C fillNone :: 把检查前的一次性突击，变成随时可交付的日常能力。 |
+  000086 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000087 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 05 |
+===== PAGE 5 shapes 17 =====
+  000089 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  00008a shape [45,45,870,29] sz24.0 col16292C fillNone :: 产品形态：一台放在院内的合规一体机 |
+  00008b shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  00008c shape [45,108,368,40] sz33.0 col0E5C63 fillNone :: 医盾 MedShield |
+  00008d shape [45,155,368,55] sz14.25 col5C7375 fillNone :: 软硬一体 · 私有化部署 · 离线可用 | 模型、规则库、应用预装交付 |
+  00008e shape [45,230,368,18] sz15.0 col16292C fillNone :: 算力与模型 |
+  00008f shape [45,251,368,23] sz12.75 col5C7375 fillNone :: 本地 GPU 推理，7B–13B 级模型量化部署，按并发量选型。 |
+  000090 shape [45,286,368,18] sz15.0 col16292C fillNone :: 部署位置 |
+  000091 shape [45,307,368,23] sz12.75 col5C7375 fillNone :: 医院内网独立区域或物理隔离区，双网口分离数据与管理。 |
+  000092 shape [45,342,368,18] sz15.0 col16292C fillNone :: 数据边界 |
+  000093 shape [45,363,368,23] sz12.75 col5C7375 fillNone :: 只读抽取、去标识化；默认不开外网，数据不出院区。 |
+  000094 shape [446,390,470,20] sz10.5 col5C7375 fillNone :: 示例形态：小型服务器一体机（外观示意，最终以选型配置为准） |
+  000095 shape [446,108,470,275] szNone colNone fillE8ECEB :: |
+  000096 picture [446,108,470,275] fillNone aNone borderNone
+  000097 shape [825,348,90,35] szNone colNone fillE8ECEB :: |
+  000098 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000099 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 06 |
+===== PAGE 6 shapes 75 =====
+  00009a shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  00009b shape [45,45,870,29] sz24.0 col16292C fillNone :: 系统框架：五层结构，安全贯穿 |
+  00009c shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  00009d shape [45,107,120,50] szNone colNone fill0E5C63 :: |
+  00009e shape [56,123,99,17] sz13.5 colFFFFFF fillNone :: 数据源层 |
+  00009f shape [165,107,750,50] szNone colNone fillFFFFFF :: |
+  0000a0 shape [174,119,38,26] szNone colNone fillNone :: |
+  0000a1 shape [174,119,38,26] sz12.0 col16292C fillNone :: HIS |
+  0000a2 shape [220,119,45,26] szNone colNone fillNone :: |
+  0000a3 shape [220,119,45,26] sz12.0 col16292C fillNone :: EMR |
+  0000a4 shape [272,119,78,26] szNone colNone fillNone :: |
+  0000a5 shape [272,119,78,26] sz12.0 col16292C fillNone :: LIS / PACS |
+  0000a6 shape [358,119,66,26] szNone colNone fillNone :: |
+  0000a7 shape [358,119,66,26] sz12.0 col16292C fillNone :: 医保结算 |
+  0000a8 shape [431,119,66,26] szNone colNone fillNone :: |
+  0000a9 shape [431,119,66,26] sz12.0 col16292C fillNone :: 病案首页 |
+  0000aa shape [505,119,66,26] szNone colNone fillNone :: |
+  0000ab shape [505,119,66,26] sz12.0 col16292C fillNone :: 药事耗材 |
+  0000ac shape [45,165,120,50] szNone colNone fill0E5C63 :: |
+  0000ad shape [56,182,99,17] sz13.5 colFFFFFF fillNone :: 数据接入层 |
+  0000ae shape [165,165,750,50] szNone colNone fillFFFFFF :: |
+  0000af shape [174,177,66,26] szNone colNone fillNone :: |
+  0000b0 shape [174,177,66,26] sz12.0 col16292C fillNone :: 只读抽取 |
+  0000b1 shape [248,177,66,26] szNone colNone fillNone :: |
+  0000b2 shape [248,177,66,26] sz12.0 col16292C fillNone :: 去标识化 |
+  0000b3 shape [321,177,66,26] szNone colNone fillNone :: |
+  0000b4 shape [321,177,66,26] sz12.0 col16292C fillNone :: 编码映射 |
+  0000b5 shape [395,177,66,26] szNone colNone fillNone :: |
+  0000b6 shape [395,177,66,26] sz12.0 col16292C fillNone :: 口径统一 |
+  0000b7 shape [468,177,66,26] szNone colNone fillNone :: |
+  0000b8 shape [468,177,66,26] sz12.0 col16292C fillNone :: 增量更新 |
+  0000b9 shape [45,224,120,50] szNone colNone fill0E5C63 :: |
+  0000ba shape [56,240,99,17] sz13.5 colFFFFFF fillNone :: 规则与知识层 |
+  0000bb shape [165,224,750,50] szNone colNone fillFFFFFF :: |
+  0000bc shape [174,236,66,26] szNone colNone fillNone :: |
+  0000bd shape [174,236,66,26] sz12.0 col16292C fillNone :: 国家规则 |
+  0000be shape [248,236,78,26] szNone colNone fillNone :: |
+  0000bf shape [248,236,78,26] sz12.0 col16292C fillNone :: 地方规则包 |
+  0000c0 shape [333,236,66,26] szNone colNone fillNone :: |
+  0000c1 shape [333,236,66,26] sz12.0 col16292C fillNone :: 政策原文 |
+  0000c2 shape [407,236,66,26] szNone colNone fillNone :: |
+  0000c3 shape [407,236,66,26] sz12.0 col16292C fillNone :: 院内制度 |
+  0000c4 shape [480,236,66,26] szNone colNone fillNone :: |
+  0000c5 shape [480,236,66,26] sz12.0 col16292C fillNone :: 版本管理 |
+  0000c6 shape [45,282,120,50] szNone colNone fill0E5C63 :: |
+  0000c7 shape [56,299,99,17] sz13.5 colFFFFFF fillNone :: 智能分析层 |
+  0000c8 shape [165,282,750,50] szNone colNone fillFFFFFF :: |
+  0000c9 shape [174,294,78,26] szNone colNone fillNone :: |
+  0000ca shape [174,294,78,26] sz12.0 col16292C fillNone :: 本地大模型 |
+  0000cb shape [260,294,72,26] szNone colNone fillNone :: |
+  0000cc shape [260,294,72,26] sz12.0 col16292C fillNone :: RAG 检索 |
+  0000cd shape [339,294,77,26] szNone colNone fillNone :: |
+  0000ce shape [339,294,77,26] sz12.0 col16292C fillNone :: Agent 编排 |
+  0000cf shape [424,294,66,26] szNone colNone fillNone :: |
+  0000d0 shape [424,294,66,26] sz12.0 col16292C fillNone :: 风险分级 |
+  0000d1 shape [497,294,66,26] szNone colNone fillNone :: |
+  0000d2 shape [497,294,66,26] sz12.0 col16292C fillNone :: 解释生成 |
+  0000d3 shape [45,341,120,50] szNone colNone fill0E5C63 :: |
+  0000d4 shape [56,357,99,17] sz13.5 colFFFFFF fillNone :: 业务应用层 |
+  0000d5 shape [165,341,750,50] szNone colNone fillFFFFFF :: |
+  0000d6 shape [174,353,66,26] szNone colNone fillNone :: |
+  0000d7 shape [174,353,66,26] sz12.0 col16292C fillNone :: 风险预警 |
+  0000d8 shape [248,353,66,26] szNone colNone fillNone :: |
+  0000d9 shape [248,353,66,26] sz12.0 col16292C fillNone :: 整改工单 |
+  0000da shape [321,353,66,26] szNone colNone fillNone :: |
+  0000db shape [321,353,66,26] sz12.0 col16292C fillNone :: 人工复核 |
+  0000dc shape [395,353,66,26] szNone colNone fillNone :: |
+  0000dd shape [395,353,66,26] sz12.0 col16292C fillNone :: 三套看板 |
+  0000de shape [468,353,66,26] szNone colNone fillNone :: |
+  0000df shape [468,353,66,26] sz12.0 col16292C fillNone :: 报告归档 |
+  0000e0 shape [45,423,870,38] szNone colNone fillE6F1EF :: |
+  0000e1 shape [56,434,54,17] sz13.5 col0E5C63 fillNone :: 贯穿能力 |
+  0000e2 shape [122,434,360,17] sz13.5 col16292C fillNone :: 权限控制 · 操作日志 · 规则版本 · 证据链，全部在本地完成。 |
+  0000e3 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  0000e4 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 07 |
+===== PAGE 7 shapes 33 =====
+  0000e5 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  0000e6 shape [45,45,870,29] sz24.0 col16292C fillNone :: 端到端流程：六步形成闭环 |
+  0000e7 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  0000e8 shape [45,435,870,38] szNone colNone fillE6F1EF :: |
+  0000e9 shape [56,446,54,17] sz13.5 col0E5C63 fillNone :: 留痕要求 |
+  0000ea shape [122,446,449,17] sz13.5 col16292C fillNone :: 每一步都可回溯到原始数据、规则版本与复核人，AI 建议不自动成为结论。 |
+  0000eb shape [99,121,120,18] sz15.0 col16292C fillNone :: 只读抽取 |
+  0000ec shape [237,122,678,16] sz12.75 col5C7375 fillNone :: 按范围从 HIS、EMR、医保结算、病案抽取数据，记录来源与筛选条件。 |
+  0000ed shape [99,173,120,18] sz15.0 col16292C fillNone :: 清洗标准化 |
+  0000ee shape [237,175,678,16] sz12.75 col5C7375 fillNone :: 去标识化、编码映射、时间与金额口径统一，输出可核查数据集。 |
+  0000ef shape [99,226,120,18] sz15.0 col16292C fillNone :: 规则比对 |
+  0000f0 shape [237,227,678,16] sz12.75 col5C7375 fillNone :: 逐条命中规则，输出规则编号、命中数据与政策条款出处。 |
+  0000f1 shape [99,278,120,18] sz15.0 col16292C fillNone :: AI 研判 |
+  0000f2 shape [237,280,678,16] sz12.75 col5C7375 fillNone :: 结合病历上下文判读，剔除明显误报，形成风险等级与建议。 |
+  0000f3 shape [99,331,120,18] sz15.0 col16292C fillNone :: 整改闭环 |
+  0000f4 shape [237,332,678,16] sz12.75 col5C7375 fillNone :: 医保办与临床科室复核确认，下发整改单，跟踪反馈与销号。 |
+  0000f5 shape [99,383,120,18] sz15.0 col16292C fillNone :: 验收归档 |
+  0000f6 shape [237,385,678,16] sz12.75 col5C7375 fillNone :: 生成自查报告与证据链，供迎检和季度验收使用。 |
+  0000f7 shape [62,125,2,275] szNone colNone fillC8E3E0 :: |
+  0000f8 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  0000f9 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 08 |
+  0000fa shape [45,112,36,36] szNone colNone fill0E5C63 :: |
+  0000fb shape [59,121,9,18] sz15.0 colFFFFFF fillNone :: 1 |
+  0000fc shape [45,164,36,36] szNone colNone fill0E5C63 :: |
+  0000fd shape [59,173,9,18] sz15.0 colFFFFFF fillNone :: 2 |
+  0000fe shape [45,217,36,36] szNone colNone fill0E5C63 :: |
+  0000ff shape [59,226,9,18] sz15.0 colFFFFFF fillNone :: 3 |
+  000100 shape [45,269,36,36] szNone colNone fill0E5C63 :: |
+  000101 shape [59,278,9,18] sz15.0 colFFFFFF fillNone :: 4 |
+  000102 shape [45,322,36,36] szNone colNone fill0E5C63 :: |
+  000103 shape [59,331,9,18] sz15.0 colFFFFFF fillNone :: 5 |
+  000104 shape [45,374,36,36] szNone colNone fill0E5C63 :: |
+  000105 shape [59,383,9,18] sz15.0 colFFFFFF fillNone :: 6 |
+===== PAGE 8 shapes 5 =====
+  000106 shape [0,0,960,540] szNone colNone fill0B2E33 :: |
+  000107 shape [72,147,285,87] sz72.0 col2E7C80 fillNone :: 02 |
+  000108 shape [72,252,285,47] sz39.0 colFFFFFF fillNone :: 能力与闭环 |
+  000109 shape [72,320,165,1] szNone colNone fill7FD1C9 :: |
+  00010a shape [72,339,285,18] sz15.0 colA9C7C4 fillNone :: 从取数到验收，每一步谁做什么、产出什么 |
+===== PAGE 9 shapes 24 =====
+  00010b shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  00010c shape [45,45,870,29] sz24.0 col16292C fillNone :: AI Agent 闭环（一）：从数据到研判 |
+  00010d shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  00010e shape [45,105,870,83] szNone colNone fillD7E2E0 :: |
+  00010f shape [45,105,33,71] sz22.5 col0E5C63 fillNone :: 01 |
+  000110 shape [93,105,822,20] sz16.5 col16292C fillNone :: 提取数据 |
+  000111 shape [93,130,822,47] sz12.75 col5C7375 fillNone :: 输入：源系统只读账号、视图与检查范围。处理：按期间抽取结算、收费、医嘱、病历、病案字段，记录取水条件。输出：原始数据集与取水记录。 |
+  000112 shape [45,198,870,60] szNone colNone fillD7E2E0 :: |
+  000113 shape [45,198,33,48] sz22.5 col0E5C63 fillNone :: 02 |
+  000114 shape [93,198,822,20] sz16.5 col16292C fillNone :: 清洗与标准化 |
+  000115 shape [93,223,822,23] sz12.75 col5C7375 fillNone :: 输入：原始数据集。处理：去标识化、术语与编码映射、时间金额口径统一、去重纠错。输出：可核查标准数据集与映射版本。 |
+  000116 shape [45,268,870,60] szNone colNone fillD7E2E0 :: |
+  000117 shape [45,268,33,48] sz22.5 col0E5C63 fillNone :: 03 |
+  000118 shape [93,268,822,20] sz16.5 col16292C fillNone :: 规则比对 |
+  000119 shape [93,293,822,23] sz12.75 col5C7375 fillNone :: 输入：标准数据集与地区规则包。处理：逐条匹配目录、限定支付、收费一致性、病案与结算规则。输出：命中清单、规则编号与条款出处。 |
+  00011a shape [45,338,870,60] szNone colNone fillD7E2E0 :: |
+  00011b shape [45,338,33,48] sz22.5 col0E5C63 fillNone :: 04 |
+  00011c shape [93,338,822,20] sz16.5 col16292C fillNone :: 研判与归因 |
+  00011d shape [93,362,822,23] sz12.75 col5C7375 fillNone :: 输入：命中清单、病历上下文与政策原文。处理：RAG 检索依据、剔除明显误报、归因分析、赋风险等级。输出：风险清单、解释与建议草稿。 |
+  00011e shape [45,413,870,38] szNone colNone fillE6F1EF :: |
+  00011f shape [56,424,54,17] sz13.5 col0E5C63 fillNone :: 关键约束 |
+  000120 shape [122,424,382,17] sz13.5 col16292C fillNone :: AI 只做初筛、解释与建议起草，不直接定性、不对外提交结论。 |
+  000121 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000122 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 10 |
+===== PAGE 10 shapes 22 =====
+  000123 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000124 shape [45,45,870,29] sz24.0 col16292C fillNone :: AI Agent 闭环（二）：从预警到验收 |
+  000125 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  000126 shape [45,105,147,332] szNone colNone fill0E5C63 :: |
+  000127 shape [63,123,111,71] sz21.0 colFFFFFF fillNone :: 业务闭环 | 四步 |
+  000128 shape [63,366,111,53] sz13.5 colC8E3E0 fillNone :: 预警 → 复核 | 整改 → 验收 |
+  000129 shape [218,105,698,56] szNone colNone fillD7E2E0 :: |
+  00012a shape [218,105,698,20] sz15.75 col16292C fillNone :: 05 分级预警 |
+  00012b shape [218,128,698,23] sz12.75 col5C7375 fillNone :: 输入风险清单；按金额、频次、严重度分级，推送院长、主任、医生对应看板；输出预警工单。 |
+  00012c shape [218,170,698,56] szNone colNone fillD7E2E0 :: |
+  00012d shape [218,170,698,20] sz15.75 col16292C fillNone :: 06 人工复核 |
+  00012e shape [218,192,698,23] sz12.75 col5C7375 fillNone :: 输入预警工单与佐证材料；医保办、医务科和临床科室确认，剔除误判、补充证据；输出确认问题清单。 |
+  00012f shape [218,234,698,56] szNone colNone fillD7E2E0 :: |
+  000130 shape [218,234,698,20] sz15.75 col16292C fillNone :: 07 整改跟踪 |
+  000131 shape [218,257,698,23] sz12.75 col5C7375 fillNone :: 输入确认问题清单；分派责任科室、给出整改建议、设定时限、复验销号；输出整改台账。 |
+  000132 shape [218,299,698,20] sz15.75 col16292C fillNone :: 08 验收归档 |
+  000133 shape [218,321,698,23] sz12.75 col5C7375 fillNone :: 输入整改台账与证据；生成季度自查报告、闭环率统计，归档留痕；输出迎检证据包。 |
+  000134 shape [45,450,870,38] szNone colNone fillE6F1EF :: |
+  000135 shape [56,461,54,17] sz13.5 col0E5C63 fillNone :: 闭环判据 |
+  000136 shape [122,461,311,17] sz13.5 col16292C fillNone :: 问题有责任科室、有时限、有复验结论，才算闭环。 |
+  000137 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000138 shape [904,514,11,13] sz10.5 col5C7375 fillNone :: 11 |
+===== PAGE 11 shapes 13 =====
+  00013a shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  00013b shape [45,45,870,29] sz24.0 col16292C fillNone :: 角色看板一：院长 / 院领导 |
+  00013c shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  00013d shape [45,104,518,345] szNone colNone fillNone :: |
+  00013e picture [45,104,518,345] fillNone aNone borderNone
+  00013f shape [590,104,326,20] sz16.5 col0E5C63 fillNone :: 院长看什么 |
+  000140 shape [590,137,326,25] sz12.75 col16292C fillNone :: 01 全院风险敞口与重点科室，判断是否需要专项治理。 |
+  000141 shape [590,176,326,25] sz12.75 col16292C fillNone :: 02 风险趋势与整改闭环率，判断管理动作是否有效。 |
+  000142 shape [590,214,326,25] sz12.75 col16292C fillNone :: 03 待决策事项集中呈现，避免问题停在中层。 |
+  000143 shape [590,257,326,62] szNone colNone fillE6F1EF :: |
+  000144 shape [600,267,305,41] sz10.5 col0E5C63 fillNone :: 界面示意，非真实系统截图；数值为演示占位符，不含真实患者信息。接入后按季度更新。 |
+  000145 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000146 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 12 |
+===== PAGE 12 shapes 13 =====
+  000148 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000149 shape [45,45,870,29] sz24.0 col16292C fillNone :: 角色看板二：医保办 / 医务科主任 |
+  00014a shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  00014b shape [45,104,222,392] szNone colNone fill0E5C63 :: |
+  00014c shape [62,120,189,22] sz18.0 colFFFFFF fillNone :: 主任看什么 |
+  00014d shape [62,155,189,50] sz12.75 colE6F1EF fillNone :: 01 待复核队列与依据原文，快速判断误报与真问题。 |
+  00014e shape [62,218,189,50] sz12.75 colE6F1EF fillNone :: 02 科室整改进度与超期项，决定督办与升级顺序。 |
+  00014f shape [62,281,189,50] sz12.75 colE6F1EF fillNone :: 03 问题类型分布，定位下一季度规则与培训重点。 |
+  000150 shape [62,438,189,41] sz10.5 colC8E3E0 fillNone :: 界面示意，非真实系统截图；数值为演示占位符。复核结论由人工确认。 |
+  000151 shape [294,104,534,356] szNone colNone fillNone :: |
+  000152 picture [294,104,534,356] fillNone aNone borderNone
+  000153 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000154 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 13 |
+===== PAGE 13 shapes 14 =====
+  000156 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000157 shape [45,45,870,29] sz24.0 col16292C fillNone :: 角色看板三：临床医生 |
+  000158 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  000159 shape [45,104,450,300] szNone colNone fillNone :: |
+  00015a picture [45,104,450,300] fillNone aNone borderNone
+  00015b shape [519,170,396,25] sz12.75 col16292C fillNone :: 医生只看到本人相关问题，不接触其他患者与科室数据。 |
+  00015c shape [519,213,396,25] sz12.75 col16292C fillNone :: 每条问题附带规则与政策依据，便于逐条反馈。 |
+  00015d shape [519,256,396,25] sz12.75 col16292C fillNone :: 反馈结果进入科室复核与整改台账。 |
+  00015e shape [519,299,396,38] szNone colNone fillE6F1EF :: |
+  00015f shape [528,308,378,20] sz10.5 col0E5C63 fillNone :: 界面示意，非真实系统截图；病例编号与数值为演示占位符，患者标识已脱敏。 |
+  000160 shape [45,422,423,25] sz12.75 col16292C fillNone :: 按角色分层授权：院长看全院风险，主任看科室整改，医生看本人待办。 |
+  000161 shape [492,422,423,25] sz12.75 col16292C fillNone :: 三套看板共用同一产品名与菜单体系，降低培训与切换成本。 |
+  000162 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000163 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 14 |
+===== PAGE 14 shapes 28 =====
+  000164 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000165 shape [45,45,870,29] sz24.0 col16292C fillNone :: 规则体系：国家基线 + 地区差异可挂载 |
+  000166 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  000167 shape [45,105,390,20] sz15.75 col0E5C63 fillNone :: 六类规则 |
+  000168 shape [45,135,390,25] sz12.0 col16292C fillNone :: 01 基金监管红线：分解、重复收费、串换项目、过度诊疗 |
+  000169 shape [45,167,390,25] sz12.0 col16292C fillNone :: 02 目录与限定支付：药品目录、限定支付范围、耗材与诊疗项目 |
+  00016a shape [45,200,390,25] sz12.0 col16292C fillNone :: 03 结算与病案：结算清单、主诊断与手术、DRG/DIP 入组 |
+  00016b shape [45,232,390,25] sz12.0 col16292C fillNone :: 04 收费与病历一致性：医嘱、检查、手术记录、耗材消耗 |
+  00016c shape [45,264,390,25] sz12.0 col16292C fillNone :: 05 住院行为：挂床、低标入院、分解住院、重复检查 |
+  00016d shape [45,296,390,25] sz12.0 col16292C fillNone :: 06 数据与隐私：去标识化、权限、日志留存 |
+  00016e shape [465,105,450,20] sz15.75 col0E5C63 fillNone :: 地区差异怎么解决 |
+  00016f shape [465,135,450,40] szNone colNone fillFFFFFF :: |
+  000170 shape [474,144,9,22] sz15.0 col0E5C63 fillNone :: 1 |
+  000171 shape [494,144,300,22] sz12.0 col16292C fillNone :: 国家基线规则包：通用红线与目录框架，全院统一启用。 |
+  000172 shape [465,182,450,40] szNone colNone fillFFFFFF :: |
+  000173 shape [474,191,9,22] sz15.0 col0E5C63 fillNone :: 2 |
+  000174 shape [494,191,324,22] sz12.0 col16292C fillNone :: 省市地方规则包：属地目录、支付标准与细则，按地区挂载。 |
+  000175 shape [465,230,450,40] szNone colNone fillFFFFFF :: |
+  000176 shape [474,239,9,22] sz15.0 col0E5C63 fillNone :: 3 |
+  000177 shape [494,239,300,22] sz12.0 col16292C fillNone :: 年度协议包：把当年医保服务协议条款转成可执行规则。 |
+  000178 shape [465,277,450,40] szNone colNone fillFFFFFF :: |
+  000179 shape [474,286,9,22] sz15.0 col0E5C63 fillNone :: 4 |
+  00017a shape [494,286,300,22] sz12.0 col16292C fillNone :: 院内制度包：院内收费与病案要求，可单独启用或停用。 |
+  00017b shape [45,416,870,65] szNone colNone fillE6F1EF :: |
+  00017c shape [56,426,849,16] sz12.75 col0E5C63 fillNone :: 治理方式 |
+  00017d shape [56,446,849,23] sz12.0 col16292C fillNone :: 规则版本化、可配置、可按地区启用；更新以离线包导入。具体条款与阈值以官方最新文本和属地医保服务协议为准，系统不预设判定标准。 |
+  00017e shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  00017f shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 15 |
+===== PAGE 15 shapes 10 =====
+  000180 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000181 shape [45,45,870,29] sz24.0 col16292C fillNone :: 三种自查方式的客观对比 |
+  000182 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  000183 shape [45,105,870,294] szNone colNone fillFFFFFF :: |
+  000184 table [54,114,852,276] fillNone aNone borderNone
+  000185 shape [45,414,870,38] szNone colNone fillE6F1EF :: |
+  000186 shape [56,425,27,17] sz13.5 col0E5C63 fillNone :: 取舍 |
+  000187 shape [95,425,373,17] sz13.5 col16292C fillNone :: 离线方案用"规则更新需导入"，换取"数据不出院 + 断网可用"。 |
+  000188 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  000189 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 16 |
+===== PAGE 16 shapes 5 =====
+  00018a shape [0,0,960,540] szNone colNone fill0B2E33 :: |
+  00018b shape [72,147,390,87] sz72.0 col2E7C80 fillNone :: 03 |
+  00018c shape [72,252,390,47] sz39.0 colFFFFFF fillNone :: 服务与合作 |
+  00018d shape [72,320,165,1] szNone colNone fill7FD1C9 :: |
+  00018e shape [72,339,390,18] sz15.0 colA9C7C4 fillNone :: 按季度采购咨询服务，持续更新规则、复核问题、跟踪整改 |
+===== PAGE 17 shapes 25 =====
+  00018f shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  000190 shape [45,45,870,29] sz24.0 col16292C fillNone :: 建议按季度采购：一个季度四个阶段 |
+  000191 shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  000192 shape [45,107,870,26] sz13.5 col5C7375 fillNone :: 按自然季度执行；具体起止日期与计时单位以服务确认单为准。 |
+  000193 shape [45,152,202,15] sz12.0 col0E5C63 fillNone :: 第 1–2 周 |
+  000194 shape [45,178,202,1] szNone colNone fill0E5C63 :: |
+  000195 shape [45,189,202,20] sz16.5 col16292C fillNone :: 启动与基线 |
+  000196 shape [45,220,202,74] sz12.0 col5C7375 fillNone :: 确认检查范围与期间；核对适用政策与院内制度版本；确认基线与责任分工。 |
+  000197 shape [268,152,202,15] sz12.0 col0E5C63 fillNone :: 第 3–6 周 |
+  000198 shape [268,178,202,1] szNone colNone fill0E5C63 :: |
+  000199 shape [268,189,202,20] sz16.5 col16292C fillNone :: 规则与数据 |
+  00019a shape [268,220,202,50] sz12.0 col5C7375 fillNone :: 导入地区规则包；打通只读数据接口；完成脱敏、映射与口径统一。 |
+  00019b shape [491,152,202,15] sz12.0 col0E5C63 fillNone :: 第 7–10 周 |
+  00019c shape [491,178,202,1] szNone colNone fill0E5C63 :: |
+  00019d shape [491,189,202,20] sz16.5 col16292C fillNone :: 自查与复核 |
+  00019e shape [491,220,202,50] sz12.0 col5C7375 fillNone :: 运行全量自查；AI 生成风险清单；医保办与临床科室逐条复核确认。 |
+  00019f shape [713,152,202,15] sz12.0 col0E5C63 fillNone :: 第 11–12 周 |
+  0001a0 shape [713,178,202,1] szNone colNone fill0E5C63 :: |
+  0001a1 shape [713,189,202,20] sz16.5 col16292C fillNone :: 整改与交付 |
+  0001a2 shape [713,220,202,50] sz12.0 col5C7375 fillNone :: 跟踪整改复验；出具季度自查报告与证据包；确认下季度规则更新。 |
+  0001a3 shape [45,422,870,70] szNone colNone fillE6F1EF :: |
+  0001a4 shape [57,434,846,17] sz13.5 col0E5C63 fillNone :: 为什么是季度 |
+  0001a5 shape [57,455,846,25] sz12.75 col16292C fillNone :: 医保政策与属地规则按年度和季度调整；季度复核能及时更新规则包，又给整改留出可验证的周期。 |
+  0001a6 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  0001a7 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 18 |
+===== PAGE 18 shapes 14 =====
+  0001a8 shape [0,0,960,540] szNone colNone fillF7F9F8 :: |
+  0001a9 shape [45,45,870,29] sz24.0 col16292C fillNone :: 交付内容与科室配合 |
+  0001aa shape [45,88,870,1] szNone colNone fillD7E2E0 :: |
+  0001ab shape [45,105,405,20] sz15.75 col0E5C63 fillNone :: 季度交付物 |
+  0001ac shape [45,134,405,173] sz12.0 col16292C fillNone :: 01 季度自查报告（含范围、规则版本与结论） | 02 问题清单与风险分级表 | 03 整改台账与复验记录 | 04 地区规则包版本与差异说明 | 05 运行与日志摘要（脱敏） | 06 下季度风险提示与培训建议 |
+  0001ad shape [45,320,405,40] szNone colNone fillE6F1EF :: |
+  0001ae shape [54,329,387,22] sz11.25 col0E5C63 fillNone :: AI 输出为初稿；结论以人工复核签署为准。 |
+  0001af shape [480,105,435,20] sz15.75 col0E5C63 fillNone :: 需要哪些科室参与 |
+  0001b0 shape [480,134,435,169] sz12.0 col16292C fillNone :: 医保办：牵头，规则确认与问题复核 | 信息科：只读接口、服务器与账号权限 | 医务科 / 质控：临床问题复核与协调 | 财务处：收费与结算数据口径确认 | 病案室：病案首页质量与编码核对 | 临床科室：逐条反馈与整改落实 |
+  0001b1 shape [45,440,870,38] szNone colNone fillE6F1EF :: |
+  0001b2 shape [56,450,54,17] sz13.5 col0E5C63 fillNone :: 服务起点 |
+  0001b3 shape [122,450,378,17] sz13.5 col16292C fillNone :: 签署季度服务确认单后启动；范围、期限、验收方式逐项写明。 |
+  0001b4 shape [45,514,167,13] sz10.5 col5C7375 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  0001b5 shape [903,514,12,13] sz10.5 col5C7375 fillNone :: 19 |
+===== PAGE 19 shapes 9 =====
+  0001b6 shape [0,0,960,540] szNone colNone fill0B2E33 :: |
+  0001b7 shape [0,0,960,3] szNone colNone fill7FD1C9 :: |
+  0001b8 shape [344,113,272,16] sz12.75 col7FD1C9 fillNone :: 医盾 MedShield · 医保合规自查自纠 |
+  0001b9 shape [369,151,222,77] sz55.5 colFFFFFF fillNone :: 感谢聆听 |
+  0001ba shape [429,239,102,26] sz21.0 col7FD1C9 fillNone :: 敬请指正 |
+  0001bb shape [435,294,90,1] szNone colNone fill7FD1C9 :: |
+  0001bc shape [340,320,281,34] sz16.5 colD9EFEC fillNone :: 让医保合规从被动迎检，走向主动自查 |
+  0001bd shape [405,452,150,16] sz12.75 col9FC9C4 fillNone :: 九都佳德 ｜ 2026 年 12 月 |
+  0001be shape [63,503,834,18] sz9.0 col6A9693 fillNone :: 本方案为演示提案，未使用真实医院数据；看板数值与病例编号为占位符。规则条款、支付标准与阈值以官方最新文本及属地医保服务协议为准。 |

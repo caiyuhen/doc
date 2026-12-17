@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="990" viewBox="0 0 1580 990">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,1 L10,5 L0.5,9 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="1580" height="990" fill="#ffffff"/>
+<rect x="380.0" y="46.0" width="700.0" height="128.0" rx="4.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="730.0" y="86.0" font-family="SimSun,serif" font-size="25" text-anchor="middle" fill="#000" font-weight="bold">130  知识图谱模块</text>
+<text x="730.0" y="128.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">134 语义推理引擎　|　135 一致性约束单元</text>
+<rect x="56.0" y="236.0" width="1094.0" height="706.0" rx="6.0" fill="none" stroke="#000" stroke-width="2.6" stroke-dasharray="12,8"/>
+<text x="80.0" y="282.0" font-family="SimSun,serif" font-size="26" text-anchor="start" fill="#000" font-weight="bold">140  数字孪生体构建模块</text>
+<rect x="110.0" y="320.0" width="330.0" height="172.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="275.0" y="378.4" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">141</text>
+<text x="275.0" y="410.4" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">机理模型骨架</text>
+<text x="275.0" y="466.0" font-family="SimSun,serif" font-size="17" text-anchor="middle" fill="#000">Gompertz 生长 / Friberg 骨髓抑制</text>
+<rect x="110.0" y="640.0" width="330.0" height="172.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="275.0" y="698.4" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">142</text>
+<text x="275.0" y="730.4" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">数据驱动校准子模型</text>
+<text x="275.0" y="786.0" font-family="SimSun,serif" font-size="17" text-anchor="middle" fill="#000">粒子滤波 / 贝叶斯参数估计</text>
+<ellipse cx="650.0" cy="566.0" rx="118.0" ry="104.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="650.0" y="557.6" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">143</text>
+<text x="650.0" y="591.2" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">融合引擎</text>
+<rect x="860.0" y="490.0" width="250.0" height="152.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="985.0" y="558.4" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">144</text>
+<text x="985.0" y="590.4" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">状态更新器</text>
+<rect x="1200.0" y="490.0" width="288.0" height="152.0" rx="76.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1344.0" y="574.4" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">数字孪生患者</text>
+<line x1="444.0" y1="420.0" x2="556.0" y2="512.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="444.0" y1="712.0" x2="556.0" y2="618.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="730.0" y1="176.0" x2="700.0" y2="460.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="736.0" y="300.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">语义约束 / 可解释性约束</text>
+<line x1="770.0" y1="566.0" x2="856.0" y2="566.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="1114.0" y1="566.0" x2="1196.0" y2="566.0" stroke="#000" stroke-width="2.6" marker-end="url(#ar)"/>
+<polyline points="985.0,646.0 985.0,878.0 275.0,878.0 275.0,818.0" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="9,7" marker-end="url(#ar)"/>
+<text x="630.0" y="866.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">再校准（参数后验回写）</text>
+<text x="80.0" y="972.0" font-family="SimSun,serif" font-size="17" text-anchor="start" fill="#000">注：130 位于 140 之外，作为约束与解释源参与 143 的融合；141、142 为并行估计，142 的初值取自 141 的先验。</text>
+</svg>

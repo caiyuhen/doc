@@ -1,0 +1,39 @@
+/* S01 —— 四种治疗方案同屏对比 + 底部滑块时间轴（data-drift 基底） */
+#S01 .hf-stage{inset:0;display:block;padding:0;gap:0}
+
+.vd{position:absolute;inset:0;color:var(--fg)}
+
+.vd-hdr{position:absolute;left:72px;top:46px;width:1776px;display:flex;align-items:flex-end;justify-content:space-between}
+.vd-hdr-l{flex:1 1 auto}
+.vd-eyebrow{font-family:var(--font-mono);font-size:22px;letter-spacing:.05em;color:var(--muted);margin:0 0 12px}
+.vd-title{font-family:var(--font-display);font-size:62px;font-weight:600;line-height:1.04;letter-spacing:var(--tracking-display);color:var(--fg);margin:0}
+.vd-hdr-r{flex:0 0 auto;text-align:right;padding-bottom:6px}
+.vd-meta{font-family:var(--font-mono);font-size:20px;line-height:1.6;color:var(--muted);margin:0}
+
+.vd-cell{position:absolute;height:60px}
+#S01-cell-1{left:72px;top:168px;width:874px}
+#S01-cell-2{left:974px;top:168px;width:874px}
+#S01-cell-3{left:72px;top:536px;width:874px}
+#S01-cell-4{left:974px;top:536px;width:874px}
+.vd-card{display:flex;align-items:center;gap:14px;height:60px;padding:0 22px;background:var(--surface);border:1px solid var(--border);border-bottom:0;border-radius:var(--radius-md) var(--radius-md) 0 0}
+.vd-idx{font-family:var(--font-mono);font-size:20px;letter-spacing:.08em;color:var(--accent)}
+.vd-name{font-family:var(--font-body);font-size:26px;font-weight:500;color:var(--fg);white-space:nowrap}
+.vd-val{margin-left:auto;display:flex;align-items:baseline;gap:4px;font-variant-numeric:tabular-nums}
+.vd-val b{font-family:var(--font-display);font-size:44px;font-weight:600;line-height:1;color:var(--fg)}
+.vd-val i{font-family:var(--font-mono);font-style:normal;font-size:20px;color:var(--muted)}
+
+.vd-tl{position:absolute;inset:0;pointer-events:none}
+.vd-tl-head{position:absolute;left:88px;top:908px;width:1728px;display:flex;align-items:baseline;justify-content:space-between}
+.vd-tl-label{font-family:var(--font-mono);font-size:20px;letter-spacing:.05em;color:var(--muted)}
+.vd-tl-now{font-family:var(--font-mono);font-size:20px;color:var(--fg-2)}
+.vd-tl-now b{font-family:var(--font-display);font-size:32px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;padding:0 6px}
+
+.vd-rail{position:absolute;left:88px;top:962px;width:1728px;height:4px;background:var(--border);border-radius:var(--radius-pill)}
+.vd-rail-fill{height:100%;width:100%;background:var(--accent);border-radius:var(--radius-pill);transform:scaleX(0);transform-origin:left center}
+.vd-knob{position:absolute;left:78px;top:954px;width:20px;height:20px;border-radius:var(--radius-pill);background:var(--accent);box-shadow:0 0 0 5px rgba(62,224,166,.16)}
+.vd-tick{position:absolute;top:982px;transform:translateX(-50%);font-family:var(--font-mono);font-size:18px;color:var(--muted);white-space:nowrap}
+.vd-tick::before{content:"";position:absolute;left:50%;top:-10px;width:1px;height:8px;background:var(--border)}
+#S01-tick-1{left:88px}
+#S01-tick-2{left:664px}
+#S01-tick-3{left:1240px}
+#S01-tick-4{left:1816px}

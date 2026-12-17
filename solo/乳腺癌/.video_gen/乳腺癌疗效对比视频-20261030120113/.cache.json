@@ -1,0 +1,73 @@
+{
+  "asset:乳腺病灶剖面模型": {
+    "sig": "80d73436e019b8d8",
+    "task_id": "1440376429-AigcImageTask-10e838f816443aceb601e35293805cf3t",
+    "url": ""
+  },
+  "asset:医学可视化演示台": {
+    "sig": "c15518d489a7a31c",
+    "task_id": "1440376429-AigcImageTask-a9635ad061bd154f780f3f50d34aac71t",
+    "url": "https://entertain.bj.bcebos.com/2026-10-30/1793332947480174108_image.png"
+  },
+  "asset:医学可视化演示台:element": {
+    "sig": "08180a7d6ef8c2d0",
+    "task_id": "1500068417-CreateAigcAdvancedCustomElement-5cc22e17817f777c2f6997ccfca3d583t",
+    "element_id": 325303114268247
+  },
+  "grid:2": {
+    "sig": "c8e7a5e7a7d6d87f",
+    "task_id": "1440376429-AigcImageTask-90e95bff7952f3d025722e2e6c45e9d4t",
+    "url": "https://entertain.bj.bcebos.com/2026-10-30/1793333012897960296_image.png"
+  },
+  "grid:1": {
+    "sig": "bf46ca315d0e3ad5",
+    "task_id": "1440376429-AigcImageTask-659543f399cf93eca596fee955700759t",
+    "url": "https://entertain.bj.bcebos.com/2026-10-30/1793333023042906715_image.png"
+  },
+  "grid:4": {
+    "sig": "189766a9010f01fe",
+    "task_id": "1440376429-AigcImageTask-f23686abb8cedc73eaa2d8902b08a43ft",
+    "url": "https://entertain.bj.bcebos.com/2026-10-30/1793333023366337282_image.png"
+  },
+  "grid:3": {
+    "sig": "58440d79e6a852a5",
+    "task_id": "1440376429-AigcImageTask-250d83afc149d7e45acbf518a4388ba9t",
+    "url": "https://entertain.bj.bcebos.com/2026-10-30/1793334152925562096_image.png"
+  },
+  "grid:1:frames": {
+    "sig": "ee0f05b30da32a0c",
+    "urls": [
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e6261d5f-d416-11f1-a108-76e2497d215d.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A44Z%2F2592000%2Fhost%2Fe9cb3cbdd28b6eb2c5fc6bef9a4b67cc494a997d9ae9f515a891e765cb5fa98e",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e7c9aafe-d416-11f1-a69d-aec634066e7b.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A46Z%2F2592000%2Fhost%2Fc45651ac4e043aec7fa62274a50f774029bc9b81525a699f7c13fa1e8df4d213",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e73908ad-d416-11f1-a108-76e2497d215d.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A45Z%2F2592000%2Fhost%2Fcd8b699a6d74479715e09e137c248993adfd2a03d250640e259fe0fbf59e92ea",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e9f1383a-d416-11f1-a691-3634755071ce.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A50Z%2F2592000%2Fhost%2F8bdd89cc7d3e7db23853dbc04bff3ab7afb2c3853fcf74fdc32cffa0024e4a6e"
+    ]
+  },
+  "grid:4:frames": {
+    "sig": "4551602a026038b9",
+    "urls": [
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e8e8a2c2-d416-11f1-b586-3611c9abd9d2.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A48Z%2F2592000%2Fhost%2F939a83f8316460f7b3a1e1817bee903418539d67864e9fa20483c77bbbfa48d9",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e985b4f8-d416-11f1-b586-3611c9abd9d2.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A49Z%2F2592000%2Fhost%2F968b387a8732d7625a40c2442b41056791d924288bb9a57709a34cbb476e7230",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e84330bc-d416-11f1-a69d-aec634066e7b.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A47Z%2F2592000%2Fhost%2F253c3c5b9a590be88598f7b417669626bf5c3f67eee057f046d1f0ed0b92775a",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e9273c80-d416-11f1-a842-12bb4bbf56c2.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A49Z%2F2592000%2Fhost%2F6107cd6c04402f34ce3bf2a8d29eb0687da0a4238b32300e4fb39a5025ef397f"
+    ]
+  },
+  "grid:3:frames": {
+    "sig": "b0a82e118a02c9ac",
+    "urls": [
+      "https://dumate-image.bj.bcebos.com/2026-10-30/88ff26ed-d419-11f1-a43a-425aca40168b.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A22%3A36Z%2F2592000%2Fhost%2F2b835a551471f5d50d05a43254ecba02afd0525a8fa06c49e7572fceb5285b19",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/8979b365-d419-11f1-b323-56e3dc00d455.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A22%3A37Z%2F2592000%2Fhost%2F04f249c770ed0f6afb030bf920c14349cb2e963089778f668beb3c969f6ed164",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/89e701e3-d419-11f1-993c-02f6e6b6ec55.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A22%3A37Z%2F2592000%2Fhost%2F64973273120f54b323de765bb0bde9bdb3081d604624f2489d3d7696ed343624",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/877e93ef-d419-11f1-a108-76e2497d215d.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A22%3A33Z%2F2592000%2Fhost%2F7a1919d541ee2c415ed4cad4c3593ec077eee8f2fff65bc1549db67f4f30f82b"
+    ]
+  },
+  "grid:2:frames": {
+    "sig": "20d5054bf72df18e",
+    "urls": [
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e7c7b786-d416-11f1-a842-12bb4bbf56c2.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A46Z%2F2592000%2Fhost%2F96924c5835bab20fdf332b17fe7ac03351a31aa5277a7dcadb697f951d649538",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/e8066478-d416-11f1-a69d-aec634066e7b.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A47Z%2F2592000%2Fhost%2Fc88cbc0e82478372acfc9d59086db571ab0e0a2d431bebd5d5280bd657e60ab7",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/ea6fb0a3-d416-11f1-a43a-425aca40168b.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A51Z%2F2592000%2Fhost%2F6632e029fe03eadc2abde763f0c7947ab1af6d473f966e11779dd803448c27d3",
+      "https://dumate-image.bj.bcebos.com/2026-10-30/eaf43ff3-d416-11f1-858a-46fac75f4c8d.png?authorization=bce-auth-v1%2FALTAKUi1OtmCDC2bG9SNOvuRML%2F2026-10-30T04%3A03%3A52Z%2F2592000%2Fhost%2Fd7399596fe2de3fb49efa2bd278d34bd1f39f5c81ed04b4c03e984185c07618f"
+    ]
+  }
+}

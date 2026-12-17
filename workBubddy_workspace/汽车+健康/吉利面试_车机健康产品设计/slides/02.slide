@@ -1,0 +1,36 @@
+const items = [
+  ['01', '定位与价值主张', '一页看懂 · 为什么是车机 · 五方角色'],
+  ['02', '产品形态与用户', '车机四层闭环 · 画像分层 · 车机触点'],
+  ['03', '车型分层策略', 'G0–G3+ 健康包 · 车型人群匹配'],
+  ['04', '场景与消息分级', '疲劳情绪 · 血压 · 中医调理 · M0–M3'],
+  ['05', '技术实现与规划', '传感器红线 · 端云架构 · L1–L6 · 三阶段'],
+  ['06', '生态、合规与表达', '商业模式 · 伙伴 · 风险 · 面试亮点'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>CONTENTS</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>汇报目录</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 40 }}>
+      <Box style={{ flex: 1, justifyContent: 'space-between', paddingTop: 6, paddingBottom: 6 }}>
+        {items.map((it, i) => (
+          <Box key={i} style={{ height: 72, flexDirection: 'row', gap: 24, alignItems: 'center', borderBottom: i < 5 ? '1px solid #DCE3EC' : 'none' }}>
+            <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#168A9C', width: 62 }}>{it[0]}</Text>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1F2933' }}>{it[1]}</Text>
+              <Text style={{ fontSize: 14, color: '#5B6B7B', marginTop: 2 }}>{it[2]}</Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ width: 4, background: 'linear-gradient(#0B3C8C,#168A9C)', borderRadius: 2 }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>02 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

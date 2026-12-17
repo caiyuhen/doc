@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1300" viewBox="0 0 1540 1300">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,1 L10,5 L0.5,9 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="1540" height="1300" fill="#ffffff"/>
+<rect x="50.0" y="110.0" width="262.0" height="96.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="181.0" y="151.7" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">111  EMR</text>
+<text x="181.0" y="177.7" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">病理分期 / 受体状态</text>
+<polyline points="312.0,158.0 348.0,158.0 348.0,132.0 396.0,132.0" fill="none" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="50.0" y="240.0" width="262.0" height="96.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="181.0" y="281.6" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">112  EDC</text>
+<text x="181.0" y="307.6" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">AC-T 方案与依从</text>
+<polyline points="312.0,288.0 348.0,288.0 348.0,132.0 396.0,132.0" fill="none" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="50.0" y="370.0" width="262.0" height="96.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="181.0" y="411.6" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">114  可穿戴</text>
+<text x="181.0" y="437.6" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">体温 / 活动 / 心率</text>
+<polyline points="312.0,418.0 348.0,418.0 348.0,132.0 396.0,132.0" fill="none" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="50.0" y="500.0" width="262.0" height="96.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="181.0" y="541.6" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">113  院外随访</text>
+<text x="181.0" y="567.6" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">PRO 量表 / 症状上报</text>
+<polyline points="312.0,548.0 348.0,548.0 348.0,132.0 396.0,132.0" fill="none" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<rect x="396.0" y="80.0" width="600.0" height="130.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="416.0" y="128.0" font-family="SimSun,serif" font-size="22" text-anchor="start" fill="#000" font-weight="bold">S1  多源数据接入与标准化</text>
+<text x="416.0" y="172.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">CDISC SDTM / OMOP CDM 字段对齐与编码映射</text>
+<rect x="396.0" y="250.0" width="600.0" height="130.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="416.0" y="298.0" font-family="SimSun,serif" font-size="22" text-anchor="start" fill="#000" font-weight="bold">S2  构建数字孪生体（140）</text>
+<text x="416.0" y="342.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">141 机理骨架 + 142 数据驱动 + 143 融合 + 144 状态更新</text>
+<rect x="396.0" y="450.0" width="600.0" height="130.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="416.0" y="498.0" font-family="SimSun,serif" font-size="22" text-anchor="start" fill="#000" font-weight="bold">S3  院外数据回流（150 / 151）</text>
+<text x="416.0" y="542.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">症状与生理信号按日粒度进入回流通道</text>
+<rect x="396.0" y="620.0" width="600.0" height="130.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="416.0" y="668.0" font-family="SimSun,serif" font-size="22" text-anchor="start" fill="#000" font-weight="bold">S4  参数辨识与在线更新（152 → 144）</text>
+<text x="416.0" y="712.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">粒子滤波更新肿瘤生长与骨髓抑制参数后验</text>
+<rect x="396.0" y="790.0" width="600.0" height="130.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="416.0" y="838.0" font-family="SimSun,serif" font-size="22" text-anchor="start" fill="#000" font-weight="bold">S5  个体化状态推演</text>
+<text x="416.0" y="882.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">推演 ANC 谷值、发生时间窗与事件概率</text>
+<rect x="396.0" y="960.0" width="600.0" height="130.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="416.0" y="1008.0" font-family="SimSun,serif" font-size="22" text-anchor="start" fill="#000" font-weight="bold">S6  决策输出与反馈推送（160）</text>
+<text x="416.0" y="1052.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">方案调整建议回送临床终端，结局回送科研终端</text>
+<line x1="696.0" y1="210.0" x2="696.0" y2="250.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="696.0" y1="380.0" x2="696.0" y2="450.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="696.0" y1="580.0" x2="696.0" y2="620.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="696.0" y1="750.0" x2="696.0" y2="790.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="696.0" y1="920.0" x2="696.0" y2="960.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<polyline points="996.0,685.0 1046.0,685.0 1046.0,315.0 996.0,315.0" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="9,7" marker-end="url(#ar)"/>
+<text x="0.0" y="0.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000" transform="translate(1084.0,500.0) rotate(-90)">再校准回写</text>
+<rect x="1110.0" y="760.0" width="380.0" height="96.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1300.0" y="800.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000" font-weight="bold">161  用药方案推演</text>
+<text x="1300.0" y="836.0" font-family="SimSun,serif" font-size="17" text-anchor="middle" fill="#000">继续 / 减量 / 延迟给药</text>
+<rect x="1110.0" y="880.0" width="380.0" height="96.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1300.0" y="920.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000" font-weight="bold">162  不良反应预警</text>
+<text x="1300.0" y="956.0" font-family="SimSun,serif" font-size="17" text-anchor="middle" fill="#000">谷值 1.1×10⁹/L，d8–12，P=0.78</text>
+<rect x="1110.0" y="1000.0" width="380.0" height="96.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1300.0" y="1040.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000" font-weight="bold">163  临床试验入组筛选</text>
+<text x="1300.0" y="1076.0" font-family="SimSun,serif" font-size="17" text-anchor="middle" fill="#000">CDK4/6 抑制剂维持治疗匹配</text>
+<polyline points="996.0,1025.0 1040.0,1025.0 1040.0,808.0 1106.0,808.0" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<polyline points="996.0,1025.0 1040.0,1025.0 1040.0,928.0 1106.0,928.0" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<polyline points="996.0,1025.0 1040.0,1025.0 1040.0,1048.0 1106.0,1048.0" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<text x="50.0" y="1180.0" font-family="SimSun,serif" font-size="17" text-anchor="start" fill="#000">注：本图示院外闭环主线。院内侧 LIS/PACS 提供 RECIST 靶病灶径线、作为 Gompertz 方程中体积 V 的来源，其入线见图 2。</text>
+<text x="50.0" y="1214.0" font-family="SimSun,serif" font-size="17" text-anchor="start" fill="#000">实施例一：乳腺癌 AC-T 方案全周期管理（龙华医院 · 中西医综合癌症专病库）。</text>
+</svg>

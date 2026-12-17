@@ -1,0 +1,50 @@
+$ /opt/hf-worker/node_modules/.bin/hyperframes check
+exitCode=0 signal=none timedOut=false
+durationMs=14975
+
+--- stdout ---
+◆  Checking project
+
+Lint
+  ℹ pointer_events_none: `.hf-media-layer` sets `pointer-events: none`. Elements matching this selector are harder to select in the Studio preview.
+    /tmp/hf-job-LDtat1/project/index.html .hf-media-layer t=0s
+    Fix: If these elements should be selectable in the Studio, remove `pointer-events: none` or move it to a wrapper that doesn't contain editable content.
+  ℹ pointer_events_none: `.vd-tl` sets `pointer-events: none`. Elements matching this selector are harder to select in the Studio preview.
+    /tmp/hf-job-LDtat1/project/index.html .vd-tl t=0s
+    Fix: If these elements should be selectable in the Studio, remove `pointer-events: none` or move it to a wrapper that doesn't contain editable content.
+  ℹ timed_element_missing_visibility_hidden: <video id="S01-media-1"> has data-start but no class="clip", visibility:hidden, or opacity:0. Consider adding initial hidden state if the element should not be visible before its start time.
+    /tmp/hf-job-LDtat1/project/index.html #S01-media-1 t=0s
+    Fix: Add class="clip" (with CSS: .clip { visibility: hidden; }) or style="opacity:0" if the element should start hidden.
+  ℹ timed_element_missing_visibility_hidden: <video id="S01-media-2"> has data-start but no class="clip", visibility:hidden, or opacity:0. Consider adding initial hidden state if the element should not be visible before its start time.
+    /tmp/hf-job-LDtat1/project/index.html #S01-media-2 t=0s
+    Fix: Add class="clip" (with CSS: .clip { visibility: hidden; }) or style="opacity:0" if the element should start hidden.
+  ℹ timed_element_missing_visibility_hidden: <video id="S01-media-3"> has data-start but no class="clip", visibility:hidden, or opacity:0. Consider adding initial hidden state if the element should not be visible before its start time.
+    /tmp/hf-job-LDtat1/project/index.html #S01-media-3 t=0s
+    Fix: Add class="clip" (with CSS: .clip { visibility: hidden; }) or style="opacity:0" if the element should start hidden.
+  ℹ timed_element_missing_visibility_hidden: <video id="S01-media-4"> has data-start but no class="clip", visibility:hidden, or opacity:0. Consider adding initial hidden state if the element should not be visible before its start time.
+    /tmp/hf-job-LDtat1/project/index.html #S01-media-4 t=0s
+    Fix: Add class="clip" (with CSS: .clip { visibility: hidden; }) or style="opacity:0" if the element should start hidden.
+  0 error(s), 0 warning(s), 6 info(s)
+
+Runtime
+  ◇ 0 errors, 0 warnings
+
+Layout
+  ◇ 0 issues across 9 sample(s)
+
+Motion
+  ◇ 0 errors, 0 warnings
+
+Contrast
+  ◇ 135/135 text checks pass WCAG AA
+
+Snapshots
+  ◇ disabled
+
+◇  Check passed
+
+
+--- stderr ---
+[SystemMemory] cgroup memory limit detected: 240640 MiB — it governs memory-adaptive render behaviour instead of host RAM.
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+

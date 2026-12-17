@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="docx-page-size" content="A4">
+<title>临床试验主文件（TMF）管理 SOP 及交付物模板总索引</title>
+<style>
+@page {
+  @bottom-center { content: "第 " counter(page) " 页"; }
+}
+@page cover {
+  @bottom-center { content: none; }
+}
+section[role="cover"] { page: cover; }
+:root {
+  --ff-body: "SimSun", 宋体, serif;
+  --ff-heading: "SimHei", 黑体, sans-serif;
+  --fs-body: 12pt;
+  --fs-small: 10pt;
+  --color-primary: #1F3A5F;
+  --color-accent: #2C5282;
+  --color-muted: #5A6675;
+  --color-border: #B9C6D6;
+  --color-head-bg: #E8EEF5;
+  --page-content-width: 15.6cm;
+}
+body {
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: #000000;
+}
+.toc-title {
+  font-family: var(--ff-heading);
+  font-size: 18pt;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin-bottom: 14pt;
+}
+.toc-list, .toc-list ol, .toc-list ul {
+  list-style: none;
+  list-style-type: none;
+  padding-left: 1.2em;
+}
+.toc-list li {
+  font-family: var(--ff-body);
+  font-size: 11pt;
+  text-indent: 0;
+  text-align: left;
+  line-height: 1.7;
+  margin-bottom: 2pt;
+}
+.toc-list ol li { font-size: 10pt; color: var(--color-muted); }
+.toc-list a { color: var(--color-primary); text-decoration: none; }
+.cover-kicker {
+  font-family: var(--ff-heading);
+  font-size: 11pt;
+  font-weight: bold;
+  color: var(--color-accent);
+  text-align: center;
+  text-indent: 0;
+  letter-spacing: 0.1em;
+  margin-top: 120pt;
+  margin-bottom: 26pt;
+}
+.cover-title {
+  font-family: var(--ff-heading);
+  font-size: 30pt;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin-bottom: 14pt;
+}
+.cover-subtitle {
+  font-family: var(--ff-body);
+  font-size: 13pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin-bottom: 54pt;
+}
+.cover-note {
+  font-family: var(--ff-body);
+  font-size: 10.5pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.7;
+  margin-bottom: 6pt;
+}
+.cover-meta {
+  font-family: var(--ff-body);
+  font-size: 10.5pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.9;
+  margin-top: 40pt;
+}
+.src-note {
+  font-family: var(--ff-body);
+  font-size: 10pt;
+  color: var(--color-muted);
+  text-indent: 0;
+}
+</style>
+</head>
+<body>
+<section role="cover">
+  <p class="cover-kicker" style="font-family:"SimHei", 黑体, sans-serif;font-size:11pt;font-weight:bold;color:#2C5282;text-align:center;text-indent:0;letter-spacing:0.1em;margin-top:120pt;margin-bottom:26pt;">CLINICAL OPERATIONS · TMF SOP PACKAGE INDEX</p>
+  <p class="cover-title" style="font-family:"SimHei", 黑体, sans-serif;font-size:30pt;font-weight:bold;color:#1F3A5F;text-align:center;text-indent:0;line-height:1.4;margin-bottom:14pt;">临床试验主文件（TMF）管理 SOP 及交付物模板总索引</p>
+  <p class="cover-subtitle" style="font-family:"SimSun", 宋体, serif;font-size:13pt;color:#5A6675;text-align:center;text-indent:0;margin-bottom:54pt;">1 份 SOP · 12 份角色交付物模板 · 泳道流程图</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">本索引列出 TMF 管理 SOP 及其 12 份角色交付物模板的对应关系。</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">按 SOP 第 4 节泳道图定位流程步骤，按角色—交付物映射查找对应模板。</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">本索引为导航文件，不含具体项目数据，不构成合规或申报承诺。</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:40pt;margin-bottom:2pt;">文件编号：〔填写〕　　版本：V1.0</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:0;margin-bottom:2pt;">生效日期：〔填写〕　　保密级别：内部 / 保密</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:0;">编制部门：〔填写〕　　适用项目：〔填写，或写"通用"〕</p>
+</section>
+<section role="cover">
+  <nav class="doc-toc" aria-label="文档目录">
+    <p class="toc-title" style="font-family:"SimHei", 黑体, sans-serif;font-size:18pt;font-weight:bold;color:#1F3A5F;text-align:center;text-indent:0;margin-bottom:14pt;">目　录</p>
+<ol class="toc-list">
+<li><a href="#section-1">一、套件说明</a>
+</li>
+<li><a href="#section-2">二、文档清单</a>
+</li>
+<li><a href="#section-3">三、角色—交付物映射表</a>
+</li>
+<li><a href="#section-4">四、交付物与法规条款对应</a>
+</li>
+<li><a href="#section-5">五、使用说明</a>
+</li>
+</ol>
+  </nav>
+</section>
+<section role="body" data-page-restart="1">
+<h1 id="section-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">一、套件说明</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">项目</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">内容</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">套件名称</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">临床试验主文件（TMF）管理 SOP 及角色交付物模板套件</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">组成</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 份管理 SOP + 12 份角色交付物模板 + 本索引</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">流程步骤</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">12 步：规划 → 目录清单 → 权限培训 → 文件生成移交 → 归档命名 → 及时性台账 → 质量核查 → 缺失跟进 → 更正版本 → 定期审阅 → 完整性确认 → 归档移交保存</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">法规依据</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">ICH E6(R3) 第 5 节、现行 GCP（2026 修订）、21 CFR Part 11、ALCOA+、TMF Reference Model</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">适用边界</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">通用受控模板，具体归档时限、保存期限与质量门槛须写入项目 TMF 计划与申办方 SOP 后生效</td>
+</tr>
+</table>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;本索引为导航文件，列出 TMF 管理 SOP 与 12 份角色交付物模板的对应关系。按 SOP 第 4 节泳道图定位流程步骤，按角色—交付物映射查找对应模板。本索引不含具体项目数据，不构成合规或申报承诺。</p>
+<h1 id="section-2" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">二、文档清单</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">序号</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">文档名称</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">类型</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">编号</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">临床试验主文件（TMF）管理标准操作规程</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SOP（含图形化流程图）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">—</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">2</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理与归档计划表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-01</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">3</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 文件清单与目录主表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-02</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">4</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">eTMF 系统权限与培训记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-03</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">5</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件生成与移交登记表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-04</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">6</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件归档登记与命名核对表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-05</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">7</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件归档及时性台账</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-06</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">8</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 文件质量核查（QC）记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-07</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">9</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">缺失文件跟进与关闭台账</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-08</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">10</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件更正与版本控制审批表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-09</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">11</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 定期审阅报告</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-10</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">12</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">试验结束 TMF 完整性确认表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-11</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">13</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 归档移交与保存登记单</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物模板</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-12</td>
+</tr>
+</table>
+<h1 id="section-3" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">三、角色—交付物映射表</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">编号</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物名称</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">主责角色</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">参与角色</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">对应流程步骤</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-01</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理与归档计划表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PM / TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方、QC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 规划</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-02</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 文件清单与目录主表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文档管理员、QC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">2 目录清单</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-03</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">eTMF 系统权限与培训记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">系统管理员、QC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">3 权限培训</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-04</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件生成与移交登记表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / 各职能</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文档管理员、CRA、PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">4 生成移交</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-05</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件归档登记与命名核对表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文档管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC、TMF 管理员、QC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">5 归档命名</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-06</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件归档及时性台账</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PM、QC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">6 及时性台账</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-07</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 文件质量核查（QC）记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QC / QA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理员、文档管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">7 质量核查</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-08</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">缺失文件跟进与关闭台账</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA、CRC、PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">8 缺失跟进</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-09</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文件更正与版本控制审批表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方、文档管理员、QC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">9 更正版本</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-10</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 定期审阅报告</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QC/QA、申办方、TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">10 定期审阅</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-11</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">试验结束 TMF 完整性确认表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方 / PM / TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QC/QA、CRA、PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">11 完整性确认</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-12</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 归档移交与保存登记单</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方 / TMF 管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文档管理员、QC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">12 归档移交</td>
+</tr>
+</table>
+<h1 id="section-4" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">四、交付物与法规条款对应</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物编号</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">主要法规依据</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-01 / 02</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">ICH E6(R3) §5、TMF Reference Model、现行 GCP</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-03</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">21 CFR Part 11、现行 GCP 计算机化系统</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-04 / 05</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">ALCOA+、现行 GCP 记录保存</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-06 / 10</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方 SOP、RBQM 质量指标</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-07</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">现行 GCP 质量保证、ICH E6(R3) §5</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-08 / 09</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">21 CFR Part 11 审计轨迹、ALCOA+</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">A-TMF-11 / 12</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">现行 GCP 记录保存期限、ICH E6(R3) §5</td>
+</tr>
+</table>
+<h1 id="section-5" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">五、使用说明</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">事项</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">说明</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">流程图</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SOP 第 4 节含一张图形化流程泳道图（图 4-1，内嵌 PNG），并保留原文字泳道表，形成图 + 表对照</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">决策点</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">完整性放行判定：缺失清零、签署齐全、版本受控、轨迹完整 → 是则归档移交；否则登记升级不得判完整</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">填写规则</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">每份模板含<span style="color:#98A3B2">〔填写〕</span>待填项，签署版为正本；填写后即受控记录，不得倒签</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">口径来源</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">归档时限、保存期限、质量门槛引用项目 TMF 计划与申办方 SOP，模板不自行改写</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">与既有体系衔接</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">交付物签署后归入 TMF；数据类文件与数据采集 SOP（A-DC）衔接，中心文件与 SSU/入组 SOP（A-SSU/A-ENR）衔接</td>
+</tr>
+</table>
+</section>
+</body>
+</html>

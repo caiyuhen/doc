@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "operation": "snapshot",
+  "stage": "completed",
+  "startedAt": "2026-10-30T06:00:42.015Z",
+  "project": {
+    "root": "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/workspace",
+    "fileCount": 14,
+    "totalBytes": 49651631
+  },
+  "commands": [
+    {
+      "command": "/opt/hf-worker/node_modules/.bin/hyperframes",
+      "args": [
+        "check",
+        "--at",
+        "0.5,4.75,5.4,9,12.96,13.25,17.5"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "durationMs": 15585
+    },
+    {
+      "command": "/opt/hf-worker/node_modules/.bin/hyperframes",
+      "args": [
+        "snapshot",
+        "--at",
+        "0.5,4.75,5.4,9,12.96,13.25,17.5"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "durationMs": 31832
+    }
+  ],
+  "artifacts": {
+    "checkLog": "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/check.log",
+    "checkReport": "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/check-report.json",
+    "snapshotLog": "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshot.log",
+    "snapshots": [
+      "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshots/frame-00-at-0.5s.png",
+      "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshots/frame-01-at-4.75s.png",
+      "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshots/frame-02-at-5.4s.png",
+      "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshots/frame-03-at-9s.png",
+      "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshots/frame-04-at-12.96s.png",
+      "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshots/frame-05-at-13.25s.png",
+      "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/snapshots/frame-06-at-17.5s.png"
+    ],
+    "result": "/work/jobs/job_240f20a9-cf3e-44a4-83d9-535c57722757/artifacts/result.json"
+  },
+  "finishedAt": "2026-10-30T06:01:30.334Z",
+  "durationMs": 48319,
+  "environment": {
+    "containerized": true,
+    "evidence": {
+      "dockerEnvFile": false,
+      "cgroupHint": true,
+      "hostArtifactsDir": false
+    },
+    "hostname": "dumate-hyperframes-server-54d594cdbb-7zvq2",
+    "platform": "linux/x64",
+    "nodeVersion": "v22.23.2",
+    "user": "node(1000)",
+    "memoryLimitBytes": 252329328640
+  }
+}

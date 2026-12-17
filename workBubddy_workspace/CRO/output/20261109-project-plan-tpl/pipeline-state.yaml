@@ -1,0 +1,59 @@
+request_id: "20261109-project-plan-tpl"
+created_at: 2026-11-09T10:40:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 20
+genre: business-report
+topic: "临床试验项目计划（模板）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-plan-tpl\\stage3\\项目计划文档模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T10:40:00+08:00
+    completed_at: 2026-11-09T10:44:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "10 章正文 + 4 个附录的表单式项目计划模板，含里程碑基线、RACI、风险登记册、KPI 口径与稽查自查表"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T10:44:00+08:00
+    completed_at: 2026-11-09T10:47:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目计划文档模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T10:47:00+08:00
+    completed_at: 2026-11-09T10:50:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目计划文档模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T10:50:00+08:00
+  verified:
+    tables: 39
+    sections: 3
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+  errors: []

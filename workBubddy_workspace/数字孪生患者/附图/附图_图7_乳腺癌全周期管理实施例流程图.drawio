@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" agent="patent-drawing" version="24.7.17" type="device">
+  <diagram id="fig" name="附图_图7_乳腺癌全周期管理实施例流程图">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1540" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n11" value="<div style="font-size:19px;">111  EMR</div><div style="font-size:19px;">病理分期 / 受体状态</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.4;fontSize=19;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="50" y="110" width="262" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" value="<div style="font-size:19px;">112  EDC</div><div style="font-size:19px;">AC-T 方案与依从</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.4;fontSize=19;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="50" y="240" width="262" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" value="<div style="font-size:19px;">114  可穿戴</div><div style="font-size:19px;">体温 / 活动 / 心率</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.4;fontSize=19;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="50" y="370" width="262" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" value="<div style="font-size:19px;">113  院外随访</div><div style="font-size:19px;">PRO 量表 / 症状上报</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.4;fontSize=19;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="50" y="500" width="262" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" value="<div style="font-size:22px;font-weight:bold;">S1  多源数据接入与标准化</div><div style="font-size:18px;">CDISC SDTM / OMOP CDM 字段对齐与编码映射</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.6;fontSize=22;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="396" y="80" width="600" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" value="<div style="font-size:22px;font-weight:bold;">S2  构建数字孪生体（140）</div><div style="font-size:18px;">141 机理骨架 + 142 数据驱动 + 143 融合 + 144 状态更新</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.6;fontSize=22;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="396" y="250" width="600" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" value="<div style="font-size:22px;font-weight:bold;">S3  院外数据回流（150 / 151）</div><div style="font-size:18px;">症状与生理信号按日粒度进入回流通道</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.6;fontSize=22;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="396" y="450" width="600" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n18" value="<div style="font-size:22px;font-weight:bold;">S4  参数辨识与在线更新（152 → 144）</div><div style="font-size:18px;">粒子滤波更新肿瘤生长与骨髓抑制参数后验</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.6;fontSize=22;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="396" y="620" width="600" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" value="<div style="font-size:22px;font-weight:bold;">S5  个体化状态推演</div><div style="font-size:18px;">推演 ANC 谷值、发生时间窗与事件概率</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.6;fontSize=22;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="396" y="790" width="600" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" value="<div style="font-size:22px;font-weight:bold;">S6  决策输出与反馈推送（160）</div><div style="font-size:18px;">方案调整建议回送临床终端，结局回送科研终端</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.6;fontSize=22;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="396" y="960" width="600" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" value="<div style="font-size:21px;font-weight:bold;">161  用药方案推演</div><div style="font-size:18px;">继续 / 减量 / 延迟给药</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.4;fontSize=21;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="760" width="380" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" value="<div style="font-size:21px;font-weight:bold;">162  不良反应预警</div><div style="font-size:18px;">谷值 1.1×10⁹/L，d8–12，P=0.78</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.4;fontSize=21;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="880" width="380" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" value="<div style="font-size:21px;font-weight:bold;">163  临床试验入组筛选</div><div style="font-size:18px;">CDK4/6 抑制剂维持治疗匹配</div>" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2.4;fontSize=21;fontFamily=SimSun;verticalAlign=middle;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="1000" width="380" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" value="再校准回写" style="text;html=1;fillColor=none;strokeColor=none;fontSize=18;fontFamily=SimSun;fontStyle=0;align=center;verticalAlign=middle;horizontal=0;" vertex="1" parent="1">
+          <mxGeometry x="1043.5" y="493.7" width="81" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="n25" value="注：本图示院外闭环主线。院内侧 LIS/PACS 提供 RECIST 靶病灶径线、作为 Gompertz 方程中体积 V 的来源，其入线见图 2。" style="text;html=1;fillColor=none;strokeColor=none;fontSize=18;fontFamily=SimSun;fontStyle=0;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1173.7" width="1182.6" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="n26" value="实施例一：乳腺癌 AC-T 方案全周期管理（龙华医院 · 中西医综合癌症专病库）。" style="text;html=1;fillColor=none;strokeColor=none;fontSize=18;fontFamily=SimSun;fontStyle=0;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1207.7" width="664.2" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="n27" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;" edge="1" parent="1" source="n15" target="n16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;" edge="1" parent="1" source="n16" target="n17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n29" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;" edge="1" parent="1" source="n17" target="n18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;" edge="1" parent="1" source="n18" target="n19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n31" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=2.5;endArrow=block;" edge="1" parent="1" source="n19" target="n20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n32" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n11" target="n15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n33" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n12" target="n15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n34" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n13" target="n15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n35" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n14" target="n15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n36" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n18" target="n16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n37" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n20" target="n21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n38" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n20" target="n22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n39" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="n20" target="n23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n40" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="0.5" y="1" />
+              <mxPoint x="10" y="5" />
+              <mxPoint x="0.5" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

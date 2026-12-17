@@ -1,0 +1,32 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', height: 72 }}>
+        <Box>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B', letterSpacing: 2, marginBottom: 8 }}>CONTENTS</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>内容导览</Text>
+        </Box>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', marginTop: 42 }}>示例方案</Text>
+    </Box>
+
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 0, marginBottom: 24 }} />
+
+    <Box style={{ width: '100%', flexDirection: 'column' }}>
+        {[
+            { n: '01', t: '痛点与机会', p: '03' },
+            { n: '02', t: '能力方案总览', p: '04' },
+            { n: '03', t: '团队介绍', p: '05' },
+            { n: '04', t: '标注流程管理', p: '06' },
+            { n: '05', t: '标注 QC', p: '07–08' },
+            { n: '06', t: '标注标准与合规', p: '09–10' },
+            { n: '07', t: '优势与成功案例', p: '11–14' },
+            { n: '08', t: '团队规模与分工', p: '15' },
+            { n: '09', t: '服务范围与工具链', p: '16' },
+            { n: '10', t: '质量证明与合作', p: '17' },
+        ].map((item, i) => (
+            <Box key={i} style={{ width: '100%', height: 46, flexDirection: 'row', alignItems: 'center', borderBottom: '1px solid #D5E0DE' }}>
+                <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 20, fontWeight: 'bold', color: '#12505A', width: 72 }}>{item.n}</Text>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, color: '#142D33', flex: 1 }}>{item.t}</Text>
+                <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 16, color: '#7E979B', width: 80, textAlign: 'right' }}>{item.p}</Text>
+            </Box>
+        ))}
+    </Box>
+</Slide>

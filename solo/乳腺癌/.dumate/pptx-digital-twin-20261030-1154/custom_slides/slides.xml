@@ -1,0 +1,276 @@
+<presentation width="960" height="540">
+  <title>未来全病程管理：数字孪生+医疗大模型+AI Agent（概念演示）</title>
+  <theme>
+    <textStyles>
+      <title fontFamily="思源黑体" fontSize="26" fontColor="rgba(11,42,84,1)"/>
+      <body fontFamily="思源黑体" fontSize="11.5" fontColor="rgba(42,78,120,1)"/>
+      <caption fontFamily="思源黑体" fontSize="10" fontColor="rgba(74,108,146,1)"/>
+    </textStyles>
+  </theme>
+  <slide id="s1">
+    <style>
+      <fill>
+        <fillColor color="linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(230,240,252,1) 100%)"/>
+      </fill>
+    </style>
+    <data>
+
+      <shape type="text" topLeftX="40" topLeftY="30" width="560" height="18">
+        <content textType="body" fontSize="11" color="rgba(74,108,146,1)" wrap="false" verticalAlign="middle">
+          <p>全病程管理 · 数字孪生 · AI Agent</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="40" topLeftY="52" width="880" height="46">
+        <content textType="title" fontSize="26" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>未来全病程管理：数字孪生+医疗大模型+AI Agent</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="40" topLeftY="100" width="880" height="18">
+        <content textType="body" fontSize="11" color="rgba(42,78,120,1)" wrap="false" verticalAlign="middle">
+          <p>概念演示：数字孪生医生问诊闭环 + 同一时间节点下多种治疗方案疗效仿真对比（页内嵌入视频）</p>
+        </content>
+      </shape>
+
+      <line startX="40" startY="126" endX="920" endY="126">
+        <border color="rgb(196,216,238)" width="1"/>
+      </line>
+
+      <line startX="482" startY="138" endX="482" endY="524">
+        <border color="rgb(196,216,238)" width="1"/>
+      </line>
+
+      <shape type="rect" topLeftX="40" topLeftY="138" width="26" height="26" presetHandlers="3">
+        <fill>
+          <fillColor color="rgba(11,42,84,1)"/>
+        </fill>
+        <content textType="body" fontSize="11" bold="true" color="rgba(255,255,255,1)" textAlign="center" verticalAlign="middle">
+          <p>01</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="76" topLeftY="138" width="394" height="26">
+        <content textType="body" fontSize="15" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>未来的全病程管理趋势</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="40" topLeftY="170" width="430" height="84">
+        <content textType="body" fontSize="11.5" color="rgba(42,78,120,1)" lineSpacing="multiple:1.5" textAlign="left" verticalAlign="top">
+          <ul>
+            <li><p>从“单次就诊”走向“筛查 → 诊断 → 治疗 → 随访 → 康复”全程闭环</p></li>
+            <li><p>院内诊疗与居家随访数据连续贯通，支持跨机构协同</p></li>
+            <li><p>数字孪生：病情可仿真、方案可预演，降低试错成本</p></li>
+            <li><p>AI Agent：个体化决策、依从性沟通与随访管理自动化</p></li>
+          </ul>
+        </content>
+      </shape>
+
+      <shape type="rect" topLeftX="40" topLeftY="272" width="26" height="26" presetHandlers="3">
+        <fill>
+          <fillColor color="rgba(11,42,84,1)"/>
+        </fill>
+        <content textType="body" fontSize="11" bold="true" color="rgba(255,255,255,1)" textAlign="center" verticalAlign="middle">
+          <p>02</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="76" topLeftY="272" width="394" height="26">
+        <content textType="body" fontSize="15" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>数字孪生医生问诊 × 维塔医疗大模型 + AI Agent</p>
+        </content>
+      </shape>
+
+      <shape type="rect" topLeftX="40" topLeftY="304" width="80" height="30" presetHandlers="8">
+        <fill>
+          <fillColor color="rgba(37,110,200,0.10)"/>
+        </fill>
+        <border color="rgb(140,185,235)" width="1"/>
+        <content textType="body" fontSize="9.5" color="rgba(11,42,84,1)" textAlign="center" verticalAlign="middle" wrap="false">
+          <p>数字孪生医院</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="123" topLeftY="304" width="14" height="30">
+        <content textType="body" fontSize="11" color="rgba(74,108,146,1)" textAlign="center" verticalAlign="middle" wrap="false">
+          <p>+</p>
+        </content>
+      </shape>
+
+      <shape type="rect" topLeftX="140" topLeftY="304" width="80" height="30" presetHandlers="8">
+        <fill>
+          <fillColor color="rgba(37,110,200,0.10)"/>
+        </fill>
+        <border color="rgb(140,185,235)" width="1"/>
+        <content textType="body" fontSize="9.5" color="rgba(11,42,84,1)" textAlign="center" verticalAlign="middle" wrap="false">
+          <p>数字孪生医生</p>
+        </content>
+      </shape>
+
+      <line startX="224" startY="319" endX="244" endY="319">
+        <border color="rgb(140,185,235)" width="2"/>
+        <endArrow type="arrow"/>
+      </line>
+
+      <shape type="rect" topLeftX="248" topLeftY="304" width="120" height="30" presetHandlers="8">
+        <fill>
+          <fillColor color="rgba(37,110,200,0.10)"/>
+        </fill>
+        <border color="rgb(140,185,235)" width="1"/>
+        <content textType="body" fontSize="9.5" color="rgba(11,42,84,1)" textAlign="center" verticalAlign="middle" wrap="false">
+          <p>数字孪生乳腺癌患者</p>
+        </content>
+      </shape>
+
+      <line startX="372" startY="319" endX="392" endY="319">
+        <border color="rgb(140,185,235)" width="2"/>
+        <endArrow type="arrow"/>
+      </line>
+
+      <shape type="rect" topLeftX="396" topLeftY="304" width="64" height="30" presetHandlers="8">
+        <fill>
+          <fillColor color="rgba(37,110,200,1)"/>
+        </fill>
+        <content textType="body" fontSize="10" bold="true" color="rgba(255,255,255,1)" textAlign="center" verticalAlign="middle" wrap="false">
+          <p>AI Agent</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="40" topLeftY="336" width="434" height="15">
+        <content textType="body" fontSize="9.5" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>维塔医疗大模型（知识推理底座）：解析问诊与影像病理，生成个体化诊疗与健管建议</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="40" topLeftY="353" width="434" height="15">
+        <content textType="body" fontSize="9.5" color="rgba(74,108,146,1)" wrap="false" verticalAlign="middle">
+          <p>AI Agent（编排与执行）：把方案拆为可执行任务与随访节奏，逐项产出下列五项结果</p>
+        </content>
+      </shape>
+
+      <shape type="ellipse" topLeftX="44" topLeftY="381" width="6" height="6">
+        <fill>
+          <fillColor color="rgba(37,110,200,1)"/>
+        </fill>
+      </shape>
+      <shape type="text" topLeftX="62" topLeftY="368" width="94" height="30">
+        <content textType="body" fontSize="11.5" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>健管计划目标</p>
+        </content>
+      </shape>
+      <shape type="text" topLeftX="162" topLeftY="368" width="288" height="30">
+        <content textType="body" fontSize="10.5" color="rgba(74,108,146,1)" wrap="false" verticalAlign="middle">
+          <p>结合分期、分型与患者意愿，设定可量化目标</p>
+        </content>
+      </shape>
+
+      <shape type="ellipse" topLeftX="44" topLeftY="412" width="6" height="6">
+        <fill>
+          <fillColor color="rgba(37,110,200,1)"/>
+        </fill>
+      </shape>
+      <shape type="text" topLeftX="62" topLeftY="399" width="94" height="30">
+        <content textType="body" fontSize="11.5" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>执行任务</p>
+        </content>
+      </shape>
+      <shape type="text" topLeftX="162" topLeftY="399" width="288" height="30">
+        <content textType="body" fontSize="10.5" color="rgba(74,108,146,1)" wrap="false" verticalAlign="middle">
+          <p>拆解为用药、复查与随访等可执行任务</p>
+        </content>
+      </shape>
+
+      <shape type="ellipse" topLeftX="44" topLeftY="443" width="6" height="6">
+        <fill>
+          <fillColor color="rgba(37,110,200,1)"/>
+        </fill>
+      </shape>
+      <shape type="text" topLeftX="62" topLeftY="430" width="94" height="30">
+        <content textType="body" fontSize="11.5" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>执行评估</p>
+        </content>
+      </shape>
+      <shape type="text" topLeftX="162" topLeftY="430" width="288" height="30">
+        <content textType="body" fontSize="10.5" color="rgba(74,108,146,1)" wrap="false" verticalAlign="middle">
+          <p>仿真疗效与不良反应，逐项评估执行情况</p>
+        </content>
+      </shape>
+
+      <shape type="ellipse" topLeftX="44" topLeftY="474" width="6" height="6">
+        <fill>
+          <fillColor color="rgba(37,110,200,1)"/>
+        </fill>
+      </shape>
+      <shape type="text" topLeftX="62" topLeftY="461" width="94" height="30">
+        <content textType="body" fontSize="11.5" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>健管计划调整</p>
+        </content>
+      </shape>
+      <shape type="text" topLeftX="162" topLeftY="461" width="288" height="30">
+        <content textType="body" fontSize="10.5" color="rgba(74,108,146,1)" wrap="false" verticalAlign="middle">
+          <p>依据评估结果动态调整方案与随访节奏</p>
+        </content>
+      </shape>
+
+      <shape type="ellipse" topLeftX="44" topLeftY="505" width="6" height="6">
+        <fill>
+          <fillColor color="rgba(37,110,200,1)"/>
+        </fill>
+      </shape>
+      <shape type="text" topLeftX="62" topLeftY="492" width="94" height="30">
+        <content textType="body" fontSize="11.5" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>改善预后</p>
+        </content>
+      </shape>
+      <shape type="text" topLeftX="162" topLeftY="492" width="288" height="30">
+        <content textType="body" fontSize="10.5" color="rgba(74,108,146,1)" wrap="false" verticalAlign="middle">
+          <p>持续优化治疗与随访，改善长期预后</p>
+        </content>
+      </shape>
+
+      <shape type="rect" topLeftX="495" topLeftY="138" width="26" height="26" presetHandlers="3">
+        <fill>
+          <fillColor color="rgba(11,42,84,1)"/>
+        </fill>
+        <content textType="body" fontSize="11" bold="true" color="rgba(255,255,255,1)" textAlign="center" verticalAlign="middle">
+          <p>03</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="531" topLeftY="138" width="389" height="26">
+        <content textType="body" fontSize="15" bold="true" color="rgba(11,42,84,1)" wrap="false" verticalAlign="middle">
+          <p>同一时间节点 · 多疗法疗效对比（内嵌视频）</p>
+        </content>
+      </shape>
+
+      <shape type="rect" topLeftX="495" topLeftY="172" width="425" height="239">
+        <fill>
+          <fillColor color="rgb(11,42,84)"/>
+        </fill>
+      </shape>
+
+      <shape type="text" topLeftX="495" topLeftY="420" width="425" height="48">
+        <content textType="body" fontSize="10.5" color="rgba(42,78,120,1)" lineSpacing="multiple:1.4" textAlign="left" verticalAlign="top">
+          <p>在同一时间节点下，手术切除、化学治疗、靶向联合激素治疗、免疫治疗四组方案的病灶变化结果各不相同。视频时长 18 秒，全程静音无旁白，差异以图内标签与数值呈现。</p>
+        </content>
+      </shape>
+
+      <shape type="text" topLeftX="495" topLeftY="474" width="425" height="50">
+        <content textType="caption" fontSize="9.5" color="rgba(74,108,146,1)" lineSpacing="multiple:1.4" textAlign="left" verticalAlign="top">
+          <p>※ 本页视频与内容为概念模拟与演示，用于说明数字孪生与 AI Agent 的决策逻辑，不代表真实临床结论。</p>
+        </content>
+      </shape>
+
+    </data>
+    <note>
+      <content textType="body">
+        <p>本页一页讲清三件事：全病程管理的未来趋势、数字孪生医生为一位数字孪生乳腺癌患者问诊并由维塔医疗大模型 + AI Agent 组织编排输出健管五步结果的闭环、以及同一时间节点下多种治疗方案的疗效仿真对比。</p>
+        <p>左上 01 部分是趋势判断：管理单元从单次就诊升级为全程闭环，院内与居家数据连续贯通，数字孪生让病情可仿真、方案可预演，AI Agent 承担个体化决策与随访管理。</p>
+        <p>左下 02 部分是机制：数字孪生医生为一位数字孪生乳腺癌患者完成问诊；维塔医疗大模型是本链路的知识与推理底座，负责解析问诊、影像与病理信息，生成个体化诊疗与健管建议；AI Agent 负责编排与执行，把建议拆解为可执行任务与随访节奏，依次产出健管计划目标、执行任务、执行评估、健管计划调整、改善预后五项结果，并把评估与调整结果回写到下一轮计划形成闭环。</p>
+        <p>右侧 03 部分嵌入了一段 18 秒的无声仿真视频：手术切除、化学治疗、靶向联合激素治疗、免疫治疗四组方案在同一时间节点下病灶变化结果各不相同，可点击播放，用于直观说明数字孪生评估环节。</p>
+        <p>播放视频前请说明：本页所有内容为概念模拟与演示，不代表真实临床结论。</p>
+      </content>
+    </note>
+  </slide>
+</presentation>

@@ -1,0 +1,49 @@
+const ladder = [
+  ['L1', '规则预警', '疲劳/空气质量阈值'],
+  ['L2', '机器学习', '血压与情绪趋势分级'],
+  ['L3', '大模型 + RAG', '接地问答与报告初读'],
+  ['L4', 'AI Agent', '跨服务编排与驿站履约'],
+  ['L5', '具身座舱', '香氛/座椅/音乐联动干预'],
+  ['L6', '数字孪生 / 世界模型', '车—人—场长期演化推演'],
+];
+const boosters = [
+  '端侧富余算力：高频推理下沉，降低时延与隐私暴露。',
+  '充电同步窗口：模型刷新与数据回流有固定节奏。',
+  '驻车供电 V2L：支持长时监测与移动筛查。',
+  'OTA：模型能力可分批、可回滚、可灰度。',
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text>
+        <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>05 / 技术规划</Text>
+      </Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>模型进化与技术规划</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 40 }}>
+      <Box style={{ width: 660, justifyContent: 'center', gap: 8 }}>
+        {ladder.map((l, i) => (
+          <Box key={i} style={{ width: 360 + i * 55, height: 62, background: i === 5 ? '#B9742E' : '#0B3C8C', paddingLeft: 18, flexDirection: 'row', alignItems: 'center', gap: 18 }}>
+            <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#FFFFFF', width: 48 }}>{l[0]}</Text>
+            <Text style={{ fontSize: 16, color: '#EAF0F8', flex: 1 }}>{l[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ flex: 1, height: 470, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#B9742E' }}>EV 四大加速杠杆</Text>
+        {['端侧富余算力', '充电同步窗口', '驻车供电 V2L', 'OTA 持续进化'].map((x, i) => (
+          <Box key={i} style={{ height: 88, borderBottom: '1px solid #DCE3EC', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 18, color: '#1F2933' }}>0{i + 1}　{x}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 14, color: '#5B6B7B' }}>L1–L6 是模型能力阶梯，与数据授权 L0–L3、消息 M0–M3 分开表述。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>18 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

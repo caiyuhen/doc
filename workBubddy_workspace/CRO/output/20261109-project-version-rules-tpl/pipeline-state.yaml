@@ -1,0 +1,70 @@
+request_id: "20261109-project-version-rules-tpl"
+created_at: 2026-11-09T14:47:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 24
+genre: version-rules-specification
+topic: "项目文档管理 / 版本规则说明（模板，元层规则文件，自指适用）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-version-rules-tpl\\stage3\\项目文档版本规则说明模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T14:47:00+08:00
+    completed_at: 2026-11-09T14:50:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "元层规则文件：与第十二份《受控文件清单》（状态台账）严格分工，本份只定义编号/版本/升版判定的规则与算法，不登记任何具体文件当前版本，自指适用。10 章正文 + 4 附录：1.x 规则控制与 1.4 生效十项判定、1.2 六者边界表、1.3 受控/排除范围 / 2.x 12 类依据（条款号留填写位）、RACI 与审核批准人分离、L1-L4 审批权限分级与互斥、复核周期与触发式复核（复核≠升版）、争议与例外升级 / 3.x 五段编号结构（版本段不写入固定编号）、各段取值、8 条唯一性规则、N-1~N-5 五项可复算校验式、外部来文保留原编号 / 4.x 版本号 D/R/V/T 语义、状态 S1-S8、8x8 允许/禁止迁移矩阵、版本演进时间轴与连续性校验、同号唯一生效、4.6 八处版本显示一致性 / 5.x 核心：判定八步流程、5.2 升主版本 14 项触发清单、5.3 可判次版本 8 类与累计规则、5.4 勘误/单划更正/升版三分边界、5.5 七类禁止的版本稀释、5.6 升版判定记录表、5.7 争议回溯重判 / 6.x 七日期时序（编制≤审核≤批准≤生效≤培训/分发≤首次执行）、审批链与签署、生效起算点与在途记录、紧急临时文件 T- 编号与禁止续期、逐文件时序核查 / 7.x 五维影响评估、11 类前序文件关联升版判定表、引用一律编号+版本、评估结论、与基线变更/偏离/CAPA 联动（文档升版≠基线变更获批）/ 8.x 旧版停用回收七步、**8.2 模板版本 vs 实例版本关键边界**、翻译与多中心派生版本、21 CFR Part 11 与审计追踪、纸质与混合载体正本判定 / 9.x 28 项合规核查、9 类常见不符合项判定、偏差与 CAPA 有效性、例外申请、与监查/稽查/清单联动 / 10.x 本说明自身版本管理、维护预警、生效前培训分发、五级签署、三句适用边界；附录 A 规则速查（编号/升版/七类禁止/N-1~N-5/迎检定位路径）、B 28 项自查、C 术语、D 三句声明 + 13 类文件跨文件引用索引"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T14:50:00+08:00
+    completed_at: 2026-11-09T14:51:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目文档版本规则说明模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: one-number-one-version + no real signature", "HTML 559 KB"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T14:51:00+08:00
+    completed_at: 2026-11-09T14:52:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目文档版本规则说明模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    note: "直接复用上一份的 working/convert_long.py 长超时驱动（tools/call 300s），未触发 30s 超时，一次转换成功，success:true / aigc_tag:true。未改官方脚本。"
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T14:52:00+08:00
+  verified:
+    tables: 74
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 61
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 23189
+    fill_slots: 584
+    wide_table_font_cells: { "8.5pt": 257, "9pt": 502, "10pt": 1691 }
+    source_table_rows: 624
+    source_lines: 997
+    document_tail_intact: true
+  errors: []

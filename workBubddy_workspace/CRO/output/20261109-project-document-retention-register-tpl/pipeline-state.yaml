@@ -1,0 +1,70 @@
+request_id: "20261109-project-document-retention-register-tpl"
+created_at: 2026-11-09T15:46:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 30
+genre: retention-register-specification
+topic: "项目文档管理 / 文档留存台账（模板，元层第五份、时间维度）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-document-retention-register-tpl\\stage3\\项目文档留存台账模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T15:46:00+08:00
+    completed_at: 2026-11-09T15:50:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "元层第五份，时间维度。与元层前四份分工：受控文件清单=台账（有哪些/哪版/在哪）、版本规则说明=规则（编号升版）、电子归档包/纸质卷宗=实体集结移交（数字轨/纸张轨）、本台账=期限与到期处置日程（存多久/从哪天算/何时冻结/到期怎么处置/凭什么销毁）。1.2 七者边界表写死：不是归档包、不是公司级政策、不是销毁清单、不是放行/稽查结论；留存到期或销毁不终止受试者随访、医疗责任、SUSAR/SAE 报告与监管问询义务；归档对象为签署后实例而非空白模板族。10 章正文 + 4 附录：1.x 台账控制（1.4 生效十项判定唯一口径、1.3 范围码 R-IN1~R-EX3、1.5 关键字段禁止划线更正）/ 2.x 12 类依据（条款号留填写位）、RACI 与八项权限互斥、**2.4 期限取最长者原则与冲突矩阵**、2.5 复核周期与触发式复核、2.6 争议升级与例外批准 / 3.x 类别码 C-01~C-16、载体码 E/P/B/D/S 与正本判定、状态 R-1~R-8 允许迁移矩阵、密级 M1~M4、编号唯一性、副本/派生件/扫描件、排除与隔离件 / **4.x 核心**：4.1 起算事件码 E-01~E-10（事件+日期+证据编号三件套）、4.2 期限类型 T-1~T-6、4.3 逐类别期限矩阵（法规/合同/SOP/申办方四方比较取长者，数值留填写位）、4.4 到期日复算 N-1 与月末闰日时区口径、4.5 冲突登记、4.6 例外缩短须四方书面且不得低于法规下限 / **5.x 核心**：5.1 逐条目主表（16 列）、5.2 双轨交叉引用（manifest 行号/卷号页号/正本所在轨唯一）、5.3 N-2~N-6 五条三方闭合算式、5.4 本期新增变更到期销毁登记、5.5 上期逐条结转、5.6 四维统计 / 6.x 电子可读性洁净环境、纸质库房与劣化、介质迁移重新校验、权限访问日志、**6.5 双轨一致性**、6.6 转托管与系统迁移（期限不重起）/ **7.x 核心**：7.1 冻结触发码 F-1~F-7、7.2 冻结登记（冻结优先于到期日、暂停计算）、7.3 到期复核九项、7.4 处置判定 D-1~D-5、7.5 解冻与新到期日重算、7.6 六项禁止（含到期自动销毁）/ 8.x 销毁五级审批链、8.2 授权单引用、8.3 执行与双人见证、8.4 销毁证明逐件、8.5 副本同批销毁、8.6 五处回填一致、8.7 不可恢复声明 / 9.x 28 项核查、NC-1~NC-9、偏差 CAPA 有效性、9.4 与监查稽查联动及前序文件升版、9.5 迎检八步回查链 / 10.x 维护摘要与预警清单、下期复核、五级签署、分发（研究中心不分发）、三句边界；附录 A 代码速查 + 七条必闭合算式 + 三条红线 + A.4 写法对照、B 28 项自查、C 术语、D 三句声明 + **16 类跨文件引用索引**"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T15:50:00+08:00
+    completed_at: 2026-11-09T15:51:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目文档留存台账模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: no real signature / date / number", "HTML 823175 bytes"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T15:51:00+08:00
+    completed_at: 2026-11-09T15:52:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目文档留存台账模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    note: "HTML 823175 字节（约 823 KB，本套第二大），直接沿用 working/convert_long.py 长超时驱动（tools/call 300s），一次转换成功 success:true / aigc_tag:true。未改官方脚本。补丁 16/4/4/3 全部命中。"
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T15:52:00+08:00
+  verified:
+    tables: 116
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 64
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 30915
+    fill_slots: 1361
+    wide_table_font_cells: { "8.5pt": 1333, "9pt": 656, "10pt": 1660 }
+    source_table_rows: 789
+    source_lines: 1200
+    document_tail_intact: true
+  errors: []

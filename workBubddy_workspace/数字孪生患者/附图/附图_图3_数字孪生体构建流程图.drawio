@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net" agent="patent-drawing" version="24.7.17" type="device">
+  <diagram id="fig3" name="数字孪生体构建流程图">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=white;strokeColor=#000000;strokeWidth=1;dashed=1;fontSize=13;fontFamily=SimSun;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="70" y="80" width="700" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="数字孪生体构建模块（140）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=0;fontSize=18;fontFamily=SimSun;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="86" y="92" width="340" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="&lt;div style=&quot;font-size:18px;&quot;&gt;&lt;b&gt;141 机理模型骨架&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;&quot;&gt;Gompertz/Friberg 方程示意&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=white;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=SimSun;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="115" y="170" width="250" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="&lt;div style=&quot;font-size:18px;&quot;&gt;&lt;b&gt;142 数据驱动校准子模型&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;&quot;&gt;粒子滤波/贝叶斯&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=white;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=SimSun;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="115" y="380" width="250" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="143 融合引擎" style="rhombus;rounded=0;whiteSpace=wrap;html=1;fillColor=white;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=SimSun;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="390" y="290" width="180" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" value="144 状态更新器" style="rounded=0;whiteSpace=wrap;html=1;fillColor=white;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=SimSun;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="590" y="300" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" value="&lt;div style=&quot;font-size:18px;&quot;&gt;&lt;b&gt;130 知识图谱模块&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;&quot;&gt;约束与解释&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=white;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=SimSun;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="820" y="140" width="250" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" value="数字孪生患者" style="rounded=0;whiteSpace=wrap;html=1;fillColor=white;strokeColor=#000000;strokeWidth=1;fontSize=18;fontFamily=SimSun;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="820" y="430" width="250" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="s3" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="s4" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.8;entryY=0.15;entryDx=0;entryDy=0;" edge="1" parent="1" source="s7" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="s5" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="s6" target="s8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=1;endArrow=block;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="s6" target="s4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="600" />
+              <mxPoint x="240" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

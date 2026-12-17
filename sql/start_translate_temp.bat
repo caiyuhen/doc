@@ -1,0 +1,3 @@
+@echo off
+echo Starting translation...
+D:\Users\Administrator\AppData\Local\Programs\Python\Python310\python.exe D:\d\sql\translate_concepts.py

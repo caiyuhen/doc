@@ -1,0 +1,107 @@
+﻿MATCH hwnd=10949250 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=94
+SAVED d:\d\solo\medAg\.gui_evidence\test12\A_boot.png (66676 bytes)
+OK A_boot.png 66676 bytes
+MATCH hwnd=10949250 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=94
+SAVED d:\d\solo\medAg\.gui_evidence\test12\B_ok.png (68034 bytes)
+OK B_ok.png 68034 bytes
+MATCH hwnd=10949250 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=96
+SAVED d:\d\solo\medAg\.gui_evidence\test12\C_bad.png (68073 bytes)
+OK C_bad.png 68073 bytes
+MATCH hwnd=10949250 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=95
+SAVED d:\d\solo\medAg\.gui_evidence\test12\D_remote.png (70366 bytes)
+OK D_remote.png 70366 bytes
+MATCH hwnd=10949250 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=1
+New-Object : Exception calling ".ctor" with "2" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:90 char:10
++   $bmp = New-Object System.Drawing.Bitmap($w,$ht)
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
+ 
+Exception calling "FromImage" with "1" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:91 char:3
++   $g = [System.Drawing.Graphics]::FromImage($bmp)
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+Exception calling "GetHdc" with "0" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:92 char:3
++   $hdc = $g.GetHdc()
++   ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+Exception calling "ReleaseHdc" with "1" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:94 char:3
++   $g.ReleaseHdc($hdc)
++   ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+attempt 2: PrintWindow=False 0x0 colors=0
+New-Object : Exception calling ".ctor" with "2" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:90 char:10
++   $bmp = New-Object System.Drawing.Bitmap($w,$ht)
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
+ 
+Exception calling "FromImage" with "1" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:91 char:3
++   $g = [System.Drawing.Graphics]::FromImage($bmp)
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+Exception calling "GetHdc" with "0" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:92 char:3
++   $hdc = $g.GetHdc()
++   ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+Exception calling "ReleaseHdc" with "1" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:94 char:3
++   $g.ReleaseHdc($hdc)
++   ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+attempt 3: PrintWindow=False 0x0 colors=0
+New-Object : Exception calling ".ctor" with "2" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:90 char:10
++   $bmp = New-Object System.Drawing.Bitmap($w,$ht)
++          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
+ 
+Exception calling "FromImage" with "1" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:91 char:3
++   $g = [System.Drawing.Graphics]::FromImage($bmp)
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+Exception calling "GetHdc" with "0" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:92 char:3
++   $hdc = $g.GetHdc()
++   ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+Exception calling "ReleaseHdc" with "1" argument(s): "Parameter is not valid."
+At C:\Users\Administrator\.trae-cn\work\6a7045c90b1773507bd4d148\capture_once.ps1:94 char:3
++   $g.ReleaseHdc($hdc)
++   ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentException
+ 
+attempt 4: PrintWindow=False 0x0 colors=0
+BLANK FRAME after retries
+FAIL E_cleared.png not written

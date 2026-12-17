@@ -1,0 +1,45 @@
+const levels = [
+  { m: 'M0', t: '主动提示', c: '#2E6FB7', trig: '科普 / 节气 / 用药提醒', act: '中控轻提示，可一键忽略，不记敏感标签', ch: '中控屏 / 语音' },
+  { m: 'M1', t: '预警', c: '#D98A2B', trig: '疲劳连续、血压 / 情绪趋势异常', act: '声光 / 震动 / 新风，记录事件', ch: '仪表 / 座椅 / HUD' },
+  { m: 'M2', t: '紧急处理', c: '#C0392B', trig: '疑似胸痛 / 卒中、低血压+意识风险、碰撞', act: '强提示靠边停车 + eCall/120 + 通知联系人', ch: '全屏 / 语音 / eCall' },
+  { m: 'M3', t: '未覆盖兜底', c: '#6B7280', trig: '置信度低、新症状、传感器异常、规则外', act: '不自行判断；转人工 / 医生，引导就医', ch: '人工坐席 / 车机入口' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#071E46', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>04 / 场景与消息分级</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>消息分级与处理方式（车机通道）</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 36 }}>
+      <Box style={{ flex: 1, justifyContent: 'space-between', paddingTop: 2, paddingBottom: 2 }}>
+        {levels.map((l, i) => (
+          <Box key={i} style={{ height: 106, flexDirection: 'row', gap: 16, borderBottom: i < 3 ? '1px solid #2E6FB7' : 'none' }}>
+            <Box style={{ width: 54, height: 54, background: l.c, borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF' }}>{l.m}</Text>
+            </Box>
+            <Box style={{ flex: 1 }}>
+              <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'baseline' }}>
+                <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>{l.t}</Text>
+                <Text style={{ fontSize: 13, color: '#8FB3E8' }}>通道：{l.ch}</Text>
+              </Box>
+              <Text style={{ fontSize: 13, color: '#C9D9EF', lineHeight: 1.4 }}>触发：{l.trig}</Text>
+              <Text style={{ fontSize: 13, color: '#AFC8E8', lineHeight: 1.4 }}>动作：{l.act}</Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ width: 300, background: '#0B3C8C', borderRadius: 8, padding: 20, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF' }}>统一闭环</Text>
+        <Text style={{ fontSize: 16, color: '#D6E4F7', lineHeight: 1.7 }}>提示 → 确认 → 记录 → 留痕 → 复盘</Text>
+        <Text style={{ fontSize: 15, color: '#AFC8E8', lineHeight: 1.6 }}>M0–M3 是消息级别；L0–L3 是数据授权级别，二者分开设计，避免越权。</Text>
+        <Text style={{ fontSize: 13, color: '#8FB3E8' }}>【可替换：阈值需医学专家校准】</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>15 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

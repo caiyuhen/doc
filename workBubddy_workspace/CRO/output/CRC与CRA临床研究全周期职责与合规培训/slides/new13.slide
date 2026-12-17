@@ -1,0 +1,36 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Box style={{ flexDirection: 'row', gap: 24, marginTop: 4, alignItems: 'stretch' }}>
+    <Box style={{ width: 288, background: '#5A7CB7', borderRadius: 6, padding: 24, justifyContent: 'space-between' }}>
+      <Box>
+        <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#D9E2F0' }}>03　全周期会议与交付准备</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 14, lineHeight: 1.25 }}>执行与监查<br />阶段会议</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#E8EEF8', marginTop: 16, lineHeight: 1.5 }}>例会把进度说清，监查会把问题说透——两者都要落到行动项与回执。</Text>
+      </Box>
+      <Box style={{ borderTop: '1px solid #B5C4DF', paddingTop: 14 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#FFFFFF', lineHeight: 1.5 }}>监查前备料、监查后沟通，会议纪要随监查报告入 TMF。</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1 }}>
+      {[
+        ['01', '中心月度例会', 'CRC 汇总入组 / 筛选 / 随访 / AE 进度；CRA 核对偏离与待办。', '会议纪要、进度台账（A-ENR-09）、数据采集台账（A-DC-12）'],
+        ['02', '监查前准备会', 'CRC 备齐源文件、ISF 与待核查清单；CRA 确认监查计划与重点。', '监查前自查表、资料准备清单、上次行动项状态'],
+        ['03', '监查后总结会', 'CRA 反馈发现与偏离，PI / CRC 确认整改责任与期限。', '监查报告、问题与行动项清单、整改回执'],
+        ['04', '安全性 / SAE 沟通会', 'PI 报告与医学判断；CRC 协助收集；CRA 核查上报时效与一致性。', 'SAE 报告、24h 上报回执、DB 与安全性库一致性核查'],
+      ].map((it, i) => (
+        <Box key={i} style={{ borderBottom: '1px solid #E0E3E6', padding: '10px 0' }}>
+          <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'baseline' }}>
+            <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#237584' }}>{it[0]}</Text>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 19, fontWeight: 'bold', color: '#253649' }}>{it[1]}</Text>
+          </Box>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#3B4A5B', marginTop: 4, lineHeight: 1.35 }}>{it[2]}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#425C86', marginTop: 4 }}>交付：{it[3]}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 16 }}>
+    会议中确认的行动项必须进台账、可追踪、有闭环证据；CRA 不得在会上口头“放行”偏离，须回到书面流程按 SOP 升级。
+  </Text>
+</Slide>

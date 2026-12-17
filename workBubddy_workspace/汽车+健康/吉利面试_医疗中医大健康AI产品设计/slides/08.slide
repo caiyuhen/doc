@@ -1,0 +1,59 @@
+const personas = [
+  ['P1 健康人群', '久坐与续航焦虑', '节气香氛、微运动、充电舒展'],
+  ['P2 疲劳人群', '驾驶疲劳与睡眠不足', 'DMS、充电舱恢复、小憩模式'],
+  ['P3 慢病人群', '血压/血糖长期管理', '用药提醒、充电期复测、转诊'],
+  ['P4 一级预防', '风险因子未成病', '体成分、睡眠、运动处方'],
+  ['P5 二级预防', '早期发现与复查', '筛查提示、复查提醒、报告解读'],
+  ['P6 车主', '家庭健康管理入口', '家庭档案、家充夜间闭环'],
+  ['P7 职业司机', '长时驾驶与合规', '疲劳风控、车队看板'],
+  ['P8 网约车', '乘客+司机双场景', '平台福利采购、驿站服务'],
+];
+const evPersons = [
+  ['E1 续航焦虑', '低电量 × 血压上升交叉验证'],
+  ['E2 充电排队', '排队期间微运动与睡眠小课'],
+  ['E3 电池健康关注', 'SOH × 行为 × 人体三元关联'],
+  ['E4 家充夜间', '6–8 小时数据同步与睡眠干预'],
+  ['E5 带病电动驾驶', '适宜性提示与紧急联动'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>02 / 用户分层</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>优先服务人群：8 类基础画像 + 5 类 EV 新增画像</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 32 }}>
+      <Box style={{ width: 730, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 14, color: '#1F2933', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.25 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 6 }}
+          cells={[
+            [
+              { text: '画像', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '核心问题', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '服务抓手', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            ],
+            ...personas,
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, height: 470, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#B9742E' }}>EV 新增高价值人群</Text>
+        {evPersons.map((p, i) => (
+          <Box key={i} style={{ height: 74, borderBottom: '1px solid #DCE3EC', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 4 }}>{p[0]}</Text>
+            <Text style={{ fontSize: 14, color: '#5B6B7B' }}>{p[1]}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 14, color: '#5B6B7B' }}>首选试点：P8 网约车 × E1/E2/E4。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>08 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

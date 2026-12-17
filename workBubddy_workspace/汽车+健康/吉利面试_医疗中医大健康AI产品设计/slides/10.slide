@@ -1,0 +1,38 @@
+const maps = [
+  ['星愿 / 银河 E5', 'P1 家庭、P2 通勤疲劳、E4 家充', 'G1：节气香氛 + 微运动 + 睡眠小课', 'C 端会员 / 家充权益'],
+  ['银河 E8 / 星舰7', 'P4 家庭健康、P6 车主、E2 排队', 'G1+：充电驿站筛查 + 家庭档案', 'C 端订阅 / 驿站分账'],
+  ['领克 Z10 / 08 / 900', 'P2 疲劳、P5 二级预防、A1 职场', 'G2：情绪识别 + 血压趋势 + EAP', 'C 端高阶 / 企业福利'],
+  ['极氪 001 / 009 / 7X / 9X', 'P3 慢病、高净值家庭、商务出行', 'G3：静谧问诊 + 转诊绿通 + 数字孪生', 'C 端尊享 / 服务包'],
+  ['远程 / 曹操 / 车队', 'P7 职业司机、P8 网约车、E1/E2', 'B 端：疲劳风控 + 驿站履约 + 报告', 'B2B2C SaaS / 福利采购'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>03 / 车型策略</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>车型—人群—服务包匹配矩阵</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, width: '100%' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 15, color: '#1F2933', textAlign: 'left' }}
+        defaultParagraphStyle={{ lineHeight: 1.3 }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 8 }}
+        cells={[
+          [
+            { text: '车型组', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '主打人群', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '健康服务包', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '主要付费方', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+          ],
+          ...maps,
+        ]}
+      />
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>【可替换：具体车型配置、权益与定价需按吉利内部口径确认】</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>10 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

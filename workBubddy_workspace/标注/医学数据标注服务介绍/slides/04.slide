@@ -1,0 +1,58 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>从原始数据到可训练数据集的端到端交付</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 24 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 300, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 12 }}>WHAT WE COVER</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 24, fontWeight: 'bold', color: '#142D33', lineHeight: 1.3, marginBottom: 24 }}>覆盖四类医学数据</Text>
+            {[
+                '影像：CT / MRI / X 线，逐层 2D / 3D 勾画',
+                '病理：全切片区域与报告概念对齐',
+                '文本：实体、关系与转归结构化',
+                '多模态：影像—报告—病理三向校验',
+            ].map((t, i) => (
+                <Box key={i} style={{ paddingTop: 12, paddingBottom: 12, borderBottom: '1px solid #D5E0DE' }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.55 }}>{t}</Text>
+                </Box>
+            ))}
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#7E979B', lineHeight: 1.5, marginTop: 20 }}>交付格式：DICOM / NIfTI / JSON / CSV</Text>
+        </Box>
+
+        <Box style={{ width: 820, height: 480, position: 'relative' }}>
+            <Box style={{ position: 'absolute', top: 0, left: 0, width: 820, height: 480, zIndex: 0 }}>
+                <svg width="820" height="480" viewBox="0 0 820 480">
+                    <path d="M232 98 L282 98 M282 98 L274 92 M282 98 L274 104" stroke="#12505A" strokeWidth="1.6" fill="none" />
+                    <path d="M522 98 L572 98 M572 98 L564 92 M572 98 L564 104" stroke="#12505A" strokeWidth="1.6" fill="none" />
+                    <path d="M696 166 L696 256 M696 256 L689 246 M696 256 L703 246" stroke="#12505A" strokeWidth="1.6" fill="none" />
+                    <path d="M580 328 L530 328 M530 328 L538 322 M530 328 L538 334" stroke="#12505A" strokeWidth="1.6" fill="none" />
+                    <path d="M290 328 L240 328 M240 328 L248 322 M240 328 L248 334" stroke="#12505A" strokeWidth="1.6" fill="none" />
+                    <circle cx="696" cy="98" r="4" fill="#E4763C" />
+                </svg>
+            </Box>
+
+            {[
+                { n: '01', x: 0, y: 30, t: '合规脱敏', d: '数据域内清理，敏感字段零残留' },
+                { n: '02', x: 290, y: 30, t: '指南制定', d: '词表、边界规则与版本冻结' },
+                { n: '03', x: 580, y: 30, t: '试标验证', d: '小批 POC，先验证方案可行性' },
+                { n: '04', x: 580, y: 260, t: '规模标注', d: '医师初标，考核通过后上岗' },
+                { n: '05', x: 290, y: 260, t: '质控仲裁', d: '盲审、抽检与专家终裁' },
+                { n: '06', x: 0, y: 260, t: '交付迭代', d: '结构化数据集与质量报告' },
+            ].map((item, i) => (
+                <Box key={i} style={{ position: 'absolute', left: item.x, top: item.y, width: 232, height: 136, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 12, zIndex: 1 }}>
+                    <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, fontWeight: 'bold', color: '#E4763C', marginBottom: 6 }}>{item.n}</Text>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#142D33', lineHeight: 1.2, marginBottom: 8 }}>{item.t}</Text>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#7E979B', lineHeight: 1.4 }}>{item.d}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>04</Text>
+</Slide>

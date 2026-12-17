@@ -1,0 +1,33 @@
+const scenes = [
+  { t: '3 min', s: '换电窗口', w: 300, c: '#B9742E', d: '只做强制休息提示与血压快读；换电后引导至驿站复测，不在高压作业区做健康服务。' },
+  { t: '6–8 h', s: '家充夜间闭环', w: 380, c: '#0B3C8C', d: '睡眠、HRV、室温与充电曲线同源对齐；清晨生成一页健康简报，异常再分级提醒。' },
+  { t: 'V2L', s: '移动筛查', w: 360, c: '#168A9C', d: '驻车供电支持便携超声/眼底/心电设备；适合社区与车队，不替代医疗机构诊断。' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>04 / 典型场景</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>三个 EV 专属场景</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', gap: 20, alignItems: 'stretch' }}>
+        {scenes.map((s, i) => (
+          <Box key={i} style={{ width: s.w, height: 360, background: s.c, padding: 24, justifyContent: 'space-between' }}>
+            <Box>
+              <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#FFFFFF' }}>{s.t}</Text>
+              <Text style={{ fontSize: 20, color: '#EAF0F8', marginTop: 6 }}>{s.s}</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#FFFFFF', lineHeight: 1.6 }}>{s.d}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Text style={{ fontSize: 16, color: '#5B6B7B', marginTop: 22, lineHeight: 1.5 }}>共同机制：从“驾驶窗口不打扰”转为“驻车窗口可服务”；健康动作只在安全停稳、用户确认后启动。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>12 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

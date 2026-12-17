@@ -1,0 +1,52 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>合规不是交付前的最后一步</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 500, position: 'relative', flexDirection: 'row' }}>
+        <Box style={{ position: 'absolute', left: 578, top: 0, width: 1, height: 500, background: '#D5E0DE' }} />
+
+        <Box style={{ width: 560, height: 500, flexDirection: 'column' }}>
+            <Box style={{ height: 52, justifyContent: 'center' }}>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#7E979B' }}>常见风险做法</Text>
+            </Box>
+            {[
+                '原始数据直接出域交给标注方',
+                '全员可看全量数据',
+                '标注规则靠口头约定',
+                '只保存最后一版标注结果',
+                '按图片随机切分训练 / 测试集',
+                '项目结束后数据去向无记录',
+            ].map((t, i) => (
+                <Box key={i} style={{ height: 72, justifyContent: 'center', borderTop: '1px solid #D5E0DE', paddingRight: 20 }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#7E979B', lineHeight: 1.45 }}>{t}</Text>
+                </Box>
+            ))}
+        </Box>
+
+        <Box style={{ width: 560, marginLeft: 40, height: 500, flexDirection: 'column' }}>
+            <Box style={{ height: 52, justifyContent: 'center' }}>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#12505A' }}>我们的做法</Text>
+            </Box>
+            {[
+                '域内脱敏，PHI 字段清理后进入标注',
+                '按角色最小权限，操作日志逐条留存',
+                'SOP 与指南版本冻结，变更需审批',
+                '初判、修改理由与仲裁结论全部留存',
+                '患者 / 检查级隔离，杜绝信息泄漏',
+                '交付数据流向清单与销毁证明',
+            ].map((t, i) => (
+                <Box key={i} style={{ height: 72, justifyContent: 'center', borderTop: '1px solid #D5E0DE' }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#142D33', lineHeight: 1.45 }}>{t}</Text>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>10</Text>
+</Slide>

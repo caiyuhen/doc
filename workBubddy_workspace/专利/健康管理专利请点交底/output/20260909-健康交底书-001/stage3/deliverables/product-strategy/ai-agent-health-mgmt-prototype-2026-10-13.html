@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>全病程管理系统 · AI-Agent 改造原型（前端零改动 v2）</title>
+<style>
+  :root{
+    --primary:#1677ff; --primary-2:#4096ff; --success:#52c41a; --warning:#faad14; --danger:#ff4d4f;
+    --bg:#f5f7fa; --panel:#ffffff; --line:#e6e9ef; --text:#1f2329; --text-2:#646a73; --text-3:#8f959e;
+    --radius:10px; --shadow:0 1px 2px rgba(0,0,0,.04),0 4px 16px rgba(0,0,0,.06);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;height:100%;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--text);font-size:14px;line-height:1.6;}
+  .layout{display:flex;min-height:100vh;}
+  .side{width:236px;background:#001529;color:#fff;padding:18px 0;flex-shrink:0;position:sticky;top:0;height:100vh;overflow:auto;}
+  .side .logo{padding:0 20px 16px;font-size:15px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:10px;}
+  .side .logo small{display:block;font-size:11px;color:#8c9aa8;font-weight:400;margin-top:4px;}
+  .nav{list-style:none;margin:0;padding:0;}
+  .nav li{padding:10px 22px;cursor:pointer;font-size:13px;color:#b8c2cc;border-left:3px solid transparent;transition:.15s;}
+  .nav li:hover{background:rgba(255,255,255,.06);color:#fff;}
+  .nav li.active{background:#1677ff;color:#fff;border-left-color:#69b1ff;}
+  .nav .grp{font-size:11px;color:#6b7884;padding:13px 22px 5px;letter-spacing:.5px;}
+  .main{flex:1;padding:22px 28px 60px;overflow:auto;}
+  .crumb{color:var(--text-3);font-size:12.5px;margin-bottom:6px;}
+  h1{font-size:21px;margin:0 0 4px;}
+  h2{font-size:16px;margin:22px 0 12px;padding-left:9px;border-left:3px solid var(--primary);}
+  .sub{color:var(--text-2);font-size:13px;margin:0 0 18px;}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);margin-bottom:16px;}
+  .grid{display:grid;gap:14px;}
+  .g2{grid-template-columns:1fr 1fr;} .g3{grid-template-columns:repeat(3,1fr);} .g4{grid-template-columns:repeat(4,1fr);}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;}
+  .kpi .n{font-size:22px;font-weight:700;color:var(--primary);} .kpi .l{color:var(--text-2);font-size:12.5px;margin-top:2px;}
+  .pill{display:inline-block;padding:2px 10px;border-radius:20px;font-size:12px;font-weight:600;}
+  .pill.blue{background:#e6f4ff;color:#1677ff;} .pill.green{background:#f6ffed;color:#52c41a;}
+  .pill.amber{background:#fffbe6;color:#d48806;} .pill.red{background:#fff1f0;color:#ff4d4f;} .pill.gray{background:#f0f2f5;color:#646a73;}
+  .tag{display:inline-block;padding:2px 8px;border-radius:5px;font-size:11.5px;background:#f0f2f5;color:#646a73;margin:2px 4px 2px 0;}
+  .btn{display:inline-flex;align-items:center;gap:6px;border:none;border-radius:7px;padding:8px 16px;font-size:13.5px;cursor:pointer;
+    background:var(--primary);color:#fff;transition:.15s;font-weight:500;}
+  .btn:hover{background:var(--primary-2);} .btn.ghost{background:#fff;color:var(--primary);border:1px solid #91caff;}
+  .btn.green{background:var(--success);} .btn.gray{background:#f0f2f5;color:#646a73;}
+  .btn:disabled{opacity:.5;cursor:not-allowed;}
+  table{width:100%;border-collapse:collapse;font-size:13px;}
+  th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top;}
+  th{background:#fafbfc;color:var(--text-2);font-weight:600;white-space:nowrap;}
+  tr:nth-child(even) td{background:#fcfcfd;}
+  .flow{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;}
+  .node{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:120px;box-shadow:var(--shadow);}
+  .node h4{margin:0 0 4px;font-size:13px;} .node p{margin:0;font-size:11.5px;color:var(--text-2);}
+  .node.fixed{border-color:#b7eb8f;background:#f6ffed;} .node.agent{border-color:#91caff;background:#e6f4ff;}
+  .node.skill{border-color:#d3adf7;background:#f9f0ff;} .node.mcp{border-color:#ffd591;background:#fff7e6;}
+  .arrow{display:flex;align-items:center;color:var(--text-3);font-size:18px;}
+  .steps{display:flex;flex-direction:column;gap:8px;}
+  .step{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:7px;background:#fafbfc;transition:.2s;}
+  .step .dot{width:22px;height:22px;border-radius:50%;background:#f0f2f5;color:var(--text-3);display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;}
+  .step.run .dot{background:var(--primary);color:#fff;} .step.done .dot{background:var(--success);color:#fff;}
+  .step.run{background:#e6f4ff;border-color:#91caff;} .step.done{background:#f6ffed;border-color:#b7eb8f;}
+  .out{background:#fafbfc;border:1px dashed var(--line);border-radius:8px;padding:14px;font-size:13px;}
+  .out h4{margin:0 0 8px;font-size:13px;color:var(--primary);}
+  .kv{display:grid;grid-template-columns:104px 1fr;gap:4px 10px;margin:0;}
+  .kv dt{color:var(--text-2);} .kv dd{margin:0;}
+  .bar{height:10px;background:#f0f2f5;border-radius:6px;overflow:hidden;margin-top:4px;}
+  .bar > i{display:block;height:100%;background:linear-gradient(90deg,#1677ff,#69b1ff);}
+  .bar.warn > i{background:linear-gradient(90deg,#faad14,#ffd591);} .bar.bad > i{background:linear-gradient(90deg,#ff4d4f,#ffa39e);}
+  .legend{font-size:12px;color:var(--text-2);margin:8px 0;display:flex;gap:14px;flex-wrap:wrap;}
+  .legend span{display:inline-flex;align-items:center;gap:5px;}
+  .sw{width:12px;height:12px;border-radius:3px;display:inline-block;}
+  .note{font-size:12px;color:var(--text-3);margin-top:8px;}
+  .badge-note{background:#fffbe6;border:1px solid #ffe58f;border-radius:6px;padding:8px 12px;font-size:12.5px;color:#ad6800;margin-top:10px;}
+  .switch{position:relative;width:46px;height:24px;background:#f0f2f5;border-radius:20px;cursor:pointer;transition:.2s;display:inline-block;vertical-align:middle;}
+  .switch.on{background:var(--success);} .switch i{position:absolute;top:2px;left:2px;width:20px;height:20px;background:#fff;border-radius:50%;transition:.2s;}
+  .switch.on i{left:24px;}
+  canvas{max-width:100%;}
+  .mt{margin-top:14px;} .hide{display:none;}
+  .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;}
+  .stat{font-size:12px;color:var(--text-2);}
+  .code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f6f8fa;border:1px solid var(--line);border-radius:6px;padding:2px 6px;font-size:12px;}
+  .footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:var(--text-3);font-size:12px;}
+  .tpl{border:1px solid var(--line);border-radius:8px;margin-bottom:12px;overflow:hidden;}
+  .tpl .hd{background:#f0f5ff;padding:8px 12px;font-weight:600;color:#1677ff;font-size:13.5px;}
+  .tpl .bd{padding:12px 14px;}
+  .tpl .bd h5{margin:8px 0 4px;font-size:13px;color:var(--text);}
+  .tpl .bd ul{margin:4px 0;padding-left:20px;} .tpl .bd li{margin:2px 0;}
+  .weather{background:linear-gradient(135deg,#e6f4ff,#f0f5ff);border:1px solid #91caff;border-radius:10px;padding:14px 16px;}
+  .alert-card{background:#fff1f0;border:1px solid #ffa39e;border-radius:10px;padding:14px 16px;}
+  .alert-card.warn{background:#fffbe6;border-color:#ffe58f;}
+  .done-badge{display:inline-block;padding:1px 8px;border-radius:5px;font-size:11.5px;font-weight:600;}
+  .done-badge.y{background:#f6ffed;color:#52c41a;} .done-badge.p{background:#fffbe6;color:#d48806;} .done-badge.n{background:#fff1f0;color:#ff4d4f;} .done-badge.m{background:#f0f0f0;color:#8c8c8c;}
+  .act{margin-top:4px;display:flex;flex-wrap:wrap;gap:4px;}
+  .mini{font-size:11px;padding:2px 9px;border-radius:6px;border:1px solid var(--primary);background:#e6f0ff;color:var(--primary);cursor:pointer;line-height:1.4;}
+  .mini.ghost{background:#fff;border-color:var(--line);color:var(--text-2);}
+  .mini:hover{filter:brightness(.97);}
+  .ev{font-size:11px;color:var(--text-3);margin-top:3px;line-height:1.4;}
+  .goal{color:var(--text-2);} .done-part{color:var(--primary);font-weight:600;}
+  .chat{max-height:280px;overflow:auto;background:#fafbfc;border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:8px;}
+  .msg{max-width:82%;padding:7px 11px;border-radius:10px;font-size:13px;line-height:1.5;white-space:pre-wrap;}
+  .msg.user{align-self:flex-end;background:var(--primary);color:#fff;border-bottom-right-radius:3px;}
+  .msg.agent{align-self:flex-start;background:#fff;border:1px solid var(--line);color:var(--text);border-bottom-left-radius:3px;}
+  .steplist{margin:10px 0 6px;padding-left:22px;line-height:1.95;color:var(--text);}
+  .steplist li{margin:3px 0;}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="logo">全病程 AI-Agent 改造原型<small>前端零改动 · 中保真交互演示 v2</small></div>
+    <ul class="nav" id="nav">
+      <li class="active" data-v="overview">概览 · 三原则</li>
+      <div class="grp">架构</div>
+      <li data-v="arch">总体架构 & 数据流</li>
+      <div class="grp">四功能演示（AI-Agent 化）</div>
+      <li data-v="plan">① 健康管理计划生成</li>
+      <li data-v="task">② 健康管理任务编排</li>
+      <li data-v="taskdone">③ 任务完成判定</li>
+      <li data-v="dashboard">④ 健康看板</li>
+      <li data-v="planassess">⑤ 健康管理计划评估</li>
+      <li data-v="taskassess">⑥ 任务完成评估</li>
+      <li data-v="alert">⑦ 异常指标预警</li>
+      <li data-v="adherence">⑧ 依从性指标</li>
+      <li data-v="guidelines">⑨ 术后康复指南库</li>
+      <li data-v="api">⑩ 接口与逻辑规则</li>
+      <div class="grp">横切机制</div>
+        <li data-v="cross">HITL · 审计 · 灰度</li>
+        <li data-v="guard">🛡 幻觉防控</li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <div class="crumb">产品战略团队 · 交付物原型 v2 / 依据：ai-agent-health-mgmt-refactor-2026-10-13.md</div>
+    <h1>全病程管理系统 · AI-Agent 改造原型</h1>
+    <p class="sub">在"前端零改动"约束下，用 AI-Agent 替换 4 个功能，并扩展"任务完成判定 / 健康看板（趋势·完成·天气预防）/ 异常指标预警"。本原型为评审演示用，所有数据均为本地 mock。</p>
+
+    <!-- ============ OVERVIEW ============ -->
+    <section id="v-overview">
+      <div class="g4">
+        <div class="kpi"><div class="n">0</div><div class="l">前端改动量（契约冻结）</div></div>
+        <div class="kpi"><div class="n">4</div><div class="l">AI-Agent 化功能（Skill）</div></div>
+        <div class="kpi"><div class="n">6</div><div class="l">复用的 MCP Server</div></div>
+        <div class="kpi"><div class="n">3+</div><div class="l">新增扩展模块</div></div>
+      </div>
+      <div class="card">
+        <h2>前端零改动 · 三原则</h2>
+        <div class="grid g3">
+          <div class="kpi" style="border-top:3px solid var(--primary)"><div class="n" style="font-size:16px">① 契约冻结</div><div class="l">四个功能 routes / controller / DTO 逐字段不变，前端继续按原方式调用与渲染。</div></div>
+          <div class="kpi" style="border-top:3px solid var(--success)"><div class="n" style="font-size:16px">② 只换 service</div><div class="l">service 内原"分步规则/模板"换成调用 Skill 适配器；Zod 校验防 schema 漂移。</div></div>
+          <div class="kpi" style="border-top:3px solid var(--warning)"><div class="n" style="font-size:16px">③ 灰度回滚</div><div class="l">每功能 feature flag，新旧双跑 diff，异常秒级回滚；前端无感知。</div></div>
+        </div>
+        <div class="badge-note">结论：前端"看不到"任何差异——同样的按钮、同样的表单、同样的返回结构，背后从"人+规则"变为"AI-Agent + 人工确认"。</div>
+      </div>
+      <div class="card">
+        <h2>核心结论卡片</h2>
+        <table>
+          <tr><th style="width:140px">改造模式</th><td>契约冻结 + 后端 Agent 编排 + 适配器映射（控制器/路由/前后端交互零改动）</td></tr>
+          <tr><th>新增层</th><td>AI-Agent 编排中枢 + MCP Client + 4 个 Skill + 4 个适配器</td></tr>
+          <tr><th>复用资产</th><td>现有 LLM 端点、RAG 检索、PostgreSQL/Prisma、既有审批/确认接口、App 消息推送</td></tr>
+          <tr><th>扩展模块</th><td>任务完成判定（数据源→规则→状态）、健康看板（趋势/完成/天气预防）、异常指标预警</td></tr>
+          <tr><th>优先级</th><td><span class="pill red">P0</span> 契约梳理+编排层+试点 ｜ <span class="pill amber">P1</span> 4 Skill+审计+HITL+预警 ｜ <span class="pill gray">P2</span> 看板+灰度+ROI</td></tr>
+          <tr><th>风险等级</th><td><span class="pill amber">中</span> AI 幻觉 / 长时同步阻塞 / 合规审计（均有缓解）</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ ARCH ============ -->
+    <section id="v-arch" class="hide">
+      <div class="card">
+        <h2>总体架构（分层与数据流）</h2>
+        <div class="flow">
+          <div class="node fixed"><h4>前端 React/AntD</h4><p>原 REST 契约 · 零改动</p></div>
+          <div class="arrow">▶</div>
+          <div class="node fixed"><h4>Express controller/routes</h4><p>URL/DTO 不变</p></div>
+          <div class="arrow">▶</div>
+          <div class="node agent"><h4>Service 适配器</h4><p>Zod 校验 · DTO 映射</p></div>
+          <div class="arrow">▶</div>
+          <div class="node agent"><h4>编排中枢 Orchestrator</h4><p>AI-Agent 调度</p></div>
+        </div>
+        <div class="arrow" style="margin:6px 0">▼ MCP Client 调度</div>
+        <div class="flow">
+          <div class="node skill"><h4>plan-generate</h4><p>计划生成</p></div>
+          <div class="node skill"><h4>task-orchestrate</h4><p>任务编排</p></div>
+          <div class="node skill"><h4>plan-assess</h4><p>计划评估</p></div>
+          <div class="node skill"><h4>task-completion-assess</h4><p>任务完成评估</p></div>
+        </div>
+        <div class="arrow" style="margin:6px 0">▼ 接入 MCP Server 层</div>
+        <div class="flow">
+          <div class="node mcp"><h4>patient-data</h4><p>档案/指标</p></div>
+          <div class="node mcp"><h4>llm（已有）</h4><p>本地大模型</p></div>
+          <div class="node mcp"><h4>rag（已有）</h4><p>指南/方案库</p></div>
+          <div class="node mcp"><h4>assessment-engine</h4><p>七维评估</p></div>
+          <div class="node mcp"><h4>task-scheduler</h4><p>任务调度</p></div>
+          <div class="node mcp"><h4>notify（消息推送）</h4><p>App 触达</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>数据流示例：健康管理计划生成</h2>
+        <div class="steps" id="archFlow">
+          <div class="step" data-s="1"><span class="dot">1</span><span>前端 <span class="code">POST /health-plans</span>（原契约）→ controller 不变</span></div>
+          <div class="step" data-s="2"><span class="dot">2</span><span>service 适配器组装 Agent 输入（患者ID + 前端原参数）</span></div>
+          <div class="step" data-s="3"><span class="dot">3</span><span>Orchestrator 触发 <span class="pill blue">plan-generate</span> Skill</span></div>
+          <div class="step" data-s="4"><span class="dot">4</span><span>Skill 经 MCP Client 拉档案/指标/依从（patient-data）、检索指南（rag）、LLM 生成结构化计划</span></div>
+          <div class="step" data-s="5"><span class="dot">5</span><span>适配器映射为原 <span class="code">HealthPlan</span> DTO（含可选 confidence/evidence）</span></div>
+          <div class="step" data-s="6"><span class="dot">6</span><span>写库 → 返回；前端收到的 JSON 与旧版一致 ✓</span></div>
+        </div>
+        <div class="row mt"><button class="btn" onclick="runArch()">▶ 播放数据流</button><span class="stat" id="archStat"></span></div>
+      </div>
+    </section>
+
+    <!-- ============ PLAN (new template) ============ -->
+    <section id="v-plan" class="hide">
+      <div class="card">
+        <h2>① 健康管理计划生成（Skill: plan-generate）</h2>
+        <p class="sub">按"健康管理计划核心模板"生成（基础评估 / 分阶段 SMART 目标 / 核心执行方案 / 跟踪调整）。输出为草稿/待审，医护 HITL 确认生效（前端审核页不动）。</p>
+        <div class="row">
+          <span class="stat">模拟患者：</span>
+          <span class="tag">ID P-20315</span><span class="tag">女 · 58岁</span><span class="tag">2型糖尿病 + 高血压</span><span class="tag">依从性 62%</span>
+          <button class="btn" id="planBtn" onclick="genPlan()">⚡ 一键生成计划</button>
+        </div>
+        <div class="steps mt" id="planSteps">
+          <div class="step" data-s="1"><span class="dot">1</span><span>patient-data：拉取档案/近期血糖血压/历史依从</span></div>
+          <div class="step" data-s="2"><span class="dot">2</span><span>rag：检索《中国2型糖尿病防治指南》+ 相似病例</span></div>
+          <div class="step" data-s="3"><span class="dot">3</span><span>llm：按核心模板生成结构化计划</span></div>
+          <div class="step" data-s="4"><span class="dot">4</span><span>适配器：映射为 HealthPlan DTO + 置信度/依据</span></div>
+        </div>
+        <div class="out mt hide" id="planOut">
+          <h4>▸ 生成的计划（草稿 / 待医护确认）— 健康管理计划核心模板</h4>
+          <div class="tpl">
+            <div class="hd">一、基础健康评估</div>
+            <div class="bd">
+              <h5>身体指标基线</h5><ul><li>空腹血糖 8.2 mmol/L、HbA1c 8.4%、收缩压 148/92 mmHg、BMI 27.1</li><li>近 30 天血压晨峰值偏高，血糖波动大</li></ul>
+              <h5>主要诊断疾病</h5><ul><li>2 型糖尿病（病程 6 年，口服药）</li><li>原发性高血压（1 级，高危）</li></ul>
+              <h5>生活习惯盘点</h5><ul><li>饮食：主食偏多、少蔬菜；盐摄入偏高</li><li>运动：几乎无规律运动</li><li>作息：晚睡（23:30 后），偶有漏服药物</li></ul>
+              <h5>风险识别</h5><ul><li>高：低血糖事件风险（漏服、运动不足）、心脑血管事件风险</li><li>中：糖尿病视网膜/肾病早期筛查缺失</li></ul>
+            </div>
+          </div>
+          <div class="tpl">
+            <div class="hd">二、分阶段目标设定（SMART）</div>
+            <div class="bd">
+              <h5>短期目标（1 个月）</h5><ul><li>建立规律用药与监测习惯，空腹血糖降至 &lt;7.5 mmol/L</li><li>每周步行≥5 天，每日≥30 分钟（具体/可衡量/可实现）</li></ul>
+              <h5>中短期目标（3 个月）</h5><ul><li>HbA1c 降至 7.5% 以下；收缩压稳定 &lt;140/90 mmHg</li><li>用药依从率 ≥85%（相关性/时效性）</li></ul>
+              <h5>中长期目标（6 个月）</h5><ul><li>HbA1c 达标 &lt;7.0%；形成可持续生活方式；完成并发症筛查</li></ul>
+              <h5>长期目标（12 个月）</h5><ul><li>HbA1c 达标 &lt;7.0%；形成可持续生活方式；完成并发症筛查</li></ul>
+            </div>
+          </div>
+          <div class="tpl">
+            <div class="hd">三、核心执行方案</div>
+            <div class="bd">
+              <h5>疾病干预</h5><ul><li>二甲双胍 0.5g 早晚餐后，按时 App 提醒；每月复评用药方案</li></ul>
+              <h5>饮食营养管理</h5><ul><li>低 GI 主食、每日蔬菜≥500g、限盐 &lt;5g；记录每日饮食</li></ul>
+              <h5>运动规划</h5><ul><li>每日晚餐后步行 30 分钟；碎片化可拆为 3×10 分钟</li></ul>
+              <h5>心理与作息</h5><ul><li>23:00 前入睡；每周 1 次放松训练；家属陪伴督促</li></ul>
+              <h5>预测性干预</h5><ul><li>基于近 30 天趋势预测夜间低血糖风险，提前加强监测与宣教</li><li>结合天气（降温/雾霾）动态调整户外步行为室内运动</li></ul>
+            </div>
+          </div>
+          <div class="tpl">
+            <div class="hd">四、跟踪与调整机制</div>
+            <div class="bd">
+              <ul>
+                <li>每周记录饮食、运动完成情况；每月复测核心身体指标（空腹血糖、血压、体重）</li>
+                <li>根据阶段性数据（任务完成度、指标趋势）动态调整计划细节，避免目标脱离实际无法落地</li>
+                <li>触发 plan-assess 七维评估，超标即经 HITL 迭代计划（见⑤）</li>
+              </ul>
+            </div>
+          </div>
+          <div class="row mt">
+            <span class="pill green">置信度 0.91</span>
+            <span class="pill blue">依据：CDS 指南 v4 · 近30天数据 · 3 例相似病例</span>
+          </div>
+          <div class="row mt">
+            <button class="btn green" onclick="confirmPlan()">✓ 医护确认生效</button>
+            <button class="btn gray" onclick="rejectPlan()">退回修改</button>
+            <span class="stat" id="planConfirmStat"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TASK ============ -->
+    <section id="v-task" class="hide">
+      <div class="card">
+        <h2>② 健康管理任务编排（Skill: task-orchestrate）</h2>
+        <p class="sub">读取生效 HealthPlan → 拆解为可执行任务（类型/频次/时间窗/责任人/提醒渠道）→ 写 HealthTask → 返回列表（原 DTO）。</p>
+        <div class="row"><button class="btn" id="taskBtn" onclick="genTask()">⚡ 从计划拆解任务</button><span class="stat" id="taskStat"></span></div>
+        <div class="out mt hide" id="taskOut">
+          <h4>▸ 拆解出的任务清单（HealthTask 原 DTO）</h4>
+          <table>
+            <tr><th>任务类型</th><th>内容</th><th>频次</th><th>时间窗</th><th>责任人</th><th>提醒渠道</th></tr>
+            <tr><td>用药提醒</td><td>二甲双胍 0.5g 早晚餐后</td><td>每日 2 次</td><td>08:00 / 19:00</td><td>患者</td><td>App</td></tr>
+            <tr><td>监测</td><td>空腹血糖 + 餐后2h</td><td>每周 4 次</td><td>晨起 / 餐后</td><td>患者</td><td>App 录入</td></tr>
+            <tr><td>随访</td><td>线下随访（体征+调整）</td><td>每 4 周</td><td>第4/8/12周</td><td>研究护士</td><td>App预约</td></tr>
+            <tr><td>宣教</td><td>低血糖识别短视频</td><td>第 1 周</td><td>3 天内</td><td>患者</td><td>App推送</td></tr>
+            <tr><td>运动</td><td>步行 30 分钟</td><td>每日</td><td>晚餐后</td><td>患者</td><td>App提醒</td></tr>
+          </table>
+          <div class="badge-note">动态调整：结合监测预警，Agent 可增/删/改后续任务；接口与 DTO 不变，前端取到的"数据"变了但"取数方式"没变。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TASK DONE (判定) ============ -->
+    <section id="v-taskdone" class="hide">
+      <div class="card">
+        <h2>③ 任务完成判定（系统如何判定"任务是否完成"）</h2>
+        <p class="sub">Agent 自动采集三类数据源 → 按任务类型匹配判定规则 → 输出完成状态（已完成 / 部分 / 未完成）+ 证据。对应 Skill: task-completion-assess。</p>
+        <div class="row">
+          <button class="btn" onclick="genTaskDone()">⚡ 运行完成判定</button>
+          <button class="btn ghost" onclick="autoTriggerDone()">⏱ 模拟定时自动触发</button>
+          <span class="stat" id="tdStat"></span>
+        </div>
+        <p class="note">两种触发对比：手动「⚡ 运行完成判定」= 请求时被动触发（前端原评估接口调用）；「⏱ 模拟定时自动触发」= 任务调度在任务时间窗到期后自动判定并回写状态，前端仅拉取即见。</p>
+        <div class="out mt hide" id="tdOut">
+          <h4>▸ 判定数据来源与规则</h4>
+          <table>
+            <tr><th>任务类型</th><th>判定数据源</th><th>判定规则（如何算完成）</th><th>本周状态</th><th>证据</th></tr>
+            <tr><td>用药提醒</td><td>App 回执时间戳</td><td>当日 2 次回执均在时间窗±30min 内</td><td><span class="done-badge y">已完成</span></td><td>08:02 / 19:05 回执</td></tr>
+            <tr><td>血糖监测</td><td>设备读数上传</td><td>周达标次数 ≥ 计划 4 次（本周 3 次）</td><td><span class="done-badge p">部分</span></td><td>设备上传 3/4 次</td></tr>
+            <tr><td>步行运动</td><td>手环步数 / App</td><td>当日步数≥3000 且时长≥30min</td><td><span class="done-badge n">未完成</span></td><td>日均 1100 步</td></tr>
+            <tr><td>线下随访</td><td>预约+到诊记录</td><td>第 4 周预约并到诊</td><td><span class="done-badge y">已完成</span></td><td>10-10 到诊</td></tr>
+            <tr><td>宣教</td><td>App 观看完成</td><td>视频播放≥90%</td><td><span class="done-badge y">已完成</span></td><td>观看 100%</td></tr>
+          </table>
+          <h4 class="mt">▸ 无智能设备 / 手动完成任务的处理</h4>
+          <p class="note">并非所有任务都有智能设备数据源。无设备依赖或需用户手动确认的任务，Agent 走"自报回执 + 置信分级 + 不误判"策略：</p>
+          <table>
+            <tr><th>任务</th><th>数据源依赖</th><th>Agent 处理</th><th>完成状态</th></tr>
+            <tr><td>饮食记录（无设备）</td><td>无智能设备，纯自报</td><td>时间窗内等待用户在 App 点"完成"提交回执；到期无回执→判"待补录"并提示补录</td><td><span class="done-badge m">待补录</span> → <span class="done-badge y">完成</span></td></tr>
+            <tr><td>居家血压（设备未绑定）</td><td>应有设备但缺失</td><td>不直判"未完成"，标记"数据缺失"，引导补录或医护代录</td><td><span class="done-badge m">待补录</span></td></tr>
+            <tr><td>运动打卡（手环未戴）</td><td>设备可选</td><td>优先用设备，缺失则降级为自报，用户在 App 补打卡</td><td><span class="done-badge y">完成</span>（中置信）</td></tr>
+          </table>
+          <p class="note">处理原则：① 数据源分级（设备自动 &gt; App 自报 &gt; 人工代录），无设备任务默认走自报通道；② 保留前端原有"标记完成/打卡"按钮（前端不动），点击即产生回执，Agent 据此判完成；③ 置信分级——设备客观=高置信，自报主观=中/低置信，异常进 HITL 复核；④ 不误判——本应有设备但缺失→判"待补录/数据缺失"而非直接"未完成"，给补录窗口；⑤ 逾期无操作→判"未完成"+补救建议（见⑥）；⑥ 异议修正——用户/医护可手动覆盖判定（HITL 修正），全程留痕审计。</p>
+          <p class="note">未完成任务如何变"完成"——两条路径：① <b>手动完成</b>：前端原有"标记完成 / 打卡"按钮（契约冻结、前端不动），用户在 App 点完成即产生回执，Agent 据回执判完成（自报=中/低置信，异常进 HITL）；② <b>自动完成</b>：任务时间窗到期或设备回执/数据到达时，任务调度自动触发 task-completion-assess 判定完成并回写任务状态。下方看板对"未完成 / 部分"任务直接提供这两种按钮，可点击演示。</p>
+          <h4 class="mt">▸ 状态回写看板（定时触发链路演示）</h4>
+          <div id="tdBoard"></div>
+          <p class="note">判定逻辑：① 自动采集（回执/设备/自报）→ ② 按任务模板匹配规则 → ③ 输出完成度 + 依从性 → ④ 归因与补救建议（见⑥）。所有判定可解释、可审计。</p>
+
+          <h4 class="mt">▸ 对话式任务完成（对话中提取关键数据并结构化入库）</h4>
+          <p class="note"><b>能否实现：可以。</b> 核心是「LLM 意图识别 + 实体抽取 + 字段映射到原表/DTO」。演示场景：患者有一项未完成任务"血糖监测"，在对话中口述数据；AI-Agent 先读库列出未完成任务，再把自由文本解析后结构化写入数据表（如 HealthMetric / CrfData），并回写任务状态。前端零改动，仅新增"对话入口"通道。</p>
+          <div class="row">
+            <button class="btn ghost" onclick="chatStep(1)">💬 我：有哪些未完成任务？</button>
+            <button class="btn ghost" onclick="chatStep(2)">💬 我：餐前血糖5.1，餐后血糖7</button>
+            <button class="btn ghost" onclick="chatReset()">↺ 重置对话</button>
+          </div>
+          <div class="chat mt" id="chatBox"></div>
+          <div class="out mt hide" id="chatStore">
+            <h4>▸ 结构化写入数据表（HealthMetric / CrfData）</h4>
+            <table id="storeTbl"></table>
+            <p class="ev" id="storeEv"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DASHBOARD ============ -->
+    <section id="v-dashboard" class="hide">
+      <div class="card">
+        <h2>④ 健康看板：身体趋势 · 任务完成 · 天气预防</h2>
+        <p class="sub">聚合 patient-data 与 task-scheduler，向医护/患者可视化呈现（前端组件复用，数据由 Agent 产出）。</p>
+        <div class="grid g2">
+          <div class="out">
+            <h4>▸ 身体健康趋势（近 12 周）</h4>
+            <canvas id="trendCv" width="360" height="240"></canvas>
+            <div class="legend">
+              <span><i class="sw" style="background:#1677ff"></i>空腹血糖 mmol/L</span>
+              <span><i class="sw" style="background:#ff4d4f"></i>收缩压 mmHg(右轴)</span>
+            </div>
+            <p class="note">趋势下行 = 干预见效；若回升则触发预警/计划迭代。</p>
+          </div>
+          <div class="out">
+            <h4>▸ 任务完成情况（本周）</h4>
+            <div class="grid g2" style="align-items:center">
+              <canvas id="donutCv" width="180" height="180"></canvas>
+              <div>
+                <div class="row" style="margin-bottom:6px"><span class="pill green">已完成 3</span></div>
+                <div class="row" style="margin-bottom:6px"><span class="pill amber">部分 1</span></div>
+                <div class="row"><span class="pill red">未完成 1</span></div>
+                <p class="note">综合完成度 71.75%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="weather mt">
+          <h4 style="margin:0 0 6px;color:#1677ff">▸ 当地当天天气 · 疾病预防提醒</h4>
+          <div class="row">
+            <span class="pill blue">城市：上海</span>
+            <span class="pill gray">天气：小雨 · 气温 11→7℃ 骤降</span>
+            <span class="pill amber">空气质量：PM2.5 轻度</span>
+            <span class="pill gray">湿度 88%</span>
+          </div>
+          <p style="margin:8px 0 0"><b>预防提醒（Agent 基于天气生成）：</b>气温骤降+高湿，糖尿病患者注意 <b>足部保暖与感冒预防</b>，避免血管痉挛诱发心脑血管事件；PM2.5 偏高，<b>户外步行建议改为室内</b>（如走廊/居家踏步），运动任务已自动调整为室内方案；雨天防滑，老年患者应减少独自外出。</p>
+        </div>
+
+        <h4 class="mt">▸ 重点监控指标（实时/近实时）</h4>
+        <table>
+          <tr><th>指标</th><th>类型</th><th>监控频率</th><th>预警阈值</th><th>数据源</th></tr>
+          <tr><td>空腹血糖</td><td>生命体征</td><td>每日/周</td><td>&gt;7.0 mmol/L</td><td>设备/自报</td></tr>
+          <tr><td>血压</td><td>生命体征</td><td>每日/周</td><td>&gt;140/90 mmHg</td><td>设备/自报</td></tr>
+          <tr><td>心率</td><td>生命体征</td><td>实时</td><td>区间外 20–250 bpm</td><td>手环</td></tr>
+          <tr><td>体重/BMI</td><td>体征</td><td>每周</td><td>周降幅&gt;5%</td><td>自报/设备</td></tr>
+          <tr><td>症状/AE</td><td>事件</td><td>实时</td><td>新发/加重即报</td><td>自报/App</td></tr>
+        </table>
+
+        <h4 class="mt">▸ 化验指标（按周期，决定指标达成率）</h4>
+        <table>
+          <tr><th>指标</th><th>周期</th><th>目标值</th><th>达成判定</th><th>数据源</th></tr>
+          <tr><td>HbA1c</td><td>每 3 月</td><td>&lt;7.0%</td><td>达标/未达标</td><td>LIS/化验单</td></tr>
+          <tr><td>LDL-C</td><td>每 6 月</td><td>&lt;2.6 mmol/L</td><td>达标/未达标</td><td>LIS</td></tr>
+          <tr><td>肝/肾功能</td><td>每 3–6 月</td><td>区间内</td><td>异常即预警</td><td>LIS</td></tr>
+          <tr><td>尿蛋白/肌酐比</td><td>每 3 月</td><td>区间内</td><td>异常即预警</td><td>LIS</td></tr>
+        </table>
+
+        <h4 class="mt">▸ 整体评估结论卡（任务完成度 · 指标达成率 · 原因分析 · 改进建议）</h4>
+        <div class="out">
+          <div class="grid g2">
+            <div>
+              <p><b>任务完成度：</b><span class="pill green">已完成 3</span> <span class="pill amber">部分 1</span> <span class="pill red">未完成 1</span> · 综合 71.75%</p>
+              <p><b>指标达成率：</b>HbA1c 7.6%（未达 7.0%）；血压达标 80%；化验整体达标 65%</p>
+            </div>
+            <div>
+              <p><b>原因分析：</b>夜间加餐→空腹血糖偏高；第 8 周依从下滑至 54%；运动无设备→自报缺失</p>
+              <p><b>改进建议：</b>增加睡前血糖监测；运动拆 3×10 分钟；强化第 8–10 周 App 干预；调整饮食宣教</p>
+            </div>
+          </div>
+          <p class="note">结论卡由 plan-assess 聚合；与⑤七维雷达、⑥逐任务表互证，形成"看板概览 → 评估明细 → 计划迭代"闭环。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLAN ASSESS ============ -->
+    <section id="v-planassess" class="hide">
+      <div class="card">
+        <h2>⑤ 健康管理计划评估（Skill: plan-assess）</h2>
+        <p class="sub">聚合任务完成、指标趋势、测评、预警 → 生成评估报告（目标达成度 / 七维评分 / 问题归因 / 迭代建议）→ 写 PlanAssessment。可经 HITL 确认后触发 plan-generate 迭代。</p>
+        <div class="row"><button class="btn" onclick="genPlanAssess()">⚡ 运行计划评估</button><span class="stat" id="paStat"></span></div>
+        <div class="grid g2 mt">
+          <div class="out hide" id="paRadarBox">
+            <h4>▸ 七维评估雷达图</h4>
+            <canvas id="paRadar" width="340" height="300"></canvas>
+            <p class="note">七维：目标达成 · 依从性 · 指标控制 · 任务完成 · 风险监测 · 宣教掌握 · 满意度</p>
+          </div>
+          <div class="out hide" id="paReport">
+            <h4>▸ 评估报告</h4>
+            <dl class="kv">
+              <dt>目标达成度</dt><dd><b style="color:var(--success)">78%</b>（HbA1c 7.6%，未达 7.0% 目标）</dd>
+              <dt>问题归因</dt><dd>夜间加餐致空腹血糖偏高；第 8 周依从下滑至 54%</dd>
+              <dt>迭代建议</dt><dd>增加睡前血糖监测；强化第 8-10 周 App 干预；调整饮食宣教重点</dd>
+              <dt>闭环动作</dt><dd>可触发 plan-generate 更新计划（需医护确认）</dd>
+            </dl>
+            <button class="btn ghost mt" onclick="alert('原型演示：将触发 plan-generate 并进入 HITL 确认（见横切机制页）')">↻ 发起计划迭代</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TASK ASSESS ============ -->
+    <section id="v-taskassess" class="hide">
+      <div class="card">
+        <h2>⑥ 任务完成情况评估（Skill: task-completion-assess）</h2>
+        <p class="sub">自动采集回执/设备/自报 → 逐任务判"完成度 + 依从性" → 未完成原因归类 → 补救建议 → 写评估表。结构化、易验证，建议作为 P0 试点。</p>
+        <div class="row"><button class="btn" onclick="genTaskAssess()">⚡ 评估任务完成度</button><span class="stat" id="taStat"></span></div>
+        <div class="out mt hide" id="taOut">
+          <h4>▸ 逐任务完成度（本周）— 未完成任务重点展示「目标」与「已完成部分」</h4>
+          <table>
+            <tr><th>任务</th><th>目标</th><th>已完成部分</th><th>完成度</th><th>依从性</th><th>未完成原因</th><th>补救建议</th></tr>
+            <tr><td>用药提醒</td><td class="goal">每日 2 次按时服药（08:00/19:00）</td><td class="done-part">2 / 2 次回执</td><td><div class="bar"><i style="width:92%"></i></div>92%</td><td><span class="pill green">高</span></td><td>—</td><td>—</td></tr>
+            <tr><td>血糖监测</td><td class="goal">每周 ≥ 4 次测量</td><td class="done-part">3 / 4 次</td><td><div class="bar warn"><i style="width:60%"></i></div>60%</td><td><span class="pill amber">中</span></td><td>遗忘 / 知信行不足</td><td>App强提醒 + 家属督促</td></tr>
+            <tr><td>步行运动</td><td class="goal">每日 ≥ 3000 步 / 30 分钟</td><td class="done-part">1100 步 / 14 分钟</td><td><div class="bar bad"><i style="width:35%"></i></div>35%</td><td><span class="pill red">低</span></td><td>工作日时间冲突</td><td>拆分为 3×10 分钟碎片化</td></tr>
+            <tr><td>线下随访</td><td class="goal">第 4 周到诊</td><td class="done-part">已到诊（10-10）</td><td><div class="bar"><i style="width:100%"></i></div>100%</td><td><span class="pill green">高</span></td><td>—</td><td>—</td></tr>
+          </table>
+          <p class="note">字段说明：<b>目标</b>=该任务在本次评估周期内的量化要求；<b>已完成部分</b>=实际达成量 / 目标量。未完成任务（监测/运动）通过这两列即可直观看到"差多少、卡在哪"，以便生成针对性补救建议。</p>
+          <div class="row mt"><span class="pill amber">综合完成度 71.75%</span><span class="pill blue">置信度 0.88</span><span class="pill gray">依据：App回执 + 设备数据 + 自报</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ALERT ============ -->
+    <section id="v-alert" class="hide">
+      <div class="card">
+        <h2>⑦ 异常指标预警</h2>
+        <p class="sub">Agent 持续监测指标/任务异常，超阈值即触发预警（级别 / 指标 / 建议 / 通知），经医护确认后下发（HITL）。结合天气与趋势预测性预警。</p>
+        <div class="row"><button class="btn" onclick="genAlert()">⚡ 模拟指标监测</button><span class="stat" id="alStat"></span></div>
+        <div class="out mt hide" id="alOut">
+          <div class="alert-card">
+            <h4 style="color:#ff4d4f;margin:0 0 6px">⚠ 高危预警 · 空腹血糖超标</h4>
+            <dl class="kv">
+              <dt>监测指标</dt><dd>空腹血糖 9.8 mmol/L（阈值 &gt;7.0）</dd>
+              <dt>预警级别</dt><dd><span class="pill red">高危</span></dd>
+              <dt>触发依据</dt><dd>连续 2 日 &gt;9.0，且近 7 天趋势回升</dd>
+              <dt>处置建议</dt><dd>立即复测 + 联系研究者；评估用药与饮食；必要时调整计划（触发 plan-assess）</dd>
+              <dt>通知</dt><dd>推送研究者/研究护士 + 患者 App 提醒</dd>
+              <dt>状态</dt><dd><span class="pill amber">待医护确认</span></dd>
+            </dl>
+          </div>
+          <div class="alert-card warn mt">
+            <h4 style="color:#d48806;margin:0 0 6px">△ 中危预警 · 运动任务连续未完成</h4>
+            <dl class="kv">
+              <dt>监测指标</dt><dd>步行任务连续 5 日未完成（完成度 35%）</dd>
+              <dt>预警级别</dt><dd><span class="pill amber">中危</span></dd>
+              <dt>处置建议</dt><dd>发送运动指导 + 拆分为碎片化；若 7 日无改善升级预警</dd>
+              <dt>状态</dt><dd><span class="pill green">已自动下发 App 提醒</span></dd>
+            </dl>
+          </div>
+          <div class="alert-card warn mt">
+            <h4 style="color:#d48806;margin:0 0 6px">△ 预测性预警 · 天气相关</h4>
+            <dl class="kv">
+              <dt>触发条件</dt><dd>当地降温/雾霾 → 户外步行风险升高</dd>
+              <dt>处置建议</dt><dd>自动将户外步行任务调整为室内方案（见④天气预防）</dd>
+              <dt>状态</dt><dd><span class="pill green">已自动调整</span></dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ADHERENCE ============ -->
+    <section id="v-adherence" class="hide">
+      <div class="card">
+        <h2>⑧ 依从性（Adherence）指标与合规追踪</h2>
+        <p class="sub">系统由 task-completion-assess / plan-assess 计算各项依从性指标；所有判定可解释、可审计，与 HITL、ai_agent_log、幻觉防控共同构成 GCP / 21 CFR Part 11 合规闭环。</p>
+
+        <h4>8.1 各项依从性指标（定义 / 计算口径 / 基于维度）</h4>
+        <table>
+          <tr><th>编号</th><th>依从性指标</th><th>指标定义</th><th>计算口径（公式）</th><th>基于维度</th><th>系统落点</th></tr>
+          <tr><td>A1</td><td>总体任务依从率</td><td>已到期任务中实际完成的比例</td><td>已完成任务数 ÷ 应完成任务总数（仅计已到期窗口）× 100%</td><td>任务类型·时间窗·触发方式</td><td>TaskCompletionAssessment</td></tr>
+          <tr><td>A2</td><td>用药依从率</td><td>在处方时间窗内正确服药的比例</td><td>时间窗内有效回执数 ÷ 计划服药点数（窗口 ±30min）× 100%</td><td>时间窗·药品·回执渠道</td><td>HealthTask（用药）</td></tr>
+          <tr><td>A3</td><td>监测依从率</td><td>完成规定生理监测的比例</td><td>实际监测次数 ÷ 计划监测次数（如血糖周 ≥ 4 次）× 100%</td><td>时间窗·监测项目·设备/自报</td><td>HealthMetric</td></tr>
+          <tr><td>A4</td><td>随访依从率</td><td>按计划到诊的比例</td><td>实际到诊次数 ÷ 计划随访次数 × 100%</td><td>时间窗·随访类型</td><td>预约/到诊记录</td></tr>
+          <tr><td>A5</td><td>宣教依从率</td><td>完成健康教育内容的比例</td><td>完成宣教项数 ÷ 计划宣教项数（播放 ≥ 90%）× 100%</td><td>内容类型·时间窗</td><td>HealthTask（宣教）</td></tr>
+          <tr><td>A6</td><td>生活方式依从率</td><td>运动/饮食等生活方式达标比例</td><td>达标天数 ÷ 计划天数（热量）× 100%</td><td>时间窗·生活方式类型</td><td>设备/自报</td></tr>
+          <tr><td>A7</td><td>计划整体依从指数</td><td>各任务类型依从率加权综合</td><td>Σ（各类型依从率 × 权重）/ Σ权重 × 100%</td><td>任务类型权重·管理阶段</td><td>PlanAssessment</td></tr>
+        </table>
+        <p class="note">"应完成"只统计<b>时间窗已到期</b>的任务，未到期任务不进分母，避免提前拉低依从率。</p>
+
+        <h4 class="mt">8.1.1 依从性权重（默认建议，可配置）</h4>
+        <p class="note">A7 计划整体依从指数按任务类型加权（合计 1.0，可按病种/阶段配置）：</p>
+        <table>
+          <tr><th>任务类型</th><th>权重</th><th>说明</th></tr>
+          <tr><td>用药</td><td>0.25</td><td>安全相关，权重最高</td></tr>
+          <tr><td>监测</td><td>0.20</td><td>直接反映指标控制</td></tr>
+          <tr><td>随访</td><td>0.15</td><td>到诊刚性要求</td></tr>
+          <tr><td>运动/生活方式</td><td>0.15</td><td>含运动、饮食</td></tr>
+          <tr><td>宣教</td><td>0.10</td><td>依从弹性较大</td></tr>
+          <tr><td>其他任务</td><td>0.15</td><td>预留(心理/营养等)</td></tr>
+        </table>
+        <p class="note">加权公式：A7 = 用药×0.25 + 监测×0.20 + 随访×0.15 + 运动/生活方式×0.15 + 宣教×0.10 + 其他×0.15；某类型数据缺失时按"待补录"暂不计入分母，补入后重算。</p>
+
+        <h4 class="mt">8.1.2 用药依从性 · 处方缺失"提醒补入"规则（A2 增强）</h4>
+        <div class="badge-note">用药回执缺失（未及时上传处方）→ <b>不立即判未完成</b>：① 自动推送 App 提醒补入处方/回执；② 进入"待补录"+宽限期(默认24h)；③ 宽限内补入→按实际判定；④ 超期未补→判"未完成"+低依从+触发⑦预警。该流程同样适用于监测/生活方式等自报缺失类任务。判定与提醒均写 ai_agent_log（evidence=处方/回执主键）。</div>
+
+        <h4 class="mt">8.2 各指标所基于的维度与拆解方式（通用维度模型）</h4>
+        <p class="note">每个指标均可沿以下 5 个维度拆解，支持"指标 → 维度切片 → 原始数据"三级下钻：</p>
+        <table>
+          <tr><th>维度</th><th>含义</th><th>拆解方式</th><th>示例</th></tr>
+          <tr><td>时间维度</td><td>依从随时间的走势</td><td>按 日 / 周 / 月 / 阶段 切片生成趋势（与④健康看板联动）</td><td>周依从 W1→W4，识别下滑周</td></tr>
+          <tr><td>任务类型维度</td><td>不同行为的遵从差异</td><td>按 用药/监测/运动/随访/宣教 分项统计，不混算综合率</td><td>运动项长期偏低，其余达标</td></tr>
+          <tr><td>数据源/置信维度</td><td>数据可信度分级</td><td>设备自动(高)/App 自报(中低)/人工代录(人工) 分级计入并标注</td><td>自报运动计中低置信</td></tr>
+          <tr><td>触发方式维度</td><td>判定来源一致性</td><td>被动请求触发 vs 定时自动触发 分别统计，对比一致性</td><td>自动触发与人工抽查一致率</td></tr>
+          <tr><td>个体/分组维度</td><td>人群分层管理</td><td>按患者个体或队列聚合，支持高/中/低依从分层</td><td>低依从人群专项干预</td></tr>
+        </table>
+
+        <h4 class="mt">8.3 计算口径与维度拆解示例（以 A2 用药依从率为例）</h4>
+        <div class="out">
+          <h4>▸ 公式</h4>
+          <p class="code">用药依从率(周期 T) = Σ(周期内各服药点在窗有效回执) / Σ(周期内计划服药点) × 100%</p>
+          <h4 class="mt">▸ 维度拆解示例（周 × 任务类型 透视，本地 mock）</h4>
+          <table>
+            <tr><th>周期</th><th>用药 A2</th><th>监测 A3</th><th>运动 A6</th><th>随访 A4</th><th>宣教 A5</th><th>综合 A7</th></tr>
+            <tr><td>W1</td><td>100%</td><td>100%</td><td>80%</td><td>100%</td><td>100%</td><td>96%</td></tr>
+            <tr><td>W2</td><td>100%</td><td>75%</td><td>60%</td><td>100%</td><td>100%</td><td>87%</td></tr>
+            <tr><td>W3</td><td>92%</td><td>75%</td><td>35%</td><td>100%</td><td>100%</td><td>80%</td></tr>
+            <tr><td>W4</td><td>100%</td><td>100%</td><td>50%</td><td>100%</td><td>100%</td><td>90%</td></tr>
+          </table>
+          <p class="note">口径说明：综合 A7 按各类型权重加权；运动项(A6)长期偏低因"无设备/时间冲突"，计中低置信并触发⑦预警；监测项(A3) W2–W3 偏低源于自报缺失，按"待补录"处理而非直接判未完成。</p>
+        </div>
+
+        <h4 class="mt">8.4 与合规（GCP / 21 CFR Part 11）的衔接</h4>
+        <div class="badge-note">每次依从判定写入 <b>ai_agent_log</b>：skill=task-completion-assess，记录 input(任务+周期)、output(各指标值)、confidence、evidence(回执/设备/自报主键)、reviewer、ts。低置信(自报)与异常判定进 HITL 待确认；研究者/CRC 可下钻任一指标到维度切片复核原始数据，形成完整稽查轨迹（audit trail）。</div>
+      </div>
+    </section>
+
+    <!-- ============ GUIDELINES ============ -->
+    <section id="v-guidelines" class="hide">
+      <div class="card">
+        <h2>⑨ 术后康复指南库（RAG 知识库扩展）</h2>
+        <p class="sub">扩展 RAG 知识库纳入各病种术后康复指南，作为 plan-generate 的临床依据与本地化适配底座（来源：国内权威指南，经爬虫结构化入库）。</p>
+        <h4>9.1 数据来源与采集流程</h4>
+        <div class="flow">
+          <div class="node mcp"><h4>爬虫抓取</h4><p>国内权威术后康复指南/共识（来源标注"国内—常博"等）</p></div>
+          <div class="arrow">▼</div>
+          <div class="node"><h4>去重/清洗</h4><p>结构化、版本时间戳</p></div>
+          <div class="arrow">▼</div>
+          <div class="node skill"><h4>分词/向量化</h4><p>写入 RAG 知识库(rag MCP)</p></div>
+          <div class="arrow">▼</div>
+          <div class="node agent"><h4>检索引用</h4><p>plan-generate 引用为 evidence</p></div>
+        </div>
+        <h4 class="mt">9.2 覆盖病种（示例）</h4>
+        <table>
+          <tr><th>病种</th><th>康复要点（含于指南）</th></tr>
+          <tr><td>甲状腺/乳腺术后</td><td>活动渐进、伤口护理、用药与随访、禁忌与预警信号</td></tr>
+          <tr><td>胃肠术后</td><td>饮食阶段(清流→半流→普食)、活动、营养支持</td></tr>
+          <tr><td>骨科术后</td><td>功能锻炼阶段、负重禁忌、疼痛管理</td></tr>
+          <tr><td>心血管/肿瘤术后</td><td>用药依从、运动处方、复发预警</td></tr>
+        </table>
+        <div class="badge-note">合规：仅收录公开权威指南，保留原文出处与发布机构，供引用与审计（evidence 字段）；与 OMOP 术语、临床指南构成 RAG grounding 三层知识源，避免"无依据"生成（呼应第六章）。</div>
+      </div>
+    </section>
+
+    <!-- ============ API ============ -->
+    <section id="v-api" class="hide">
+      <div class="card">
+        <h2>⑩ 接口与逻辑规则（开发文档）</h2>
+        <p class="sub">"前端零改动"约束下原接口契约不变，后端以 Agent 编排替换实现。以下为调用流程、接口概要、逻辑规则——与方案文档第十章、独立开发文档同源。</p>
+
+        <h4>10.1 原接口调用流程</h4>
+        <ol class="steplist">
+          <li><b>前端发起原契约请求</b>：POST/GET 原路径、原 DTO（无任何改动）。</li>
+          <li><b>routes / controller 命中原路由</b>：完全不变。</li>
+          <li><b>Service 适配器</b>：原 service 方法体内部改为调用 Skill 适配器，签名/返回类型不变。</li>
+          <li><b>Orchestrator 编排中枢</b>：解析意图 → 选定 Skill + 调度 MCP 组。</li>
+          <li><b>MCP Client 调度</b>：patient-data / rag / llm / assessment-engine / task-scheduler / notify。</li>
+          <li><b>Adapter 映射回原 DTO</b>：Zod 校验，字段逐一对齐旧版。</li>
+          <li><b>写库</b>：草稿 / 待审 / 生效态。</li>
+          <li><b>返回 JSON</b>：与旧版逐字段一致；新增 confidence/evidence/auditId 可选附加。</li>
+          <li><b>HITL 确认</b>：需确认类操作进入人工确认 → 生效 + 写 ai_agent_log。</li>
+        </ol>
+        <p class="note">四功能流程同构，仅 Skill 与 MCP 组合不同：计划=plan-generate(需HITL)；任务=task-orchestrate；计划评估=plan-assess；任务完成评估=task-completion-assess(低置信转人工)。</p>
+
+        <h4 class="mt">10.2 接口概要说明（四功能）</h4>
+        <table>
+          <tr><th>功能</th><th>方法/路径(原契约)</th><th>入参(不变)</th><th>出参(不变)</th><th>Agent 落点</th><th>契约冻结说明</th></tr>
+          <tr><td>健康管理计划</td><td>POST /health-plans</td><td>{patientId, baseInfo, period}</td><td>HealthPlan DTO</td><td>plan-generate</td><td>路径/字段/状态码全不变</td></tr>
+          <tr><td>健康管理任务</td><td>GET /health-plans/{planId}/tasks</td><td>{planId}</td><td>HealthTask[]</td><td>task-orchestrate</td><td>同上</td></tr>
+          <tr><td>计划评估</td><td>POST /assessments/plan</td><td>{planId, cycle}</td><td>PlanAssessment</td><td>plan-assess</td><td>同上</td></tr>
+          <tr><td>任务完成评估</td><td>POST /assessments/task-completion</td><td>{planId, cycle}</td><td>TaskCompletionAssessment</td><td>task-completion-assess</td><td>同上</td></tr>
+        </table>
+        <p class="note">入参/出参结构完全复用；新增 confidence/evidence/auditId 为可选附加列，旧前端忽略即不影响。以"任务完成评估"为例：出参旧字段 taskId/status(done|pending|overdue|missing)；新增可选 confidence(0–1)/evidence/auditId，绝不进入旧前端必读路径。</p>
+        <h4 class="mt">10.2.3 错误码与状态码</h4>
+        <table>
+          <tr><th>HTTP</th><th>业务码</th><th>含义</th><th>前端处理</th></tr>
+          <tr><td>200</td><td>0</td><td>成功（Agent 或旧实现）</td><td>正常</td></tr>
+          <tr><td>422</td><td>E_VALIDATE</td><td>DTO / Zod 映射失败</td><td>原错误流</td></tr>
+          <tr><td>500</td><td>E_MCP_TIMEOUT</td><td>MCP 超时，已回退</td><td>重试 / 提示</td></tr>
+          <tr><td>202</td><td>E_HITL</td><td>已转人工，待确认</td><td>显示"待审核"</td></tr>
+        </table>
+        <p class="note">契约冻结红线：❌ 不改 routes 路径/方法/字段名与类型；❌ 不要求前端新增请求头或参数；✅ 仅改 service 方法体内部；✅ 仅可追加可选字段。</p>
+
+        <h4 class="mt">10.3 逻辑规则（开发需实现）</h4>
+        <table>
+          <tr><th>ID</th><th>域</th><th>触发</th><th>算法 / 判定</th><th>边界</th></tr>
+          <tr><td>R1</td><td>契约冻结</td><td>所有请求</td><td>仅改 service 内部，路由/DTO 不变</td><td>见 10.2.4</td></tr>
+          <tr><td>R2</td><td>任务完成判定</td><td>定时/手动</td><td>用药=回执/运动=步数≥3000/监测=设备/自报=表单；缺失→待补录，逾期→未完成</td><td>四类口径</td></tr>
+          <tr><td>R3</td><td>处方补入</td><td>用药回执缺失</td><td>提醒补入→24h宽限→补入判完成/超期判未完成</td><td>见 8.1.2</td></tr>
+          <tr><td>R4</td><td>依从性权重</td><td>周期结算</td><td>A7=Σ(Ai×Wi)/ΣWi，缺失类型不进分母</td><td>可配置</td></tr>
+          <tr><td>R5</td><td>幻觉防控</td><td>生成/抽取</td><td>无 RAG 命中→拒答；实体 conf&lt;0.90→转人工</td><td>见第六章</td></tr>
+          <tr><td>R6</td><td>健康看板</td><td>渲染</td><td>重点监控+化验分层；结论卡含完成度/达成率/归因/建议</td><td>见第八章</td></tr>
+          <tr><td>R7</td><td>审计</td><td>每次判定</td><td>写 ai_agent_log(input/output/conf/operator)</td><td>21 CFR Part 11</td></tr>
+        </table>
+        <p class="note">R4 默认权重：用药0.25/监测0.20/随访0.15/运动生活0.15/宣教0.10/其他0.15。R2 时间窗到期仍未判完成→overdue；缺失且在宽限内→missing（待补录）。</p>
+      </div>
+    </section>
+
+    <!-- ============ CROSS ============ -->
+    <section id="v-cross" class="hide">
+      <div class="grid g3">
+        <div class="card">
+          <h2>HITL · 人工确认</h2>
+          <p class="sub">关键动作状态机：AI 只出"建议+证据"，必须经人确认。</p>
+          <div class="flow" style="flex-direction:column;align-items:stretch">
+            <div class="node agent"><h4>草稿 / 待审</h4><p>Agent 生成，未生效</p></div>
+            <div class="arrow" style="justify-content:center">▼</div>
+            <div class="node fixed"><h4>人工确认 / 退回</h4><p>复用既有审批接口</p></div>
+            <div class="arrow" style="justify-content:center">▼</div>
+            <div class="node mcp"><h4>生效 / 留痕</h4><p>写库 + 审计</p></div>
+          </div>
+          <div class="badge-note">合规红线：AI 不替代医护判定责任；所有输出可解释、可审计、可人工否决。</div>
+        </div>
+        <div class="card">
+          <h2>审计留痕 · ai_agent_log</h2>
+          <p class="sub">满足 §15 / 21 CFR Part 11。</p>
+          <table>
+            <tr><th>字段</th><th>示例</th></tr>
+            <tr><td>skill</td><td>plan-generate</td></tr>
+            <tr><td>input_hash</td><td>a3f9…</td></tr>
+            <tr><td>output_ref</td><td>HealthPlan#5821</td></tr>
+            <tr><td>model</td><td>local-llm / qwen2.5</td></tr>
+            <tr><td>confidence</td><td>0.91</td></tr>
+            <tr><td>reviewer</td><td>Dr. Li（确认）</td></tr>
+            <tr><td>ts</td><td>2026-10-13 10:21:08</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h2>灰度回滚 · feature flag</h2>
+          <p class="sub">每功能独立开关，新旧双跑 diff，秒级回滚。</p>
+          <div class="row" style="justify-content:space-between">
+            <div><div class="stat">plan-generate</div><div class="switch on" onclick="toggle(this)"><i></i></div><span class="stat"> Agent</span></div>
+            <div><div class="stat">task-orchestrate</div><div class="switch on" onclick="toggle(this)"><i></i></div><span class="stat"> Agent</span></div>
+          </div>
+          <div class="row mt" style="justify-content:space-between">
+            <div><div class="stat">plan-assess</div><div class="switch on" onclick="toggle(this)"><i></i></div><span class="stat"> Agent</span></div>
+            <div><div class="stat">task-completion-assess</div><div class="switch on" onclick="toggle(this)"><i></i></div><span class="stat"> Agent</span></div>
+          </div>
+          <div class="badge-note">开关关闭即回退旧"规则/人工"路径；前端无感知。双跑期间对比 AI 与旧输出差异做 golden 测试。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GUARD ============ -->
+    <section id="v-guard" class="hide">
+      <h2>🛡 AI 幻觉防控</h2>
+      <p class="sub">原则：AI 只说有依据的话，每句话可验证。所有防控落在后端编排层与 MCP 工具约束，前端零改动。</p>
+      <div class="grid g2">
+        <div class="card">
+          <h3>分层防线</h3>
+          <table>
+            <tr><th>层</th><th>机制</th><th>落点</th></tr>
+            <tr><td>1 · RAG</td><td>先检索再生成，无上下文则「无依据」</td><td>rag MCP（指南/OMOP）</td></tr>
+            <tr><td>2 · 工具调用</td><td>模型只调工具拿真实值，不凭空产出</td><td>patient-data / 对话录入</td></tr>
+            <tr><td>3 · 结构化+校验</td><td>Zod + 生理区间校验</td><td>血糖 0–50 mmol/L 等</td></tr>
+            <tr><td>4 · 置信+证据</td><td>每输出带 confidence/evidence</td><td>已有字段</td></tr>
+            <tr><td>5 · HITL</td><td>草稿待确认</td><td>状态机</td></tr>
+            <tr><td>6 · 提示兜底</td><td>无依据明确告知，禁编造</td><td>系统提示词</td></tr>
+            <tr><td>7 · 审计回归</td><td>留痕抽检反哺</td><td>ai_agent_log</td></tr>
+          </table>
+          <div class="badge-note">对话录入：模型只抽取「餐前血糖 5.1」等实体并映射字段，不创作数值；写入经生理区间校验。</div>
+        </div>
+        <div class="card">
+          <h3>阈值表（自动放行 vs 转人工）</h3>
+          <table>
+            <tr><th>场景</th><th>条件</th><th>处理</th></tr>
+            <tr><td>计划生成</td><td>conf ≥ 0.85</td><td>出草稿待 HITL</td></tr>
+            <tr><td>实体抽取</td><td>conf ≥ 0.90</td><td>自动落库</td></tr>
+            <tr><td>知识检索</td><td>无相关块</td><td>答「无依据」，禁编造</td></tr>
+            <tr><td>异常判定</td><td>越生理阈值</td><td>预警 + HITL</td></tr>
+            <tr><td>上线门槛</td><td>采纳率 ≥ 80%</td><td>可放量</td></tr>
+          </table>
+          <div class="badge-note">阈值可配置；低于阈值一律不自动放行，转人工复核或拒答。</div>
+        </div>
+      </div>
+      <div class="card mt">
+        <h3>▸ 交互演示</h3>
+        <div class="row">
+          <button class="btn" onclick="genGuard('noctx')">🛡 无依据 → 拒答</button>
+          <button class="btn" onclick="genGuard('lowconf')">🛡 低置信 → 转人工</button>
+          <button class="btn ghost" onclick="genGuard('reset')">↺ 重置</button>
+          <span class="stat" id="gdStat"></span>
+        </div>
+        <div id="gdOut" class="chat hide"></div>
+        <p class="note">演示说明：① 无依据场景——用户问了知识库没有的问题，Agent 检索未命中，直接告知「无依据」而非编造；② 低置信场景——实体抽取 confidence 0.62 低于 0.90 阈值，自动转为人工复核，不自动落库。</p>
+      </div>
+    </section>
+
+    <div class="footer">原型 v2 由产品战略团队生成 · 依据《全病程管理系统 AI-Agent 改造方案》2026-10-13 · 所有数据与图表均为本地 mock，仅用于评审演示。</div>
+  </main>
+</div>
+
+<script>
+  const nav = document.getElementById('nav');
+  nav.addEventListener('click', e=>{
+    const li = e.target.closest('li[data-v]'); if(!li) return;
+    [...nav.children].forEach(n=>n.classList && n.classList.remove('active'));
+    li.classList.add('active');
+    document.querySelectorAll('main section').forEach(s=>s.classList.add('hide'));
+    document.getElementById('v-'+li.dataset.v).classList.remove('hide');
+    if(li.dataset.v==='dashboard'){ drawTrend(); drawDonut(); }
+  });
+
+  function setSteps(container, n){
+    [...container.querySelectorAll('.step')].forEach(st=>{
+      const s = +st.dataset.s;
+      st.classList.remove('run','done');
+      if(s < n) st.classList.add('done');
+      else if(s === n) st.classList.add('run');
+    });
+  }
+  const sleep = ms => new Promise(r=>setTimeout(r,ms));
+
+  async function runArch(){
+    const c = document.getElementById('archFlow');
+    const stat = document.getElementById('archStat');
+    for(let i=1;i<=6;i++){ setSteps(c,i); stat.textContent = '执行步骤 '+i+'/6 …'; await sleep(420); }
+    stat.textContent = '完成：前端收到的 JSON 与旧版一致 ✓';
+  }
+
+  async function genPlan(){
+    const c = document.getElementById('planSteps');
+    const btn = document.getElementById('planBtn');
+    const out = document.getElementById('planOut');
+    btn.disabled = true; out.classList.add('hide');
+    for(let i=1;i<=4;i++){ setSteps(c,i); await sleep(520); }
+    out.classList.remove('hide'); btn.disabled = false;
+  }
+  function confirmPlan(){ document.getElementById('planConfirmStat').innerHTML = '<span class="pill green">已确认生效 · 已写入 ai_agent_log</span>'; }
+  function rejectPlan(){ document.getElementById('planConfirmStat').innerHTML = '<span class="pill red">已退回 · 保留草稿</span>'; }
+
+  async function genTask(){
+    const btn = document.getElementById('taskBtn');
+    const out = document.getElementById('taskOut');
+    const stat = document.getElementById('taskStat');
+    btn.disabled = true; out.classList.add('hide'); stat.textContent='拆解中…';
+    await sleep(900); out.classList.remove('hide');
+    btn.disabled = false; stat.textContent='已拆解 5 项任务并写入 HealthTask ✓';
+  }
+
+  async   function genTaskDone(){
+    const out = document.getElementById('tdOut');
+    const stat = document.getElementById('tdStat');
+    stat.textContent='采集数据源并匹配判定规则…'; out.classList.add('hide');
+    await sleep(900); out.classList.remove('hide'); stat.textContent='判定完成 ✓';
+  }
+
+  const TD_AUTO=[
+    {name:'用药提醒',type:'用药',win:'每日 08:00/19:00',after:'y'},
+    {name:'血糖监测',type:'监测',win:'每周≥4次',after:'p'},
+    {name:'步行运动',type:'运动',win:'每日',after:'n'},
+    {name:'线下随访',type:'随访',win:'第4周',after:'y'},
+    {name:'宣教',type:'宣教',win:'第1周',after:'y'},
+    {name:'饮食记录',type:'自报',win:'每日',after:'m'},
+    {name:'居家血压',type:'无设备',win:'每日',after:'m'}
+  ];
+  async function autoTriggerDone(){
+    const out=document.getElementById('tdOut');
+    const board=document.getElementById('tdBoard');
+    const stat=document.getElementById('tdStat');
+    out.classList.remove('hide');
+    stat.textContent='等待任务调度 Server 触发（时间窗到期）…';
+    await sleep(800);
+    stat.textContent='⏰ 时间窗到期 → 任务调度触发 task-completion-assess';
+    await sleep(800);
+    const rows=TD_AUTO.map((t,i)=>`<tr><td>${t.name}</td><td>${t.type}</td><td>${t.win}</td><td><span style="color:#8c8c8c">● 监测中</span></td><td id="td-${i}">—</td></tr>`).join('');
+    board.innerHTML=`<table><tr><th>任务</th><th>类型</th><th>时间窗</th><th>触发前</th><th>触发后（回写）</th></tr>${rows}</table>`;
+    for(let i=0;i<TD_AUTO.length;i++){
+      const t=TD_AUTO[i]; await sleep(350);
+      const el=document.getElementById('td-'+i);
+      if(!el) continue;
+      if(t.after==='y'){ el.innerHTML=`<span class="done-badge y">已完成</span>`; }
+      else if(t.after==='m'){ el.innerHTML=`<span class="done-badge m">待补录</span>`; }
+      else if(t.after==='p'){ el.innerHTML=`<span class="done-badge p">部分</span> <span class="act"><button class="mini" onclick="completeTask(${i},'manual')">手动补齐</button><button class="mini ghost" onclick="completeTask(${i},'auto')">自动补齐</button></span>`; }
+      else { el.innerHTML=`<span class="done-badge n">未完成</span> <span class="act"><button class="mini" onclick="completeTask(${i},'manual')">手动完成</button><button class="mini ghost" onclick="completeTask(${i},'auto')">自动完成</button></span>`; }
+    }
+    stat.textContent='✅ 自动判定完成，状态已回写任务表（前端拉取即见）。未完成/部分任务可用上方按钮手动或自动完成。';
+  }
+
+  // 未完成任务：手动完成 或 自动完成
+  function completeTask(i, mode){
+    const el=document.getElementById('td-'+i);
+    if(!el) return;
+    if(mode==='manual'){
+      el.innerHTML=`<span class="done-badge y">已完成</span><div class="ev">手动：用户在 App 点"完成"提交回执（前端原按钮，契约不变）→ Agent 据回执判定</div>`;
+    } else {
+      el.innerHTML=`<span class="done-badge y">已完成</span><div class="ev">自动：设备回执/数据到达 → 任务调度触发 task-completion-assess → 判定完成并回写</div>`;
+    }
+  }
+
+  // 对话式任务完成：读库列出未完成任务 → 解析自由文本 → 结构化入库
+  const CHAT_INCOMPLETE=[
+    {task:'血糖监测', status:'部分', detail:'本周 3/4 次'},
+    {task:'步行运动', status:'未完成', detail:'今日 1100/3000 步'},
+    {task:'饮食记录', status:'待补录', detail:'尚未提交'}
+  ];
+  function chatReset(){ document.getElementById('chatBox').innerHTML=''; document.getElementById('chatStore').classList.add('hide'); }
+  async function chatStep(n){
+    const box=document.getElementById('chatBox');
+    if(n===1){
+      box.innerHTML += `<div class="msg user">我：有哪些未完成任务？</div>`;
+      await sleep(600);
+      const items=CHAT_INCOMPLETE.map(t=>`「${t.task}」(${t.status}，${t.detail})`).join('、');
+      box.innerHTML += `<div class="msg agent">AI-Agent：已读取 HealthTask 表，当前未完成/未达标任务共 ${CHAT_INCOMPLETE.length} 项：${items}。请提供缺失数据，我可自动记录并回写状态。</div>`;
+      box.scrollTop=box.scrollHeight;
+    }
+    if(n===2){
+      box.innerHTML += `<div class="msg user">我：餐前血糖 5.1，餐后血糖 7</div>`;
+      await sleep(600);
+      box.innerHTML += `<div class="msg agent">AI-Agent：识别到「体征录入」意图 → 实体抽取：餐前血糖=5.1 mmol/L、餐后血糖=7.0 mmol/L → 映射到"血糖监测"任务 → 写入体征表（confidence 0.95，待医护确认）；该任务本周达标次数 3→4，状态将更新为已完成。</div>`;
+      box.scrollTop=box.scrollHeight;
+      const tbl=document.getElementById('storeTbl');
+      tbl.innerHTML=`<tr><th>字段</th><th>值</th><th>映射目标</th></tr>
+        <tr><td>metric_type</td><td>空腹血糖</td><td>HealthMetric.type</td></tr>
+        <tr><td>value</td><td>5.1</td><td>HealthMetric.value</td></tr>
+        <tr><td>metric_type</td><td>餐后2h血糖</td><td>HealthMetric.type</td></tr>
+        <tr><td>value</td><td>7.0</td><td>HealthMetric.value</td></tr>
+        <tr><td>source</td><td>对话自报（LLM 抽取）</td><td>HealthMetric.source</td></tr>
+        <tr><td>confidence</td><td>0.95</td><td>ai_agent_log</td></tr>`;
+      document.getElementById('storeEv').textContent='写入链路：LLM 意图识别(NLU) → 实体抽取(餐前/餐后/数值) → 字段映射到原 DTO/表 → 落库 HealthMetric + 回写"血糖监测"任务状态 + ai_agent_log 留痕。前端无需改动，仅新增对话入口通道。';
+      document.getElementById('chatStore').classList.remove('hide');
+    }
+  }
+
+  function drawTrend(){
+    const cv = document.getElementById('trendCv'); if(!cv) return;
+    const ctx = cv.getContext('2d'); const W=cv.width,H=cv.height;
+    ctx.clearRect(0,0,W,H);
+    const gl=40, gt=16, gb=30, gr=12;
+    const weeks=12;
+    const glu=[8.2,8.0,7.8,7.6,7.5,7.4,7.3,7.6,7.7,7.5,7.4,7.2];
+    const sys=[150,148,146,145,143,142,141,144,145,142,140,139];
+    const x=i=> gl + i*(W-gl-gr)/(weeks-1);
+    const yG=v=> gt + (9-v)/(9-4)*(H-gt-gb);
+    const yS=v=> gt + (155-v)/(155-130)*(H-gt-gb);
+    ctx.strokeStyle='#eef0f4'; ctx.lineWidth=1;
+    for(let g=0;g<=4;g++){ const y=gt+g*(H-gt-gb)/4; ctx.beginPath(); ctx.moveTo(gl,y); ctx.lineTo(W-gr,y); ctx.stroke(); }
+    ctx.strokeStyle='#1677ff'; ctx.lineWidth=2; ctx.beginPath();
+    glu.forEach((v,i)=>{ const x1=x(i),y1=yG(v); i?ctx.lineTo(x1,y1):ctx.moveTo(x1,y1); });
+    ctx.stroke();
+    ctx.strokeStyle='#ff4d4f'; ctx.lineWidth=2; ctx.beginPath();
+    sys.forEach((v,i)=>{ const x1=x(i),y1=yS(v); i?ctx.lineTo(x1,y1):ctx.moveTo(x1,y1); });
+    ctx.stroke();
+    ctx.fillStyle='#646a73'; ctx.font='10px sans-serif'; ctx.textAlign='center';
+    for(let i=0;i<weeks;i+=2){ ctx.fillText('W'+(i+1), x(i), H-10); }
+    ctx.textAlign='right'; ctx.fillStyle='#1677ff'; ctx.fillText('血糖', gl-4, gt+8); ctx.fillStyle='#ff4d4f'; ctx.fillText('血压', gl-4, gt+20);
+  }
+
+  function drawDonut(){
+    const cv = document.getElementById('donutCv'); if(!cv) return;
+    const ctx = cv.getContext('2d'); const W=cv.width,H=cv.height,cx=W/2,cy=H/2,R=70;
+    const data=[{v:3,c:'#52c41a'},{v:1,c:'#faad14'},{v:1,c:'#ff4d4f'}];
+    const total=data.reduce((s,d)=>s+d.v,0);
+    let a=-Math.PI/2;
+    data.forEach(d=>{ const slice=d.v/total*2*Math.PI;
+      ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,R,a,a+slice); ctx.closePath();
+      ctx.fillStyle=d.c; ctx.fill(); a+=slice; });
+    ctx.beginPath(); ctx.arc(cx,cy,R*0.55,0,7); ctx.fillStyle='#fff'; ctx.fill();
+    ctx.fillStyle='#1f2329'; ctx.font='13px sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle';
+    ctx.fillText('71.75%', cx, cy);
+  }
+
+  async function genPlanAssess(){
+    const stat = document.getElementById('paStat');
+    const radar = document.getElementById('paRadarBox');
+    const report = document.getElementById('paReport');
+    stat.textContent='聚合多源数据并评估中…';
+    await sleep(900);
+    radar.classList.remove('hide'); report.classList.remove('hide');
+    drawRadar(); stat.textContent='评估完成 ✓';
+  }
+  function drawRadar(){
+    const cv = document.getElementById('paRadar'); if(!cv) return;
+    const ctx = cv.getContext('2d');
+    const W=cv.width,H=cv.height,cx=W/2,cy=H/2,R=110;
+    const labels=['目标达成','依从性','指标控制','任务完成','风险监测','宣教掌握','满意度'];
+    const vals=[78,68,74,80,85,70,82];
+    const N=labels.length;
+    ctx.clearRect(0,0,W,H);
+    ctx.strokeStyle='#e6e9ef'; ctx.fillStyle='#646a73'; ctx.font='11px sans-serif'; ctx.textAlign='center';
+    for(let r=1;r<=4;r++){
+      ctx.beginPath();
+      for(let i=0;i<N;i++){ const a=-Math.PI/2+i*2*Math.PI/N; const rr=R*r/4;
+        const x=cx+rr*Math.cos(a),y=cy+rr*Math.sin(a); i?ctx.lineTo(x,y):ctx.moveTo(x,y);}
+      ctx.closePath(); ctx.stroke();
+    }
+    ctx.strokeStyle='#e6e9ef';
+    for(let i=0;i<N;i++){ const a=-Math.PI/2+i*2*Math.PI/N;
+      ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(cx+R*Math.cos(a),cy+R*Math.sin(a)); ctx.stroke();
+      const lx=cx+(R+18)*Math.cos(a), ly=cy+(R+18)*Math.sin(a);
+      ctx.fillText(labels[i], lx, ly+4);
+    }
+    ctx.beginPath();
+    for(let i=0;i<N;i++){ const a=-Math.PI/2+i*2*Math.PI/N; const rr=R*vals[i]/100;
+      const x=cx+rr*Math.cos(a),y=cy+rr*Math.sin(a); i?ctx.lineTo(x,y):ctx.moveTo(x,y);}
+    ctx.closePath();
+    ctx.fillStyle='rgba(22,119,255,.18)'; ctx.strokeStyle='#1677ff'; ctx.lineWidth=2; ctx.fill(); ctx.stroke();
+    ctx.fillStyle='#1677ff';
+    for(let i=0;i<N;i++){ const a=-Math.PI/2+i*2*Math.PI/N; const rr=R*vals[i]/100;
+      ctx.beginPath(); ctx.arc(cx+rr*Math.cos(a),cy+rr*Math.sin(a),3,0,7); ctx.fill();}
+  }
+
+  async function genTaskAssess(){
+    const btn = document.getElementById('taStat');
+    const out = document.getElementById('taOut');
+    btn.textContent='采集中…'; out.classList.add('hide');
+    await sleep(900); out.classList.remove('hide'); btn.textContent='评估完成 ✓';
+  }
+
+  async function genAlert(){
+    const out = document.getElementById('alOut');
+    const stat = document.getElementById('alStat');
+    stat.textContent='监测指标流…'; out.classList.add('hide');
+    await sleep(900); out.classList.remove('hide'); stat.textContent='发现 3 条预警 ✓';
+  }
+
+  function toggle(el){ el.classList.toggle('on'); }
+
+  async function genGuard(mode){
+    const out=document.getElementById('gdOut'); const stat=document.getElementById('gdStat');
+    if(mode==='reset'){ out.classList.add('hide'); out.innerHTML=''; stat.textContent=''; return; }
+    out.classList.remove('hide'); out.innerHTML='';
+    if(mode==='noctx'){
+      stat.textContent='检索 rag MCP 知识库…';
+      out.innerHTML += `<div class="msg user">用户：这款降压药和我的降糖药一起吃会有什么罕见相互作用？</div>`;
+      await sleep(700);
+      out.innerHTML += `<div class="msg agent">AI-Agent：检索 rag MCP → 命中 0 条相关指南/药品相互作用证据块。</div>`;
+      await sleep(500);
+      out.innerHTML += `<div class="msg agent">⚠️ 无依据：现有知识库无法确认该相互作用，为避免误导，我不生成推测内容。建议由医师或药师核对药品说明书，或咨询您的主治医生。</div>`;
+      out.scrollTop=out.scrollHeight; stat.textContent='已拒答（未编造）✓';
+    } else {
+      stat.textContent='抽取实体并计算置信度…';
+      out.innerHTML += `<div class="msg user">用户：我今天的血压大概还行，心率也正常</div>`;
+      await sleep(700);
+      out.innerHTML += `<div class="msg agent">AI-Agent：实体抽取 → 血压=模糊（"大概还行"）、心率=模糊（"正常"）；confidence=0.62（＜阈值 0.90）。</div>`;
+      await sleep(500);
+      out.innerHTML += `<div class="msg agent">⚠️ 低置信：实体值不明确、依据不足，已转人工复核，不自动落库。请补充具体数值（如"血压 128/82，心率 76"），或由医护确认后写入。</div>`;
+      out.scrollTop=out.scrollHeight; stat.textContent='已转人工复核 ✓';
+    }
+  }
+</script>
+</body>
+</html>

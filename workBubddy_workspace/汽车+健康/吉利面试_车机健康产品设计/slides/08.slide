@@ -1,0 +1,61 @@
+const p = [
+  ['P1', '健康关注者', '主动管理、爱运动'],
+  ['P2', '疲劳通勤者', '长途 / 高频通勤'],
+  ['P3', '慢病驾驶者', '高血压 / 糖尿病稳定期'],
+  ['P4', '一级预防', '未病先防、家族史关注'],
+  ['P5', '二级预防', '早筛复查、术后随访'],
+  ['P6', '私家车主', '家庭出行主力'],
+  ['P7', '职业司机', '货运 / 出租 / 物流'],
+  ['P8', '网约车司机', '平台营运、接单高峰'],
+];
+const s = [
+  ['S1', '长时间通勤者', '仪表+HUD 疲劳提示'],
+  ['S2', '驻车小憩者', '座椅放平+静谧模式'],
+  ['S3', '家庭健康管理者', '家庭账号+用药提醒'],
+  ['S4', '带病驾驶者', '趋势卡+转诊入口'],
+  ['S5', '高频营运司机', '语音免操作+大按钮'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>02 / 产品形态与用户</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>八类优先画像 + 车机场景新增五类</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 36 }}>
+      <Box style={{ width: 700, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 15, color: '#1F2933', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.2 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 6 }}
+          cells={[
+            [
+              { text: '优先级', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '画像', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '特征', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            ],
+            ...p,
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#168A9C' }}>车机场景新增画像</Text>
+        {s.map((it, i) => (
+          <Box key={i} style={{ height: 82, flexDirection: 'row', gap: 12, background: '#EAF0F8', borderRadius: 6, padding: 10, alignItems: 'center' }}>
+            <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#0B3C8C', width: 30 }}>{it[0]}</Text>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1F2933' }}>{it[1]}</Text>
+              <Text style={{ fontSize: 12, color: '#5B6B7B', marginTop: 2 }}>{it[2]}</Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>08 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

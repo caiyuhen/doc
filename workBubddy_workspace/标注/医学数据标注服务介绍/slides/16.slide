@@ -1,0 +1,82 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>团队规模与分工</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 560, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 8 }}>HOSPITAL PARTNERS · 示例</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.5, marginBottom: 14 }}>
+                3 家三甲医院；涉及影像科、病理科、呼吸科、乳腺科、肿瘤科等专业方向。
+            </Text>
+            <Box style={{ width: '100%', height: 330, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 6 }}>
+                <Table
+                    style={{ width: '100%', height: 314 }}
+                    defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#33535B' }}
+                    defaultCellStyle={{ border: { bottom: { width: 1, color: '#D5E0DE' } } }}
+                    cells={[
+                        [
+                            { text: '医院团队职级', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '总人数', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '实际可投入', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                        ],
+                        [{ text: '主任', textStyle: { bold: true, color: '#142D33' } }, '14', { text: '4', textStyle: { bold: true, color: '#12505A' } }],
+                        [{ text: '副主任', textStyle: { bold: true, color: '#142D33' } }, '24', { text: '8', textStyle: { bold: true, color: '#12505A' } }],
+                        [{ text: '主治', textStyle: { bold: true, color: '#142D33' } }, '32', { text: '15', textStyle: { bold: true, color: '#12505A' } }],
+                        [{ text: '副主治', textStyle: { bold: true, color: '#142D33' } }, '41', { text: '20', textStyle: { bold: true, color: '#12505A' } }],
+                        [{ text: '住院医', textStyle: { bold: true, color: '#142D33' } }, '80', { text: '30', textStyle: { bold: true, color: '#12505A' } }],
+                    ]}
+                />
+            </Box>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', marginTop: 12 }}>人员信息概括呈现，不含个人名单</Text>
+        </Box>
+
+        <Box style={{ width: 560, flexDirection: 'column', gap: 16 }}>
+            <Box style={{ width: '100%', height: 250, flexDirection: 'column' }}>
+                <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 8 }}>MEDICAL SCHOOL · 示例</Text>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.5, marginBottom: 10 }}>
+                    2 所医学院；临床医学、医学影像学、生物医学工程、公共卫生等专业。
+                </Text>
+                <Box style={{ width: '100%', height: 146, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 4 }}>
+                    <Table
+                        style={{ width: '100%', height: 136 }}
+                        defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#33535B' }}
+                        defaultCellStyle={{ border: { bottom: { width: 1, color: '#D5E0DE' } } }}
+                        cells={[
+                            [
+                                { text: '医学院类别', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                                { text: '总人数', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                                { text: '实际可投入', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            ],
+                            [{ text: '教授', textStyle: { bold: true, color: '#142D33' } }, '8', { text: '2', textStyle: { bold: true, color: '#12505A' } }],
+                            [{ text: '教师', textStyle: { bold: true, color: '#142D33' } }, '25', { text: '10', textStyle: { bold: true, color: '#12505A' } }],
+                            [{ text: '学生', textStyle: { bold: true, color: '#142D33' } }, '120', { text: '40', textStyle: { bold: true, color: '#12505A' } }],
+                        ]}
+                    />
+                </Box>
+            </Box>
+
+            <Box style={{ width: '100%', height: 226, flexDirection: 'column' }}>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, fontWeight: 'bold', color: '#142D33', marginBottom: 12 }}>项目分工与责任归属</Text>
+                {[
+                    ['初标', '影像科 / 临床科室医师，考核通过后上岗'],
+                    ['复核', '主治及以上医师，100% 逐层盲审'],
+                    ['专家仲裁', '副主任及以上专家，争议工单终裁'],
+                    ['项目管理', '专职项目经理，进度 / 口径 / 交付对接口'],
+                ].map((r, i) => (
+                    <Box key={i} style={{ height: 44, flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #D5E0DE', gap: 16 }}>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, fontWeight: 'bold', color: '#12505A', width: 100 }}>{r[0]}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', flex: 1 }}>{r[1]}</Text>
+                    </Box>
+                ))}
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>15</Text>
+</Slide>

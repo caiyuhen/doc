@@ -1,0 +1,28 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 4 }} />
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 18 }}>CONTENTS</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 42, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>课程地图</Text>
+
+  <Box style={{ marginTop: 30, height: 1, background: '#E0E3E6' }} />
+  {[
+    { n: '01', t: '法规基准与角色定位', d: '现行 GCP · ICH E6(R3) · CRC 与 CRA 的本质区别', p: '03 — 04' },
+    { n: '02', t: '全周期职责与产出物', d: '六阶段职责地图 · 分工矩阵 · 交付物体系', p: '05 — 10' },
+    { n: '03', t: '全周期会议与交付准备', d: '会议地图 · 分阶段会议 · 会前会中会后闭环', p: '11 — 15' },
+    { n: '04', t: '关键注意事项', d: 'CRC / CRA 各六条红线 · 高发违规场景', p: '16 — 17 · 20' },
+    { n: '05', t: '合规硬要求', d: '合规高压线 · ALCOA+ · 审计轨迹', p: '18 — 19' },
+  ].map((it, i) => (
+    <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', height: 78, borderBottom: '1px solid #E0E3E6' }}>
+      <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 34, fontWeight: 'bold', color: '#B5C4DF', width: 88 }}>{it.n}</Text>
+      <Box style={{ width: 2, height: 38, background: '#5A7CB7', marginRight: 24 }} />
+      <Box style={{ flex: 1 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 22, fontWeight: 'bold', color: '#253649' }}>{it.t}</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#87909B', marginTop: 4 }}>{it.d}</Text>
+      </Box>
+      <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, color: '#425C86' }}>{it.p}</Text>
+    </Box>
+  ))}
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 18 }}>
+    全篇依据现行法规与项目 SOP；培训不构成医学判断或监管承诺。
+  </Text>
+</Slide>

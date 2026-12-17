@@ -1,0 +1,311 @@
+[2026-07-22 16:00:57] OMOP CDM Data Migration
+[2026-07-22 16:00:57]   Source: localhost:5432/omop_cdm_54.omop_cdm_54
+[2026-07-22 16:00:57]   Target: 192.168.0.214:5432/postgres.omop_cdm_54
+[2026-07-22 16:00:57]   Tables: concept_class, concept_cpt4, drug_strength, concept, concept_synonym, concept_relationship, concept_ancestor
+[2026-07-22 16:00:57] ============================================================
+[2026-07-22 16:00:57] Step 1: Creating schema on target database
+[2026-07-22 16:00:57]   FAILED: ERROR:  permission denied for database postgres
+
+[2026-07-22 16:00:57] FATAL: Failed to create schema
+[2026-07-22 16:02:17] OMOP CDM Data Migration
+[2026-07-22 16:02:17]   Source: localhost:5432/omop_cdm_54.omop_cdm_54
+[2026-07-22 16:02:17]   Target: 192.168.0.214:5432/omop_cdm_54.omop_cdm_54
+[2026-07-22 16:02:17]   Tables: concept_class, concept_cpt4, drug_strength, concept, concept_synonym, concept_relationship, concept_ancestor
+[2026-07-22 16:02:17] ============================================================
+[2026-07-22 16:02:17] Step 1: Creating schema on target database
+[2026-07-22 16:02:17]   Schema 'omop_cdm_54' created on target
+[2026-07-22 16:02:17] ============================================================
+[2026-07-22 16:02:17] Step 2: Dumping table schema from source and creating on target
+[2026-07-22 16:02:18]   Schema dumped to D:\d\sql\omop_schema.sql
+[2026-07-22 16:02:20]   Schema applied to target database
+[2026-07-22 16:02:20] ============================================================
+[2026-07-22 16:02:20] Step 3: Migrating data table by table
+[2026-07-22 16:02:20] 
+--- [1/7] Migrating: concept_class ---
+[2026-07-22 16:02:20]   Running: pg_dump concept_class | psql -> 192.168.0.214
+[2026-07-22 16:02:21]   FAILED (psql rc=3)
+[2026-07-22 16:02:21]   psql stderr: ERROR:  unrecognized configuration parameter "transaction_timeout"
+
+[2026-07-22 16:02:21]   pg_dump stderr: pg_dump: error: could not write to file: Broken pipe
+
+[2026-07-22 16:02:21] 
+--- [2/7] Migrating: concept_cpt4 ---
+[2026-07-22 16:02:21]   Running: pg_dump concept_cpt4 | psql -> 192.168.0.214
+[2026-07-22 16:02:22]   FAILED (psql rc=3)
+[2026-07-22 16:02:22]   psql stderr: ERROR:  unrecognized configuration parameter "transaction_timeout"
+
+[2026-07-22 16:02:22]   pg_dump stderr: pg_dump: error: could not write to file: Broken pipe
+
+[2026-07-22 16:02:22] 
+--- [3/7] Migrating: drug_strength ---
+[2026-07-22 16:02:22]   Running: pg_dump drug_strength | psql -> 192.168.0.214
+[2026-07-22 16:02:23]   FAILED (psql rc=3)
+[2026-07-22 16:02:23]   psql stderr: ERROR:  unrecognized configuration parameter "transaction_timeout"
+
+[2026-07-22 16:02:23]   pg_dump stderr: pg_dump: error: could not write to file: Broken pipe
+
+[2026-07-22 16:02:23] 
+--- [4/7] Migrating: concept ---
+[2026-07-22 16:02:23]   Running: pg_dump concept | psql -> 192.168.0.214
+[2026-07-22 16:02:23]   FAILED (psql rc=3)
+[2026-07-22 16:02:23]   psql stderr: ERROR:  unrecognized configuration parameter "transaction_timeout"
+
+[2026-07-22 16:02:23]   pg_dump stderr: pg_dump: error: could not write to file: Broken pipe
+
+[2026-07-22 16:02:23] 
+--- [5/7] Migrating: concept_synonym ---
+[2026-07-22 16:02:23]   Running: pg_dump concept_synonym | psql -> 192.168.0.214
+[2026-07-22 16:02:24]   FAILED (psql rc=3)
+[2026-07-22 16:02:24]   psql stderr: ERROR:  unrecognized configuration parameter "transaction_timeout"
+
+[2026-07-22 16:02:24]   pg_dump stderr: pg_dump: error: could not write to file: Broken pipe
+
+[2026-07-22 16:02:24] 
+--- [6/7] Migrating: concept_relationship ---
+[2026-07-22 16:02:24]   Running: pg_dump concept_relationship | psql -> 192.168.0.214
+[2026-07-22 16:02:25]   FAILED (psql rc=3)
+[2026-07-22 16:02:25]   psql stderr: ERROR:  unrecognized configuration parameter "transaction_timeout"
+
+[2026-07-22 16:02:25]   pg_dump stderr: pg_dump: error: could not write to file: Broken pipe
+
+[2026-07-22 16:02:25] 
+--- [7/7] Migrating: concept_ancestor ---
+[2026-07-22 16:02:25]   Running: pg_dump concept_ancestor | psql -> 192.168.0.214
+[2026-07-22 16:02:26]   FAILED (psql rc=3)
+[2026-07-22 16:02:26]   psql stderr: ERROR:  unrecognized configuration parameter "transaction_timeout"
+
+[2026-07-22 16:02:26]   pg_dump stderr: pg_dump: error: could not write to file: Broken pipe
+
+[2026-07-22 16:02:26] 
+============================================================
+[2026-07-22 16:02:26] All tables migrated in 6.3s (0.1 min)
+[2026-07-22 16:02:26] ============================================================
+[2026-07-22 16:02:26] Step 4: Verifying row counts
+[2026-07-22 16:02:27]   concept_class                  source=         336  target=           0  [MISMATCH]
+[2026-07-22 16:02:27]   concept_cpt4                   source=      15,640  target=           0  [MISMATCH]
+[2026-07-22 16:02:27]   drug_strength                  source=   2,568,222  target=           0  [MISMATCH]
+[2026-07-22 16:02:28]   concept                        source=   5,710,355  target=           0  [MISMATCH]
+[2026-07-22 16:02:29]   concept_synonym                source=   7,421,266  target=           0  [MISMATCH]
+[2026-07-22 16:02:34]   concept_relationship           source=  39,003,156  target=           0  [MISMATCH]
+[2026-07-22 16:02:45]   concept_ancestor               source= 145,311,199  target=           0  [MISMATCH]
+[2026-07-22 16:02:45] 
+  WARNING: Some tables have mismatched row counts!
+[2026-07-22 16:02:45] 
+Migration complete!
+[2026-07-22 16:04:40] ============================================================
+[2026-07-22 16:04:40] OMOP CDM Data Migration (Python COPY)
+[2026-07-22 16:04:40]   Source: localhost:5432/omop_cdm_54.omop_cdm_54
+[2026-07-22 16:04:40]   Target: 192.168.0.214:5432/omop_cdm_54.omop_cdm_54
+[2026-07-22 16:04:40]   Tables: concept_class, concept_cpt4, drug_strength, concept, concept_synonym, concept_relationship, concept_ancestor
+[2026-07-22 16:04:40] 
+Connecting to databases...
+[2026-07-22 16:04:40]   Both databases connected
+[2026-07-22 16:04:40] Step 1: Creating tables on target database
+[2026-07-22 16:04:41]   ERROR creating care_site: syntax error at or near "("
+LINE 2:     "care_site_id" integer(32) NOT NULL,
+                                  ^
+
+[2026-07-22 16:04:41] FATAL: Failed to create tables
+[2026-07-22 16:06:14] ============================================================
+[2026-07-22 16:06:14] OMOP CDM Data Migration (Python COPY)
+[2026-07-22 16:06:14]   Source: localhost:5432/omop_cdm_54.omop_cdm_54
+[2026-07-22 16:06:14]   Target: 192.168.0.214:5432/omop_cdm_54.omop_cdm_54
+[2026-07-22 16:06:14] Step 1: Creating schema and tables on target
+[2026-07-22 16:06:15]   Schema dumped and filtered (1928 lines)
+[2026-07-22 16:06:16]   psql errors: psql:D:/d/sql/omop_schema_filtered.sql:815: ERROR:  multiple primary keys for table "concept_name_cn_cache" are not allowed; psql:D:/d/sql/omop_schema_filtered.sql:823: ERROR:  multiple primary keys for table "care_site" are not allowed; psql:D:/d/sql/omop_schema_filtered.sql:831: ERROR:  multiple primary keys for table "condition_era" are not allowed
+[2026-07-22 16:06:16]   41 tables created on target
+[2026-07-22 16:06:16] 
+============================================================
+[2026-07-22 16:06:16] Step 2: Migrating data table by table
+[2026-07-22 16:06:17] 
+--- [1/7] concept_class ---
+[2026-07-22 16:06:17]   Exporting concept_class (336 rows)...
+[2026-07-22 16:06:17]   Exported 0.0 MB in 0.0s
+[2026-07-22 16:06:17]   Importing concept_class to target...
+[2026-07-22 16:06:17]   concept_class: 336 -> 336 [OK] export=0.0s import=0.0s total=0.1s
+[2026-07-22 16:06:17] 
+--- [2/7] concept_cpt4 ---
+[2026-07-22 16:06:17]   Exporting concept_cpt4 (15,640 rows)...
+[2026-07-22 16:06:17]   Exported 1.0 MB in 0.0s
+[2026-07-22 16:06:17]   Importing concept_cpt4 to target...
+[2026-07-22 16:06:18]   concept_cpt4: 15,640 -> 15,640 [OK] export=0.0s import=0.9s total=1.0s
+[2026-07-22 16:06:18] 
+--- [3/7] drug_strength ---
+[2026-07-22 16:06:18]   Exporting drug_strength (2,568,222 rows)...
+[2026-07-22 16:06:23]   Exported 165.1 MB in 4.6s
+[2026-07-22 16:06:23]   Importing drug_strength to target...
+[2026-07-22 16:08:53]   drug_strength: 2,568,222 -> 2,568,222 [OK] export=4.6s import=149.5s total=154.3s
+[2026-07-22 16:08:53] 
+--- [4/7] concept ---
+[2026-07-22 16:08:54]   Exporting concept (5,710,355 rows)...
+[2026-07-22 16:09:08]   Exported 772.6 MB in 13.7s
+[2026-07-22 16:09:08]   Importing concept to target...
+[2026-07-22 16:20:40]   concept: 5,710,355 -> 5,710,355 [OK] export=13.7s import=691.9s total=706.1s
+[2026-07-22 16:20:40] 
+--- [5/7] concept_synonym ---
+[2026-07-22 16:20:41]   Exporting concept_synonym (7,421,266 rows)...
+[2026-07-22 16:20:45]   Exported 553.1 MB in 4.5s
+[2026-07-22 16:20:45]   Importing concept_synonym to target...
+[2026-07-22 16:29:00]   concept_synonym: 7,421,266 -> 7,421,266 [OK] export=4.5s import=493.9s total=498.7s
+[2026-07-22 16:29:00] 
+--- [6/7] concept_relationship ---
+[2026-07-22 16:29:03]   Exporting concept_relationship (39,003,156 rows)...
+[2026-07-22 16:29:41]   Exported 2077.9 MB in 38.5s
+[2026-07-22 16:29:41]   Importing concept_relationship to target...
+[2026-07-22 16:56:53] ============================================================
+[2026-07-22 16:56:53] Batched migration for large tables
+[2026-07-22 16:56:53] 
+--- [1/2] concept_relationship ---
+[2026-07-22 16:56:58]   Total: 39,003,156 rows, batch_size=200,000
+[2026-07-22 16:57:00]   Batch 1: ERROR - relation "omop_cdm_54.concept_relationship" does not exist
+
+[2026-07-22 16:57:00]   FATAL: relation "omop_cdm_54.concept_relationship" does not exist
+
+[2026-07-22 16:57:00] 
+--- [2/2] concept_ancestor ---
+[2026-07-22 16:57:11]   Total: 145,311,199 rows, batch_size=200,000
+[2026-07-22 16:57:11]   FATAL: cursor "batch_cursor" already exists
+
+[2026-07-22 16:57:11] 
+============================================================
+[2026-07-22 16:57:11] Summary:
+[2026-07-22 16:57:11]   concept_relationship           FAILED
+[2026-07-22 16:57:11]   concept_ancestor               FAILED
+[2026-07-22 16:58:18] ============================================================
+[2026-07-22 16:58:18] Batched migration for large tables
+[2026-07-22 16:58:19] 
+--- [1/2] concept_relationship ---
+[2026-07-22 16:58:22]   Total: 39,003,156 rows, batch_size=200,000
+[2026-07-22 16:58:24]   Batch 1: ERROR - relation "omop_cdm_54.concept_relationship" does not exist
+
+[2026-07-22 16:58:24]   FATAL: relation "omop_cdm_54.concept_relationship" does not exist
+
+[2026-07-22 16:58:24] 
+--- [2/2] concept_ancestor ---
+[2026-07-22 16:58:33]   Total: 145,311,199 rows, batch_size=200,000
+[2026-07-22 16:58:34]   Batch 1: ERROR - relation "omop_cdm_54.concept_ancestor" does not exist
+
+[2026-07-22 16:58:34]   FATAL: relation "omop_cdm_54.concept_ancestor" does not exist
+
+[2026-07-22 16:58:34] 
+============================================================
+[2026-07-22 16:58:34] Summary:
+[2026-07-22 16:58:34]   concept_relationship           FAILED
+[2026-07-22 16:58:34]   concept_ancestor               FAILED
+[2026-07-22 17:00:51] ============================================================
+[2026-07-22 17:00:51] Batched migration for large tables
+[2026-07-22 17:00:52] 
+--- [1/2] concept_relationship ---
+[2026-07-22 17:00:54]   Total: 39,003,156 rows, batch_size=200,000
+[2026-07-22 17:03:01]   Batch 10: +200,000 | Total: 2,000,000/39,003,156 (5.1%) | rate=15824/s | ETA=39min
+[2026-07-22 17:05:04]   Batch 20: +200,000 | Total: 4,000,000/39,003,156 (10.3%) | rate=16006/s | ETA=36min
+[2026-07-22 17:07:04]   Batch 30: +200,000 | Total: 6,000,000/39,003,156 (15.4%) | rate=16246/s | ETA=34min
+[2026-07-22 17:09:03]   Batch 40: +200,000 | Total: 8,000,000/39,003,156 (20.5%) | rate=16393/s | ETA=32min
+[2026-07-22 17:10:59]   Batch 50: +200,000 | Total: 10,000,000/39,003,156 (25.6%) | rate=16543/s | ETA=29min
+[2026-07-22 17:12:59]   Batch 60: +200,000 | Total: 12,000,000/39,003,156 (30.8%) | rate=16574/s | ETA=27min
+[2026-07-22 17:14:57]   Batch 70: +200,000 | Total: 14,000,000/39,003,156 (35.9%) | rate=16621/s | ETA=25min
+[2026-07-22 17:16:59]   Batch 80: +200,000 | Total: 16,000,000/39,003,156 (41.0%) | rate=16586/s | ETA=23min
+[2026-07-22 17:18:58]   Batch 90: +200,000 | Total: 18,000,000/39,003,156 (46.2%) | rate=16614/s | ETA=21min
+[2026-07-22 17:21:00]   Batch 100: +200,000 | Total: 20,000,000/39,003,156 (51.3%) | rate=16595/s | ETA=19min
+[2026-07-22 17:23:02]   Batch 110: +200,000 | Total: 22,000,000/39,003,156 (56.4%) | rate=16577/s | ETA=17min
+[2026-07-22 17:25:01]   Batch 120: +200,000 | Total: 24,000,000/39,003,156 (61.5%) | rate=16588/s | ETA=15min
+[2026-07-22 17:27:03]   Batch 130: +200,000 | Total: 26,000,000/39,003,156 (66.7%) | rate=16575/s | ETA=13min
+[2026-07-22 17:29:00]   Batch 140: +200,000 | Total: 28,000,000/39,003,156 (71.8%) | rate=16609/s | ETA=11min
+[2026-07-22 17:30:59]   Batch 150: +200,000 | Total: 30,000,000/39,003,156 (76.9%) | rate=16623/s | ETA=9min
+[2026-07-22 17:32:58]   Batch 160: +200,000 | Total: 32,000,000/39,003,156 (82.0%) | rate=16635/s | ETA=7min
+[2026-07-22 17:34:57]   Batch 170: +200,000 | Total: 34,000,000/39,003,156 (87.2%) | rate=16646/s | ETA=5min
+[2026-07-22 17:36:56]   Batch 180: +200,000 | Total: 36,000,000/39,003,156 (92.3%) | rate=16658/s | ETA=3min
+[2026-07-22 17:38:54]   Batch 190: +200,000 | Total: 38,000,000/39,003,156 (97.4%) | rate=16668/s | ETA=1min
+[2026-07-22 17:39:55]   Batch 196: +3,156 | Total: 39,003,156/39,003,156 (100.0%) | rate=16663/s | ETA=0min
+[2026-07-22 17:39:56]   concept_relationship: 39,003,156 -> 39,003,156 [OK] in 2342s (39.0min)
+[2026-07-22 17:39:56] 
+--- [2/2] concept_ancestor ---
+[2026-07-22 17:40:05]   Total: 145,311,199 rows, batch_size=200,000
+[2026-07-22 17:40:54]   Batch 10: +200,000 | Total: 2,000,000/145,311,199 (1.4%) | rate=40894/s | ETA=58min
+[2026-07-22 17:41:42]   Batch 20: +200,000 | Total: 4,000,000/145,311,199 (2.8%) | rate=41010/s | ETA=57min
+[2026-07-22 17:42:31]   Batch 30: +200,000 | Total: 6,000,000/145,311,199 (4.1%) | rate=40968/s | ETA=57min
+[2026-07-22 17:43:20]   Batch 40: +200,000 | Total: 8,000,000/145,311,199 (5.5%) | rate=41032/s | ETA=56min
+[2026-07-22 17:44:09]   Batch 50: +200,000 | Total: 10,000,000/145,311,199 (6.9%) | rate=41013/s | ETA=55min
+[2026-07-22 17:44:58]   Batch 60: +200,000 | Total: 12,000,000/145,311,199 (8.3%) | rate=40936/s | ETA=54min
+[2026-07-22 17:45:48]   Batch 70: +200,000 | Total: 14,000,000/145,311,199 (9.6%) | rate=40743/s | ETA=54min
+[2026-07-22 17:46:37]   Batch 80: +200,000 | Total: 16,000,000/145,311,199 (11.0%) | rate=40819/s | ETA=53min
+[2026-07-22 17:47:25]   Batch 90: +200,000 | Total: 18,000,000/145,311,199 (12.4%) | rate=40912/s | ETA=52min
+[2026-07-22 17:48:13]   Batch 100: +200,000 | Total: 20,000,000/145,311,199 (13.8%) | rate=40995/s | ETA=51min
+[2026-07-22 17:49:01]   Batch 110: +200,000 | Total: 22,000,000/145,311,199 (15.1%) | rate=41021/s | ETA=50min
+[2026-07-22 17:49:52]   Batch 120: +200,000 | Total: 24,000,000/145,311,199 (16.5%) | rate=40898/s | ETA=49min
+[2026-07-22 17:50:40]   Batch 130: +200,000 | Total: 26,000,000/145,311,199 (17.9%) | rate=40910/s | ETA=49min
+[2026-07-22 17:51:29]   Batch 140: +200,000 | Total: 28,000,000/145,311,199 (19.3%) | rate=40900/s | ETA=48min
+[2026-07-22 17:52:15]   Batch 150: +200,000 | Total: 30,000,000/145,311,199 (20.6%) | rate=41096/s | ETA=47min
+[2026-07-22 18:08:06] ============================================================
+[2026-07-22 18:08:06] Resuming migration for concept_ancestor
+[2026-07-22 18:08:13]   Source total: 145,311,199 rows
+[2026-07-22 18:08:13]   Destination existing: 32,000,000 rows (22.0%)
+[2026-07-22 18:08:13]   Resuming from offset 32,000,000
+[2026-07-22 18:08:57]   Batch 10: +200,000 | Total: 34,000,000/145,311,199 (23.4%) | rate=45937/s | ETA=40min
+[2026-07-22 18:09:39]   Batch 20: +200,000 | Total: 36,000,000/145,311,199 (24.8%) | rate=46916/s | ETA=39min
+[2026-07-22 18:10:20]   Batch 30: +200,000 | Total: 38,000,000/145,311,199 (26.2%) | rate=47191/s | ETA=38min
+[2026-07-22 18:11:01]   Batch 40: +200,000 | Total: 40,000,000/145,311,199 (27.5%) | rate=47558/s | ETA=37min
+[2026-07-22 18:11:43]   Batch 50: +200,000 | Total: 42,000,000/145,311,199 (28.9%) | rate=47756/s | ETA=36min
+[2026-07-22 18:12:24]   Batch 60: +200,000 | Total: 44,000,000/145,311,199 (30.3%) | rate=47943/s | ETA=35min
+[2026-07-22 18:13:05]   Batch 70: +200,000 | Total: 46,000,000/145,311,199 (31.7%) | rate=48011/s | ETA=34min
+[2026-07-22 18:13:46]   Batch 80: +200,000 | Total: 48,000,000/145,311,199 (33.0%) | rate=48038/s | ETA=34min
+[2026-07-22 18:14:28]   Batch 90: +200,000 | Total: 50,000,000/145,311,199 (34.4%) | rate=48082/s | ETA=33min
+[2026-07-22 18:15:09]   Batch 100: +200,000 | Total: 52,000,000/145,311,199 (35.8%) | rate=48120/s | ETA=32min
+[2026-07-22 18:15:53]   Batch 110: +200,000 | Total: 54,000,000/145,311,199 (37.2%) | rate=47858/s | ETA=32min
+[2026-07-22 18:16:35]   Batch 120: +200,000 | Total: 56,000,000/145,311,199 (38.5%) | rate=47871/s | ETA=31min
+[2026-07-22 18:17:16]   Batch 130: +200,000 | Total: 58,000,000/145,311,199 (39.9%) | rate=47898/s | ETA=30min
+[2026-07-22 18:17:57]   Batch 140: +200,000 | Total: 60,000,000/145,311,199 (41.3%) | rate=47948/s | ETA=30min
+[2026-07-22 18:18:39]   Batch 150: +200,000 | Total: 62,000,000/145,311,199 (42.7%) | rate=47976/s | ETA=29min
+[2026-07-22 18:19:21]   Batch 160: +200,000 | Total: 64,000,000/145,311,199 (44.0%) | rate=47893/s | ETA=28min
+[2026-07-22 18:20:03]   Batch 170: +200,000 | Total: 66,000,000/145,311,199 (45.4%) | rate=47912/s | ETA=28min
+[2026-07-22 18:20:47]   Batch 180: +200,000 | Total: 68,000,000/145,311,199 (46.8%) | rate=47737/s | ETA=27min
+[2026-07-22 18:21:31]   Batch 190: +200,000 | Total: 70,000,000/145,311,199 (48.2%) | rate=47612/s | ETA=26min
+[2026-07-22 18:22:13]   Batch 200: +200,000 | Total: 72,000,000/145,311,199 (49.5%) | rate=47614/s | ETA=26min
+[2026-07-22 18:22:56]   Batch 210: +200,000 | Total: 74,000,000/145,311,199 (50.9%) | rate=47581/s | ETA=25min
+[2026-07-22 18:23:40]   Batch 220: +200,000 | Total: 76,000,000/145,311,199 (52.3%) | rate=47477/s | ETA=24min
+[2026-07-22 18:24:24]   Batch 230: +200,000 | Total: 78,000,000/145,311,199 (53.7%) | rate=47392/s | ETA=24min
+[2026-07-22 18:25:05]   Batch 240: +200,000 | Total: 80,000,000/145,311,199 (55.1%) | rate=47421/s | ETA=23min
+[2026-07-22 18:25:49]   Batch 250: +200,000 | Total: 82,000,000/145,311,199 (56.4%) | rate=47346/s | ETA=22min
+[2026-07-22 18:26:31]   Batch 260: +200,000 | Total: 84,000,000/145,311,199 (57.8%) | rate=47367/s | ETA=22min
+[2026-07-22 18:27:13]   Batch 270: +200,000 | Total: 86,000,000/145,311,199 (59.2%) | rate=47385/s | ETA=21min
+[2026-07-22 18:27:54]   Batch 280: +200,000 | Total: 88,000,000/145,311,199 (60.6%) | rate=47428/s | ETA=20min
+[2026-07-22 18:28:36]   Batch 290: +200,000 | Total: 90,000,000/145,311,199 (61.9%) | rate=47425/s | ETA=19min
+[2026-07-22 18:29:19]   Batch 300: +200,000 | Total: 92,000,000/145,311,199 (63.3%) | rate=47415/s | ETA=19min
+[2026-07-22 18:30:01]   Batch 310: +200,000 | Total: 94,000,000/145,311,199 (64.7%) | rate=47416/s | ETA=18min
+[2026-07-22 18:30:43]   Batch 320: +200,000 | Total: 96,000,000/145,311,199 (66.1%) | rate=47406/s | ETA=17min
+[2026-07-22 18:31:25]   Batch 330: +200,000 | Total: 98,000,000/145,311,199 (67.4%) | rate=47418/s | ETA=17min
+[2026-07-22 18:32:08]   Batch 340: +200,000 | Total: 100,000,000/145,311,199 (68.8%) | rate=47411/s | ETA=16min
+[2026-07-22 18:32:50]   Batch 350: +200,000 | Total: 102,000,000/145,311,199 (70.2%) | rate=47414/s | ETA=15min
+[2026-07-22 18:33:32]   Batch 360: +200,000 | Total: 104,000,000/145,311,199 (71.6%) | rate=47419/s | ETA=15min
+[2026-07-22 18:34:14]   Batch 370: +200,000 | Total: 106,000,000/145,311,199 (72.9%) | rate=47408/s | ETA=14min
+[2026-07-22 18:34:58]   Batch 380: +200,000 | Total: 108,000,000/145,311,199 (74.3%) | rate=47363/s | ETA=13min
+[2026-07-22 18:35:43]   Batch 390: +200,000 | Total: 110,000,000/145,311,199 (75.7%) | rate=47269/s | ETA=12min
+[2026-07-22 18:36:25]   Batch 400: +200,000 | Total: 112,000,000/145,311,199 (77.1%) | rate=47282/s | ETA=12min
+[2026-07-22 18:37:08]   Batch 410: +200,000 | Total: 114,000,000/145,311,199 (78.5%) | rate=47261/s | ETA=11min
+[2026-07-22 18:37:51]   Batch 420: +200,000 | Total: 116,000,000/145,311,199 (79.8%) | rate=47246/s | ETA=10min
+[2026-07-22 18:38:35]   Batch 430: +200,000 | Total: 118,000,000/145,311,199 (81.2%) | rate=47203/s | ETA=10min
+[2026-07-22 18:39:18]   Batch 440: +200,000 | Total: 120,000,000/145,311,199 (82.6%) | rate=47190/s | ETA=9min
+[2026-07-22 18:40:01]   Batch 450: +200,000 | Total: 122,000,000/145,311,199 (84.0%) | rate=47185/s | ETA=8min
+[2026-07-22 18:40:44]   Batch 460: +200,000 | Total: 124,000,000/145,311,199 (85.3%) | rate=47173/s | ETA=8min
+[2026-07-22 18:41:26]   Batch 470: +200,000 | Total: 126,000,000/145,311,199 (86.7%) | rate=47180/s | ETA=7min
+[2026-07-22 18:42:07]   Batch 480: +200,000 | Total: 128,000,000/145,311,199 (88.1%) | rate=47192/s | ETA=6min
+[2026-07-22 18:42:49]   Batch 490: +200,000 | Total: 130,000,000/145,311,199 (89.5%) | rate=47202/s | ETA=5min
+[2026-07-22 18:43:31]   Batch 500: +200,000 | Total: 132,000,000/145,311,199 (90.8%) | rate=47211/s | ETA=5min
+[2026-07-22 18:44:13]   Batch 510: +200,000 | Total: 134,000,000/145,311,199 (92.2%) | rate=47223/s | ETA=4min
+[2026-07-22 18:44:56]   Batch 520: +200,000 | Total: 136,000,000/145,311,199 (93.6%) | rate=47223/s | ETA=3min
+[2026-07-22 18:45:40]   Batch 530: +200,000 | Total: 138,000,000/145,311,199 (95.0%) | rate=47180/s | ETA=3min
+[2026-07-22 18:46:22]   Batch 540: +200,000 | Total: 140,000,000/145,311,199 (96.3%) | rate=47191/s | ETA=2min
+[2026-07-22 18:47:04]   Batch 550: +200,000 | Total: 142,000,000/145,311,199 (97.7%) | rate=47203/s | ETA=1min
+[2026-07-22 18:47:48]   Batch 560: +200,000 | Total: 144,000,000/145,311,199 (99.1%) | rate=47162/s | ETA=0min
+[2026-07-22 18:48:16]   Batch 567: +111,199 | Total: 145,311,199/145,311,199 (100.0%) | rate=47164/s | ETA=0min
+[2026-07-22 18:48:18]   concept_ancestor: 145,311,199 -> 145,311,199 [OK] in 2405s (40.1min)
+[2026-07-22 18:48:18] 
+  Final verification - all tables:
+[2026-07-22 18:48:18]     concept_class                  src=         336  dst=         336  [OK]
+[2026-07-22 18:48:18]     concept_cpt4                   src=      15,640  dst=      15,640  [OK]
+[2026-07-22 18:48:18]     drug_strength                  src=   2,568,222  dst=   2,568,222  [OK]
+[2026-07-22 18:48:19]     concept                        src=   5,710,355  dst=   5,710,355  [OK]
+[2026-07-22 18:48:20]     concept_synonym                src=   7,421,266  dst=   7,421,266  [OK]
+[2026-07-22 18:48:24]     concept_relationship           src=  39,003,156  dst=  39,003,156  [OK]
+[2026-07-22 18:48:34]     concept_ancestor               src= 145,311,199  dst= 145,311,199  [OK]
+[2026-07-22 18:48:34] Done!

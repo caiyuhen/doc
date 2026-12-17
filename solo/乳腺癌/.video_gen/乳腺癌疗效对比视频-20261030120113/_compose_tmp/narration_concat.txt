@@ -1,0 +1,4 @@
+file 'D:\d\solo\乳腺癌\.video_gen\乳腺癌疗效对比视频-20261030120113\audio\narration_scene_1.mp3'
+file 'D:\d\solo\乳腺癌\.video_gen\乳腺癌疗效对比视频-20261030120113\audio\narration_scene_2.mp3'
+file 'D:\d\solo\乳腺癌\.video_gen\乳腺癌疗效对比视频-20261030120113\audio\narration_scene_3.mp3'
+file 'D:\d\solo\乳腺癌\.video_gen\乳腺癌疗效对比视频-20261030120113\audio\narration_scene_4.mp3'

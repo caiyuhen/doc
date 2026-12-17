@@ -1,0 +1,68 @@
+name: Build Desktop App
+
+# 打 tag（如 v1.0.0）或在 Actions 页手动触发时，
+# 同时构建 Windows 与 macOS 可执行文件并发布到 Artifacts / Release。
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            artifact_name: MedAg-windows
+            path: dist/MedAg.exe
+          - os: macos-latest
+            artifact_name: MedAg-macos
+            path: |
+              dist/MedAg.app
+              dist/MedAg
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install pyinstaller
+
+      - name: 安装 macOS GUI 依赖（PyObjC）
+        if: runner.os == 'macOS'
+        run: |
+          python -m pip install pyobjc-core pyobjc-framework-Cocoa pyobjc-framework-WebKit
+
+      - name: 打包（Windows）
+        if: runner.os == 'Windows'
+        run: python -m PyInstaller MedAg.spec --noconfirm --clean
+
+      - name: 打包（macOS）
+        if: runner.os == 'macOS'
+        run: python -m PyInstaller MedAg.spec --noconfirm --clean --windowed
+
+      - name: 上传构建产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact_name }}
+          path: ${{ matrix.path }}
+          if-no-files-found: error
+
+      - name: 发布到 Release（仅 tag）
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ matrix.path }}

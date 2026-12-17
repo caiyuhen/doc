@@ -1,0 +1,65 @@
+request_id: "20261109-siv-facility-checklist-tpl"
+created_at: 2026-11-09T11:58:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 25
+genre: controlled-source-record
+topic: "启动访视 · 设施核查记录 / Site Facility Assessment（模板）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-siv-facility-checklist-tpl\\stage3\\启动访视设施核查记录模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T11:58:00+08:00
+    completed_at: 2026-11-09T12:02:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "SIV 现场设施核查受控源记录；9 章正文 + 4 附录，含 7 大分区核查、温控连续记录与应急验证、设备校准逐台核对、缺陷分级台账与 14 项启动放行门槛"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T12:02:00+08:00
+    completed_at: 2026-11-09T12:04:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-启动访视设施核查记录模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed to <w:t(?:\\s[^>]*)?> in patch"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T12:04:00+08:00
+    completed_at: 2026-11-09T12:05:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/启动访视设施核查记录模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T12:05:00+08:00
+  verified:
+    tables: 51
+    sections: 3
+    h1_chapters: 13
+    h2_sections: 34
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 16044
+    fill_slots: 751
+  errors: []

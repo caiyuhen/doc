@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>ePRO 研究者端/管理端原型</title>
+<style>
+:root{
+  --brand:#0e7c86; --brand-d:#096069; --brand-l:#e6f4f4;
+  --blue:#2563eb; --ink:#1f2937; --sub:#6b7280; --line:#e8edf2; --bg:#f0f3f7; --card:#fff;
+  --warn:#f59e0b; --danger:#e5484d; --ok:#12a150; --sidebar:#102b33;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:#dfe5ea;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);display:flex;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.screen{display:none;width:1280px;height:800px;background:var(--bg);position:relative;overflow:hidden;flex:none}
+.screen.on{display:flex}
+/* sidebar */
+.side{width:210px;background:var(--sidebar);color:#c7d5da;display:flex;flex-direction:column;flex:none}
+.side .logo{height:64px;display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,.08)}
+.side .logo .m{width:30px;height:30px;background:linear-gradient(135deg,#14b8a6,#0e7c86);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px}
+.side .logo b{color:#fff;font-size:15px}
+.side .grp{font-size:11px;color:#6b8791;padding:18px 20px 8px;letter-spacing:1px}
+.side .nav-item{height:42px;display:flex;align-items:center;gap:11px;padding:0 20px;font-size:13px;cursor:pointer}
+.side .nav-item svg{width:17px;height:17px;flex:none;opacity:.8}
+.side .nav-item.act{background:rgba(20,184,166,.16);color:#4fd1c5;border-right:3px solid #14b8a6}
+.side .nav-item .badge{margin-left:auto;background:var(--danger);color:#fff;font-size:10px;padding:2px 7px;border-radius:9px}
+.side .foot{margin-top:auto;padding:14px 20px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#8fa6ae;display:flex;align-items:center;gap:9px}
+.side .foot .av{width:30px;height:30px;border-radius:50%;background:#2a4a54;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px}
+/* main */
+.main{flex:1;display:flex;flex-direction:column;min-width:0}
+.topbar{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 26px;flex:none}
+.topbar .crumb{font-size:13px;color:var(--sub)}
+.topbar .crumb b{color:var(--ink)}
+.topbar .right{display:flex;align-items:center;gap:16px}
+.topbar .role{font-size:12px;color:var(--sub);background:#f4f7f9;padding:6px 12px;border-radius:16px}
+.topbar .bell{position:relative}
+.topbar .bell .d{position:absolute;top:-2px;right:-2px;width:8px;height:8px;background:var(--danger);border-radius:50%;border:2px solid #fff}
+.content{flex:1;overflow-y:auto;padding:22px 26px}
+.content::-webkit-scrollbar{width:6px}.content::-webkit-scrollbar-thumb{background:#cbd5dd;border-radius:3px}
+.page-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.page-h h1{font-size:20px;font-weight:700}
+.page-h .sub{font-size:12px;color:var(--sub);margin-top:5px}
+.page-h .btn{background:var(--brand);color:#fff;font-size:13px;padding:9px 16px;border-radius:8px;font-weight:600;display:flex;align-items:center;gap:6px}
+/* stat cards */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.stat{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 1px 4px rgba(20,50,70,.04)}
+.stat .l{font-size:12px;color:var(--sub);display:flex;align-items:center;gap:7px}
+.stat .l .dot{width:8px;height:8px;border-radius:50%}
+.stat .n{font-size:28px;font-weight:700;margin-top:10px;line-height:1}
+.stat .n small{font-size:13px;color:var(--sub);font-weight:400;margin-left:4px}
+.stat .d{font-size:11px;color:var(--sub);margin-top:9px}
+.stat .d em{font-style:normal;color:var(--danger)}
+.stat .d em.up{color:var(--ok)}
+/* panel */
+.panel{background:#fff;border-radius:12px;box-shadow:0 1px 4px rgba(20,50,70,.04);margin-bottom:16px}
+.panel .ph{padding:15px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.panel .ph h3{font-size:14px;font-weight:700}
+.panel .ph .more{font-size:12px;color:var(--brand)}
+.panel .pb{padding:6px 20px 14px}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;color:var(--sub);font-weight:500;padding:11px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 10px;border-bottom:1px solid #f2f5f8;color:#374151}
+tr:last-child td{border-bottom:0}
+.tag{display:inline-flex;align-items:center;font-size:11px;padding:3px 9px;border-radius:5px;white-space:nowrap}
+.tag.red{background:#fdecec;color:#e5484d}.tag.orange{background:#fff4e2;color:#d97706}.tag.green{background:#e8f7ef;color:#12a150}.tag.blue{background:#eaf1ff;color:#2563eb}.tag.gray{background:#f1f3f5;color:#8a94a3}
+.link{color:var(--brand);cursor:pointer}
+.avatar-sm{width:26px;height:26px;border-radius:50%;background:#e6f4f4;color:var(--brand);display:inline-flex;align-items:center;justify-content:center;font-size:11px;margin-right:7px;font-weight:600}
+/* alert items */
+.alert-row{display:flex;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line);align-items:flex-start}
+.alert-row:last-child{border:0}
+.alert-row .lv{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex:none;font-size:16px}
+.alert-row .lv.high{background:#fdecec;color:var(--danger)}.alert-row .lv.mid{background:#fff4e2;color:var(--warn)}
+.alert-row .info{flex:1}
+.alert-row .info .t{font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px}
+.alert-row .info .d{font-size:12px;color:var(--sub);margin-top:6px;line-height:1.6}
+.alert-row .info .meta{font-size:11px;color:#9aa4b2;margin-top:7px;display:flex;gap:14px}
+.alert-row .op{display:flex;gap:8px;align-items:center}
+.alert-row .op .b1{font-size:12px;color:#fff;background:var(--brand);padding:7px 13px;border-radius:7px;white-space:nowrap}
+.alert-row .op .b2{font-size:12px;color:var(--sub);border:1px solid var(--line);padding:7px 13px;border-radius:7px;white-space:nowrap}
+/* message policy cards */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pol{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 1px 4px rgba(20,50,70,.04);border-top:3px solid var(--brand)}
+.pol .pt{display:flex;align-items:center;justify-content:space-between}
+.pol .pt h4{font-size:14px;font-weight:700}
+.pol .risk{font-size:11px;padding:3px 9px;border-radius:5px}
+.pol .risk.low{background:#e8f7ef;color:#12a150}.pol .risk.mid{background:#fff4e2;color:#d97706}.pol .risk.high{background:#fdecec;color:#e5484d}
+.pol .pd{font-size:12px;color:var(--sub);line-height:1.7;margin-top:10px}
+.pol .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.pol .chips span{font-size:11px;background:#f4f7f9;color:#54606f;padding:4px 9px;border-radius:5px}
+.pol .stat-line{margin-top:13px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;color:var(--sub);display:flex;justify-content:space-between}
+/* chart bars */
+.chart{display:flex;align-items:flex-end;gap:12px;height:150px;padding:10px 6px 0}
+.chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.chart .col .bar{width:60%;background:linear-gradient(180deg,#14b8a6,#0e7c86);border-radius:4px 4px 0 0;min-height:8px}
+.chart .col .bar.gray{background:#cbd5dd}
+.chart .col span{font-size:10px;color:var(--sub);margin-top:8px}
+/* chat workspace */
+.msg-layout{display:grid;grid-template-columns:300px 1fr;gap:14px;height:calc(100% - 74px)}
+.msg-list{background:#fff;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.msg-list .mh{padding:14px 16px;border-bottom:1px solid var(--line);font-size:13px;font-weight:700}
+.msg-list .mi{padding:13px 16px;border-bottom:1px solid #f2f5f8;display:flex;gap:10px;align-items:center}
+.msg-list .mi.sel{background:#f2fbfa}
+.msg-list .mi .mc{flex:1;min-width:0}
+.msg-list .mi .mc .r1{display:flex;justify-content:space-between}
+.msg-list .mi .mc .nm{font-size:13px;font-weight:600}
+.msg-list .mi .mc .tm{font-size:10px;color:#9aa4b2}
+.msg-list .mi .mc .pv{font-size:11px;color:var(--sub);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat-panel{background:#fff;border-radius:12px;display:flex;flex-direction:column;overflow:hidden}
+.chat-panel .ch{padding:13px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.chat-panel .ch .nm{font-size:14px;font-weight:700}
+.chat-panel .ch .tag{font-size:11px}
+.chat-panel .cbody{flex:1;overflow-y:auto;padding:18px;background:#f7f9fb}
+.chat-panel .cbody::-webkit-scrollbar{width:5px}.chat-panel .cbody::-webkit-scrollbar-thumb{background:#cbd5dd;border-radius:3px}
+.chat-panel .day{text-align:center;font-size:11px;color:#9aa4b2;margin-bottom:16px}
+.bub{max-width:72%;padding:11px 14px;border-radius:12px;font-size:13px;line-height:1.7;margin-bottom:14px}
+.bub.them{background:#fff;border:1px solid var(--line);border-top-left-radius:3px}
+.bub.me{background:#d9f2ef;border-top-right-radius:3px;margin-left:auto}
+.bub .who{font-size:11px;color:var(--brand);font-weight:600;margin-bottom:5px}
+.chat-panel .cinput{height:70px;border-top:1px solid var(--line);padding:12px 16px;display:flex;gap:10px;align-items:center}
+.chat-panel .cinput .tpl{font-size:12px;color:var(--brand);border:1px solid var(--brand);padding:8px 12px;border-radius:8px}
+.chat-panel .cinput .inp{flex:1;height:40px;background:#f4f7f9;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:12px;color:#9aa4b2}
+.chat-panel .cinput .send{background:var(--brand);color:#fff;font-size:12px;padding:10px 18px;border-radius:8px;font-weight:600}
+</style>
+</head>
+<body>
+
+<!-- ===== RESEARCHER DASHBOARD ===== -->
+<div class="screen on" id="r-dashboard">
+  <aside class="side">
+    <div class="logo"><div class="m">e</div><b>ePRO 研究平台</b></div>
+    <div class="grp">工作台</div>
+    <div class="nav-item act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>研究概览</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l10 18H2zM12 9v5M12 17.5v.5"/></svg>预警事项<span class="badge">5</span></div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>受试者管理</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v12H8l-4 4z"/></svg>受试者沟通</div>
+    <div class="grp">数据</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>eClinRO 核查</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 12h16M4 19h16"/></svg>数据导出</div>
+    <div class="foot"><div class="av">李</div><div>李教授 · 主要研究者<br><span style="font-size:10px;color:#6b8791">S01 中心</span></div></div>
+  </aside>
+  <div class="main">
+    <div class="topbar"><div class="crumb">研究概览 / <b>HX-2024-301 期临床试验</b></div><div class="right"><span class="role">主要研究者</span><div class="bell"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#54606f" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="d"></span></div></div></div>
+    <div class="content">
+      <div class="page-h"><div><h1>研究概览</h1><div class="sub">HX-2024-301 期 · 恶心呕吐症状 ePRO 采集 · 数据截至 2026-11-23 09:41</div></div><div class="btn">＋ 新建任务</div></div>
+      <div class="stats">
+        <div class="stat"><div class="l"><span class="dot" style="background:#2563eb"></span>在组受试者</div><div class="n">128<small>人</small></div><div class="d">本中心 42 人 · 较上周 <em class="up">+3</em></div></div>
+        <div class="stat"><div class="l"><span class="dot" style="background:#12a150"></span>今日填写完成率</div><div class="n">86.5<small>%</small></div><div class="d">目标 ≥ 90% · 待填 <em>18</em> 人</div></div>
+        <div class="stat"><div class="l"><span class="dot" style="background:#f59e0b"></span>待核查数据</div><div class="n">34<small>条</small></div><div class="d">含 <em>7</em> 条超期补录</div></div>
+        <div class="stat"><div class="l"><span class="dot" style="background:#e5484d"></span>需关注预警</div><div class="n">5<small>条</small></div><div class="d">高危 <em>2</em> 条 · 待处理</div></div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h3>需关注的预警事项</h3><span class="more">查看全部 →</span></div>
+        <div class="pb" style="padding:0">
+          <div class="alert-row"><div class="lv high">⚠</div><div class="info"><div class="t">症状评分持续升高 <span class="tag red">高危</span></div><div class="d">受试者 S01-0037 张*华，恶心评分连续 3 日上升（2→4→7），触发阈值规则 R-012。</div><div class="meta"><span>触发时间 09:15</span><span>访视 C2D1</span><span>规则 R-012</span></div></div><div class="op"><div class="b1">私信跟进</div><div class="b2">标记已电话随访</div></div></div>
+          <div class="alert-row"><div class="lv mid">!</div><div class="info"><div class="t">关键日记卡漏报 <span class="tag orange">中危</span></div><div class="d">受试者 S01-0082 李*，超过 24 小时未提交"用药依从性记录"。</div><div class="meta"><span>触发时间 08:30</span><span>访视 C1D8</span></div></div><div class="op"><div class="b1">发送提醒</div><div class="b2">查看详情</div></div></div>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="panel"><div class="ph"><h3>近 7 日 ePRO 提交趋势</h3><span class="more">本周</span></div><div class="pb">
+          <div class="chart">
+            <div class="col"><div class="bar" style="height:58%"></div><span>11-17</span></div>
+            <div class="col"><div class="bar" style="height:72%"></div><span>11-18</span></div>
+            <div class="col"><div class="bar" style="height:65%"></div><span>11-19</span></div>
+            <div class="col"><div class="bar" style="height:88%"></div><span>11-20</span></div>
+            <div class="col"><div class="bar" style="height:80%"></div><span>11-21</span></div>
+            <div class="col"><div class="bar gray" style="height:46%"></div><span>11-22</span></div>
+            <div class="col"><div class="bar" style="height:86%"></div><span>11-23</span></div>
+          </div>
+        </div></div>
+        <div class="panel"><div class="ph"><h3>各访视任务完成情况</h3><span class="more">全部访视</span></div><div class="pb">
+          <table><thead><tr><th>访视</th><th>应填</th><th>已填</th><th>完成率</th></tr></thead><tbody>
+            <tr><td>C1D1 筛选期</td><td>42</td><td>42</td><td><span class="tag green">100%</span></td></tr>
+            <tr><td>C1D8</td><td>42</td><td>39</td><td><span class="tag green">92.9%</span></td></tr>
+            <tr><td>C2D1</td><td>42</td><td>34</td><td><span class="tag orange">81.0%</span></td></tr>
+            <tr><td>C2D8</td><td>42</td><td>12</td><td><span class="tag blue">进行中</span></td></tr>
+          </tbody></table>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ALERTS ===== -->
+<div class="screen" id="r-alerts">
+  <aside class="side">
+    <div class="logo"><div class="m">e</div><b>ePRO 研究平台</b></div>
+    <div class="grp">工作台</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>研究概览</div>
+    <div class="nav-item act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l10 18H2zM12 9v5M12 17.5v.5"/></svg>预警事项<span class="badge">5</span></div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>受试者管理</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v12H8l-4 4z"/></svg>受试者沟通</div>
+    <div class="grp">数据</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>eClinRO 核查</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 12h16M4 19h16"/></svg>数据导出</div>
+    <div class="foot"><div class="av">李</div><div>李教授 · 主要研究者<br><span style="font-size:10px;color:#6b8791">S01 中心</span></div></div>
+  </aside>
+  <div class="main">
+    <div class="topbar"><div class="crumb">工作台 / <b>预警事项</b></div><div class="right"><span class="role">主要研究者</span><div class="bell"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#54606f" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="d"></span></div></div></div>
+    <div class="content">
+      <div class="page-h"><div><h1>预警事项</h1><div class="sub">基于预设阈值规则自动识别 · 事件驱动式沟通入口</div></div></div>
+      <div class="stats" style="grid-template-columns:repeat(3,1fr)">
+        <div class="stat"><div class="l">待处理预警</div><div class="n">5<small>条</small></div></div>
+        <div class="stat"><div class="l">今日已处理</div><div class="n">12<small>条</small></div></div>
+        <div class="stat"><div class="l">平均响应时长</div><div class="n">1.8<small>小时</small></div></div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h3>预警列表</h3><div style="display:flex;gap:8px"><span class="tag red">高危 2</span><span class="tag orange">中危 3</span></div></div>
+        <div class="pb" style="padding:0">
+          <div class="alert-row"><div class="lv high">⚠</div><div class="info"><div class="t">症状评分持续升高 <span class="tag red">高危</span> <span class="tag gray">待处理</span></div><div class="d">受试者 S01-0037 张*华，恶心评分连续 3 日上升（2→4→7），超过阈值 R-012（单日 ≥ 6 或连续上升）。系统于 09:15 自动触发。</div><div class="meta"><span>受试者 S01-0037</span><span>访视 C2D1</span><span>规则 R-012</span><span>触发 2026-11-23 09:15</span></div></div><div class="op"><div class="b1">平台内私信</div><div class="b2">已电话随访</div></div></div>
+          <div class="alert-row"><div class="lv high">⚠</div><div class="info"><div class="t">关键词命中预警 <span class="tag red">高危</span> <span class="tag gray">待处理</span></div><div class="d">受试者 S01-0121 王*，"补充说明"中提及严重不适关键词，系统自动标记（受试者端无感知），请研究者评估。</div><div class="meta"><span>受试者 S01-0121</span><span>访视 C2D1</span><span>规则 R-007 关键词</span><span>触发 08:52</span></div></div><div class="op"><div class="b1">查看原文</div><div class="b2">标记处理</div></div></div>
+          <div class="alert-row"><div class="lv mid">!</div><div class="info"><div class="t">关键日记卡漏报 <span class="tag orange">中危</span> <span class="tag gray">待处理</span></div><div class="d">受试者 S01-0082 李*，超过 24 小时未提交"用药依从性记录"。</div><div class="meta"><span>受试者 S01-0082</span><span>访视 C1D8</span><span>规则 R-003 超时</span><span>触发 08:30</span></div></div><div class="op"><div class="b1">发送提醒</div><div class="b2">查看详情</div></div></div>
+          <div class="alert-row"><div class="lv mid">!</div><div class="info"><div class="t">逾期未填写 <span class="tag orange">中危</span> <span class="tag green">已处理</span></div><div class="d">受试者 S01-0055 陈*，"疼痛程度每日评估"超期 3 天，已于 11-22 电话随访完成。</div><div class="meta"><span>受试者 S01-0055</span><span>处理人 王研究护士</span><span>处理 11-22 15:40</span></div></div><div class="op"><div class="b2">查看记录</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MESSAGING (方式2/5) ===== -->
+<div class="screen" id="r-chat">
+  <aside class="side">
+    <div class="logo"><div class="m">e</div><b>ePRO 研究平台</b></div>
+    <div class="grp">工作台</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>研究概览</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l10 18H2zM12 9v5M12 17.5v.5"/></svg>预警事项<span class="badge">5</span></div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>受试者管理</div>
+    <div class="nav-item act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v12H8l-4 4z"/></svg>受试者沟通</div>
+    <div class="grp">数据</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>eClinRO 核查</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 12h16M4 19h16"/></svg>数据导出</div>
+    <div class="foot"><div class="av">李</div><div>李教授 · 主要研究者<br><span style="font-size:10px;color:#6b8791">S01 中心</span></div></div>
+  </aside>
+  <div class="main">
+    <div class="topbar"><div class="crumb">工作台 / <b>受试者沟通</b></div><div class="right"><span class="role">主要研究者</span><div class="bell"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#54606f" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="d"></span></div></div></div>
+    <div class="content" style="padding-bottom:0;display:flex;flex-direction:column">
+      <div class="page-h"><div><h1>受试者沟通</h1><div class="sub">平台内一对一私信 · 角色隔离 · 全程留痕（发送者/接收者/时间/已读状态）</div></div></div>
+      <div class="msg-layout">
+        <div class="msg-list">
+          <div class="mh">会话列表</div>
+          <div class="mi sel"><div class="avatar-sm">张</div><div class="mc"><div class="r1"><span class="nm">张*华 · S01-0037</span><span class="tm">09:12</span></div><div class="pv">好的，谢谢您！</div></div></div>
+          <div class="mi"><div class="avatar-sm">李</div><div class="mc"><div class="r1"><span class="nm">李* · S01-0082</span><span class="tm">08:40</span></div><div class="pv">请问访视可以改到下周吗？</div></div></div>
+          <div class="mi"><div class="avatar-sm">王</div><div class="mc"><div class="r1"><span class="nm">王* · S01-0121</span><span class="tm">昨天</span></div><div class="pv">我最近感觉有点累……</div></div></div>
+          <div class="mi"><div class="avatar-sm">陈</div><div class="mc"><div class="r1"><span class="nm">陈* · S01-0055</span><span class="tm">11-21</span></div><div class="pv">已按医嘱服药，谢谢关心</div></div></div>
+        </div>
+        <div class="chat-panel">
+          <div class="ch"><div><span class="nm">张*华</span> <span style="font-size:12px;color:var(--sub)">S01-0037 · C2D1</span></div><span class="tag red">关联高危预警 R-012</span></div>
+          <div class="cbody">
+            <div class="day">今天 09:12 · 由预警 R-012 触发的跟进沟通</div>
+            <div class="bub me">张女士您好，我看到您这两天报告的恶心评分有所升高，今天感觉怎么样？</div>
+            <div class="bub them"><div class="who">张*华 · S01-0037</div>早上好王护士。昨晚吐了两次，早上吃了止吐药好一些了。</div>
+            <div class="bub me">了解了。请按医嘱继续服药，并把今天的症状如实记录下来。如果持续加重，请及时到院就诊。</div>
+            <div class="bub them"><div class="who">张*华 · S01-0037</div>好的，谢谢您！</div>
+          </div>
+          <div class="cinput"><div class="tpl">常用语模板 ▾</div><div class="inp">输入消息，或使用模板快速回复…</div><div class="send">发送</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ADMIN MESSAGE POLICY (5种互动方式) ===== -->
+<div class="screen" id="a-message">
+  <aside class="side">
+    <div class="logo"><div class="m">e</div><b>ePRO 管理后台</b></div>
+    <div class="grp">系统配置</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>数据看板</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 12h16M4 19h16"/></svg>项目与量表配置</div>
+    <div class="nav-item act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v12H8l-4 4z"/></svg>消息触达策略</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l10 18H2zM12 9v5M12 17.5v.5"/></svg>预警规则配置</div>
+    <div class="grp">系统</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.4 1a7 7 0 0 0-1.7-1L14.5 3h-4l-.3 2.1a7 7 0 0 0-1.7 1l-2.4-1-2 3.4L6 9a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.4-1a7 7 0 0 0 1.7 1l.3 2.1h4l.3-2.1a7 7 0 0 0 1.7-1l2.4 1 2-3.4-2-1.5a7 7 0 0 0 .1-1z"/></svg>合规与验证</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>用户与权限</div>
+    <div class="foot"><div class="av">管</div><div>系统管理员<br><span style="font-size:10px;color:#6b8791">研究运营部</span></div></div>
+  </aside>
+  <div class="main">
+    <div class="topbar"><div class="crumb">系统配置 / <b>消息触达策略</b></div><div class="right"><span class="role">系统管理员</span><div class="bell"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#54606f" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></div></div></div>
+    <div class="content">
+      <div class="page-h"><div><h1>消息触达策略</h1><div class="sub">五种互动方式按隐私风险分级配置 · 遵循最小必要与角色隔离原则</div></div><div class="btn">＋ 新建策略</div></div>
+      <div class="grid2">
+        <div class="pol"><div class="pt"><h4>① 系统自动触达</h4><span class="risk low">风险：低</span></div><div class="pd">微信服务号模板消息 / 小程序订阅消息，仅发送"服务通知"性质的提醒，不承载敏感健康信息。需用户接受过服务，禁止营销与高频骚扰。</div><div class="chips"><span>访视提醒</span><span>ePRO 填写提醒</span><span>量表待办</span><span>复诊通知</span><span>方案变更告知</span></div><div class="stat-line"><span>已授权 118 / 128 人</span><span class="link">配置模板 →</span></div></div>
+        <div class="pol" style="border-top-color:#2563eb"><div class="pt"><h4>② 平台内一对一私信</h4><span class="risk mid">风险：中</span></div><div class="pd">小程序消息中心内受试者与授权研究者/护士一对一沟通，不进入微信聊天列表。发送者、接收者、时间、已读状态全程留痕。</div><div class="chips"><span>报告不适</span><span>访视咨询</span><span>用药疑问</span><span>个体化提醒</span></div><div class="stat-line"><span>近 7 日 46 条会话</span><span class="link">查看会话 →</span></div></div>
+        <div class="pol" style="border-top-color:#f59e0b"><div class="pt"><h4>③ 一对多公告 / 群发单显</h4><span class="risk mid">风险：中</span></div><div class="pd">不含个体健康信息的通知按研究分组触达，采用"群发单显"，受试者彼此不可见，避免身份暴露与交叉感染风险。</div><div class="chips"><span>访视窗口开放</span><span>流程说明</span><span>科普宣教</span><span>节假日安排</span></div><div class="stat-line"><span>受众分组 4 个</span><span class="link">管理分组 →</span></div></div>
+        <div class="pol" style="border-top-color:#0e7c86"><div class="pt"><h4>④ 结构化互动（条目留言）</h4><span class="risk low">风险：低</span></div><div class="pd">沟通与数据采集同源：受试者对 ePRO 条目附加"补充说明"，研究者标记"需跟进"并生成待办任务，审计线索天然完整。</div><div class="chips"><span>条目补充说明</span><span>需跟进标记</span><span>待办沟通任务</span></div><div class="stat-line"><span>近 7 日 23 条备注</span><span class="link">查看待办 →</span></div></div>
+        <div class="pol" style="border-top-color:#e5484d"><div class="pt"><h4>⑤ 异常触发式沟通</h4><span class="risk high">风险：高</span></div><div class="pd">ePRO 命中阈值时自动向研究者推送"需关注"提醒，研究者经平台私信模板跟进，或标记"已电话随访"，符合临床研究风险管理逻辑。</div><div class="chips"><span>症状评分升高</span><span>关键日记卡漏报</span><span>关键词命中</span></div><div class="stat-line"><span>当前待处理 5 条</span><span class="link">处理预警 →</span></div></div>
+        <div class="pol" style="border-top-color:#8a94a3;background:#fafbfc"><div class="pt"><h4>风险分级说明</h4><span class="risk gray" style="background:#f1f3f5;color:#8a94a3">执行原则</span></div><div class="pd">系统按"低→高"风险排列互动方式，优先级为：能自动触达不人工、能去标识不去标识、能留痕不口头。所有方式均不可绕过知情同意与数据最小化边界。</div><div class="chips"><span>最小必要</span><span>角色隔离</span><span>全程留痕</span><span>知情同意</span></div><div class="stat-line"><span>合规基线 GCP / 个人信息保护法</span><span class="link">合规说明 →</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ADMIN DASHBOARD ===== -->
+<div class="screen" id="a-dashboard">
+  <aside class="side">
+    <div class="logo"><div class="m">e</div><b>ePRO 管理后台</b></div>
+    <div class="grp">系统配置</div>
+    <div class="nav-item act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>数据看板</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 12h16M4 19h16"/></svg>项目与量表配置</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v12H8l-4 4z"/></svg>消息触达策略</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l10 18H2zM12 9v5M12 17.5v.5"/></svg>预警规则配置</div>
+    <div class="grp">系统</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.4 1a7 7 0 0 0-1.7-1L14.5 3h-4l-.3 2.1a7 7 0 0 0-1.7 1l-2.4-1-2 3.4L6 9a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.4-1a7 7 0 0 0 1.7 1l.3 2.1h4l.3-2.1a7 7 0 0 0 1.7-1l2.4 1 2-3.4-2-1.5a7 7 0 0 0 .1-1z"/></svg>合规与验证</div>
+    <div class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>用户与权限</div>
+    <div class="foot"><div class="av">管</div><div>系统管理员<br><span style="font-size:10px;color:#6b8791">研究运营部</span></div></div>
+  </aside>
+  <div class="main">
+    <div class="topbar"><div class="crumb">系统配置 / <b>数据看板</b></div><div class="right"><span class="role">系统管理员</span><div class="bell"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#54606f" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></div></div></div>
+    <div class="content">
+      <div class="page-h"><div><h1>数据看板</h1><div class="sub">全院 ePRO 采集总览 · 多中心 · 数据截至 2026-11-23 09:41</div></div></div>
+      <div class="stats">
+        <div class="stat"><div class="l">在研项目</div><div class="n">8<small>项</small></div><div class="d">H5 + 小程序双端运行</div></div>
+        <div class="stat"><div class="l">累计受试者</div><div class="n">1,284<small>人</small></div><div class="d">覆盖 6 家研究中心</div></div>
+        <div class="stat"><div class="l">今日提交数据</div><div class="n">3,672<small>条</small></div><div class="d">实时同步至 CTMS / EDC</div></div>
+        <div class="stat"><div class="l">系统可用率</div><div class="n">99.98<small>%</small></div><div class="d">7×24 小时稳定运行</div></div>
+      </div>
+      <div class="grid2">
+        <div class="panel"><div class="ph"><h3>各中心数据采集情况</h3></div><div class="pb">
+          <table><thead><tr><th>中心</th><th>受试者</th><th>今日提交</th><th>完成率</th></tr></thead><tbody>
+            <tr><td><span class="avatar-sm">S01</span>复旦大学附属肿瘤医院</td><td>42</td><td>386</td><td><span class="tag green">86.5%</span></td></tr>
+            <tr><td><span class="avatar-sm">S02</span>中山大学肿瘤防治中心</td><td>38</td><td>352</td><td><span class="tag green">92.1%</span></td></tr>
+            <tr><td><span class="avatar-sm">S03</span>北京大学肿瘤医院</td><td>35</td><td>301</td><td><span class="tag orange">83.7%</span></td></tr>
+            <tr><td><span class="avatar-sm">S04</span>上海交通大学医学院</td><td>29</td><td>278</td><td><span class="tag green">95.2%</span></td></tr>
+          </tbody></table>
+        </div></div>
+        <div class="panel"><div class="ph"><h3>近 30 日数据量趋势</h3></div><div class="pb">
+          <div class="chart">
+            <div class="col"><div class="bar" style="height:48%"></div><span>W1</span></div>
+            <div class="col"><div class="bar" style="height:60%"></div><span>W2</span></div>
+            <div class="col"><div class="bar" style="height:55%"></div><span>W3</span></div>
+            <div class="col"><div class="bar" style="height:78%"></div><span>W4</span></div>
+            <div class="col"><div class="bar" style="height:88%"></div><span>本周</span></div>
+          </div>
+          <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;color:var(--sub);line-height:1.8">
+            · 数据经加密传输，符合 GCP 与个人信息保护法要求<br>
+            · 已通过计算机化系统验证（IQ/OQ/PQ），满足 GAMP5 规范<br>
+            · 与医院现有 CTMS 完成对接，数据交互准确
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+ var allowed=['r-dashboard','r-alerts','r-chat','a-message','a-dashboard'];
+ var s=(location.hash||'').replace('#','');
+ if(allowed.indexOf(s)<0)s='r-dashboard';
+ document.querySelectorAll('.screen').forEach(function(e){e.classList.remove('on')});
+ document.getElementById(s).classList.add('on');
+})();
+</script>
+</body>
+</html>

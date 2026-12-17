@@ -1,0 +1,29 @@
+<Slide style={{ width: 1280, height: 720, background: '#141E28', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#5A7CB7' }} />
+  <Text style={{ position: 'absolute', left: 60, top: 56, fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#8FB0D6' }}>TAKE AWAY</Text>
+
+  <Box style={{ position: 'absolute', left: 60, top: 110, width: 1160 }}>
+    {[
+      ['01', '职责', '在其位、签其名、负其责——CRC 协调执行，CRA 独立监查，医学判断归研究者。'],
+      ['02', '产出', '每一步都留证据：编号唯一、签署完整、回链可查，清单能反查到原件。'],
+      ['03', '合规', '按现行 2026 版 GCP 与 E6(R3)：真实、同步、可追溯，不留轨迹空白。'],
+    ].map((it, i) => (
+      <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 24, padding: '20px 0', borderBottom: '1px solid #425C86' }}>
+        <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 40, fontWeight: 'bold', color: '#5A7CB7', width: 80 }}>{it[0]}</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 26, fontWeight: 'bold', color: '#FFFFFF', width: 90 }}>{it[1]}</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 20, color: '#D9E2F0', flex: 1, lineHeight: 1.5 }}>{it[2]}</Text>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 520, width: 1160 }}>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 30, fontWeight: 'bold', color: '#A1C6EA', lineHeight: 1.5 }}>
+      每一次真实、及时的记录，都是对受试者安全的承诺。
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, bottom: 44, width: 1160, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#8FB0D6' }}>CRC / CRA 临床研究全周期职责与合规培训</Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#6B7280' }}>依据《药物临床试验质量管理规范》（2026 年修订）· 培训不构成监管承诺</Text>
+  </Box>
+</Slide>

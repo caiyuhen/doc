@@ -1,0 +1,366 @@
+<!doctype html><html><head><meta charset="utf-8"><style>/* ─────────────────────────────────────────────────────────────────────────
+ * design-systems/data-drift/tokens.css
+ *
+ * Data Drift —— 默认视频模板包（16:9 / 1920×1080 目标画布）。
+ * 气质：研究报告 × 交易终端 × 任务控制台仪表盘。
+ *
+ * 核心决策（详见 DESIGN.md）：
+ *   - 深色仪表盘底（#0b0f14 墨蓝黑）—— 数据发光靠底色压暗，不靠特效
+ *   - 单 accent 青绿 #3ee0a6 —— 只标「本次要讲的那条数据」
+ *   - 其余数据一律降灰阶（fg-2 / muted / meta 三档），永不第二种彩色
+ *   - 所有数字 tabular-nums 等宽，柱/线/轴对齐到同一数字网格
+ *   - hairline 轴线 1px，0 阴影（elev 只用 ring + 极弱 raised）
+ *   - 表达核心是「数字滚动增长 + 图表绘制」，不是转场花活
+ *
+ * 硬约束：无远程字体、无 CDN、无 @import。字体栈自带中文兜底。
+ * ─────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* ─── Surface（3 级）────────────────────────────────────────────────
+   * 深色仪表盘底 → 面板 → 抬升面板。压暗底色是为了让 accent 数据
+   * 在视频压缩后仍然「亮得出来」。绝不用纯黑（#000 在 H.264 下会糊带）。 */
+  --bg: #0b0f14;             /* 墨蓝黑仪表盘底 —— 所有场景的默认底 */
+  --surface: #111821;        /* 数据面板 / 卡片表面 */
+  --surface-warm: #18212c;   /* 抬升一层：表头、选中行、KPI 焦点卡 */
+
+  /* ─── Foreground ramp（4 级）───────────────────────────────────────
+   * 层级靠明度阶梯，不靠新颜色。降级数据全部落在这 4 档里。 */
+  --fg: #eef4f8;             /* 主文字 / 焦点数字（未上 accent 时） */
+  --fg-2: #b7c4d0;           /* 次级数据序列、对比项的另一半 */
+  --muted: #7d8b99;          /* 说明文字、图例、三级数据序列 */
+  --meta: #55636f;           /* 轴标签、注脚、来源、编号 */
+
+  /* ─── Border（2 级）───────────────────────────────────────────────
+   * hairline 契约：轴线与网格线永远 1px，靠透明度分强弱。 */
+  --border: rgba(238, 244, 248, 0.10);  /* 标准 hairline：面板边、轴线 */
+  --border-soft: rgba(238, 244, 248, 0.05); /* 弱 hairline：网格线、分隔线 */
+
+  /* ─── Accent ──────────────────────────────────────────────────────
+   * 仪表青绿 —— 整包唯一的品牌色。它的语义是固定的：
+   * 「这一屏我要你看的那条数据」。一屏只允许出现一处。 */
+  --accent: #3ee0a6;
+  --accent-on: #062017;      /* accent 作底时的前景（深墨绿，保证对比） */
+  --accent-hover: color-mix(in oklab, var(--accent), white 12%);  /* 高亮态 */
+  --accent-active: color-mix(in oklab, var(--accent), black 14%); /* 按下 / 压暗态 */
+
+  /* ─── Semantic ────────────────────────────────────────────────────
+   * 只在数据语义上使用：涨 / 警戒 / 跌。正文与标题一律不用。 */
+  --success: #34d97b;        /* 涨 / 达标 —— 仅用于 delta 与趋势箭头 */
+  --warn: #f2b53c;           /* 警戒区 / 阈值线 */
+  --danger: #ff5566;         /* 跌 / 失败 / 超阈值 */
+
+  /* ─── Typography ──────────────────────────────────────────────────
+   * display 用窄体承担大数字与章节大标题（压缩字宽 = 数字更密更狠）；
+   * body 用中性 grotesk；mono 承担轴标签、编号、时码。
+   * 每一栈都带 "Noto Sans SC" / "PingFang SC" 中文兜底。 */
+  --font-display: "Barlow Semi Condensed", "Oswald", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", "Noto Sans SC", "PingFang SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, "Noto Sans SC", monospace;
+
+  /* 网页尺度字号（用于 preview / 文档场景；视频画面请用 --vid-* 系列） */
+  --text-xs: 11px;           /* 轴标签最小刻度 */
+  --text-sm: 13px;           /* 图例 / 注脚 */
+  --text-base: 16px;         /* 正文 */
+  --text-lg: 20px;           /* 引导句 */
+  --text-xl: 26px;           /* 卡片标题 */
+  --text-2xl: 34px;          /* 小节标题 */
+  --text-3xl: 50px;          /* 章节标题 */
+  --text-4xl: 72px;          /* 网页尺度的大数字 */
+
+  --leading-body: 1.55;      /* 数据说明要紧凑，不追求书感 */
+  --leading-tight: 0.92;     /* 大数字行高压到 1 以下，让数字成为块面 */
+  --tracking-display: -0.03em; /* 窄体大字负字距，数字咬合更紧 */
+
+  /* ─── Spacing ─────────────────────────────────────────────────────
+   * 8pt 栅格。图表内部间距（柱距、格距）也必须落在这套刻度上。 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  --section-y-desktop: 80px; /* 仪表盘节奏：比编辑排版紧一档 */
+  --section-y-tablet: 56px;
+  --section-y-phone: 40px;
+
+  /* ─── Radius ──────────────────────────────────────────────────────
+   * 近直角。仪器面板不该圆润；柱顶 2px 是唯一的柔化点。 */
+  --radius-sm: 2px;          /* 柱顶 / 标签 / 小色块 */
+  --radius-md: 4px;          /* 面板 / 卡片 */
+  --radius-lg: 8px;          /* 大面板 / KPI 焦点卡 */
+  --radius-pill: 9999px;     /* 仅用于 LIVE 圆点与数据点 */
+
+  /* ─── Elevation ───────────────────────────────────────────────────
+   * 0 投影。深度靠 hairline ring + 表面色阶。raised 仅给焦点 KPI 卡，
+   * 且是 accent 的极弱外发光，用来「点亮当前数据」而非制造立体。 */
+  --elev-flat: none;
+  --elev-ring: 0 0 0 1px var(--border);
+  --elev-raised: 0 0 0 1px var(--border), 0 0 32px rgba(62, 224, 166, 0.10);
+
+  /* ─── Focus ring ──────────────────────────────────────────────────
+   * 复用 accent，不引入第二种颜色。 */
+  --focus-ring: 0 0 0 3px rgba(62, 224, 166, 0.35);
+
+  /* ─── Motion（网页尺度）─────────────────────────────────────────── */
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1); /* expo.out 手感：冲出来后立刻稳住 */
+
+  /* ─── Layout ──────────────────────────────────────────────────────
+   * 12 栏仪表盘栅格，容器宽 1280。 */
+  --container-max: 1280px;
+  --container-gutter-desktop: 32px;
+  --container-gutter-tablet: 24px;
+  --container-gutter-phone: 16px;
+
+  /* ═══════════════════════════════════════════════════════════════════
+   * 视频专用 token（8 个默认视频模板共用同一套名字）
+   * 目标画布 16:9 / 1920×1080。9:16 时字号整体 ×0.82，见 DESIGN.md §Layout
+   * ═════════════════════════════════════════════════════════════════ */
+
+  /* 视频尺度字号 */
+  --vid-hero: 104px;         /* 章节大标题 —— 窄体 700，占屏宽不超过 78% */
+  --vid-stat: 220px;         /* 大数字 —— 本包主角，一屏只有一个 */
+  --vid-title: 64px;         /* 场景标题 / 图表标题 */
+  --vid-body: 34px;          /* 正文 / 数据说明，最多 3 行 */
+  --vid-label: 22px;         /* 编号 / 轴标签 / 图例 / 注脚（mono caps） */
+  --vid-caption: 46px;       /* 字幕条 —— 安全区内固定基线 */
+
+  /* 动效规则 —— 缓动 */
+  --vid-ease-entry: expo.out;         /* 入场：数据「弹到位」再停住（cubic-bezier(0.16,1,0.3,1)） */
+  --vid-ease-exit: power3.in;         /* 出场：迅速收走，不留恋（cubic-bezier(0.55,0,1,0.45)） */
+  --vid-ease-ambient: sine.inOut;     /* 环境动效：LIVE 呼吸点、扫描线，永远匀速往复 */
+
+  /* 动效规则 —— 时长（秒） */
+  --vid-dur-entrance: 0.6;   /* 元素入场 */
+  --vid-dur-hold: 2.4;       /* 数据停留可读时长（大数字建议 ≥ 2.4s） */
+  --vid-dur-transition: 0.5; /* 场景切换 */
+  --vid-dur-count: 1.2;      /* 数字滚动增长时长 —— 本包的招牌动作 */
+}
+
+@font-face{font-family:"HF-display";src:local("Noto Sans CJK SC");font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:"HF-body";src:local("Noto Sans CJK SC");font-weight:100 900;font-style:normal;font-display:block;}
+@font-face{font-family:"HF-mono";src:local("Noto Sans Mono CJK SC");font-weight:100 900;font-style:normal;font-display:block;}
+:root{--font-display:"HF-display",sans-serif;--font-body:"HF-body",sans-serif;--font-mono:"HF-mono",monospace;}
+
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:var(--font-body);color:var(--fg);font-size:var(--vid-body)}
+#root{position:relative;overflow:hidden}#bg{position:absolute;inset:0;background:var(--bg)}
+.clip{position:absolute;inset:0;overflow:hidden;background:transparent}.sx,.hf-camera{position:absolute;inset:0}
+.hf-stage{position:absolute;inset:8% 7% 12%;display:flex;flex-direction:column;justify-content:center;gap:var(--space-6)}
+.hf-title{font-family:var(--font-display);font-size:var(--vid-hero);font-weight:var(--vid-weight-display,700);line-height:1.13;letter-spacing:var(--tracking-display);margin:0;max-width:95%;overflow-wrap:anywhere}
+.hf-label{font-family:var(--font-mono);font-size:var(--vid-label);color:var(--muted);margin:0}
+.hf-body{font-size:var(--vid-body);line-height:1.5;max-width:90%;margin:0;overflow-wrap:anywhere}
+.hf-source{font-family:var(--font-mono);font-size:var(--vid-label);line-height:1.4;color:var(--muted);margin:var(--space-8) 0 0}
+.hf-rule{height:2px;width:12%;background:var(--accent)}
+.hf-stat{display:flex;align-items:baseline;gap:var(--space-4);padding-top:calc(var(--vid-stat)*.25)}
+.hf-value{display:block;font-family:var(--font-display);font-size:var(--vid-stat);font-variant-numeric:tabular-nums;line-height:1.35;color:var(--accent)}
+.hf-stat .hf-unit{font-size:var(--vid-title)}
+.hf-panel{padding:var(--space-8);border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface)}
+.hf-panel .hf-title{font-size:var(--vid-title);margin-bottom:var(--space-6)}
+.hf-quote{font-family:var(--font-display);font-size:var(--vid-title);line-height:1.4;margin:0;border-left:2px solid var(--accent);padding-left:var(--space-8)}
+.hf-steps{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-6)}
+.hf-steps li{font-size:var(--vid-body);padding:var(--space-4) 0;border-bottom:1px solid var(--border-soft)}
+.hf-index{font-family:var(--font-mono);color:var(--accent);margin-right:var(--space-6)}
+.hf-chart{display:grid;gap:var(--space-6)}.hf-bar-row{display:grid;grid-template-columns:22% 1fr 16%;gap:var(--space-4);align-items:center}
+.hf-bar-track{height:32px;background:var(--surface-warm);overflow:hidden}.hf-bar{height:100%;background:var(--accent);transform-origin:left center}
+.hf-bar-label,.hf-bar-value{font-size:var(--vid-body);font-variant-numeric:tabular-nums}.hf-bar-value{text-align:right}
+.hf-compare{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-6)}.hf-compare h2{font-size:var(--vid-title);margin:0 0 var(--space-6)}.hf-compare p{font-size:var(--vid-body);line-height:1.5;margin:0}
+.portrait .hf-stage{inset:9% 7% 16%;gap:var(--space-8)}.portrait .hf-compare{grid-template-columns:1fr}
+.portrait .hf-title{font-size:calc(var(--vid-hero)*.75);max-width:100%}.portrait .hf-value{font-size:calc(var(--vid-stat)*.7)}
+.portrait .hf-body{max-width:100%}.portrait .hf-bar-row{grid-template-columns:25% 1fr 17%}
+
+
+#root .hf-caption{position:absolute;inset:auto 7% 4%;height:8%;z-index:10000;
+ display:flex;align-items:center;justify-content:center;overflow:visible;background:transparent}
+.hf-caption-text{max-width:100%;padding:12px 24px;border-radius:var(--radius-md);
+ font-family:var(--font-body);font-size:32px;line-height:1.3;text-align:center;
+ color:var(--bg);background:var(--fg);white-space:pre-line}
+#root.has-captions .hf-stage{bottom:18%}
+#root.portrait .hf-caption{bottom:8%;height:9%}
+#root.portrait .hf-caption-text{font-size:38px}
+#root.portrait.has-captions .hf-stage{bottom:23%}
+
+
+.hf-media-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hf-video-box{position:absolute;overflow:hidden;border-radius:var(--radius-md)}
+.hf-video-box video{display:block;width:100%;height:100%}
+
+/* S01 —— 四种治疗方案同屏对比 + 底部滑块时间轴（data-drift 基底） */
+#S01 .hf-stage{inset:0;display:block;padding:0;gap:0}
+
+.vd{position:absolute;inset:0;color:var(--fg)}
+
+.vd-hdr{position:absolute;left:72px;top:46px;width:1776px;display:flex;align-items:flex-end;justify-content:space-between}
+.vd-hdr-l{flex:1 1 auto}
+.vd-eyebrow{font-family:var(--font-mono);font-size:22px;letter-spacing:.05em;color:var(--muted);margin:0 0 12px}
+.vd-title{font-family:var(--font-display);font-size:62px;font-weight:600;line-height:1.04;letter-spacing:var(--tracking-display);color:var(--fg);margin:0}
+.vd-hdr-r{flex:0 0 auto;text-align:right;padding-bottom:6px}
+.vd-meta{font-family:var(--font-mono);font-size:20px;line-height:1.6;color:var(--muted);margin:0}
+
+.vd-cell{position:absolute;height:60px}
+#S01-cell-1{left:72px;top:168px;width:874px}
+#S01-cell-2{left:974px;top:168px;width:874px}
+#S01-cell-3{left:72px;top:536px;width:874px}
+#S01-cell-4{left:974px;top:536px;width:874px}
+.vd-card{display:flex;align-items:center;gap:14px;height:60px;padding:0 22px;background:var(--surface);border:1px solid var(--border);border-bottom:0;border-radius:var(--radius-md) var(--radius-md) 0 0}
+.vd-idx{font-family:var(--font-mono);font-size:20px;letter-spacing:.08em;color:var(--accent)}
+.vd-name{font-family:var(--font-body);font-size:26px;font-weight:500;color:var(--fg);white-space:nowrap}
+.vd-val{margin-left:auto;display:flex;align-items:baseline;gap:4px;font-variant-numeric:tabular-nums}
+.vd-val b{font-family:var(--font-display);font-size:44px;font-weight:600;line-height:1;color:var(--fg)}
+.vd-val i{font-family:var(--font-mono);font-style:normal;font-size:20px;color:var(--muted)}
+
+.vd-tl{position:absolute;inset:0;pointer-events:none}
+.vd-tl-head{position:absolute;left:88px;top:908px;width:1728px;display:flex;align-items:baseline;justify-content:space-between}
+.vd-tl-label{font-family:var(--font-mono);font-size:20px;letter-spacing:.05em;color:var(--muted)}
+.vd-tl-now{font-family:var(--font-mono);font-size:20px;color:var(--fg-2)}
+.vd-tl-now b{font-family:var(--font-display);font-size:32px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;padding:0 6px}
+
+.vd-rail{position:absolute;left:88px;top:962px;width:1728px;height:4px;background:var(--border);border-radius:var(--radius-pill)}
+.vd-rail-fill{height:100%;width:100%;background:var(--accent);border-radius:var(--radius-pill);transform:scaleX(0);transform-origin:left center}
+.vd-knob{position:absolute;left:78px;top:954px;width:20px;height:20px;border-radius:var(--radius-pill);background:var(--accent);box-shadow:0 0 0 5px rgba(62,224,166,.16)}
+.vd-tick{position:absolute;top:982px;transform:translateX(-50%);font-family:var(--font-mono);font-size:18px;color:var(--muted);white-space:nowrap}
+.vd-tick::before{content:"";position:absolute;left:50%;top:-10px;width:1px;height:8px;background:var(--border)}
+#S01-tick-1{left:88px}
+#S01-tick-2{left:664px}
+#S01-tick-3{left:1240px}
+#S01-tick-4{left:1816px}</style></head><body><div id="root" class="landscape" data-composition-id="main" data-start="0" data-width="1920" data-height="1080" data-duration="18.0" style="width:1920px;height:1080px"><div id="bg"></div><div id="S01-media-layer" class="hf-media-layer" style="z-index:2;visibility:hidden"><div class="sx"><div class="hf-camera"><div id="S01-media-1-box" class="hf-video-box" style="left:72.0px;top:168.0px;width:874.0px;height:342.0px"><video id="S01-media-1" src="assets/video/shot_1.mp4" data-start="0.0" data-duration="18.0" data-media-start="0.0" data-playback-rate="0.5" data-track-index="31" data-clip-id="clip-01" muted playsinline preload="auto" style="object-fit:cover"></video></div><div id="S01-media-2-box" class="hf-video-box" style="left:974.0px;top:168.0px;width:874.0px;height:342.0px"><video id="S01-media-2" src="assets/video/shot_2.mp4" data-start="0.0" data-duration="18.0" data-media-start="0.0" data-playback-rate="0.5" data-track-index="32" data-clip-id="clip-02" muted playsinline preload="auto" style="object-fit:cover"></video></div><div id="S01-media-3-box" class="hf-video-box" style="left:72.0px;top:536.0px;width:874.0px;height:342.0px"><video id="S01-media-3" src="assets/video/shot_3.mp4" data-start="0.0" data-duration="18.0" data-media-start="0.0" data-playback-rate="0.5" data-track-index="33" data-clip-id="clip-03" muted playsinline preload="auto" style="object-fit:cover"></video></div><div id="S01-media-4-box" class="hf-video-box" style="left:974.0px;top:536.0px;width:874.0px;height:342.0px"><video id="S01-media-4" src="assets/video/shot_4.mp4" data-start="0.0" data-duration="18.0" data-media-start="0.0" data-playback-rate="0.5" data-track-index="34" data-clip-id="clip-04" muted playsinline preload="auto" style="object-fit:cover"></video></div></div></div></div><section id="S01" class="clip" data-start="0.0" data-duration="18.0" data-track-index="1" style="z-index:3"><div class="sx"><div class="hf-camera"><div class="hf-stage"><div class="vd">
+  <header class="vd-hdr">
+    <div class="vd-hdr-l">
+      <p class="vd-eyebrow">同一时间节点 · 四种治疗方案横向对比</p>
+      <h1 class="vd-title">乳腺癌不同治疗方案疗效对比</h1>
+    </div>
+    <div class="vd-hdr-r">
+      <p class="vd-meta">病灶体积基准 = 100%</p>
+      <p class="vd-meta">模拟推演 · 非临床结论</p>
+    </div>
+  </header>
+
+  <div class="vd-cell" id="S01-cell-1">
+    <div class="vd-card">
+      <span class="vd-idx">01</span>
+      <span class="vd-name">手术切除</span>
+      <span class="vd-val"><b id="S01-val-1">100</b><i>%</i></span>
+    </div>
+  </div>
+
+  <div class="vd-cell" id="S01-cell-2">
+    <div class="vd-card">
+      <span class="vd-idx">02</span>
+      <span class="vd-name">化学治疗</span>
+      <span class="vd-val"><b id="S01-val-2">80</b><i>%</i></span>
+    </div>
+  </div>
+
+  <div class="vd-cell" id="S01-cell-3">
+    <div class="vd-card">
+      <span class="vd-idx">03</span>
+      <span class="vd-name">靶向联合激素治疗</span>
+      <span class="vd-val"><b id="S01-val-3">90</b><i>%</i></span>
+    </div>
+  </div>
+
+  <div class="vd-cell" id="S01-cell-4">
+    <div class="vd-card">
+      <span class="vd-idx">04</span>
+      <span class="vd-name">免疫治疗</span>
+      <span class="vd-val"><b id="S01-val-4">110</b><i>%</i></span>
+    </div>
+  </div>
+
+  <div class="vd-tl">
+    <div class="vd-tl-head">
+      <span class="vd-tl-label">治疗时间轴 · 第 0 → 12 周</span>
+      <span class="vd-tl-now">当前进度 · 第 <b id="S01-week">0</b> 周</span>
+    </div>
+    <div class="vd-rail"><div class="vd-rail-fill" id="S01-rail-fill"></div></div>
+    <div class="vd-knob" id="S01-knob"></div>
+    <div class="vd-tick" id="S01-tick-1">第 0 周</div>
+    <div class="vd-tick" id="S01-tick-2">第 4 周</div>
+    <div class="vd-tick" id="S01-tick-3">第 8 周</div>
+    <div class="vd-tick" id="S01-tick-4">第 12 周</div>
+  </div>
+</div></div></div></div></section></div><script src="assets/vendor/gsap.min.js"></script><script>const CONFIG={"duration": 18.0, "scenes": [{"id": "S01", "start": 0.0, "duration": 18.0, "transition": 0.0, "previous": null, "reveals": [], "count": null, "bars": [], "animateBars": false, "transitionKind": "cut", "camera": "none", "entryMotion": "rise", "media": [{"id": "S01-media-1", "src": "assets/video/shot_1.mp4", "data-start": 0.0, "data-duration": 18.0, "data-media-start": 0.0, "data-playback-rate": 0.5, "data-track-index": 31, "data-clip-id": "clip-01", "container": "S01-media-1-box", "box": [72, 168, 874, 342], "fit": "cover"}, {"id": "S01-media-2", "src": "assets/video/shot_2.mp4", "data-start": 0.0, "data-duration": 18.0, "data-media-start": 0.0, "data-playback-rate": 0.5, "data-track-index": 32, "data-clip-id": "clip-02", "container": "S01-media-2-box", "box": [974, 168, 874, 342], "fit": "cover"}, {"id": "S01-media-3", "src": "assets/video/shot_3.mp4", "data-start": 0.0, "data-duration": 18.0, "data-media-start": 0.0, "data-playback-rate": 0.5, "data-track-index": 33, "data-clip-id": "clip-03", "container": "S01-media-3-box", "box": [72, 536, 874, 342], "fit": "cover"}, {"id": "S01-media-4", "src": "assets/video/shot_4.mp4", "data-start": 0.0, "data-duration": 18.0, "data-media-start": 0.0, "data-playback-rate": 0.5, "data-track-index": 34, "data-clip-id": "clip-04", "container": "S01-media-4-box", "box": [974, 536, 874, 342], "fit": "cover"}], "visibleDuration": 18.0}]};
+
+const css = getComputedStyle(document.documentElement);
+const ease = css.getPropertyValue('--vid-ease-entry').trim() || 'power3.out';
+const dIn = Number(css.getPropertyValue('--vid-dur-entrance')) || .5;
+const tl = gsap.timeline({paused:true});
+const transitionLayers = id => '#'+id+' > .sx, #'+id+'-media-layer > .sx';
+for (const scene of CONFIG.scenes) {
+  if(scene.media.length){
+    // This visual wrapper has no timing attributes: only the video is scheduled.
+    const layer='#'+scene.id+'-media-layer';
+    tl.set(layer,{autoAlpha:0},0);
+    tl.set(layer,{autoAlpha:1},scene.start);
+    tl.set(layer,{autoAlpha:0},scene.start+scene.visibleDuration);
+  }
+  if(scene.transition > 0){
+    tl.set(transitionLayers(scene.id),{autoAlpha:0},0);
+    const from={autoAlpha:0}, to={autoAlpha:1};
+    if(scene.transitionKind==='blur-crossfade'){from.filter='blur(12px)';to.filter='blur(0px)';}
+    if(scene.transitionKind==='zoom-through'){from.scale=1.10;to.scale=1;}
+    if(scene.transitionKind==='push-slide'){from.x=80;to.x=0;}
+    tl.fromTo(transitionLayers(scene.id),from,{...to,duration:scene.transition,ease:'sine.inOut',immediateRender:false},scene.start);
+    tl.fromTo(transitionLayers(scene.previous),{autoAlpha:1},{autoAlpha:0,duration:scene.transition,ease:'sine.inOut',immediateRender:false},scene.start);
+  }
+  if(scene.camera==='punch-in'){
+    tl.fromTo('#'+scene.id+' .hf-camera, #'+scene.id+'-media-layer .hf-camera',{scale:1},{scale:1.06,duration:Math.min(.65,scene.duration*.2),ease:'power3.out',immediateRender:false},scene.start);
+  }
+  for(const beat of scene.reveals){
+    const el=document.querySelector(beat.target);
+    if(!el)throw new Error('Missing reveal target '+beat.target);
+    const at=scene.start+beat.at;
+    const dur=Math.min(dIn,(scene.duration-beat.at)*.65);
+    tl.set(el,{opacity:0},0);
+    const from={opacity:0},to={opacity:1};
+    if(scene.entryMotion==='rise'){from.y=24;to.y=0;}
+    if(scene.entryMotion==='slide'){from.x=-32;to.x=0;}
+    if(scene.entryMotion==='scale'){from.scale=.94;to.scale=1;}
+    tl.fromTo(el,from,{...to,duration:dur,ease:ease,immediateRender:false},at);
+  }
+  if(scene.count){
+    const c=scene.count;
+    tl.fromTo('#'+scene.id+'-value',{textContent:c.from},{textContent:c.to,duration:Math.min(1.2,scene.duration-c.at),ease:ease,snap:{textContent:c.step},immediateRender:false},scene.start+c.at);
+  }
+  for(const bar of scene.bars){
+    const el=document.querySelector(bar.target);
+    if(scene.animateBars){
+      tl.set(el,{scaleX:0},0);
+      tl.fromTo(el,{scaleX:0},{scaleX:bar.ratio,duration:Math.min(dIn*1.5,scene.duration-bar.at),ease:ease,immediateRender:false},scene.start+bar.at);
+    }else tl.set(el,{scaleX:bar.ratio},0);
+  }
+}
+tl.to({}, {duration:CONFIG.duration}, 0);
+window.__timelines=window.__timelines||{};
+window.__timelines.main=tl;
+
+(function(tl,scene,at){
+var SEQ = [[100, 40, 6, 0], [100, 62, 40, 26], [100, 74, 56, 42], [100, 102, 88, 74]];
+var ANCHOR = [6, 12];
+var MID = 'rgba(238,244,248,0.10)';
+var ACC = '#3ee0a6';
+
+tl.fromTo('.vd-hdr', {opacity:0, y:-14}, {opacity:1, y:0, duration:.7, ease:'expo.out', immediateRender:false}, 0);
+tl.fromTo('.vd-tl', {opacity:0, y:16}, {opacity:1, y:0, duration:.45, ease:'expo.out', immediateRender:false}, 0);
+
+for (var i = 0; i < 4; i++) {
+  var cell = '#S01-cell-' + (i + 1);
+  var val = '#S01-val-' + (i + 1);
+  var card = cell + ' .vd-card';
+  tl.fromTo(cell, {opacity:0, y:16}, {opacity:1, y:0, duration:.7, ease:'expo.out', immediateRender:false}, .12 * i);
+  tl.set(val, {textContent:SEQ[i][0]}, 0);
+  tl.fromTo(val, {textContent:SEQ[i][0]}, {textContent:SEQ[i][1], duration:6, ease:'none', snap:{textContent:1}, immediateRender:false}, 0);
+  tl.fromTo(val, {textContent:SEQ[i][1]}, {textContent:SEQ[i][2], duration:6, ease:'none', snap:{textContent:1}, immediateRender:false}, 6);
+  tl.fromTo(val, {textContent:SEQ[i][2]}, {textContent:SEQ[i][3], duration:6, ease:'none', snap:{textContent:1}, immediateRender:false}, 12);
+  tl.fromTo(card, {borderColor:MID}, {borderColor:ACC, duration:.24, ease:'power2.out', yoyo:true, repeat:1, immediateRender:false}, ANCHOR[0]);
+  tl.fromTo(card, {borderColor:MID}, {borderColor:ACC, duration:.24, ease:'power2.out', yoyo:true, repeat:1, immediateRender:false}, ANCHOR[1]);
+}
+
+tl.fromTo('#S01-rail-fill', {scaleX:0}, {scaleX:1, duration:18, ease:'none', immediateRender:false}, 0);
+tl.fromTo('#S01-knob', {x:0}, {x:1728, duration:18, ease:'none', immediateRender:false}, 0);
+tl.fromTo('#S01-week', {textContent:0}, {textContent:12, duration:18, ease:'none', snap:{textContent:1}, immediateRender:false}, 0);
+})(tl,CONFIG.scenes[0],r=>CONFIG.scenes[0].start+r);</script></body></html>

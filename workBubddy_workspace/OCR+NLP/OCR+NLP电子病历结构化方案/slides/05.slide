@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    <Text style={{ position: 'absolute', top: 60, left: 64, fontSize: 14, color: '#5E7B7C' }}>01 / 流程与架构</Text>
+    <Box style={{ position: 'absolute', top: 86, left: 64, width: 1152, height: 1, background: '#C8DFD9' }} />
+    <Text style={{ position: 'absolute', top: 106, left: 64, fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 33, color: '#1D3739' }}>双流水线：离线训练 + 在线推理</Text>
+    <Text style={{ position: 'absolute', top: 160, left: 64, fontSize: 16, color: '#5E7B7C' }}>训练产出的模型经「模型下发」进入推理环节，两条链路职责清晰、各自独立迭代</Text>
+
+    {/* 训练流水线 */}
+    <Box style={{ position: 'absolute', top: 206, left: 64, width: 1152, height: 176, background: '#F3EFFA', borderRadius: 12, padding: 18 }}>
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#7C3AED' }}>离线训练流水线　·　一次性构建</Text>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 18 }}>
+        {['采集约3万份病历', '清洗与治理', '数据标注', '60/20/20 划分', '模型训练调优', '产出 NLP 模型'].map((s, i) => (
+          <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Box style={{ width: 158, height: 74, background: '#FFFFFF', borderRadius: 8, border: '1px solid #C4B5FD', padding: 10, justifyContent: 'center' }}>
+              <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1D3739', lineHeight: 1.35 }}>{s}</Text>
+            </Box>
+            {i < 5 ? <Text style={{ fontSize: 20, color: '#7C3AED' }}>›</Text> : null}
+          </Box>
+        ))}
+      </Box>
+    </Box>
+
+    {/* 下发箭头 */}
+    <Box style={{ position: 'absolute', top: 388, left: 560, width: 160, alignItems: 'center' }}>
+      <Box style={{ width: 2, height: 30, background: '#E98770' }} />
+      <Text style={{ fontSize: 13, color: '#C96A53', marginTop: 2, fontWeight: 'bold' }}>模型下发 / 加载</Text>
+    </Box>
+
+    {/* 推理流水线 */}
+    <Box style={{ position: 'absolute', top: 442, left: 64, width: 1152, height: 176, background: '#E2F1ED', borderRadius: 12, padding: 18 }}>
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#087F80' }}>在线推理流水线　·　每份病历执行</Text>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 18 }}>
+        {['客户端上传', '图像数据清洗', 'OCR 文字提取', 'NLP 分词结构化', '模板 Mapping', 'eCRF 落库'].map((s, i) => (
+          <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Box style={{ width: 158, height: 74, background: '#FFFFFF', borderRadius: 8, border: '1px solid #70ADA0', padding: 10, justifyContent: 'center' }}>
+              <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#1D3739', lineHeight: 1.35 }}>{s}</Text>
+            </Box>
+            {i < 5 ? <Text style={{ fontSize: 20, color: '#087F80' }}>›</Text> : null}
+          </Box>
+        ))}
+      </Box>
+    </Box>
+
+    <Text style={{ position: 'absolute', bottom: 24, left: 64, fontSize: 14, color: '#5E7B7C' }}>OCR + LNLP · 电子病历结构化</Text>
+    <Text style={{ position: 'absolute', bottom: 24, right: 64, fontSize: 14, color: '#5E7B7C' }}>05</Text>
+  </Box>
+</Slide>

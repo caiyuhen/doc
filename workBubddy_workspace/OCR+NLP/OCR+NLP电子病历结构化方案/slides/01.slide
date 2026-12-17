@@ -1,0 +1,32 @@
+<Slide style={{ width: 1280, height: 720, background: '#123637', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    {/* 背景装饰：右侧青绿色域与同心弧 */}
+    <Box style={{ position: 'absolute', top: -140, right: -120, width: 620, height: 620, borderRadius: 310, background: '#175A5B', opacity: 0.55 }} />
+    <Box style={{ position: 'absolute', top: 60, right: 40, width: 420, height: 420, borderRadius: 210, border: '2px solid #2E7F7E', opacity: 0.6 }} />
+    <Box style={{ position: 'absolute', top: 150, right: 130, width: 240, height: 240, borderRadius: 120, border: '2px solid #E98770', opacity: 0.7 }} />
+    {/* 顶部细标识 */}
+    <Box style={{ position: 'absolute', top: 64, left: 72, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+      <Box style={{ width: 12, height: 12, borderRadius: 3, background: '#E98770' }} />
+      <Text style={{ fontSize: 15, color: '#9FC9C7', letterSpacing: 2 }}>MEDICAL AI · CLINICAL DATA PIPELINE</Text>
+    </Box>
+    {/* 主标题区 */}
+    <Box style={{ position: 'absolute', top: 190, left: 72, width: 760 }}>
+      <Text style={{ fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 66, color: '#FFFFFF', lineHeight: 1.25 }}>
+        OCR + LNLP
+      </Text>
+      <Text style={{ fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 56, color: '#FFFFFF', lineHeight: 1.3 }}>
+        电子病历结构化方案
+      </Text>
+      <Text style={{ fontSize: 21, color: '#A9D3D0', lineHeight: 1.6, marginTop: 24 }}>
+        从影像上传、文字识别、NLP 结构化，到医院模板映射与 eCRF 数据落库
+      </Text>
+    </Box>
+    {/* 底部四板块导览 */}
+    <Box style={{ position: 'absolute', bottom: 64, left: 72, flexDirection: 'row', gap: 40, alignItems: 'center' }}>
+      <Text style={{ fontSize: 15, color: '#FFFFFF' }}><span style={{ fontWeight: 'bold', color: '#E98770' }}>01</span>  流程与架构</Text>
+      <Text style={{ fontSize: 15, color: '#FFFFFF' }}><span style={{ fontWeight: 'bold', color: '#E98770' }}>02</span>  技术实现方案</Text>
+      <Text style={{ fontSize: 15, color: '#FFFFFF' }}><span style={{ fontWeight: 'bold', color: '#E98770' }}>03</span>  标注及校验 SOP</Text>
+      <Text style={{ fontSize: 15, color: '#FFFFFF' }}><span style={{ fontWeight: 'bold', color: '#E98770' }}>04</span>  计划与保障</Text>
+    </Box>
+  </Box>
+</Slide>

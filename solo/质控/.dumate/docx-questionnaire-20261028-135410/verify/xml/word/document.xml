@@ -1,0 +1,4547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:mo="http://schemas.microsoft.com/office/mac/office/2008/main" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mv="urn:schemas-microsoft-com:mac:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 wp14">
+  <w:body>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Title"/>
+        <w:jc w:val="center"/>
+      </w:pPr>
+      <w:r>
+        <w:t>中医肿瘤质控基线问卷：统计分析维度、数据挖掘与建模方案</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:sectPr>
+          <w:pgSz w:w="11906" w:h="16838"/>
+          <w:pgMar w:top="1417" w:right="1417" w:bottom="1134" w:left="1417" w:header="720" w:footer="720" w:gutter="0"/>
+          <w:cols w:space="720" w:num="1"/>
+          <w:vAlign w:val="center"/>
+          <w:docGrid w:linePitch="360"/>
+        </w:sectPr>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="TOCHeading"/>
+        <w:jc w:val="center"/>
+      </w:pPr>
+      <w:r>
+        <w:t>目录</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>一、问卷解析与变量盘点</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>1.1 文档来源与总体结构</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>1.2 题型与变量类型映射</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>1.3 分支逻辑与条件性缺失</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>1.4 字段层面的三个前置问题</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>二、可统计分析的维度</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>2.1 分组维度（分层因子）</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>2.2 观测维度（按板块的指标体系）</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>2.3 建议的派生指标</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>三、数据本身可挖掘的内容</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>3.1 可直接结构化的数据</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>3.2 需要二次加工才能挖掘的数据</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>3.3 相对值与结构信息</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>3.4 数据质量本身的信息价值</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>3.5 前提性数据清洗要求</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>四、聚类与相关性分析方案</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>4.1 聚类分析</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>4.2 相关性 / 关联分析</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>4.3 统计分析前置条件与限制</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="360" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+        </w:rPr>
+        <w:t>4.4 推荐的分析推进顺序</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:spacing w:after="40"/>
+        <w:ind w:left="0" w:firstLine="0"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>五、结论与建议</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:sectPr>
+          <w:pgSz w:w="11906" w:h="16838"/>
+          <w:pgMar w:top="1417" w:right="1417" w:bottom="1134" w:left="1417" w:header="720" w:footer="720" w:gutter="0"/>
+          <w:cols w:space="720" w:num="1"/>
+          <w:vAlign w:val="top"/>
+          <w:docGrid w:linePitch="360"/>
+        </w:sectPr>
+      </w:pPr>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+        <w:pageBreakBefore w:val="0"/>
+      </w:pPr>
+      <w:r>
+        <w:t>一、问卷解析与变量盘点</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>1.1 文档来源与总体结构</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>本报告基于《国家级中医质控中心（中医肿瘤病专业）基线调查问卷修正版》。问卷依据国家中医药管理局国家级中医医疗质量控制中心筹建工作要求（国中医药综医政函〔2025〕258 号），由中国中医科学院广安门医院作为中心建设单位征集各医疗机构中医肿瘤质控基线情况，数据年度口径以 2025 年度为主。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">问卷共设 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>7 个板块、65 个题组</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（正文题号标注为 1—63，其中 "32""50" 两处出现重号，"科室人才""药物不良反应监控上报" 两个题组沿用重复编号），按填写对象可分为三块内容：机构基础与质控中心建设（质控中心侧）、科室与医院业务能力（科室/医院侧）、科研教学与质控运行（管理侧）。</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblStyle w:val="TableGrid"/>
+        <w:tblW w:type="auto" w:w="0"/>
+        <w:jc w:val="center"/>
+        <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+      </w:tblGrid>
+      <w:tr>
+        <w:trPr>
+          <w:tblHeader w:val="true"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>板块</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>题号范围</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>题组数</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>填写对象</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>基础情况</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>1—5</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>5</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>全部机构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>质控中心情况</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>6—30</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>25</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>仅省级质控中心挂靠单位</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>科室情况</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>31—40（含重号 32"科室人才"）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>11</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>全部机构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>医院情况</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>41—46</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>6</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>全部机构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>放疗情况</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>47—51</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>5</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>全部机构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>教育及科研情况（质控运行与安全）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>52—56（含重号 50"药物不良反应监控上报"）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>6</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>全部机构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>科研与教学</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>57—63</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>7</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>全部机构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>1.2 题型与变量类型映射</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>题型的分布直接决定可用于统计的方法边界。按题型归并如下（共 65 个题组）：</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblStyle w:val="TableGrid"/>
+        <w:tblW w:type="auto" w:w="0"/>
+        <w:jc w:val="center"/>
+        <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+      </w:tblGrid>
+      <w:tr>
+        <w:trPr>
+          <w:tblHeader w:val="true"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>题型</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>数量</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>题号（或以题干标识）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>对应变量类型</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>单选题</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>27</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>1、2、5、7、9、10、12、13、14、16、19、20、22、23、24、26、29、47、48、52、53、54、55、56、58、62，及"药物不良反应监控上报"</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>无序/有序分类变量（二分或多元）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>多选题</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>7</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>17、18、21、27、30、50（放疗项目）、51（科室治疗项目）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>多个 0/1 二分变量，或构成计数/组合变量</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>填空题（数值）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>4</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>15（会议次数）、25（督查频次）、28（培训经费）、63（住培人数）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续变量（计数/金额）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>结构化填空（名称+人次）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>3</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>41、42（门诊/住院前三位病种）、46（前 3 位非药物疗法）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>文本（可编码为分类）+ 人次（连续变量）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>矩阵文本题</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>15</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>3、4、6、8、11、31、32（人员配置）、33（学历结构）、"科室人才"、40、43、44、45、49、57</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>每格独立变量：多为计数/数值，少数为分类或文本</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>明细表格题（最多 5 行）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>9</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>34、35（学术继承指导老师）、36（院内制剂）、37（三四级技术）、38（普通医疗设备）、39（肿瘤专用设备）、59（课题）、60（获奖）、61（专著）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>长表（一条一条记录），需转成"行记录"或"存在-计数"宽表</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">可以看出，问卷以 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>单选+矩阵文本题</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> 为主体（合计 42 个题组，占 65%），多选题和明细表格题共 16 个，是后续挖掘"能力组合"和"名录库"的主要来源。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>1.3 分支逻辑与条件性缺失</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>问卷包含两处跳转分支：</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>第 5 题"是否为省级中医肿瘤病专业质控中心挂靠单位"决定第 6—30 题是否填写（选"是"填写第一部分，选"否"跳至第 31 题）；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>第 29 题"是否建立质控信息化工作平台"决定第 30 题"信息平台存在哪些问题"是否填写。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">这两处产生的是 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>结构性缺失</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（由设计决定，而非漏填），建模与统计时必须与随机缺失区分：前者在分层分析、缺失比例统计中应排除在分母之外，不能简单按缺失值填补。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>1.4 字段层面的三个前置问题</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="10"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>缺少机构标识字段</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：问卷正文未设"医院名称 / 所在省份 / 医院等级 / 机构类型"等标识题，而这恰恰是"多个省市医院上报"的分组基础。需在数据采集端（问卷平台后台、下发台账或报送公函）补充机构编码、省份、地市、医院等级、机构类型字段，并与每份问卷一一对应，否则区域与机构维度的对比无法进行。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="10"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>需清理重号</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：题号 32、50 各出现两次，"科室人才""药物不良反应监控上报"使用重复编号，入库时须重编唯一题号，避免字段覆盖。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="10"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>单位与口径需统一</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：面积（㎡）、经费（万元）、频次（次）、人次、床位数、使用率（%）等混排，且"专业背景（公卫/临床/护理/其他）"为自由填写文本，入库前需统一单位、统一小数位、统一编码。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:t>二、可统计分析的维度</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>统计维度可拆成两类：</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>分组维度</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（用于分层与对比，相当于自变量）与</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>观测维度</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（被测量的指标，相当于因变量）。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>2.1 分组维度（分层因子）</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblStyle w:val="TableGrid"/>
+        <w:tblW w:type="auto" w:w="0"/>
+        <w:jc w:val="center"/>
+        <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+      </w:tblGrid>
+      <w:tr>
+        <w:trPr>
+          <w:tblHeader w:val="true"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>分组维度</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>来源</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>典型分组</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>分析用途</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>区域</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>需外部补充</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>省/市、东中西部、经济带</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>区域均衡性对比、区域短板识别</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>机构类型</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>第 7 题（挂靠单位类型）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>中医院、综合医院、肿瘤专科医院、行政/学术/院所、其他</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>不同性质机构的质控能力差异</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>机构等级</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>需外部补充</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>三级甲等、三级乙等、二级</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>等级与资源投入/服务能力的关系</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>质控身份</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>第 5 题</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>省级质控中心挂靠单位 / 非挂靠</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>政策资源与建设水平的落差</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>学科建制</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>第 1 题</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>已设独立中医/中西医肿瘤科室 / 未设</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>建制与业务量、人才结构的关系</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>优势专科层级</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>第 9、10 题</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>国家级 / 省级 / 未成立 / 未设置</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>梯队分布与建设成效</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>规模档次</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>第 31、32、40 题派生</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>床位、医师数、服务量分档（高/中/低）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>规模分层下的质控标准化</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>2.2 观测维度（按板块的指标体系）</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblStyle w:val="TableGrid"/>
+        <w:tblW w:type="auto" w:w="0"/>
+        <w:jc w:val="center"/>
+        <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+        <w:gridCol w:w="2268"/>
+      </w:tblGrid>
+      <w:tr>
+        <w:trPr>
+          <w:tblHeader w:val="true"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>维度层</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>具体指标（题号）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>变量类型</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>分析口径与价值</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>组织治理</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>质控中心成立时间（6）、制度文件（16）、专家委员会（14）、年度会议次数（15）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>时间/二分/计数</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>建设成熟度；成立时间可换算运作年限</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>资源投入</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>办公面积（12）、经费来源与额度（13）、培训经费（28）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>二分+连续</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>经费保障水平、人均投入</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>人力规模</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>质控中心总人数、专职人数、专业背景（11）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续/文本</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>专职化程度、专业结构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>标准建设</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>标准建立执行（19）、行政发文（20）、标准内容（21）、涵盖西医质控（22）、指标定期上传（23）、分级差异化（24）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>二分/多选</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>标准体系完备度（可用多选题得分量化）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>覆盖与督查</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>省市级覆盖（17）、地市级覆盖（18）、督查频次（25）、督查形式（26）、培训活动（27）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>多选/计数/有序</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>质控网络下沉程度、督查强度</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>信息化</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>平台建设（29）、平台问题（30）、院内指标导出能力（54）、结构化病历（55）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>二分/多选</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>数据化基础与瓶颈类型</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>科室设置</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>门诊诊室数、治疗室数、专病门诊（31）、开放床位（31）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续/文本</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>服务承载力</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>人员结构</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>科主任执业类别、医师/中医执业医师/西学中/护理人数、职称层级（32）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续/分类</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>中医人员占比、职称梯队、医护比</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>学历与人才</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>学历结构（33）、博导硕导（"科室人才"）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>高学历占比、导师资源</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>特色资源</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>国家级/省级学术继承老师（34/35）、院内制剂（36）、三四级技术（37）、设备（38/39）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>明细长表→计数</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>中医药特色与技术装备水平</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>服务能力</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>中医诊疗技术项数、三四级技术、门诊人次、出院人次（40）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续/文本</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>业务规模与技术服务能力</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>病种与处方</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>门诊/住院前三位病种（41/42）、饮片/颗粒/非药物疗法处方数（43/44）、住院效率（45）、非药物疗法（46）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>分类+连续</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>病种谱、中医药使用结构、运行效率</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>放疗能力</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>放疗科设置（47）、放疗开展与年放疗人数（48）、中心配置（49）、放疗项目（50）、治疗项目（51）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>二分/多选/连续</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>肿瘤治疗技术覆盖度</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>质量与安全</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>医疗质量安全事件（52）、质控监测整改机制（53）、药物不良反应上报（50重号）、结构化病历（55）、接受上级质控（56）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>二分/文本</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>质量安全管理落实情况</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>科研教学</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>科研经费、专利、进修、研究生（57）、实验室（58）、课题/获奖/专著（59—61）、住培基地与人数（62/63）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续/明细长表</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="2268"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>学术产出与教学承载</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>2.3 建议的派生指标</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>原始填写值多为绝对数，直接对比受规模影响，建议按"占比/强度"口径派生，才能进行院际比较：</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>人力结构类：中医执业医师占比＝中医执业医师数 ÷ 医师总人数；高级职称占比＝（主任医师＋副主任医师）÷ 医师总人数；博士（硕士）占比＝对应学历人数 ÷ 医师总人数；专职人员占比＝专职人员 ÷ 质控中心总人数；医护比＝护理人数 ÷ 医师总人数。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>规模强度类：每床医师数＝医师总人数 ÷ 开放床位数；每床护理数（床护比）；人均门诊人次；人均出院人次；每百床放疗人数。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>业务结构类：非药物疗法使用强度＝非药物疗法人次 ÷ 门诊（住院）总人次；饮片处方占比＝饮片处方数 ÷（饮片＋颗粒处方数）；颗粒剂使用率。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>运行效率类：床位使用率、床位周转率、平均住院日（第 45 题直接填报，可直接比较）。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>资源产出类：单位面积经费、人均科研经费、每百人专利数；科研经费 ÷ 医师数。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>建设水平评分：对第 21 题多选题按选项赋值求和，构造"标准覆盖广度得分"；对第 17、18、30 等多选题构造覆盖/问题计数。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:t>三、数据本身可挖掘的内容</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>3.1 可直接结构化的数据</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>二分与选项题</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（第 1、2、5、9、10、14、16、19、20、22、23、24、29、47、48、52、53、54、55、56、58、62 等）：直接构成机构画像的"是/否"向量，可计算各能力项的达标率，并叠加成综合达标度。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>多选组合题</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（第 17、18、21、27、30、50、51）：拆成 0/1 矩阵后，可统计选项频次、组合模式（如"标准覆盖哪几类内容""开展哪几类技术"），是识别"能力组合类型"的关键。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>数值题</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（第 15、25、28、31、32、33、40、43—45、49、57、63）：直接进入描述性统计、分布分析与建模。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>3.2 需要二次加工才能挖掘的数据</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>明细长表</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（第 34—39、59—61）：每条记录含名称、时间、数量/人员等字段，可转成两类成果——① 名录库（全国/区域"学术继承老师、院内制剂、技术、设备、课题、获奖、专著"清单）；② 存在-计数宽表（每家机构此类条目数），进而分析特色资源与科研产出的丰度。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>名称文本</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（专病门诊名称、质控指标名称、病种名称、专业名称、继承老师姓名）：需做标准化与关键词抽取，病种可映射 ICD 编码，形成疾病谱。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>时间字段</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（中心成立时间、设备/技术开始应用时间、继承老师任职时间）：可换算为运作年限、技术应用年限，进而分析技术采用时序与建设先发优势。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>"未成立/未设置/暂无经费/无"等负向选项</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（第 10、13、27、30）：本身就是短板分布的证据，可单独统计其占比并定位空白点。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>3.3 相对值与结构信息</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>问卷的设计使多组数据可以相互印证，形成结构刻画：人员规模（第 32 题）与学历（33）、人才（"科室人才"）、导师资源交叉，可刻画"人才金字塔"完整度；质控中心人数（11）与经费（13）、面积（12）交叉，可刻画投入产出比；服务量（40）与病种（41/42）、处方结构（43/44）交叉，可刻画业务质量结构。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>3.4 数据质量本身的信息价值</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>漏填率、异常值（如床位使用率&gt;100%、经费单位错填）、自由文本的规范度（"专业背景""其他"填写），可作为"机构数据治理水平"的代理指标纳入分析——数据填报质量高，往往与信息化基础（第 29、54、55 题）正相关，本身即为一个有意义的结论。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>3.5 前提性数据清洗要求</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>统一单位与量纲（㎡、万元、次、人次、%）；剔除或校正逻辑异常值。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>多选题编码为 0/1 矩阵或计数；明细长表转行记录/宽表。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>结构性缺失（分支导致）与真实漏填分开处理。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>补入机构标识字段（省份、地市、医院等级、机构类型、机构编码）后再做分组分析。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:t>四、聚类与相关性分析方案</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>4.1 聚类分析</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>聚类对象</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：以"机构（每份问卷）"为主；若省级质控中心样本独立分析，则以其为对象。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>聚类变量选择</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：从上述派生指标中选取代表性、量纲可比、共线性不过高的一组，建议分主题：</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>规模与投入类：开放床位数、医师总人数、质控中心人数、经费额度、办公面积；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>结构与人才类：中医执业医师占比、高级职称占比、博士占比、导师人数；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>能力与产出类：门诊/出院人次、三四级技术数、院内制剂数、非药物疗法强度、科研经费、专利数、课题/获奖数；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t>建设与治理类：质控中心运作年限、标准覆盖广度得分、督查频次、信息化达标度。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>方法建议</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">样本量中等（数十至数百）、变量较多时，优先 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>层次聚类（Ward 法）</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve">，并辅以轮廓系数确定类别数；样本量较大或需迭代时用 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>K-means / PAM</w:t>
+      </w:r>
+      <w:r>
+        <w:t>，以肘部法、轮廓系数、Calinski-Harabasz 指标综合定 K。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">对多选题组合，可用 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>Jaccard 距离 / 余弦距离</w:t>
+      </w:r>
+      <w:r>
+        <w:t xml:space="preserve"> 对"能力组合"做聚类，识别典型能力组合模式。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">可做 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>分层聚类</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：先按机构类型或区域分层，再在层内聚类，避免地域异质性掩盖结构。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:t xml:space="preserve">可做 </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>R 型（变量）聚类</w:t>
+      </w:r>
+      <w:r>
+        <w:t>，把高度相关的指标归并成"综合投入""综合产出"等因子，为后续降维（主成分/因子分析）铺路。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>可预期的分群（供校验）</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：高能力综合型、中医特色型（人才/制剂/技术突出）、科研导向型、规模大但特色弱型、基础薄弱型。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>4.2 相关性 / 关联分析</w:t>
+      </w:r>
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblStyle w:val="TableGrid"/>
+        <w:tblW w:type="auto" w:w="0"/>
+        <w:jc w:val="center"/>
+        <w:tblLook w:firstColumn="1" w:firstRow="1" w:lastColumn="0" w:lastRow="0" w:noHBand="0" w:noVBand="1" w:val="04A0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="3024"/>
+        <w:gridCol w:w="3024"/>
+        <w:gridCol w:w="3024"/>
+      </w:tblGrid>
+      <w:tr>
+        <w:trPr>
+          <w:tblHeader w:val="true"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>变量组合</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>建议方法</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:shd w:val="clear" w:color="auto" w:fill="D6E4F0"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="1F4E79"/>
+              </w:rPr>
+              <w:t>可回答的问题（示例）</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>连续 × 连续</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>Pearson / Spearman 秩相关、偏相关</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>床位与门诊人次、医师数与科研经费、学历结构与科研产出、中心运作年限与制度建设是否相关</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>分类 × 分类</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>卡方检验 + Cramér's V</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>机构类型与标准建立率、区域与信息化水平、优势专科层级与督查开展情况</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>分类 × 连续</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>t 检验 / 方差分析 / 秩和检验</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>是否设独立科室、是否放疗对服务量与资源配置的影响差异</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>多选 × 多选/其它</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>关联规则（Apriori）、卡方</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>"信息平台问题"与"信息化基础"的共现；"标准内容覆盖项"之间的组合规律</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>多因素综合</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>多元线性回归、Logistic 回归、分层分析</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:type="dxa" w:w="3024"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p>
+            <w:pPr>
+              <w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>
+              <w:ind w:firstLine="0" w:left="0" w:right="0"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r/>
+            <w:r>
+              <w:t>控制规模/区域后，哪些因素独立影响质控达标或服务能力</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>控制混杂</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：区域、机构等级、规模会同时影响多项指标，宜采用偏相关、分层分析或多因素回归，避免把规模差异误读为质量差异。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>4.3 统计分析前置条件与限制</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>样本量约束</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：省级质控中心挂靠单位数量有限（通常每省 1 个，全国约 30 余个），第一部分（第 6—30 题）的样本量可能仅数十份，不宜使用高维模型或对类别细分过多，应以描述性统计、卡方、非参数检验和小规模聚类为主；第二部分（科室/医院）样本量较大，可支持分层与回归分析。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>自报数据偏倚</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：数据为机构自报，存在高报倾向；建议做内部逻辑一致性校验（如床位使用率、周转率与住院人次是否自洽），并对关键指标做区间核查。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>分类变量基数</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：多选题与"其他"文本需先做类别归并，否则类别过多会稀释卡方检验效力。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListBullet"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>缺失处理</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：结构性缺失不填补；随机缺失比例低时可用成组删除，高时考虑多重插补，并在报告中标注缺失比例。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>4.4 推荐的分析推进顺序</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="11"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:t>数据清洗与派生指标生成（统一标识字段、单位、编码）；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="11"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:t>单变量描述性与达标率统计（按区域、机构类型、等级分层）；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="11"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:t>关键指标的相关性/差异检验（先做双变量，再做多因素回归）；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="11"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:t>综合能力评分与聚类分群，绘制画像与区域分布；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="11"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:t>结论输出：识别现状基线、区域/机构落差、短板清单与改进优先级。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:t>五、结论与建议</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>问卷共 65 个题组，变量类型以分类变量和数值变量为主，具备开展描述性统计、分层对比、相关性分析与聚类分群的完整基础。可用于统计分析的核心维度包括：区域、机构类型与等级、质控身份、学科建制、优势专科层级等分组维度，以及组织治理、资源投入、标准建设、覆盖督查、信息化、科室设置、人员结构、特色资源、服务能力、病种处方、放疗能力、质量安全、科研教学等观测维度。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:t>数据本身除可直接统计的原始值外，还可挖掘出派生占比与强度指标、多选能力组合、明细长表名录库、文本病种谱、时间时序信息，以及填报质量本身的治理水平信号。</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="BodyText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>三项优先建议</w:t>
+      </w:r>
+      <w:r>
+        <w:t>：</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="12"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>补齐机构标识字段</w:t>
+      </w:r>
+      <w:r>
+        <w:t>（省份、地市、医院等级、机构类型、唯一机构编码），这是所有区域与机构维度分析的前提；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="12"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>先做数据清洗与派生指标生成</w:t>
+      </w:r>
+      <w:r>
+        <w:t>，把绝对数换算为可比口径的占比与强度，避免规模差异干扰结论；</w:t>
+      </w:r>
+    </w:p>
+    <w:p>
+      <w:pPr>
+        <w:pStyle w:val="ListNumber"/>
+        <w:numPr>
+          <w:ilvl w:val="0"/>
+          <w:numId w:val="12"/>
+        </w:numPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:t>分析分层推进</w:t>
+      </w:r>
+      <w:r>
+        <w:t>，省级质控中心部分以描述性与小规模聚类为主，科室/医院部分可开展分层对比与多因素回归，并在报告中明确样本量、缺失比例与统计前提。</w:t>
+      </w:r>
+    </w:p>
+    <w:sectPr w:rsidR="00FC693F" w:rsidRPr="0006063C" w:rsidSect="00034616">
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1417" w:right="1417" w:bottom="1134" w:left="1417" w:header="720" w:footer="720" w:gutter="0"/>
+      <w:cols w:space="720" w:num="1"/>
+      <w:vAlign w:val="top"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

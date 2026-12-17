@@ -1,0 +1,33 @@
+[
+  {
+    "time": 1793340756840,
+    "session": "ses_gffe5e7519eab8ffeFbFm4CmKGnaWd1",
+    "filename": "乳腺癌不同治疗方案同一时间节点疗效对比.mp4",
+    "delivered": "D:\\d\\solo\\乳腺癌\\乳腺癌不同治疗方案同一时间节点疗效对比.mp4"
+  },
+  {
+    "time": 1793343670690,
+    "session": "ses_gffe5e7519eab8ffeFbFm4CmKGnaWd1",
+    "filename": "未来全病程管理与数字孪生诊疗闭环.pptx",
+    "delivered": "D:\\d\\solo\\乳腺癌\\.dumate\\pptx-digital-twin-20261030-1154\\_cloudcheck.pptx",
+    "cloud": {
+      "artifactID": "art_82203a42-4a19-45aa-89a1-27211673130e",
+      "downloadURL": "https://dumate-online.bj.bcebos.com/dumate-online/dumate/artifact/7527aee165f84aa18916de430c8f2a36/ses_gffe5e7519eab8ffeFbFm4CmKGnaWd1/c0b0256c3e7e4a7a7c9ff953b4e99134/%E6%9C%AA%E6%9D%A5%E5%85%A8%E7%97%85%E7%A8%8B%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%97%E5%AD%AA%E7%94%9F%E8%AF%8A%E7%96%97%E9%97%AD%E7%8E%AF.pptx?responseContentDisposition=attachment&authorization=bce-auth-v1%2FALTAKcR8uhRzB6FE2tA1s4pJTU%2F2026-10-30T07%3A01%3A09Z%2F86400%2Fhost%2Fb6e328bf2e69e74442f088e55879721cb6d64eede9a1a17e1ec94c5df4750f84",
+      "filename": "未来全病程管理与数字孪生诊疗闭环.pptx",
+      "updatedAt": "2026-10-30T06:50:59.000Z",
+      "downloadedAt": 1793343670690
+    }
+  },
+  {
+    "time": 1793343804527,
+    "session": "ses_gffe5e7519eab8ffeFbFm4CmKGnaWd1",
+    "filename": "未来全病程管理与数字孪生诊疗闭环.pptx",
+    "delivered": "D:\\d\\solo\\乳腺癌\\未来全病程管理与数字孪生诊疗闭环.pptx",
+    "cloud": {
+      "artifactID": "art_61f51d27-8911-4bd6-93db-0701c406343e",
+      "downloadURL": "https://dumate-online.bj.bcebos.com/dumate-online/dumate/artifact/7527aee165f84aa18916de430c8f2a36/ses_gffe5e7519eab8ffeFbFm4CmKGnaWd1/86c02a294201c7acde6289572dee6455/%E6%9C%AA%E6%9D%A5%E5%85%A8%E7%97%85%E7%A8%8B%E7%AE%A1%E7%90%86%E4%B8%8E%E6%95%B0%E5%AD%97%E5%AD%AA%E7%94%9F%E8%AF%8A%E7%96%97%E9%97%AD%E7%8E%AF.pptx?responseContentDisposition=attachment&authorization=bce-auth-v1%2FALTAKcR8uhRzB6FE2tA1s4pJTU%2F2026-10-30T07%3A03%3A24Z%2F86400%2Fhost%2Fc0dc6e9eb57fcf370730737522e7ed566bdb5c743ffac25fcd431c12a7a4e2ba",
+      "filename": "未来全病程管理与数字孪生诊疗闭环.pptx",
+      "updatedAt": "2026-10-30T07:03:24.000Z"
+    }
+  }
+]

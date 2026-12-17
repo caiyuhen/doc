@@ -1,0 +1,40 @@
+<Slide style={{ width: 1280, height: 720, background: '#141E28', padding: 60, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: -120, left: -120, width: 520, height: 520, borderRadius: 260, background: '#5A7CB7', opacity: 0.08 }} />
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#8FB0D6', marginTop: 4 }}>02　交付物体系</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 36, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>两类文件体系：写清楚谁产出、归哪套、如何回查</Text>
+
+  <Box style={{ flexDirection: 'row', marginTop: 36, gap: 28 }}>
+    <Box style={{ flex: 1, border: '1px solid #425C86', borderRadius: 8, padding: 28 }}>
+      <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 88, fontWeight: 'bold', color: '#8FB0D6', lineHeight: 1 }}>16</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 24, fontWeight: 'bold', color: '#FFFFFF', marginTop: 10 }}>份角色交付物模板</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#B5C4DF', marginTop: 14, lineHeight: 1.55 }}>
+        SSU 8 份 + 入组 8 份：可行性调研、伦理核对、SIV 核查、预筛登记、知情同意、入排判定、资格监查、进度台账……
+      </Text>
+      <Box style={{ marginTop: 16, borderTop: '1px solid #425C86', paddingTop: 14 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#8FB0D6', lineHeight: 1.5 }}>统一口径：文件编号（A-SSU / A-ENR）+ 填写位 + 签署栏 + 证据编号。</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ width: 40, justifyContent: 'center', alignItems: 'center' }}>
+      <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 30, color: '#5A7CB7' }}>→</Text>
+    </Box>
+
+    <Box style={{ flex: 1, border: '1px solid #425C86', borderRadius: 8, padding: 28 }}>
+      <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 88, fontWeight: 'bold', color: '#A1C6EA', lineHeight: 1 }}>2</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 24, fontWeight: 'bold', color: '#FFFFFF', marginTop: 10 }}>套归档去向</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#B5C4DF', marginTop: 14, lineHeight: 1.55 }}>
+        TMF（申办方试验主文件）与 ISF（研究者文件）：CRA 负责 TMF 完整性，CRC 负责 ISF 实时齐备。
+      </Text>
+      <Box style={{ marginTop: 16, borderTop: '1px solid #425C86', paddingTop: 14 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#8FB0D6', lineHeight: 1.5 }}>同一份记录只入一处正本；签署版入 ISF，核查件随监查报告入 TMF。</Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ marginTop: 32, background: '#5A7CB7', borderRadius: 6, padding: '18px 26px', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#FFFFFF' }}>原则</Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 18, color: '#FFFFFF', lineHeight: 1.45, flex: 1 }}>
+      交付物名称唯一、编号连续、签署完整、证据可回链——迎检时能从清单反查到原件的，才算交付完成。
+    </Text>
+  </Box>
+</Slide>

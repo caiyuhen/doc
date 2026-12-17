@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    z=zipfile.ZipFile(p)
+  File "C:\Users\Administrator\.workbuddy\binaries\python\versions\3.13.12\Lib\zipfile\__init__.py", line 1407, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Administrator\.workbuddy\binaries\python\versions\3.13.12\Lib\zipfile\__init__.py", line 1474, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+exists True size 1950720

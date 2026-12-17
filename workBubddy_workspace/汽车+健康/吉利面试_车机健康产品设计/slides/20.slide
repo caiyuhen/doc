@@ -1,0 +1,45 @@
+const phases = [
+  { p: 'P0', t: '0–3 月 · Pretotype', c: '#2E6FB7', d: ['跑通 DMS / HRV 感知', '语音 + 香氛 / 座椅执行器 demo', '座舱内疲劳情绪闭环'], g: '可行性门槛' },
+  { p: 'P1', t: '3–9 月 · 试点闭环', c: '#168A9C', d: ['单城车队 / 家庭试点', 'M0–M3 消息闭环', '医学评审 + 合规评估'], g: '安全合规门槛' },
+  { p: 'P2', t: '9–18 月 · 平台化', c: '#0B3C8C', d: ['健康包 OTA 推送', '多车型复制', 'B 端 SaaS 变现'], g: '规模化门槛' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#071E46', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>05 / 技术实现与规划</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>技术落地方案：三阶段路线</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', gap: 0, alignItems: 'flex-start' }}>
+        {phases.map((ph, i) => (
+          <Box key={i} style={{ flex: 1, paddingHorizontal: 12 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 18 }}>
+              <Box style={{ width: 52, height: 52, borderRadius: 26, background: ph.c, justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>{ph.p}</Text>
+              </Box>
+              <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#FFFFFF' }}>{ph.t}</Text>
+            </Box>
+            <Box style={{ background: '#0B3C8C', borderRadius: 8, padding: 18, height: 250, justifyContent: 'space-between' }}>
+              {ph.d.map((d, j) => (
+                <Box key={j} style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start' }}>
+                  <Text style={{ fontSize: 15, color: '#168A9C' }}>·</Text>
+                  <Text style={{ fontSize: 16, color: '#D6E4F7', lineHeight: 1.5, flex: 1 }}>{d}</Text>
+                </Box>
+              ))}
+              <Box style={{ background: ph.c, borderRadius: 6, padding: 10, marginTop: 8 }}>
+                <Text style={{ fontSize: 14, color: '#FFFFFF', fontWeight: 'bold', textAlign: 'center' }}>Go / No-Go：{ph.g}</Text>
+              </Box>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', textAlign: 'center', marginTop: 16 }}>每阶段设安全、合规、医学有效性门槛，通过后才进入下一阶段。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>20 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

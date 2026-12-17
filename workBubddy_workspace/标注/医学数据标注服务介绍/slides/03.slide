@@ -1,0 +1,42 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>医疗 AI 的瓶颈，往往不在算法</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 28 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 56 }}>
+        <Box style={{ width: 370, paddingTop: 28, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 20 }}>THE REAL BOTTLENECK</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 38, fontWeight: 'bold', color: '#142D33', lineHeight: 1.35 }}>
+                标注质量，<br />才是模型的<br />第一道临床关口
+            </Text>
+            <Box style={{ width: 64, height: 3, background: '#E4763C', marginTop: 28, marginBottom: 24 }} />
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.6 }}>
+                算法可以迭代，训练数据里的错误会被模型完整继承。
+            </Text>
+        </Box>
+
+        <Box style={{ width: 680, flexDirection: 'column' }}>
+            {[
+                { n: '01', t: '标注口径不统一', d: '同一病灶，不同标注者给出不同边界与标签，模型学到的是噪声而不是规律。' },
+                { n: '02', t: '模糊样本缺少仲裁', d: '病灶交界、多病灶相接、图像质量不足时，强行给出确定答案会引入系统性偏差。' },
+                { n: '03', t: '脱敏与留痕不完整', d: '数据出域、字段清理、权限与操作记录缺失，研究合规无法举证。' },
+                { n: '04', t: '返工不可追溯', d: '没有指南版本与修改理由，返工后无法定位问题来源，成本随时间放大。' },
+            ].map((item, i) => (
+                <Box key={i} style={{ width: '100%', height: 122, flexDirection: 'row', alignItems: 'flex-start', borderBottom: '1px solid #D5E0DE', paddingTop: 12 }}>
+                    <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 26, fontWeight: 'bold', color: '#12505A', width: 72 }}>{item.n}</Text>
+                    <Box style={{ flex: 1 }}>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#142D33', lineHeight: 1.25, marginBottom: 8 }}>{item.t}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.45 }}>{item.d}</Text>
+                    </Box>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>03</Text>
+</Slide>

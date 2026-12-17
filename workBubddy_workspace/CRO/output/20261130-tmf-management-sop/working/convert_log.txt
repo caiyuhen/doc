@@ -1,0 +1,82 @@
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\01-TMF-SOP\\stage3\\临床试验主文件（TMF）管理标准操作规程.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-01-plan\\stage3\\TMF 管理与归档计划表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-02-inventory\\stage3\\TMF 文件清单与目录主表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-03-access\\stage3\\eTMF 系统权限与培训记录.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-04-generation\\stage3\\文件生成与移交登记表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-05-archive\\stage3\\文件归档登记与命名核对表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-06-timeliness\\stage3\\文件归档及时性台账.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-07-qc\\stage3\\TMF 文件质量核查（QC）记录.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-08-missing\\stage3\\缺失文件跟进与关闭台账.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-09-version\\stage3\\文件更正与版本控制审批表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-10-review\\stage3\\TMF 定期审阅报告.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-11-integrity\\stage3\\试验结束 TMF 完整性确认表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-tmf-management-sop\\docs\\02-TMF-交付物\\tmf-12-handover\\stage3\\TMF 归档移交与保存登记单.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+=== CONVERT SUMMARY ===
+[
+  {
+    "slug": "tmf-sop",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-01-plan",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-02-inventory",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-03-access",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-04-generation",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-05-archive",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-06-timeliness",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-07-qc",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-08-missing",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-09-version",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-10-review",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-11-integrity",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "tmf-12-handover",
+    "success": false,
+    "error": "SystemExit 0"
+  }
+]
+OK=0/13

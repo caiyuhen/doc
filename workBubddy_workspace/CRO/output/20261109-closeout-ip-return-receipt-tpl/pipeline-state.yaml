@@ -1,0 +1,66 @@
+request_id: "20261109-closeout-ip-return-receipt-tpl"
+created_at: 2026-11-09T14:02:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 30
+genre: controlled-return-receipt
+topic: "关闭中心（Close-out Visit）药品返还回执 / IP Return Receipt（模板，双方签署）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-closeout-ip-return-receipt-tpl\\stage3\\关闭中心药品返还回执模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T14:02:00+08:00
+    completed_at: 2026-11-09T14:06:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "依 ICH GCP E6(R2) 5.14 的关中心 IMP 返还回执；明确为交出方与接收方共同签署的双向交接凭证，与计数表/返还清单/销毁授权/关中心报告分工。10 章正文 + 4 附录，含 1.4 回执生效十项判定、1.3 四者边界表、3.1 计数闭合 A–K 算式（H/K 差异禁止调平）、逐批号明细与未退还追回、隔离品与盲态应急信封、装箱封签与随箱文件、全程连续温控与偏移书面结论、三方交接链、6.2 逐行实收差异、6.4 四级接收判定、6.5 系统台账更新、差异偏差 CAPA、关中心门槛与七项禁止、双方/承运签署与作废重开、附录 D 12 项跨文件引用索引"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T14:06:00+08:00
+    completed_at: 2026-11-09T14:07:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-关闭中心药品返还回执模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: dual-signature receipt + not a release/destruction authorization + no real signature"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T14:07:00+08:00
+    completed_at: 2026-11-09T14:08:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/关闭中心药品返还回执模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T14:08:00+08:00
+  verified:
+    tables: 71
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 48
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 21011
+    fill_slots: 876
+    wide_table_font_cells: { "8.5pt": 615, "9pt": 265, "10pt": 1416 }
+  errors: []

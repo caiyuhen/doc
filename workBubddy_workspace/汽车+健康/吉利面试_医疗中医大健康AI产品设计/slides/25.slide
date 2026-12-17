@@ -1,0 +1,44 @@
+const story = [
+  ['01 开场', '用一个场景：用户快充 18 分钟，车机提示可做一次 3 分钟复测。'],
+  ['02 证据', '给出四条件、四轴画像、四级消息、三阶段路线与红线。'],
+  ['03 收束', '回到岗位：我能把医疗合规、AI 架构与整车产品化串成可执行路线。'],
+];
+const qa = [
+  ['Q： credibility 从哪来？', 'A：浙江中医药大学合作基础 + 筛查提示级边界 + 单独同意审计。'],
+  ['Q：会不会打扰驾驶？', 'A：只在驻车窗口服务，安全判定锁端侧，不控车。'],
+  ['Q：和车企主业冲突吗？', 'A：提升充电体验与品牌粘性，B 端付费，不靠健康数据定价。'],
+  ['Q：如何冷启动？', 'A：一个站 + 一个车型 + 一个网约车平台，Pretotype 先验证停留与复访。'],
+  ['Q：为什么是你？', 'A：我同时理解 GCP/PIPL、端边云架构、RAG/Agent 与整车产品化。'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>06 / 面试表达</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>面试表达亮点与追问预案</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 36 }}>
+      <Box style={{ width: 500, justifyContent: 'space-between', paddingTop: 4, paddingBottom: 4 }}>
+        {story.map((s, i) => (
+          <Box key={i} style={{ height: 130, background: i === 2 ? '#EAF0F8' : '#FFFFFF', padding: 18, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 8 }}>{s[0]}</Text>
+            <Text style={{ fontSize: 15, color: '#1F2933', lineHeight: 1.5 }}>{s[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'space-between', paddingTop: 4, paddingBottom: 4 }}>
+        {qa.map((q, i) => (
+          <Box key={i} style={{ height: 82, borderBottom: i < qa.length - 1 ? '1px solid #DCE3EC' : 'none', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#B9742E', marginBottom: 4 }}>{q[0]}</Text>
+            <Text style={{ fontSize: 14, color: '#1F2933', lineHeight: 1.4 }}>{q[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>三句金句：窗口即服务；安全锁端侧；合规是等产品的一部分。</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>25 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

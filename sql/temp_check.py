@@ -1,0 +1,10 @@
+import psycopg2
+conn = psycopg2.connect(host='localhost', port=5432, dbname='omop_cdm_54', user='postgres', password='postgres')
+cur = conn.cursor()
+cur.execute('SELECT COUNT(*) as total, COUNT(concept_name_cn) as translated FROM omop_cdm_54.concept WHERE concept_name_cn IS NOT NULL AND concept_name_cn != \'\')
+result = cur.fetchone()
+print(f'Total: {result[0]}')
+print(f'Translated: {result[1]}')
+print(f'Progress: {result[1]/result[0]*100:.2f}%')
+cur.close()
+conn.close()

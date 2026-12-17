@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.00cm" height="7.00cm" viewBox="0 0 1580 790">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,1 L10,5 L0.5,9 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="1580" height="790" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="262.0" height="100.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="191.0" y="133.3" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">111  EMR</text>
+<text x="191.0" y="161.3" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">电子病历</text>
+<line x1="326.0" y1="140.0" x2="452.0" y2="140.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="60.0" y="230.0" width="262.0" height="100.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="191.0" y="273.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">112  EDC</text>
+<text x="191.0" y="301.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">临床试验数据</text>
+<line x1="326.0" y1="280.0" x2="452.0" y2="280.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="60.0" y="370.0" width="262.0" height="100.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="191.0" y="413.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">113  院外随访</text>
+<text x="191.0" y="441.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">PRO 量表</text>
+<line x1="326.0" y1="420.0" x2="452.0" y2="420.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="60.0" y="510.0" width="262.0" height="100.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="191.0" y="553.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">114  可穿戴</text>
+<text x="191.0" y="581.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">生理信号</text>
+<line x1="326.0" y1="560.0" x2="452.0" y2="560.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="60.0" y="650.0" width="262.0" height="100.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="191.0" y="693.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">115  LIS / PACS</text>
+<text x="191.0" y="721.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">检验与影像</text>
+<line x1="326.0" y1="700.0" x2="452.0" y2="700.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="456.0" y="90.0" width="420.0" height="660.0" rx="4.0" fill="none" stroke="#000" stroke-width="2.8"/>
+<text x="666.0" y="138.0" font-family="SimSun,serif" font-size="26" text-anchor="middle" fill="#000" font-weight="bold">116</text>
+<text x="666.0" y="172.0" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">术语映射与归一化单元</text>
+<rect x="486.0" y="200.0" width="360.0" height="84.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="666.0" y="250.0" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">CDISC  SDTM</text>
+<rect x="486.0" y="306.0" width="360.0" height="84.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="666.0" y="356.0" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">OMOP  CDM</text>
+<text x="666.0" y="430.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">字段对齐 · 编码映射</text>
+<text x="666.0" y="464.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">单位归一化 · 时间轴对齐</text>
+<text x="666.0" y="720.0" font-family="SimSun,serif" font-size="20" text-anchor="middle" fill="#000">五类异构数据源统一接入</text>
+<path d="M990.0,291.2 L990.0,468.8 A180.0,31.2 0 0 0 1350.0,468.8 L1350.0,291.2" fill="none" stroke="#000" stroke-width="2.4"/>
+<ellipse cx="1170.0" cy="291.2" rx="180.0" ry="31.2" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1170.0" y="404.7" font-family="SimSun,serif" font-size="26" text-anchor="middle" fill="#000">统一数据湖</text>
+<line x1="880.0" y1="390.0" x2="986.0" y2="390.0" stroke="#000" stroke-width="2.6" marker-end="url(#ar)"/>
+<text x="1170.0" y="580.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">按 CDISC SDTM / OMOP CDM 结构化存储</text>
+<text x="1170.0" y="616.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">（分析数据集 · 衍生变量 · 溯源元数据）</text>
+</svg>

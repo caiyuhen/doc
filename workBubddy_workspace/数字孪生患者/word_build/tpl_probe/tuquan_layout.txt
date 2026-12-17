@@ -1,0 +1,12 @@
+﻿CONTENT_W_pt=415.6
+IMG 1 W=298.5pt H=552.8pt pg=9
+IMG 2 W=205.5pt H=390.8pt pg=10
+IMG 3 W=204.8pt H=348.8pt pg=11
+IMG 4 W=304.5pt H=549pt pg=12
+IMG 5 W=294.8pt H=516pt pg=13
+IMG 6 W=351.8pt H=687pt pg=15
+IMG 7 W=319.5pt H=687pt pg=19
+IMG 8 W=307.5pt H=645.8pt pg=21
+IMG 9 W=411.8pt H=389.2pt pg=23
+IMG 10 W=411.8pt H=327pt pg=24
+IMG 11 W=411.8pt H=333.8pt pg=26

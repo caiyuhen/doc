@@ -1,0 +1,70 @@
+request_id: "20261109-project-controlled-document-list-tpl"
+created_at: 2026-11-09T14:27:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 25
+genre: controlled-document-list
+topic: "项目文档管理 / 受控文件清单 Controlled Document List（模板，元层主索引，自指登记）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-controlled-document-list-tpl\\stage3\\项目受控文件清单模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T14:27:00+08:00
+    completed_at: 2026-11-09T14:31:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "元层文档：管文件本身的编号/版本/状态/分发/归档主索引，与 eTMF 目录、分发记录、SOP 清单、销毁清单、交付物清单严格分工。10 章正文 + 4 附录：1.x 清单控制与 1.4 生效十项判定 / 2.x 依据（条款号留填写位）、RACI 角色分离、复核周期 / 3.x 编号唯一、版本规则 D/R/V、状态 S1-S8 与允许迁移、密级 M1-M4、分发级别 D1-D4、元数据必填字段 / 4.x 核心：4.1 实例级主清单、4.2 受控文件类型目录（预填本套 12 类模板族）、4.3 应有实有缺口闭合算式 G=0、4.4 跨文件引用矩阵 12 项、4.5 三维度统计闭合、4.6 本期变更摘要与上期校验 / 5.x 生命周期：新建九步、修订升版、五维影响评估、作废留存、定期复核（复核≠升版）、紧急临时文件 / 6.x 分发矩阵、受控副本逐份编号签收、作废副本回收、现场在用版本核查、外发越权内容隔离 / 7.x 系统验证状态、权限互斥、21 CFR Part 11 审计追踪与电子签名、元数据与上传时限、备份与长期可读性、纸质电子化 / 8.x 完整性 28 项核查、缺口与错版登记、偏差 CAPA、与监查/稽查发现联动、关闭证据要求 / 9.x eTMF 定位、保存期限取最长者、归档移交、销毁审批与冻结 / 10.x 维护摘要、预警清单、四级签署、适用边界三句声明；附录 A 代码与三个必闭合算式速查、B 28 项自查、C 术语、D 三句声明 + 12 类文件跨文件引用索引（迎检定位路径）"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T14:31:00+08:00
+    completed_at: 2026-11-09T14:32:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目受控文件清单模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: one-number-one-version, no real signature", "HTML 826 KB, largest in this series"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T14:32:00+08:00
+    completed_at: 2026-11-09T14:36:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目受控文件清单模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    note: "首次转换因 editor_sdk 单次 tools/call 默认 30s 超时失败（HTML 826KB）。诊断端口存活后，用 working/convert_long.py 包装 edsdk._request 把 tools/call 超时放宽到 300s，不修改官方脚本，一次转换成功，aigc_tag=true。失败残留的空编辑器会话已用 close_file 清理。"
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T14:36:00+08:00
+  verified:
+    tables: 99
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 60
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 27890
+    fill_slots: 1470
+    wide_table_font_cells: { "8.5pt": 1152, "9pt": 913, "10pt": 1636 }
+    source_table_rows: 746
+    source_lines: 1135
+    document_tail_intact: true
+  errors: []

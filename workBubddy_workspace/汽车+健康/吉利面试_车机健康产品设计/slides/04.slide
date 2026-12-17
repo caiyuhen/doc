@@ -1,0 +1,50 @@
+const conds = [
+  ['静谧', '无发动机噪声与怠速振动', '声纹情绪、语音、咳嗽/呼吸识别信噪比高'],
+  ['时长', '日均通勤 + 驻车等待', '注意力可捕获，注意力在座舱内可服务'],
+  ['传感器', 'DMS/HRV/座椅/麦克风已前装', '疲劳、情绪、体征可多模态感知'],
+  ['执行器', '香氛/座椅/空调/屏/HUD/语音', '健康建议能当场被执行，不止是提示'],
+];
+const cmp = [
+  ['手机 App', '有感知，无座舱执行器'],
+  ['家用设备', '不在出行场景'],
+  ['医院', '不覆盖日常'],
+  ['车机座舱', '感知 + 执行 + 高频 + 安全'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>01 / 定位与价值</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>为什么是车机：座舱成为健康空间的四个条件</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 36 }}>
+      <Box style={{ flex: 1, justifyContent: 'space-between', paddingTop: 4, paddingBottom: 4 }}>
+        {conds.map((c, i) => (
+          <Box key={i} style={{ height: 108, flexDirection: 'row', gap: 18, alignItems: 'center', borderBottom: i < 3 ? '1px solid #DCE3EC' : 'none' }}>
+            <Box style={{ width: 92, height: 60, background: '#0B3C8C', borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF' }}>{c[0]}</Text>
+            </Box>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1F2933' }}>{c[1]}</Text>
+              <Text style={{ fontSize: 15, color: '#5B6B7B', marginTop: 4, lineHeight: 1.4 }}>{c[2]}</Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ width: 380, background: '#EAF0F8', padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#0B3C8C' }}>谁更适合做健康入口？</Text>
+        {cmp.map((c, i) => (
+          <Box key={i} style={{ flexDirection: 'row', gap: 12, alignItems: 'center', height: 62, borderBottom: i < 3 ? '1px solid #DCE3EC' : 'none' }}>
+            <Text style={{ fontSize: 16, fontWeight: i === 3 ? 'bold' : 'normal', color: i === 3 ? '#168A9C' : '#1F2933', width: 100 }}>{c[0]}</Text>
+            <Text style={{ fontSize: 14, color: '#5B6B7B', flex: 1 }}>{c[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>04 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

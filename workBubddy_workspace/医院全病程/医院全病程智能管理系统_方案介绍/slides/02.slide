@@ -1,0 +1,49 @@
+<Slide style={{
+    width: 1280,
+    height: 720,
+    padding: 60,
+    background: '#F5F8FA',
+    flexDirection: 'column',
+    fontFamily: '微软雅黑',
+}}>
+    <Box style={{ height: 112, flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#12263A', lineHeight: 1.2, fontFamily: '微软雅黑' }}>出院之后，管理就断了</Text>
+        <Box style={{ width: 1160, height: 1, background: '#DBE4EA' }} />
+        <Text style={{ fontSize: 18, color: '#6B8296', lineHeight: 1.4, fontFamily: '微软雅黑' }}>当前院外管理的 5 个共性断点</Text>
+    </Box>
+    <Box style={{ height: 444, flexDirection: 'row', gap: 32 }}>
+        <Box style={{ width: 340, height: 444, padding: 28, borderRadius: 8, background: '#082238', flexDirection: 'column', justifyContent: 'space-between' }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>01 / 背景与痛点</Text>
+            <Box style={{ width: 284, height: 1, background: '#2DD4BF', opacity: 0.4 }} />
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>当前院外管理的<br />5 个共性断点</Text>
+            <Text style={{ fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>肿瘤及各类慢病患者出院后进入长期院外康复与管理阶段，需要持续跟踪生理指标、症状、用药依从性、运动与营养状况等，并按需干预。当前多数医院在院外管理上面临以下共性痛点：</Text>
+            <Text style={{ fontSize: 18, color: '#2DD4BF', lineHeight: 1.5, fontFamily: '微软雅黑' }}>患者依从性随时间显著衰减</Text>
+        </Box>
+        <Box style={{ width: 788, height: 444, flexDirection: 'column', justifyContent: 'space-between' }}>
+            <Box style={{ flexDirection: 'row', gap: 20, paddingBottom: 14, borderBottom: '1px solid #DBE4EA' }}>
+                <Text style={{ width: 190, fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>随访依赖人工</Text>
+                <Text style={{ width: 578, fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>电话、微信随访靠个人经验，管理师服务半径有限，随访记录散落难沉淀</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 20, paddingBottom: 14, borderBottom: '1px solid #DBE4EA' }}>
+                <Text style={{ width: 190, fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>数据分散割裂</Text>
+                <Text style={{ width: 578, fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>HIS / EMR / LIS / PACS、患者自存病历与可穿戴体征分属不同系统，格式各异</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 20, paddingBottom: 14, borderBottom: '1px solid #DBE4EA' }}>
+                <Text style={{ width: 190, fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>非结构化文本难利用</Text>
+                <Text style={{ width: 578, fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>自由文本与扫描件无法直接用于风险评估、计划生成与科研分析</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 20, paddingBottom: 14, borderBottom: '1px solid #DBE4EA' }}>
+                <Text style={{ width: 190, fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>管理缺乏闭环</Text>
+                <Text style={{ width: 578, fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>缺自动生成个性化管理计划、分级预警、多维综合评估与方案迭代的一体化能力</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: 20, paddingBottom: 14, borderBottom: '1px solid #DBE4EA' }}>
+                <Text style={{ width: 190, fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>数据安全与合规压力</Text>
+                <Text style={{ width: 578, fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>病历等敏感信息上云存在合规风险，「数据不出院」是刚性要求</Text>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ height: 24, marginTop: 20, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#6B8296', lineHeight: 1.4, fontFamily: '微软雅黑' }}>01 / 背景与痛点 · 院内私有化部署，数据不出院</Text>
+        <Text style={{ fontSize: 14, color: '#6B8296', lineHeight: 1.4, fontFamily: '微软雅黑' }}>02 / 05</Text>
+    </Box>
+</Slide>

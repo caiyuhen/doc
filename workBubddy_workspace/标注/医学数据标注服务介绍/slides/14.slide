@@ -1,0 +1,55 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 68 }}>
+        <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 6 }}>CASE 03 · EXAMPLE</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 32, fontWeight: 'bold', color: '#142D33' }}>多中心病历文本结构化</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 16 }} />
+
+    <Box style={{ width: '100%', height: 480, flexDirection: 'row', gap: 44 }}>
+        <Box style={{ width: 716, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 16 }}>
+            <Chart
+                style={{ width: '100%', height: 440 }}
+                chartType='barChart'
+                barDirection='bar'
+                title='各实体类型一致性 Kappa（示例数据）'
+                titleColor='#142D33'
+                showLegend={false}
+                showDataLabels={true}
+                axisColor='#7E979B'
+                dataLabelColor='#142D33'
+                colors={['#12505A']}
+                background='#FFFFFF'
+                data={[
+                    ['实体类型', 'Kappa（示例）'],
+                    ['转归', 0.93],
+                    ['用药', 0.89],
+                    ['检验', 0.86],
+                    ['症状', 0.82],
+                    ['手术', 0.79],
+                ]}
+            />
+        </Box>
+
+        <Box style={{ width: 400, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#142D33', lineHeight: 1.35, marginBottom: 20 }}>
+                一致性最低的，是边界最模糊的实体
+            </Text>
+            {[
+                '3 家中心、5 类实体，采用双人独立标注 + 分歧仲裁（示例）。',
+                '手术与症状类描述依赖上下文，保留「不可判断」标签并进入仲裁，不强行归并。',
+                '训练 / 测试集按患者划分，避免同一病历的不同记录跨集造成信息泄漏。',
+            ].map((t, i) => (
+                <Box key={i} style={{ borderTop: '1px solid #D5E0DE', paddingTop: 12, paddingBottom: 14 }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.5 }}>{t}</Text>
+                </Box>
+            ))}
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', lineHeight: 1.5, marginTop: 'auto' }}>案例与 Kappa 数值均为示例，可替换</Text>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>14</Text>
+</Slide>

@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>02　全周期职责与产出物 · 阶段三</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>数据、安全与关中心：每条记录都要回链证据</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 30, alignItems: 'stretch', gap: 12 }}>
+    {[
+      { n: '1', t: '数据录入', c: '#237584', r: 'CRC', d: '源数据同步录入，逐条回链源文件；缺失不按“无”处理。', o: '录入台账' },
+      { n: '2', t: '质疑管理', c: '#5A7CB7', r: 'CRC/CRA', d: '按期限回复与核查；无效/重发质疑单列，不手工调平。', o: '质疑清单' },
+      { n: '3', t: 'SDV 核查', c: '#43608C', r: 'CRA', d: '关键数据 100% 源文件核对；差异立即追踪闭环。', o: '入组关键数据核查表' },
+      { n: '4', t: 'SAE 一致性', c: '#237584', r: 'CRA/DM', d: 'DB 与安全性库比对，24 小时上报与时点核查。', o: '一致性核查记录' },
+      { n: '5', t: '锁库与归档', c: '#171F2E', r: 'CRA/CRC', d: '权限撤权、审计轨迹完整、TMF/ISF 定版归档。', o: '关中心核查表 · 归档台账' },
+    ].map((st, i) => (
+      <Box key={i} style={{ flex: 1 }}>
+        <Box style={{ background: '#F4F7FB', border: '1px solid #E0E3E6', borderTop: `4px solid ${st.c}`, borderRadius: 6, padding: 16, height: 250, justifyContent: 'space-between' }}>
+          <Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+              <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 26, fontWeight: 'bold', color: st.c }}>{st.n}</Text>
+              <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, fontWeight: 'bold', color: '#253649' }}>{st.t}</Text>
+            </Box>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 13, color: '#87909B', marginTop: 6 }}>主责 {st.r}</Text>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#3B4A5B', marginTop: 12, lineHeight: 1.45 }}>{st.d}</Text>
+          </Box>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: st.c, lineHeight: 1.4 }}>{st.o}</Text>
+        </Box>
+        {i < 4 && <Box style={{ height: 26, alignItems: 'center', justifyContent: 'center' }}><Text style={{ fontSize: 20, color: '#B5C4DF' }}>▼</Text></Box>}
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ marginTop: 20, background: '#141E28', borderRadius: 6, padding: '18px 24px', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#8FB0D6' }}>结论</Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 18, color: '#FFFFFF', lineHeight: 1.45, flex: 1 }}>
+      没有证据编号的数值不得填入；同一导出件与口径必须能复算出相同结果。达标不等于数据真实。
+    </Text>
+  </Box>
+</Slide>

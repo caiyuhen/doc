@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>ePRO 小程序端原型</title>
+<style>
+:root{
+  --brand:#0e7c86; --brand-d:#096069; --brand-l:#e6f4f4;
+  --ink:#1f2937; --sub:#6b7280; --line:#eef1f4; --bg:#f4f7f9; --card:#fff;
+  --warn:#f59e0b; --danger:#e5484d; --ok:#12a150;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:#dfe5ea;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);display:flex;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.screen{display:none;width:390px;height:844px;background:var(--bg);position:relative;overflow:hidden;flex:none;flex-direction:column}
+.screen.on{display:flex}
+/* 微信状态栏 + 胶囊 */
+.wxstatus{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:14px;font-weight:600;position:relative;z-index:5;flex:none}
+.wxstatus .capsule{width:87px;height:32px;border:1px solid rgba(0,0,0,.1);border-radius:16px;background:rgba(255,255,255,.55);display:flex;align-items:center;justify-content:space-around}
+.wxstatus .capsule .dots{display:flex;gap:3px}
+.wxstatus .capsule .dots i{width:4px;height:4px;border-radius:50%;background:#333;display:block}
+.wxstatus .capsule .line{width:1px;height:16px;background:rgba(0,0,0,.15)}
+.wxstatus .capsule .cir{width:15px;height:15px;border:1.6px solid #333;border-radius:50%;position:relative}
+.wxstatus .capsule .cir:after{content:"";position:absolute;width:6px;height:6px;border:1.4px solid #333;border-radius:50%;left:2.6px;top:2.6px}
+.nav{height:44px;display:flex;align-items:center;justify-content:center;position:relative;font-size:16px;font-weight:600;flex:none}
+.nav .back{position:absolute;left:14px;top:0;height:44px;display:flex;align-items:center}
+.body{flex:1;overflow-y:auto;overflow-x:hidden}
+.body::-webkit-scrollbar{display:none}
+.tab{height:64px;background:#fff;border-top:1px solid var(--line);display:flex;flex:none;padding-bottom:4px;position:relative}
+.tab .t{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#9aa4b2;font-size:10px;position:relative}
+.tab .t.act{color:var(--brand)}
+.tab .t svg{width:22px;height:22px}
+.tab .dot{position:absolute;top:6px;left:calc(50% + 6px);width:7px;height:7px;background:var(--danger);border-radius:50%;border:1.5px solid #fff}
+.card{background:#fff;border-radius:14px;margin:0 16px 12px;padding:16px;box-shadow:0 2px 10px rgba(20,50,70,.04)}
+.muted{color:var(--sub)}
+.fz11{font-size:11px}.fz12{font-size:12px}.fz13{font-size:13px}.fz14{font-size:14px}.fz15{font-size:15px}
+.b{font-weight:600}
+.tag{display:inline-flex;align-items:center;font-size:11px;padding:3px 8px;border-radius:6px}
+.tag.blue{background:#eaf1ff;color:#2563eb}.tag.orange{background:#fff4e2;color:#d97706}.tag.red{background:#fdecec;color:#e5484d}.tag.green{background:#e8f7ef;color:#12a150}
+.btn{height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;color:#fff;background:var(--brand)}
+.btn.ghost{background:var(--brand-l);color:var(--brand)}
+.sec-title{font-size:13px;color:var(--sub);margin:16px 16px 8px}
+
+/* HOME */
+.hd{background:linear-gradient(135deg,#0e7c86,#0f959a);padding:0 18px 60px;color:#fff;flex:none}
+.hd .wxstatus{padding:0 2px}
+.hd-top{display:flex;align-items:center;justify-content:space-between;padding:2px 2px 0}
+.hd-top .hello{font-size:19px;font-weight:700}
+.hd-top .avatar{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:600}
+.hd-sub{font-size:12px;opacity:.9;margin-top:5px}
+.prog-card{background:#fff;border-radius:14px;padding:15px 16px;box-shadow:0 6px 20px rgba(20,60,70,.1)}
+.prog-bar{height:8px;background:#edf1f3;border-radius:5px;margin-top:11px;overflow:hidden}
+.prog-bar>i{display:block;height:100%;width:60%;background:linear-gradient(90deg,#14b8a6,#0e7c86)}
+.task{margin-top:12px;background:#fff;border-radius:14px;padding:15px 16px}
+.task .tt{font-size:15px;font-weight:600;display:flex;gap:8px;align-items:flex-start}
+.task .tt .num{color:var(--brand);font-weight:700}
+.task .meta{font-size:12px;color:var(--sub);margin-top:9px;line-height:1.7}
+.cd{margin-top:11px;padding:9px 11px;background:#fff8ea;border-radius:9px;font-size:12px;color:#b45309;display:flex;align-items:center;gap:5px}
+.cd.red{background:#fdecec;color:#e5484d}
+.cd b{font-variant-numeric:tabular-nums}
+.tf{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.mini{padding:7px 16px;border-radius:9px;background:var(--brand);color:#fff;font-size:13px;font-weight:600}
+
+/* SUBSCRIBE (授权弹层) */
+.sub-wrap{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:70px;background:linear-gradient(180deg,#eaf4f4,#f4f7f9)}
+.sub-card{width:310px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 40px rgba(20,60,70,.12)}
+.sub-card .top{background:linear-gradient(135deg,#0e7c86,#0f959a);height:96px;display:flex;align-items:center;justify-content:center;color:#fff;flex-direction:column;gap:8px}
+.sub-card .top .lg{width:46px;height:46px;background:rgba(255,255,255,.2);border-radius:12px;display:flex;align-items:center;justify-content:center}
+.sub-card .body{padding:20px}
+.sub-card h3{font-size:16px;text-align:center;margin-bottom:6px}
+.sub-card .tip{font-size:12px;color:var(--sub);text-align:center;line-height:1.6}
+.sub-item{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.sub-item:last-child{border:0}
+.sub-item .st{font-size:13px}
+.sub-item .sd{font-size:11px;color:var(--sub);margin-top:4px}
+.switch{width:42px;height:24px;border-radius:12px;background:#12a150;position:relative;flex:none}
+.switch:after{content:"";position:width:20px;height:20px;background:#fff;border-radius:50%;position:absolute;right:2px;top:2px;width:20px;height:20px}
+.sub-btns{display:flex;gap:12px;margin-top:20px}
+.sub-btns .btn{flex:1;height:42px;font-size:14px}
+.allowed{margin-top:24px;text-align:center;font-size:12px;color:var(--sub);line-height:1.8}
+
+/* FORM */
+.q{background:#fff;border-radius:14px;margin:12px 16px 0;padding:16px}
+.q .qt{font-size:14px;font-weight:600;line-height:1.6}
+.q .req{color:var(--danger)}
+.q .opt-tag{font-size:11px;color:var(--brand);background:var(--brand-l);padding:2px 7px;border-radius:5px;margin-left:6px;font-weight:500}
+.score-row{display:flex;gap:7px;margin-top:14px;flex-wrap:wrap}
+.score{width:34px;height:34px;border:1px solid #dfe4e9;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#54606f}
+.score.sel{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.score-hint{display:flex;justify-content:space-between;font-size:11px;color:var(--sub);margin-top:8px}
+.opts{margin-top:12px;display:flex;flex-direction:column;gap:9px}
+.opt{display:flex;align-items:center;gap:10px;border:1px solid #e5e9ee;border-radius:10px;padding:11px 12px;font-size:13px}
+.opt .radio{width:17px;height:17px;border-radius:50%;border:1.5px solid #c8d0d9;flex:none}
+.opt.sel{border-color:var(--brand);background:#f2fbfa}
+.opt.sel .radio{border-color:var(--brand);display:flex;align-items:center;justify-content:center}
+.opt.sel .radio:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--brand)}
+.form-bottom{padding:12px 16px 24px}
+.form-hd{background:#fff;padding:14px 16px 16px}
+.form-hd h2{font-size:18px}
+.form-hd p{font-size:12px;color:var(--sub);margin-top:6px;line-height:1.6}
+
+/* MINE */
+.pf-top{background:linear-gradient(135deg,#0e7c86,#0f959a);padding:8px 20px 40px;color:#fff;display:flex;align-items:center;gap:14px}
+.pf-top .av{width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:600}
+.pf-top .nm{font-size:17px;font-weight:700}.pf-top .id{font-size:12px;opacity:.9;margin-top:5px}
+.pf-card{margin:-22px 16px 0;background:#fff;border-radius:14px;padding:4px 16px;box-shadow:0 4px 16px rgba(20,60,70,.08)}
+.pf-card .il{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}
+.pf-card .il:last-child{border:0}
+.pf-card .il .v{color:var(--sub);font-size:13px}
+</style>
+</head>
+<body>
+
+<!-- ===== MP HOME ===== -->
+<div class="screen on" id="mp-home">
+  <div class="hd">
+    <div class="wxstatus"><span>9:41</span><div class="capsule"><div class="dots"><i></i><i></i><i></i></div><div class="line"></div><div class="cir"></div></div></div>
+    <div class="hd-top"><div><div class="hello">您好，张女士</div><div class="hd-sub">HX-2024-301 期临床试验 · S01 中心</div></div><div class="avatar">张</div></div>
+  </div>
+  <div class="body" style="margin-top:-44px;position:relative;z-index:3;padding-top:0">
+    <div class="card prog-card" style="margin-top:0">
+      <div style="display:flex;justify-content:space-between;font-size:13px"><span class="b">本周填写进度</span><span style="color:var(--brand);font-weight:700">3 / 5 项</span></div>
+      <div class="prog-bar"><i></i></div>
+      <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--sub);margin-top:8px"><span>当前访视：C2D1</span><span>完成率 60%</span></div>
+    </div>
+    <div class="sec-title">待填写任务</div>
+    <div class="task">
+      <div class="tt"><span class="num">01</span><span>恶心呕吐症状日记（ePRO）</span></div>
+      <div class="meta">访视 C2D1 · 需在第 3 天 21:00 前完成<br>共 6 个条目 · 预计 3 分钟</div>
+      <div class="cd">⏱ 剩余 <b>12:34:56</b></div>
+      <div class="tf"><span class="tag blue">进行中</span><span class="mini">立即填写</span></div>
+    </div>
+    <div class="task">
+      <div class="tt"><span class="num">02</span><span>疼痛程度每日评估</span></div>
+      <div class="meta">访视 C2D1 · 每日 20:00 前填写<br>共 2 个条目 · 预计 1 分钟</div>
+      <div class="cd">⏱ 剩余 <b>02:15:40</b></div>
+      <div class="tf"><span class="tag orange">即将到期</span><span class="mini">立即填写</span></div>
+    </div>
+    <div class="task">
+      <div class="tt"><span class="num">03</span><span>用药依从性记录</span></div>
+      <div class="meta">访视 C1D8 · 应于 10-28 前完成</div>
+      <div class="cd red">⏱ 已超期 3 天 · 请联系研究护士</div>
+      <div class="tf"><span class="tag red">已超期</span><span class="mini" style="background:#f1f3f5;color:#8a94a3">已关闭</span></div>
+    </div>
+    <div style="height:16px"></div>
+  </div>
+  <div class="tab">
+    <div class="t act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-8 9 8v9H3z"/></svg>首页</div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>任务</div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v12H8l-4 4z"/></svg>消息<div class="dot"></div></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>我的</div>
+  </div>
+</div>
+
+<!-- ===== MP SUBSCRIBE ===== -->
+<div class="screen" id="mp-subscribe">
+  <div class="wxstatus" style="color:#fff;background:var(--brand)"><span>9:41</span><div class="capsule"><div class="dots"><i></i><i></i><i></i></div><div class="line"></div><div class="cir"></div></div></div>
+  <div class="sub-wrap">
+    <div class="sub-card">
+      <div class="top"><div class="lg"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></div><span style="font-size:13px;opacity:.9">ePRO 患者服务</span></div>
+      <div class="body">
+        <h3>订阅消息授权</h3>
+        <p class="tip">开启后，我们将通过微信服务通知为您发送访视与填写提醒（不含敏感健康信息）</p>
+        <div style="margin-top:14px">
+          <div class="sub-item"><div><div class="st">ePRO 填写提醒</div><div class="sd">任务临期、逾期前通知</div></div><div class="switch"></div></div>
+          <div class="sub-item"><div><div class="st">访视与复诊通知</div><div class="sd">访视安排、时间变更</div></div><div class="switch"></div></div>
+          <div class="sub-item"><div><div class="st">研究结果告知</div><div class="sd">方案变更、公告类消息</div></div><div class="switch"></div></div>
+        </div>
+        <div class="sub-btns"><div class="btn ghost">暂不开启</div><div class="btn">允许通知</div></div>
+        <div class="allowed">消息仅用于本研究的服务通知<br>您可随时在小程序设置中关闭</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MP FORM ===== -->
+<div class="screen" id="mp-form">
+  <div class="wxstatus"><span>9:41</span><div class="capsule"><div class="dots"><i></i><i></i><i></i></div><div class="line"></div><div class="cir"></div></div></div>
+  <div class="nav"><div class="back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f2937" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></div>症状日记填写</div>
+  <div class="body">
+    <div class="form-hd"><h2>今日健康状况</h2><p>访视 C2D1 · 第 6 天　|　请根据过去 24 小时真实感受作答</p></div>
+    <div class="q">
+      <div class="qt"><span class="req">*</span>1. 过去 24 小时，您恶心的最严重程度？<span class="opt-tag">0-10 评分</span></div>
+      <div class="score-row"><div class="score">0</div><div class="score">1</div><div class="score">2</div><div class="score">3</div><div class="score sel">4</div><div class="score">5</div><div class="score">6</div><div class="score">7</div><div class="score">8</div><div class="score">9</div><div class="score">10</div></div>
+      <div class="score-hint"><span>0 = 完全没有</span><span>10 = 无法忍受</span></div>
+    </div>
+    <div class="q">
+      <div class="qt"><span class="req">*</span>2. 过去 24 小时，您呕吐了几次？<span class="opt-tag">单选</span></div>
+      <div class="opts"><div class="opt"><div class="radio"></div>0 次</div><div class="opt sel"><div class="radio"></div>1 - 2 次</div><div class="opt"><div class="radio"></div>3 - 4 次</div><div class="opt"><div class="radio"></div>5 次及以上</div></div>
+    </div>
+    <div style="height:8px"></div>
+  </div>
+  <div class="form-bottom"><div class="btn">提交</div></div>
+</div>
+
+<!-- ===== MP MINE ===== -->
+<div class="screen" id="mp-mine">
+  <div class="wxstatus" style="color:#fff"><span>9:41</span><div class="capsule"><div class="dots"><i></i><i></i><i></i></div><div class="line"></div><div class="cir"></div></div></div>
+  <div class="pf-top"><div class="av">张</div><div><div class="nm">张*华</div><div class="id">参与者编号：S01-0037</div></div></div>
+  <div class="pf-card">
+    <div class="il"><span>所在中心</span><span class="v">S01 · 复旦大学附属肿瘤医院</span></div>
+    <div class="il"><span>研究项目</span><span class="v">HX-2024-301 期</span></div>
+    <div class="il"><span>项目状态</span><span class="v"><span class="tag green">进行中</span></span></div>
+    <div class="il"><span>当前访视</span><span class="v">C2D1</span></div>
+  </div>
+  <div class="card" style="margin-top:12px">
+    <div class="il b fz14" style="display:flex;justify-content:space-between;padding:2px 0"><span>订阅消息设置</span><span class="muted">›</span></div>
+    <div style="height:1px;background:var(--line);margin:12px 0"></div>
+    <div class="il b fz14" style="display:flex;justify-content:space-between;padding:2px 0"><span>帮助与隐私</span><span class="muted">›</span></div>
+  </div>
+  <div style="margin:18px 16px;background:#fff;border-radius:12px;height:46px;display:flex;align-items:center;justify-content:center;color:var(--danger);font-size:15px;font-weight:600">退出登录</div>
+  <div class="tab" style="margin-top:auto">
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-8 9 8v9H3z"/></svg>首页</div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8"/></svg>任务</div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v12H8l-4 4z"/></svg>消息</div>
+    <div class="t act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>我的</div>
+  </div>
+</div>
+
+<script>
+(function(){
+ var allowed=['mp-home','mp-subscribe','mp-form','mp-mine'];
+ var s=(location.hash||'').replace('#','');
+ if(allowed.indexOf(s)<0)s='mp-home';
+ document.querySelectorAll('.screen').forEach(function(e){e.classList.remove('on')});
+ document.getElementById(s).classList.add('on');
+})();
+</script>
+</body>
+</html>

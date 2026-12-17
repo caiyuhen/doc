@@ -1,0 +1,48 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    <Text style={{ position: 'absolute', top: 60, left: 64, fontSize: 14, color: '#5E7B7C' }}>02 / 技术实现方案</Text>
+    <Box style={{ position: 'absolute', top: 86, left: 64, width: 1152, height: 1, background: '#C8DFD9' }} />
+    <Text style={{ position: 'absolute', top: 106, left: 64, fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 33, color: '#1D3739' }}>NLP 结构化与实体标准化</Text>
+    <Text style={{ position: 'absolute', top: 160, left: 64, fontSize: 16, color: '#5E7B7C' }}>四层递进处理，把连续文本变成带标准编码、可用于统计与映射的结构化实体</Text>
+
+    {/* 左侧：四层金字塔式堆叠 */}
+    <Box style={{ position: 'absolute', top: 208, left: 64, width: 700, gap: 12 }}>
+      {[
+        { t: '分词', d: '医疗词典 + jieba / HanLP，识别专业术语边界', c: '#70ADA0', w: 700, dark: true },
+        { t: '命名实体识别 NER', d: 'BERT / RoBERTa + BiLSTM-CRF，抽取症状、诊断、药品、检验等', c: '#4E9E96', w: 640, dark: true },
+        { t: '关系抽取', d: '建立实体间关联，如「药品—剂量」「检验—结果」', c: '#22837E', w: 580, dark: false },
+        { t: '实体归一化', d: '映射到 ICD-10、ATC、LOINC、SNOMED CT / OMOP CDM', c: '#087F80', w: 520, dark: false },
+      ].map((s, i) => (
+        <Box key={i} style={{ width: s.w, height: 92, background: s.c, borderRadius: 8, padding: '14px 20px', flexDirection: 'row', alignItems: 'center', gap: 20 }}>
+          <Text style={{ fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontSize: 30, fontWeight: 'bold', color: s.dark ? '#123637' : '#FFFFFF', width: 44 }}>0{i + 1}</Text>
+          <Box>
+            <Text style={{ fontSize: 19, fontWeight: 'bold', color: s.dark ? '#123637' : '#FFFFFF' }}>{s.t}</Text>
+            <Text style={{ fontSize: 14, color: s.dark ? '#123637' : '#E4F3F0', marginTop: 3 }}>{s.d}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+
+    {/* 右侧：输出结构说明 */}
+    <Box style={{ position: 'absolute', top: 208, left: 790, width: 426, height: 404, background: '#F5FAF9', borderRadius: 12, border: '1px solid #C8DFD9', padding: 22 }}>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#087F80' }}>结构化输出</Text>
+      <Text style={{ fontSize: 14, color: '#5E7B7C', marginTop: 4 }}>每个实体携带 5 类信息</Text>
+      <Box style={{ gap: 14, marginTop: 20 }}>
+        {['实体文本', '实体类别', '原文位置', '标准编码', '置信度'].map((t, i) => (
+          <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+            <Box style={{ width: 24, height: 24, borderRadius: 12, background: '#087F80', justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ fontSize: 13, color: '#FFFFFF', fontWeight: 'bold' }}>{i + 1}</Text>
+            </Box>
+            <Text style={{ fontSize: 17, color: '#1D3739', fontWeight: 'bold' }}>{t}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ background: '#E2F1ED', borderRadius: 8, padding: 14, marginTop: 22 }}>
+        <Text style={{ fontSize: 14, color: '#1D3739', lineHeight: 1.6 }}>以 JSON 形式输出，作为医院模板 Mapping 与 eCRF 映射的统一数据输入。</Text>
+      </Box>
+    </Box>
+
+    <Text style={{ position: 'absolute', bottom: 24, left: 64, fontSize: 14, color: '#5E7B7C' }}>OCR + LNLP · 电子病历结构化</Text>
+    <Text style={{ position: 'absolute', bottom: 24, right: 64, fontSize: 14, color: '#5E7B7C' }}>08</Text>
+  </Box>
+</Slide>

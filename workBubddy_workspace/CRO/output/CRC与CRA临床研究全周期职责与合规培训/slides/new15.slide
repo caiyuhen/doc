@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, background: '#141E28', padding: 60, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: -140, right: -120, width: 480, height: 480, borderRadius: 240, background: '#5A7CB7', opacity: 0.08 }} />
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#8FB0D6', marginTop: 4 }}>03　全周期会议与交付准备</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>会议闭环三段式：会前备料 · 会中留痕 · 会后签发</Text>
+
+  <Box style={{ flexDirection: 'row', gap: 20, marginTop: 34 }}>
+    {[
+      { n: '01', t: '会前 · 备料', c: '#5A7CB7', items: ['议程与资料提前发出', '参会人确认与授权核对', '数据截止时点写清楚', '上次行动项状态复盘'] },
+      { n: '02', t: '会中 · 留痕', c: '#237584', items: ['签到：本人签名与时间', '议题逐条记录、不删改', '决议与分歧如实记载', '行动项：责任人 + 期限'] },
+      { n: '03', t: '会后 · 签发', c: '#507DBC', items: ['纪要在规定时限内签发', '行动项入台账跟踪闭环', '交付物编号唯一可回查', '证据入 ISF / TMF 对应位'] },
+    ].map((it, i) => (
+      <Box key={i} style={{ flex: 1, border: '1px solid #425C86', borderRadius: 8, padding: 24 }}>
+        <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 44, fontWeight: 'bold', color: it.c, lineHeight: 1 }}>{it.n}</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 22, fontWeight: 'bold', color: '#FFFFFF', marginTop: 10 }}>{it.t}</Text>
+        <Box style={{ marginTop: 16 }}>
+          {it.items.map((s, j) => (
+            <Box key={j} style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start', padding: '6px 0' }}>
+              <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 14, color: '#8FB0D6' }}>·</Text>
+              <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#D9E2F0', lineHeight: 1.4, flex: 1 }}>{s}</Text>
+            </Box>
+          ))}
+        </Box>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ marginTop: 30, background: '#5A7CB7', borderRadius: 6, padding: '18px 26px', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#FFFFFF' }}>合规底线</Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#FFFFFF', lineHeight: 1.45, flex: 1 }}>
+      不代签、不补记、不倒签；盲态会议隔离分组信息；行动项闭环留证据——纪要签发即生效，责任随之落袋。
+    </Text>
+  </Box>
+</Slide>

@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="docx-page-size" content="A4">
+<title>DM数据质量指标与月会分层报告清单（模板）</title>
+<style>
+@page {
+  @bottom-center { content: "第 " counter(page) " 页"; }
+}
+@page cover {
+  @bottom-center { content: none; }
+}
+section[role="cover"] { page: cover; }
+:root {
+  --ff-body: "SimSun", 宋体, serif;
+  --ff-heading: "SimHei", 黑体, sans-serif;
+  --fs-body: 12pt;
+  --fs-small: 10pt;
+  --color-primary: #1F3A5F;
+  --color-accent: #2C5282;
+  --color-muted: #5A6675;
+  --color-border: #B9C6D6;
+  --color-head-bg: #E8EEF5;
+  --page-content-width: 15.6cm;
+}
+body {
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: #000000;
+}
+.toc-title {
+  font-family: var(--ff-heading);
+  font-size: 18pt;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin-bottom: 14pt;
+}
+.toc-list, .toc-list ol, .toc-list ul {
+  list-style: none;
+  list-style-type: none;
+  padding-left: 1.2em;
+}
+.toc-list li {
+  font-family: var(--ff-body);
+  font-size: 11pt;
+  text-indent: 0;
+  text-align: left;
+  line-height: 1.7;
+  margin-bottom: 2pt;
+}
+.toc-list ol li { font-size: 10pt; color: var(--color-muted); }
+.toc-list a { color: var(--color-primary); text-decoration: none; }
+.cover-kicker {
+  font-family: var(--ff-heading);
+  font-size: 11pt;
+  font-weight: bold;
+  color: var(--color-accent);
+  text-align: center;
+  text-indent: 0;
+  letter-spacing: 0.1em;
+  margin-top: 120pt;
+  margin-bottom: 26pt;
+}
+.cover-title {
+  font-family: var(--ff-heading);
+  font-size: 30pt;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin-bottom: 14pt;
+}
+.cover-subtitle {
+  font-family: var(--ff-body);
+  font-size: 13pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin-bottom: 54pt;
+}
+.cover-note {
+  font-family: var(--ff-body);
+  font-size: 10.5pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.7;
+  margin-bottom: 6pt;
+}
+.cover-meta {
+  font-family: var(--ff-body);
+  font-size: 10.5pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.9;
+  margin-top: 40pt;
+}
+.src-note {
+  font-family: var(--ff-body);
+  font-size: 10pt;
+  color: var(--color-muted);
+  text-indent: 0;
+}
+</style>
+</head>
+<body>
+<section role="cover">
+  <p class="cover-kicker" style="font-family:"SimHei", 黑体, sans-serif;font-size:11pt;font-weight:bold;color:#2C5282;text-align:center;text-indent:0;letter-spacing:0.1em;margin-top:120pt;margin-bottom:26pt;">CLINICAL DATA MANAGEMENT · QUALITY METRICS / MONTHLY REPORTING</p>
+  <p class="cover-title" style="font-family:"SimHei", 黑体, sans-serif;font-size:30pt;font-weight:bold;color:#1F3A5F;text-align:center;text-indent:0;line-height:1.4;margin-bottom:14pt;">DM数据质量指标与月会分层报告清单（模板）</p>
+  <p class="cover-subtitle" style="font-family:"SimSun", 宋体, serif;font-size:13pt;color:#5A6675;text-align:center;text-indent:0;margin-bottom:54pt;">口径分母必写死 · 责任人到岗 · 三色阈值可判定 · 申办方与中心分层投影</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">本文件为数据质量指标清单与口径约定，阈值经项目 DMP / SOP 确认后方可作为考核依据。</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">同一指标在四套清单中口径一致；关键数据不设黄区容忍，缺失不按「无」处理。</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">所有阈值为行业建议基线而非法规红线；本文件不构成数据质量或监管申报承诺。</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:40pt;margin-bottom:2pt;">文件编号：〔填写〕　　版本：V1.0</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:0;margin-bottom:2pt;">生效日期：〔填写〕　　保密级别：内部 / 保密</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:0;">编制部门：〔填写〕　　适用项目：〔填写，或写"通用"〕</p>
+</section>
+<section role="cover">
+  <nav class="doc-toc" aria-label="文档目录">
+    <p class="toc-title" style="font-family:"SimHei", 黑体, sans-serif;font-size:18pt;font-weight:bold;color:#1F3A5F;text-align:center;text-indent:0;margin-bottom:14pt;">目　录</p>
+<ol class="toc-list">
+<li><a href="#section-1">一、文件定位与使用说明</a>
+<ol>
+<li><a href="#section-1-1">1.1 本清单回答什么</a></li>
+<li><a href="#section-1-2">1.2 四套清单的关系</a></li>
+<li><a href="#section-1-3">1.3 三色阈值的统一含义</a></li>
+<li><a href="#section-1-4">1.4 使用边界</a></li>
+</ol>
+</li>
+<li><a href="#section-2">二、DM数据质量指标全集（按阶段×ALCOA+）</a>
+<ol>
+<li><a href="#section-2-1">2.1 启动阶段</a></li>
+<li><a href="#section-2-2">2.2 进行阶段 · 完整性与及时性</a></li>
+<li><a href="#section-2-3">2.3 进行阶段 · 准确性与质疑管理</a></li>
+<li><a href="#section-2-4">2.4 进行阶段 · 处理周期与工作量</a></li>
+<li><a href="#section-2-5">2.5 结束阶段 · 真实性与完整性</a></li>
+<li><a href="#section-2-6">2.6 结束阶段 · 溯源、重现与整体质量</a></li>
+<li><a href="#section-2-7">2.7 ICH E6(R3) 新增治理项</a></li>
+</ol>
+</li>
+<li><a href="#section-3">三、申办方月会指标包</a>
+<ol>
+<li><a href="#section-3-1">3.1 中心风险分层（月会附件）</a></li>
+</ol>
+</li>
+<li><a href="#section-4">四、PI与中心指标包</a>
+</li>
+<li><a href="#section-5">五、CRA/CRC指标包</a>
+</li>
+<li><a href="#section-6">六、阈值判定、升级与口径维护</a>
+<ol>
+<li><a href="#section-6-1">6.1 升级路径</a></li>
+<li><a href="#section-6-2">6.2 口径确认清单</a></li>
+<li><a href="#section-6-3">6.3 常见误用</a></li>
+</ol>
+</li>
+<li><a href="#section-7">附录 A　责任角色定义</a>
+</li>
+<li><a href="#section-8">附录 B　依据与适用边界</a>
+</li>
+</ol>
+  </nav>
+</section>
+<section role="body" data-page-restart="1">
+<h1 id="section-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">一、文件定位与使用说明</h1>
+<h2 id="section-1-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">1.1 本清单回答什么</h2>
+<p style="font-family:"SimSun", 宋体, serif;font-size:12pt;color:#000000;text-indent:2em;text-align:left;line-height:1.6;margin-bottom:6pt;">本清单把临床数据管理（DM）的数据质量指标整理为<strong>四套可直接投屏的清单</strong>：第一套是 DM 内部使用的<strong>指标全集</strong>（按试验阶段 × ALCOA+ 组织）；后三套分别面向<strong>申办方月会</strong>、<strong>PI 与研究中心</strong>、<strong>CRA / CRC</strong>，用于把同一组底层指标按时点、颗粒度与行动导向重新投影。每一条指标均给出<strong>计算口径、责任人、绿／黄／红阈值</strong>三要素，避免"指标名对得上、分母口径各算各的"这一常见失分点。</p>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;本文件是<strong>清单与口径约定</strong>，不是已填报的结果表。所有阈值均为<strong>建议基线</strong>，须在 DMP / 监查计划 / 中心合同中由项目团队确认后写入，方可作为考核或升级依据。GCP 与 ICH E6(R3) 要求的是"相称性 + 质量源于设计"，并未规定统一数值红线。</p>
+<h2 id="section-1-2" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">1.2 四套清单的关系</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">清单</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">面向对象</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">颗粒度</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">主要时点</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">核心用途</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">指标全集</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / QA 内部</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据点级、中心级、项目级</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">全周期滚动</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">建立统一口径，作为其余三套的取数母版</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方月会包</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方、项目管理层</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">项目级为主，中心分层为辅</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">每月例会</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">看趋势、看里程碑、看风险中心</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI 与中心包</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI、CRC、机构</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">单中心</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">月度反馈 / 监查后</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">可改进、可操作，去惩罚性</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA / CRC 包</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA、CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心级、访视级</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">每周 / 每次访视</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">行动清单驱动，触发监查干预</td>
+</tr>
+</table>
+<h2 id="section-1-3" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">1.3 三色阈值的统一含义</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">色标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">判定含义</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">处理动作</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">是否写入 CAPA</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">绿</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">达到 DMP / SOP 约定目标</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">常规记录，无需专项说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">否</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">黄</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">偏离目标但未越线；或连续两期恶化</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人说明原因，提出改进，下期复核</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">视情况登记</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">红</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">越过目标线；或关键数据出现错误</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">24 小时内升级至 DM Lead / PM，启动根因分析与纠正措施</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">是</td>
+</tr>
+</table>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;关键数据（主要终点、入排标准、知情同意时间、SAE、安全性人群）<strong>不设黄区容忍</strong>：一旦出现错误即判红。这是 ICH E6(R3) 第 4.2.1 节"按数据关键程度分级治理（相称性）"的直接落点。</p>
+<h2 id="section-1-4" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">1.4 使用边界</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">边界项</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">说明</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">阈值非法规</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">文中数值为行业专家共识建议值与常见实践起点，不是 GCP 法定限；须经项目确认</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">分母必须写死</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">每条指标的分子、分母、统计时点、分层维度、取数系统须写入 DMP 才能月会使用</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">指标不等于真实</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">Query 率低不等于数据正确，SDV 100% 不等于源数据真实；仍须穿透源文件与稽查轨迹</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">不做跨中心羞辱式排名</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">给中心的指标用于改进与培训，排名只在申办方内部作资源分配依据</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">缺失不按"无"处理</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未录入、未核查、未编码分别计数，不得合并为"合格"或静默省略</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据勘误与解锁</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库后解锁、报告勘误的目标值为 0，发生即逐项记录申请方、原因、批准方与重锁时点</td>
+</tr>
+</table>
+<h1 id="section-2" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">二、DM数据质量指标全集（按阶段×ALCOA+）</h1>
+<h2 id="section-2-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.1 启动阶段</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据标准采用</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRF 设计中是否采纳 CDISC 或申办方标准；是／否</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">采用行业通用 CDISC 标准</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">采用申办方特定标准</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未采用任何数据标准</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据标准采用度</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">使用数据标准的模块数 ÷ CRF 模块总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">90%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;90%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库 UAT 通过</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">启用前完成 UAT，且测试内容、判断标准、记录、结果完整；是／否</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">通过且记录完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">通过但记录不完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未通过或未经 UAT 即启用</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库设计质控通过</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">按预定义质控内容与标准检验数据库设计；是／否</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / QA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">通过且记录完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">通过但记录不完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未通过</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRF 设计及时性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRF 是否在首位受试者入选（FPFV）前批准启用；是／否</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">FPFV 前批准启用</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">FPFV 前 2 周内批准</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">FPFV 后批准</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库设计及时性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库是否在 FPFV 前批准启用；是／否</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">FPFV 前批准启用</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">FPFV 前 2 周内批准</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">FPFV 后批准</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">运行环境稳定性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">网络、服务器、停机时间与安全备份配置是否测试合格并留记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">IT / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">测试合格且记录完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">合格但记录不完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未测试或不合格</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">eCRF 培训覆盖率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">授权用户中已完成系统培训的人数 ÷ 授权用户总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / PM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">用户授权准确率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">正确授权用户数 ÷ 实际授权数；按期撤销数 ÷ 应撤销数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">两项均 100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一项 95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一项 &lt;95% 或存在越权</td>
+</tr>
+</table>
+<h2 id="section-2-2" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.2 进行阶段 · 完整性与及时性</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">受试者信息及时录入率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已开始录入数据的受试者数 ÷ 实际入组受试者数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA / CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">研究数据及时录入率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已录入数据点数 ÷ 已发生且预期录入数据点总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未及时录入数据点数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已发生、预期录入但尚未录入的数据点总数，须列明具体数据点</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–5 个</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;5 个</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据录入周期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">每个访视实际录入日期 − 访视发生日期，按中心取中位数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤7 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">8–14 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRF 修正版次数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">入组后非方案修改导致的 CRF 修正次数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0 次</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 次</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥2 次</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库改版次数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">启用后非方案或 CRF 修改导致的结构／逻辑／计算程序修改次数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0 次</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 次</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥2 次</td>
+</tr>
+</table>
+<h2 id="section-2-3" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.3 进行阶段 · 准确性与质疑管理</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据审核 QC 错误率（数值变量）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">抽取约 20% 数据第三方 QC，QC 发现错误点数 ÷ QC 数据点总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;0.2%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0.2%–0.5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;0.5%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据审核 QC 错误率（文本变量）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">同上，文本变量口径</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;0.5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0.5%–1%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;1%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">关键数据错误率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QC 发现关键数据错误点数 ÷ 关键数据 QC 点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">不适用（无黄区）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一关键数据错误</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据录入错误率（纸质 CRF）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">首录后平行审核或二次比对发现错误点数 ÷ QC 数据点总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数值 &lt;0.2%、文本 &lt;0.5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数值 0.2%–0.5%、文本 0.5%–1%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数值 &gt;0.5%、文本 &gt;1% 或关键数据错误</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码错误率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">随机抽取不少于 100 条人工编码（不足 100 条全查），编码错误术语数 ÷ QC 术语总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码员 / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">5%–10%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;10% 或 SAE 等关键术语错误</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">外部数据验证错误率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">IWRS、中心实验室、SAE 等外部数据与数据库不匹配点数 ÷ 比对数据点总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0–0.2%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;0.2%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑数量 ÷ 固定数据点总数 ×100%；按中心、国家、项目分层</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">在项目基线区间内</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">偏离基线 20%–50%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;基线 2 倍或异常偏低</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无效或错误质疑比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">不应发出或内容有误的质疑数 ÷ 发出质疑总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;2%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">2%–5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;5%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑再次发出比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">因初次回复不满意而重发的质疑数 ÷ 质疑总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">5%–10%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;10%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无需数据修改的质疑比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">回复后无需改数的质疑数 ÷ 质疑答复总数 ×100%（仅用于人员横向对比，不单独判定准确性）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">在团队基线区间内</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">偏离基线</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">显著偏离且无法解释</td>
+</tr>
+</table>
+<h2 id="section-2-4" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.4 进行阶段 · 处理周期与工作量</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑解决周期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑关闭日期 − 质疑发出日期，按中心取平均</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤14 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">15–21 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;21 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">研究中心回复质疑时间</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑答复日期 − 质疑发出日期，按中心取平均</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤7 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">8–14 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑答复到关闭时间</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑关闭日期 − 质疑答复日期，取平均</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤48 小时</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">3–5 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;5 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据人工审核周期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">人工质疑发出日期 − 该数据点录入完成日期，取平均</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤28 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">29–42 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;42 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码周期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">术语开始人工编码日期 − 术语录入日期，取平均</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤7 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">8–14 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SDV／审核／冻结比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已标记完成 SDV、审核、冻结的数据点数 ÷ 已录入数据点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">85%–&lt;95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;85%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SDV 记录对应性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已录入数据点是否有对应 SDV 记录；采用选择性 SDV 时须记录抽样规则与完成情况</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100% 对应</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">抽样规则记录不全</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无对应记录或无法追溯</td>
+</tr>
+</table>
+<h2 id="section-2-5" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.5 结束阶段 · 真实性与完整性</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">原始文件核查（SDV）覆盖率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库前经 SDV 的数据点数 ÷ 全部数据点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">主要研究者签字确认率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">经 PI 签字确认 CRF 的受试者数 ÷ 全部受试者数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">98%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;98%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">完整受试人群</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库收录受试者数 ÷ 签署知情同意书受试者数 ×100%（筛选失败者另计）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">98%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;98%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">完整病例报告表</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">收录 CRF 数 ÷ 实际研究活动产生数据数 ×100%，也可用方案访视数或 CRF 页数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">98%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;98%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">待处理数据项</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库时待处理质疑数、未编码名词数、未确认缺失数据数，分别计数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / 医学编码员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">三项均为 0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一为 1–3</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一 &gt;3</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">外部数据到位率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库时已收到最终版本外部数据集数 ÷ 应收到数据集总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">98%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;98%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CTMS／IWRS／数据库统合比对</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库时入选人数、访视次数与项目、受试者结束状态在各系统一致的比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / CTM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">各系统 100% 一致</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">个别字段不一致已说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">人数或状态不一致</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库与安全性库 SAE 比对</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库前报告并记录的 SAE 例数及每例主要描述一致率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / 药物警戒</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100% 一致</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">描述细节不一致已说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">例数或关键描述不一致</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">经转录数据准确性（纸质 CRF）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100% 质控比对纸质 CRF 与数据库，变量不一致比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数值 &lt;0.2%、文本 &lt;0.5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数值 0.2%–0.5%、文本 0.5%–1%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数值 &gt;0.5% 或文本 &gt;1%</td>
+</tr>
+</table>
+<h2 id="section-2-6" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.6 结束阶段 · 溯源、重现与整体质量</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据稽查轨迹记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">是否具备完整、不可关闭删除的数据库稽查轨迹；是／否</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">IT / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">是且抽查完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">是但有缺口</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">否或可被关闭</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库备份与归档</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">试验期间定期备份、结束后完整备份存档、可恢复验证；是／否</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">IT / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">是且恢复验证通过</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">是但未做恢复验证</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">否</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库后解锁次数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">因数据质量问题导致的数据库解锁次数，发生须记录申请方、原因、批准方、修改与重锁时点</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / Sponsor</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0 次</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 次且记录完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥1 次且记录不全或 ≥2 次</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">研究报告数据勘误</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库后因数据问题须在研究报告中添加的勘误条目数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">统计师 / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0 条</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 条非关键</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">关键结论相关或 ≥2 条</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">稽查／视查发现</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">稽查或视查中发现的数据管理问题，按严重程度记录与 CAPA 结果</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA / DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无 major 发现</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">有 minor 发现且按期关闭</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">有 major 发现或 CAPA 逾期</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据管理文档完整性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DMP、CRF 填写指南、数据审核指南、SAE 一致性计划、偏离记录、更新记录是否齐备</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / QA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">全部齐备</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">缺 1 项</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">缺 ≥2 项</td>
+</tr>
+</table>
+<h2 id="section-2-7" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.7 ICH E6(R3) 新增治理项</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">盲态数据审核完成率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已完成盲态审阅的数据集数 ÷ 计划盲态审阅数据集总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / 统计师</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">90%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;90%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">计划外揭盲事件</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">计划外揭盲或非盲角色接触盲态数据的事件数，须记录并评估影响</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / Sponsor</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0 起</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 起已评估并上报</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未评估上报或 ≥2 起</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">跨系统传输对账</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">每类外部数据传输后校验和与对账记录完整率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100% 有对账且无差异</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">对账有差异已说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无对账记录或差异未闭合</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">权限定期复核</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">按周期完成系统权限复核的用户数 ÷ 应复核用户数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">IT / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">90%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;90% 或发现越权未处理</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">稽查轨迹抽查通过率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">抽查记录中修改前后值、操作者 ID、时间戳完整的比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">关键数据分级治理覆盖</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已按 CtQ 清单配置差异化核查规则的数据域数 ÷ 应配置数据域总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">80%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;80%</td>
+</tr>
+</table>
+<h1 id="section-3" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">三、申办方月会指标包</h1>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;面向申办方只看三层：<strong>进度是否如期、数据是否可信、风险在哪里</strong>。建议每月固定投屏本节 12 条，全部为项目级；中心分层结果作为附件，不在主页逐中心点名。</p>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库启用到 FPFV 周期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">FPFV 日期 − 数据库启用日期，天数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / CTM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库启用早于 FPFV</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">间隔 ≤7 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库启用晚于 FPFV</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">LPLV 到锁库周期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库清理完成日期 − 最后一位受试者末次访视（LPLV）日期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">EDC ≤4 周；纸质 ≤6 周</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">EDC 5–6 周；纸质 7–8 周</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">EDC &gt;6 周；纸质 &gt;8 周</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据录入及时率（项目级）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">按 DMP 时间窗完成录入的数据点数 ÷ 应录入数据点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">85%–&lt;95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;85%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未关闭质疑存量</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">月末仍未关闭的质疑总数，并列出 &gt;14 天存量</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无 &gt;14 天存量</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天存量 ≤5</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天存量 &gt;5</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑批准时关闭率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">当月新增质疑中 14 天内关闭的条数 ÷ 当月新增质疑总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥90%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">70%–&lt;90%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;70%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码完成率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已编码术语数 ÷ 应编码术语总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码员 / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码错误率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">见 2.3 节口径，按项目汇总</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">5%–10%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;10% 或关键术语错误</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">关键数据 QC 错误率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">见 2.3 节关键数据错误率口径</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA / DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">不适用</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一关键数据错误</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">外部数据对账差异</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">当月外部数据传输后未闭合差异点数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–5 且已说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;5 或未说明</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SAE 一致性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">与安全性数据库 SAE 例数及关键描述一致的比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / 药物警戒</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">描述细节不一致已说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">例数或关键描述不一致</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SDV 完成率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已完成 SDV 数据点数 ÷ 计划 SDV 数据点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA 线 / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">85%–&lt;95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;85%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">锁库后解锁与勘误</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">累计解锁次数 + 报告勘误条目数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / 统计师</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">均为 0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">各 1 且记录完整</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一 &gt;1 或记录不全</td>
+</tr>
+</table>
+<h2 id="section-3-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">3.1 中心风险分层（月会附件）</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心录入及时率排名</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">各中心录入及时率从低到高排序，标注处于后 20% 的中心</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / CRA 线</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">全部 ≥95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">存在 85%–&lt;95% 中心</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">存在 &lt;85% 中心</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心质疑率异常</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">各中心质疑率相对项目基线的偏离倍数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0.8–1.2 倍</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1.2–2 倍或 &lt;0.8 倍</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;2 倍或异常偏低</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心质疑滞留</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">各中心 &gt;14 天未关闭质疑数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–3</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;3</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心 SDV 发现率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">各中心 SDV 发现错误点数 ÷ 核查点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA 线</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;0.5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0.5%–2%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;2%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">方案偏离关联数据量</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">各中心方案偏离涉及的数据点数与访视数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA 线 / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无新增</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">新增 1–2 个点</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">新增 &gt;2 个点或关键偏离</td>
+</tr>
+</table>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;中心分层结果用于<strong>分配 CRA 监查资源与安排培训</strong>，不作为对研究中心的公开排名或处罚依据。</p>
+<h1 id="section-4" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">四、PI与中心指标包</h1>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;面向中心只呈现<strong>本中心</strong>数据，指标必须可操作：看得懂、找得到、改得动。建议月度反馈单页发出，避免在中心间横向比较。</p>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心数据录入及时率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心按时间窗完成录入的数据点数 ÷ 应录入数据点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">85%–&lt;95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;85%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心未录入数据点</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心已发生但未录入的数据点数，附具体访视与字段</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–5 个</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;5 个</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心未关闭质疑</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心当前未关闭质疑数，其中 &gt;14 天条数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无 &gt;14 天质疑</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天质疑 1–2 条</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天质疑 &gt;2 条</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心质疑回复周期</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心质疑答复日期 − 发出日期，取平均</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI / CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤7 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">8–14 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;14 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心质疑重发率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心重发质疑数 ÷ 质疑总数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">5%–10%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;10%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心 CRF 完成率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心已完成 CRF 数 ÷ 应完成 CRF 数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心关键数据核查</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心入排标准、知情同意时间、主要终点、AE/SAE 经核查通过的比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI / CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">非关键项 1 处待确认</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">任一关键项不符</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心 AE 与 SAE 一致性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心 AE 记录与 SAE 报告一致的比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI / CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">描述细节不一致已说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">例数或关键描述不一致</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心待确认医学编码</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心尚未确认的编码术语数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–3</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;3</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心 PI 签字进度</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心 PI 已签字确认 CRF 数 ÷ 应签字 CRF 数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心 SDV 准备度</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">源文件齐备、待核查页面可查的比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">90%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;90%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心方案偏离</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心当期方案偏离数及涉及数据点数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI / CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–2 且已上报</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥3 或关键偏离未上报</td>
+</tr>
+</table>
+<h1 id="section-5" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">五、CRA/CRC指标包</h1>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;面向 CRA / CRC 的清单以<strong>行动</strong>为核心：先处理红项，再解释黄项，绿项留痕即可。每周各中心拉取一次，监查访视前打印为核查清单。</p>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">指标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">计算口径</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">绿（达标）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">黄（预警）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">红（超限）</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">待处理质疑清单</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">分中心列出未关闭质疑数与最长滞留天数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无 &gt;14 天质疑</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">有 8–14 天质疑</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">有 &gt;14 天质疑</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">待录入访视清单</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">分受试者列出访视已发生但未录入的访视与字段</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–3 个访视</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;3 个访视</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心 SDV 完成率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">已完成 SDV 数据点数 ÷ 计划 SDV 点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≥95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">85%–&lt;95%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;85%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SDV 发现错误率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SDV 发现错误点数 ÷ 核查点数 ×100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;0.5%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0.5%–2%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;2% 或关键数据错误</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">关键数据点核查覆盖</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">知情同意时间、入排标准、主要终点、AE/SAE、合并用药的已核查比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">95%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;95%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑答复到关闭时效</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本中心质疑答复后完成改数与关闭的平均时长</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">≤48 小时</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">3–5 天</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;5 天</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">监查报告问题关闭率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">上次监查报告问题在期限内关闭的比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA / CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">90%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;90%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">整改逾期项</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">超过约定整改期限仍未关闭的行动项数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA / CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1–2</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&gt;2</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">源文件就绪率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">监查访视前源文件齐备、可追溯的访视比例</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">90%–&lt;100%</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">&lt;90%</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">盲态保持检查</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">非盲角色是否接触盲态数据、揭盲是否记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA / DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">0 起违规</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1 起已记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">违规未记录或 ≥2 起</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">外部数据到位确认</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心实验室、IWRS 等外部数据是否已按约定到位并对账</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC / CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">100% 到位无差异</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">有差异已说明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未到位或差异未闭合</td>
+</tr>
+</table>
+<h1 id="section-6" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">六、阈值判定、升级与口径维护</h1>
+<h2 id="section-6-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">6.1 升级路径</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">色标</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">第一响应</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">升级对象</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">时限</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">关闭证据</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">黄</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">责任人说明原因、提出改进</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead 或 CRA 线负责人</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">下期复核前</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">说明记录 + 改进措施</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">红（一般数据）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">启动根因分析</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / PM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">24 小时内升级</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CAPA 记录 + 复核通过</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">红（关键数据）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">立即核查源数据并评估影响</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / PM / 申办方、QA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">当日升级</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">影响评估 + CAPA + QA 确认</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">红（盲态或 SAE 一致性）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">暂停相关操作并上报</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方 / 药物警戒 / QA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">当日升级</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">专项评估报告</td>
+</tr>
+</table>
+<h2 id="section-6-2" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">6.2 口径确认清单</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">确认项</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">须写入 DMP 的内容</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">确认人</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">未完成后果</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">分母定义</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">每条指标的分子、分母、排除项</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / 统计师</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">月会数字无法复算</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">统计时点</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">截取日期、统计区间、是否滚动</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">不同月份口径漂移</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">分层维度</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心、国家、访视、数据域</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead / CRA 线</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">风险中心无法定位</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">取数系统</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">EDC、CTMS、IWRS、安全性库、外部数据源</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM / IT</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">同源多套数字</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">阈值来源</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">共识建议值、项目 SOP 或中心合同</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方 / PM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">阈值不被认可</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">缺失处理</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">未录入、未核查、未编码分别计数，不按"无"</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">缺失被掩盖为合格</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">关键数据清单</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CtQ 清单及对应的零容忍规则</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方 / DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">无法执行分级治理</td>
+</tr>
+</table>
+<h2 id="section-6-3" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">6.3 常见误用</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">误用</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">后果</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">正确做法</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">用质疑率高低单独评价 DM 准确性</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质疑过少可能意味着漏查</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">结合 QC 错误率与质疑重发率同看</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">把无需改数的质疑比例当作准确率</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">该指标只用于人员横向对比</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">不单独下结论，需结合其他指标</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">用基线表 p 值证明组间可比</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">样本量大时无意义差异也显著</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">均衡性看 SMD，阈值 &lt;0.1</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">把 SDV 100% 当作数据真实证明</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SDV 只证明与源数据一致</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">穿透稽查轨迹与源文件真实性核查</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">阈值写死为法规红线</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">与实际项目不匹配、审计时被质疑</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">标明为项目约定值并保留确认记录</td>
+</tr>
+</table>
+<h1 id="section-7" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">附录 A　责任角色定义</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">代号</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">角色</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">在本清单中的主要职责</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据库搭建、核查规则、质疑管理、编码、数据清理</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">DM Lead</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据管理负责人</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">口径归口、阈值确认、红灯升级、月会数字签核</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">临床监查员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SDV、源文件核查、监查报告、中心问题关闭</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRA 线</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">监查团队负责人</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中心风险分层、监查资源分配</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CRC</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">临床研究协调员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据录入、质疑回复、源文件准备、访视协调</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PI</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">主要研究者</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据真实性负责、CRF 签字、关键数据确认</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方 / Sponsor</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">申办方</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">阈值批准、风险接受、盲态与揭盲管理</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">PM / CTM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">项目／临床试验经理</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">跨职能升级、整改闭环、里程碑跟踪</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QA</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">质量保证</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">QC 抽查、稽查发现、CAPA 验证</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">医学编码人员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">MedDRA／WHODrug 编码与错误率控制</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">IT / 系统管理员</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">系统与权限管理</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">UAT、备份、稽查轨迹、权限复核</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">药物警戒</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">安全性数据管理</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">SAE 一致性比对与上报</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">统计师</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">生物统计</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">盲态审核、锁库前数据审阅、勘误评估</td>
+</tr>
+</table>
+<h1 id="section-8" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">附录 B　依据与适用边界</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">依据</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">本清单引用的部分</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">适用说明</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中国临床试验数据管理学组《临床试验数据管理质量评价指标体系》（药学学报 2015;50(11):1374-1379）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">启动／进行／结束三阶段指标、定义与建议达标值</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本清单主体框架与多数阈值的来源</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">ICH E6(R3) 第 4 节数据治理</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">相称性、质量源于设计、盲态保护、数据生命周期、计算机化系统</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">新增治理项与"关键数据零容忍"的依据</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">ICH E6(R3) 2.12.2 与 ALCOA+</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">可归因、易读、同时、原始、准确、完整、一致、持久、可获得、可追溯</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">指标设计的质量原则</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">国家药监局《临床试验计算机化系统与电子数据指导原则》（2025 年 11 月）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据可靠性 ALCOA++、风险管理与职责划分</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">中国项目的适用补充</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">CDISC SDTM／ADaM</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">数据标准采用度与标准化交付</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">视项目数据标准约定适用</td>
+</tr>
+</table>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;本清单不包含具体项目的真实指标值、中心名称、受试者信息或签名；所有阈值需在 DMP / SOP 中经项目确认后生效。本清单不构成对数据质量、监管申报或稽查结论的承诺；"算得对"不等于"用得对"，方法是否适用于具体项目由数据管理负责人与生物统计师判断。</p>
+</section>
+</body>
+</html>

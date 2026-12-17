@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="docx-page-size" content="A4">
+<title>ePRO 系统功能介绍</title>
+<style>
+:root {
+  --typography-fontFamily-body: "Microsoft YaHei", "微软雅黑", sans-serif;
+  --typography-fontFamily-heading: "Microsoft YaHei", "微软雅黑", sans-serif;
+  --typography-fontSize-h1: 18pt;
+  --typography-fontSize-h2: 15pt;
+  --typography-fontSize-h3: 13pt;
+  --typography-fontSize-h4: 12pt;
+  --typography-fontSize-body: 12pt;
+  --typography-fontSize-small: 10.5pt;
+  --typography-lineHeight-body: 1.6;
+  --typography-lineHeight-heading: 1.35;
+  --typography-fontWeight-bold: 700;
+  --typography-fontWeight-normal: 400;
+  --fs-h1: var(--typography-fontSize-h1);
+  --fs-h2: var(--typography-fontSize-h2);
+  --fs-h3: var(--typography-fontSize-h3);
+  --fs-h4: var(--typography-fontSize-h4);
+  --fs-body: var(--typography-fontSize-body);
+  --fs-small: var(--typography-fontSize-small);
+  --ff-heading: var(--typography-fontFamily-heading);
+  --ff-body: var(--typography-fontFamily-body);
+  --lh-body: var(--typography-lineHeight-body);
+  --lh-heading: var(--typography-lineHeight-heading);
+  --fw-bold: var(--typography-fontWeight-bold);
+  --fw-normal: var(--typography-fontWeight-normal);
+  --color-primary: #0E7C86;
+  --color-primary-dark: #096069;
+  --color-text: #1F2937;
+  --color-muted: #5B6775;
+  --color-border: #D8E2E8;
+  --color-bg: #F2F7F8;
+  --color-callout-bg: #EAF4F4;
+  --color-on-primary: #FFFFFF;
+  --fs-cover-title: 30pt;
+  --fs-cover-sub: 16pt;
+  --spacing-paragraph: 0.8em;
+  --spacing-section: 2em;
+  --spacing-block: 1.1em;
+  --page-content-width: 15.6cm;
+}
+@page { margin: 2.4cm 2.2cm 2.2cm 2.2cm; @bottom-center { content: counter(page); } }
+@page cover { @bottom-center { content: none; } }
+section[role="cover"] { page: cover; }
+body { max-width: var(--page-content-width); margin-left: auto; margin-right: auto; font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--color-text); }
+h1 { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-primary-dark); line-height: var(--lh-heading); margin-top: var(--spacing-section); margin-bottom: var(--spacing-block); border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; }
+h2 { font-family: var(--ff-heading); font-size: var(--fs-h2); font-weight: var(--fw-bold); color: var(--color-primary); line-height: var(--lh-heading); margin-top: var(--spacing-section); margin-bottom: var(--spacing-block); }
+h3 { font-family: var(--ff-heading); font-size: var(--fs-h3); font-weight: var(--fw-bold); color: var(--color-text); line-height: var(--lh-heading); margin-top: var(--spacing-block); margin-bottom: 0.5em; }
+p { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); text-align: justify; text-indent: 2em; margin-top: 0; margin-bottom: var(--spacing-paragraph); }
+ul, ol { margin: 0 0 var(--spacing-paragraph) 2em; }
+li { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); margin-bottom: 0.35em; }
+table { width: 100%; border-collapse: collapse; margin: var(--spacing-block) 0; font-size: var(--fs-small); }
+caption { font-family: var(--ff-heading); font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-muted); text-align: left; margin-bottom: 6px; }
+th { background: var(--color-primary); color: var(--color-on-primary); font-weight: var(--fw-bold); text-align: left; padding: 7px 9px; border: 1px solid var(--color-border); font-family: var(--ff-heading); }
+td { padding: 6px 9px; border: 1px solid var(--color-border); vertical-align: top; line-height: 1.5; }
+figure { margin: var(--spacing-block) 0; }
+figure p { text-align: center; text-indent: 0; margin: 0; }
+figcaption p { text-align: center; text-indent: 0; font-size: var(--fs-small); color: var(--color-muted); margin-top: 4px; }
+img { max-width: 100%; }
+.note { border-left: 3px solid var(--color-primary); background: var(--color-callout-bg); padding: 8px 12px; }
+.note p { text-indent: 0; margin: 0; font-size: var(--fs-small); }
+.cover-title { font-family: var(--ff-heading); font-size: var(--fs-cover-title); font-weight: var(--fw-bold); color: var(--color-primary-dark); text-align: center; text-indent: 0; line-height: 1.3; margin-top: 3.5cm; margin-bottom: 0.6cm; }
+.cover-sub { font-family: var(--ff-heading); font-size: var(--fs-cover-sub); color: var(--color-primary); text-align: center; text-indent: 0; margin-bottom: 2.5cm; }
+.cover-meta { text-align: center; text-indent: 0; font-size: var(--fs-body); color: var(--color-muted); line-height: 2; }
+.cover-tag { text-align: center; text-indent: 0; font-size: var(--fs-small); color: var(--color-primary); letter-spacing: 2px; margin-top: 1cm; }
+.toc-title { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-primary-dark); text-align: center; text-indent: 0; margin-bottom: 1cm; }
+.toc-list, .toc-list ol, .toc-list ul { list-style: none; }
+.toc-list { margin: 0; }
+.toc-list > li { font-family: var(--ff-body); font-size: var(--fs-body); margin-bottom: 0.5em; font-weight: var(--fw-bold); color: var(--color-text); }
+.toc-list ol { margin: 0.25em 0 0.5em 1.5em; }
+.toc-list ol li { font-size: var(--fs-small); font-weight: var(--fw-normal); color: var(--color-muted); margin-bottom: 0.25em; }
+.toc-list a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<section role="cover">
+  <p class="cover-tag">临 床 研 究 数 字 化 解 决 方 案</p>
+  <p class="cover-title">ePRO 系统<br>功能介绍</p>
+  <p class="cover-sub">患者报告结局采集管理平台 · 支持 H5 与微信小程序</p>
+  <p class="cover-meta">项目依据：患者信息采集管理系统采购技术参数<br>版本：V1.0<br>日期：2026 年 11 月</p>
+</section>
+
+<section role="cover">
+  <nav class="doc-toc" aria-label="文档目录">
+    <p class="toc-title">目 录</p>
+    <ol class="toc-list">
+      <li><a href="#f1">一、系统概览</a></li>
+      <li><a href="#f2">二、患者端功能（H5 与小程序）</a></li>
+      <li><a href="#f3">三、消息互动功能（5 种方式）</a></li>
+      <li><a href="#f4">四、研究者端功能</a></li>
+      <li><a href="#f5">五、管理端功能</a></li>
+      <li><a href="#f6">六、合规与隐私设计</a></li>
+    </ol>
+  </nav>
+</section>
+
+<section role="body" data-page-restart="1">
+
+<h2>摘要</h2>
+<p>ePRO 系统是一套支持 H5 与微信小程序的患者报告结局采集平台。受试者可按访视计划在手机端填写并提交症状、生活质量、用药依从性等量表；研究者与护士在管理端实时核查数据、跟进异常、与受试者互动。系统提供 5 种按隐私风险分级的沟通方式，覆盖从自动提醒到异常触发的完整互动链路，并在设计上落实数据脱敏、全程留痕与合规验证要求。本文档以功能场景为主线，配合界面截图，帮助读者快速了解系统全貌。</p>
+
+<h1 id="f1">一、系统概览</h1>
+<h2>（一）面向的角色</h2>
+<ul>
+  <li>受试者（患者）：通过 H5 或微信小程序完成任务填写、查看提醒、与研究者沟通。</li>
+  <li>研究者 / 研究护士：查看受试者数据、处理预警、与受试者一对一沟通、标记跟进。</li>
+  <li>系统管理员：配置项目、量表模板、消息策略、预警规则、用户权限，查看全局数据看板。</li>
+</ul>
+<h2>（二）功能地图</h2>
+<table>
+  <caption>表 1 系统功能地图</caption>
+  <thead><tr><th>端</th><th>功能模块</th><th>核心能力</th></tr></thead>
+  <tbody>
+    <tr><td>患者端（H5/小程序）</td><td>登录注册、任务中心、量表填写、提交与记录、消息中心、个人信息</td><td>验证码/扫码登录、倒计时、题型渲染、断网续传、防重、5 种互动</td></tr>
+    <tr><td>研究者端</td><td>研究概览、预警事项、受试者沟通、eClinRO 核查</td><td>指标看板、分级预警处理、私信模板、需跟进标记</td></tr>
+    <tr><td>管理端</td><td>项目与量表配置、消息触达策略、预警规则、用户权限、数据看板</td><td>模板配置、风险分级、规则设定、权限管控、多中心看板</td></tr>
+  </tbody>
+</table>
+
+<h1 id="f2">二、患者端功能（H5 与小程序）</h1>
+<h2>（一）便捷登录与扫码注册</h2>
+<p>支持手机号验证码登录；研究护士提供的专属二维码可用于扫码注册与受试者绑定。登录后进入本人专属的研究空间。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p01_login.png" alt="登录页" width="300"></p>
+  <figcaption><p>图 1 患者端登录页：验证码登录与扫码注册入口。</p></figcaption>
+</figure>
+
+<h2>（二）首页任务中心</h2>
+<p>首页集中展示本人待填任务、完成进度与访视信息。每项任务显示剩余倒计时，临近截止以醒目颜色提示，逾期任务自动标记"已超期"并关闭填写入口。受试者还可查看历史提交记录。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p02_home.png" alt="首页任务列表" width="300"></p>
+  <figcaption><p>图 2 首页任务列表：倒计时、逾期标记与本周填写进度。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p07_history.png" alt="历史提交记录" width="300"></p>
+  <figcaption><p>图 3 历史提交记录，可按状态筛选查看。</p></figcaption>
+</figure>
+
+<h2>（三）量表在线填写</h2>
+<p>打开任务后，系统按研究方案配置的量表模板渲染题目，支持单选、多选、0–10 评分、文本、日期等多种题型。必填项与格式要求实时校验，填写体验清晰顺畅。受试者可对任一题目附加"补充说明"，与研究数据一同提交。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p03_form.png" alt="量表填写" width="300"></p>
+  <figcaption><p>图 4 量表填写界面：题型渲染、必填校验与条目补充说明。</p></figcaption>
+</figure>
+
+<h2>（四）可靠提交</h2>
+<ul>
+  <li>提交成功：即时反馈并记录编号与时间，让受试者放心。</li>
+  <li>断网保护：网络中断时明确提示，作答内容本地暂存，恢复后可继续提交，数据不丢失。</li>
+  <li>防止重复：同一任务当天重复提交会被识别并提示，避免重复数据。</li>
+</ul>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p04_submit_ok.png" alt="提交成功" width="300"></p>
+  <figcaption><p>图 5 提交成功页。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p05_submit_offline.png" alt="断网暂存" width="300"></p>
+  <figcaption><p>图 6 网络异常时的暂存提示。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p06_submit_dup.png" alt="重复提交拦截" width="300"></p>
+  <figcaption><p>图 7 重复提交识别与提示。</p></figcaption>
+</figure>
+
+<h2>（五）预警上报（受试者无感知）</h2>
+<p>当提交内容命中研究方预设的阈值或关键词时，系统自动生成预警事项并通知研究者，受试者端不作任何提示，保持无感知。这一设计既保证风险被及时识别，又避免对受试者造成不必要的干扰。</p>
+
+<h2>（六）个人信息与隐私</h2>
+<p>个人信息页仅展示脱敏姓名、参与者编号、所在中心、项目状态等必要研究标识，不展示身份证、手机号等敏感信息；支持一键退出登录。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p08_profile.png" alt="个人信息" width="300"></p>
+  <figcaption><p>图 8 个人信息页：脱敏展示与退出登录。</p></figcaption>
+</figure>
+
+<h2>（七）微信小程序端</h2>
+<p>小程序端与 H5 数据同源、体验一致，并充分利用微信生态能力：微信授权登录、扫码注册、订阅消息授权。受试者可在微信内便捷接收服务通知并完成填写。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/m01_home.png" alt="小程序首页" width="300"></p>
+  <figcaption><p>图 9 小程序首页。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/m02_subscribe.png" alt="订阅消息授权" width="300"></p>
+  <figcaption><p>图 10 小程序订阅消息授权。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/m03_form.png" alt="小程序量表填写" width="300"></p>
+  <figcaption><p>图 11 小程序量表填写。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/m04_mine.png" alt="小程序我的" width="300"></p>
+  <figcaption><p>图 12 小程序个人中心。</p></figcaption>
+</figure>
+
+<h1 id="f3">三、消息互动功能（5 种方式）</h1>
+<p>系统提供 5 种互动方式，按隐私风险从低到高排列，兼顾触达效率与合规边界。</p>
+<h2>（一）方式 1：系统自动触达（风险低）</h2>
+<p>通过服务号模板消息或小程序订阅消息，自动下发访视提醒、ePRO 填写提醒、量表待办、复诊通知、方案变更告知。内容仅为服务通知，不承载敏感健康信息。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p09_msg_center.png" alt="消息中心" width="300"></p>
+  <figcaption><p>图 13 患者端消息中心，汇聚通知、私信与公告。</p></figcaption>
+</figure>
+<h2>（二）方式 2：平台内一对一私信（风险中）</h2>
+<p>受试者与授权的研究者/护士在平台消息中心一对一沟通，消息不进入普通微信聊天列表，发送者、接收者、时间与已读状态全程留痕。适合报告不适、询问访视、用药疑问（引导线下处理）等场景。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p10_chat.png" alt="一对一私信" width="300"></p>
+  <figcaption><p>图 14 平台内一对一私信对话。</p></figcaption>
+</figure>
+<h2>（三）方式 3：一对多公告 / 群发单显（风险中）</h2>
+<p>访视窗口开放、研究流程说明、科普宣教、节假日安排等不涉个体健康信息的通知，按研究分组以"群发单显"方式下发：受试者彼此不可见，避免身份暴露。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p11_notice.png" alt="群发单显公告" width="300"></p>
+  <figcaption><p>图 15 群发单显公告，受试者彼此不可见。</p></figcaption>
+</figure>
+<h2>（四）方式 4：结构化互动（风险低）</h2>
+<p>沟通与数据采集同源：受试者在填写 ePRO 时对条目附加"补充说明"，研究者核查时标记"需跟进"并生成待办任务，审计线索天然完整。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p12_structured.png" alt="条目补充说明" width="300"></p>
+  <figcaption><p>图 16 条目级补充说明。</p></figcaption>
+</figure>
+<h2>（五）方式 5：异常触发式沟通（风险高）</h2>
+<p>当 ePRO 命中阈值（症状评分升高、漏报关键日记卡、关键词命中），系统自动向研究者端推送"需关注"提醒；研究者通过私信模板跟进，或标记"已电话随访"，形成风险管理闭环。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p13_alert_follow.png" alt="异常触发跟进" width="300"></p>
+  <figcaption><p>图 17 受试者端收到的健康提醒与症状趋势。</p></figcaption>
+</figure>
+<h2>（六）5 种方式对照</h2>
+<table>
+  <caption>表 2 五种互动方式对照</caption>
+  <thead><tr><th>方式</th><th>风险</th><th>主要通道</th><th>适用内容</th></tr></thead>
+  <tbody>
+    <tr><td>自动触达</td><td>低</td><td>服务通知</td><td>不含敏感信息的提醒告知</td></tr>
+    <tr><td>一对一私信</td><td>中</td><td>平台消息中心</td><td>个体化沟通，全程留痕</td></tr>
+    <tr><td>群发单显公告</td><td>中</td><td>平台公告</td><td>不涉个体的通知宣教</td></tr>
+    <tr><td>结构化互动</td><td>低</td><td>ePRO 流程内</td><td>与数据同源的补充说明</td></tr>
+    <tr><td>异常触发沟通</td><td>高</td><td>事件驱动</td><td>需研究者关注的异常</td></tr>
+  </tbody>
+</table>
+
+<h1 id="f4">四、研究者端功能</h1>
+<h2>（一）研究概览</h2>
+<p>一屏掌握在组受试者、当日填写完成率、待核查数据、需关注预警等关键指标，以及近期提交趋势与各访视完成情况。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/r01_dashboard.png" alt="研究者工作台" width="480"></p>
+  <figcaption><p>图 18 研究者工作台研究概览。</p></figcaption>
+</figure>
+<h2>（二）预警事项与处理</h2>
+<p>预警按高危/中危分级展示，研究者可进行"私信跟进""发送提醒""标记已电话随访""查看详情"等操作，处理状态全程记录。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/r02_alerts.png" alt="预警事项" width="480"></p>
+  <figcaption><p>图 19 研究者端预警事项列表与处理动作。</p></figcaption>
+</figure>
+<h2>（三）受试者沟通</h2>
+<p>会话列表集中管理，支持常用语模板快速回复；会话与预警关联，便于追溯沟通背景。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/r03_chat.png" alt="受试者沟通" width="480"></p>
+  <figcaption><p>图 20 研究者端受试者沟通工作台。</p></figcaption>
+</figure>
+
+<h1 id="f5">五、管理端功能</h1>
+<h2>（一）消息触达策略</h2>
+<p>按风险分级配置 5 种互动方式：模板、触发时机、受众分组、频次上限与留痕策略，确保触达合规可控。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/a01_message_policy.png" alt="消息触达策略" width="480"></p>
+  <figcaption><p>图 21 管理端消息触达策略，展示 5 种方式的风险分级。</p></figcaption>
+</figure>
+<h2>（二）数据看板</h2>
+<p>多中心采集总览、数据量趋势、对接与可用率状态，帮助管理者掌握全局运行状况。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/a02_dashboard.png" alt="数据看板" width="480"></p>
+  <figcaption><p>图 22 管理端数据看板（图中数值为界面示意）。</p></figcaption>
+</figure>
+
+<h1 id="f6">六、合规与隐私设计</h1>
+<ul>
+  <li>数据脱敏：姓名脱敏展示，最小必要字段可见。</li>
+  <li>全程留痕：填写、提交、核查、沟通、导出等操作可追溯。</li>
+  <li>权限隔离：基于角色控制可见范围，研究护士仅见授权受试者。</li>
+  <li>合规验证：按 GAMP5 完成 IQ/OQ/PQ 验证，配套完整验证文档。</li>
+</ul>
+<p class="note">&nbsp;&nbsp;说明：本文档界面截图为高保真原型，界面内数值为演示数据，最终以系统上线后的真实数据为准。</p>
+
+</section>
+</body>
+</html>

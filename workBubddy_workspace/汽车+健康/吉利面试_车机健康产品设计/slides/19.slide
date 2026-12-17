@@ -1,0 +1,44 @@
+const stages = [
+  ['L1', '规则', '阈值告警、禁忌规则', '#0A2E63'],
+  ['L2', '机器学习', '疲劳 / 情绪 / 体征分类', '#0B3C8C'],
+  ['L3', '大模型 + RAG', '知识问答、辨证解释', '#2E6FB7'],
+  ['L4', 'AI Agent', '提醒—转诊—随访编排', '#168A9C'],
+  ['L5', '具身座舱', '座舱主动适应', '#B9742E'],
+  ['L6', '数字孪生 / 世界模型', '个体健康长期演化', '#6B7280'],
+];
+const gates = ['每阶通过医学评审', '每阶通过合规评估', '不跳级承诺'];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>05 / 技术实现与规划</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>模型进化与技术规划：六阶递进</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 30 }}>
+      <Box style={{ flex: 1, justifyContent: 'center', gap: 10 }}>
+        {stages.map((s, i) => (
+          <Box key={i} style={{ height: 62, flexDirection: 'row', alignItems: 'center', background: s[3], borderRadius: 6, paddingHorizontal: 18, gap: 18, marginLeft: i * 14 }}>
+            <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#E8B46A', width: 34 }}>{s[0]}</Text>
+            <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#FFFFFF', width: 180 }}>{s[1]}</Text>
+            <Text style={{ fontSize: 14, color: '#D6E4F7', flex: 1 }}>{s[2]}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ width: 300, background: '#0B3C8C', borderRadius: 10, padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF' }}>准入门槛</Text>
+        {gates.map((g, i) => (
+          <Box key={i} style={{ height: 70, flexDirection: 'row', gap: 12, alignItems: 'center', borderBottom: i < 2 ? '1px solid #2E6FB7' : 'none' }}>
+            <Text style={{ fontSize: 16, color: '#E8B46A' }}>◆</Text>
+            <Text style={{ fontSize: 16, color: '#D6E4F7', lineHeight: 1.4 }}>{g}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 13, color: '#8FB3E8', lineHeight: 1.5 }}>注意区分：M0–M3 消息级 · L0–L3 数据授权 · L1–L6 模型进化</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>19 / 27　【各阶段时间节点可替换】</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,73 @@
+TOTAL PARAS 482
+=== FIRST 48 PARAGRAPHS ===
+  0 | (none)            | 发明专利申请 · 申请前工作底稿（全案）
+  1 | (none)            | 
+  2 | Title             | 一种基于全病管理的数字孪生患者构建与动态决策支持系统及方法
+  3 | Subtitle          | 全病管理模式下的数字孪生患者 · 专利申请全案
+  4 | (none)            | 
+  5 | (none)            | 发明人：蔡宇衡
+  6 | (none)            | 实施单位 / 科室：待填（如：龙华医院 · 中西医综合癌症专病库 / medAg 研发团队）
+  7 | (none)            | 建议申请类型：发明专利
+  8 | (none)            | 技术领域：医疗信息处理 / 数字孪生 / 医疗人工智能
+  9 | (none)            | 撰写日期：2026-11-03
+ 10 | (none)            | 发明人声明：本人（蔡宇衡）系本技术方案的提出者。本全案是围绕该方案整理的申请前工作底稿，覆盖现有技术检索、权利要求书、说明书、附图与实施例、法律合规审查、专
+ 11 | (none)            | 
+ 12 | (none)            | 目录
+ 13 | (none)            | 一、卷首 · 这份材料怎么用
+ 14 | (none)            | 二、现有技术检索报告
+ 15 | (none)            | · 检索结论
+ 16 | (none)            | · 对比文件清单
+ 17 | (none)            | · 特征比对表
+ 18 | (none)            | · 检索式与数据库
+ 19 | (none)            | · 分析说明
+ 20 | (none)            | · 建议
+ 21 | (none)            | · 检索记录与评分
+ 22 | (none)            | 三、权利要求书（17 项定稿）
+ 23 | (none)            | 四、说明书
+ 24 | (none)            | · 技术领域
+ 25 | (none)            | · 背景技术
+ 26 | (none)            | · 发明内容
+ 27 | (none)            | · 附图说明
+ 28 | (none)            | · 具体实施方式
+ 29 | (none)            | · 说明书摘要
+ 30 | (none)            | 五、附图说明与实施例设计（8 图终稿）
+ 31 | (none)            | · 附图清单
+ 32 | (none)            | · 附图说明
+ 33 | (none)            | · 附图可视化描述（供制图员参考）
+ 34 | (none)            | · 附图标记体系（与权利要求书、说明书三方锁定）
+ 35 | (none)            | · 建议增补项（非正式图，待定）
+ 36 | (none)            | 六、法律合规审查报告（17 项权要对齐版）
+ 37 | (none)            | · 合规审查结论
+ 38 | (none)            | · 客体适格（专利法第2条、第25条）
+ 39 | (none)            | · 充分公开（专利法第26条第3款）
+ 40 | (none)            | · 权利要求清楚、完整与支持（专利法第26条第4款）
+ 41 | (none)            | · 修改超范围（专利法第33条）
+ 42 | (none)            | · 问题清单（按17项对齐）
+ 43 | (none)            | · 法律依据引用（检索日期 2026-11-03，以最新官方文本为准）
+ 44 | (none)            | · 风险提示
+ 45 | (none)            | · 修改建议（落到动作）
+ 46 | (none)            | · 合规风险等级与红线情形（否决条件）
+ 47 | (none)            | 七、专利布局策略与 FTO 风险评估
+=== TOC level1/level2 counts ===
+level1 41 ['一、卷首 · 这份材料怎么用', '二、现有技术检索报告', '三、权利要求书（17 项定稿）', '四、说明书', '五、附图说明与实施例设计（8 图终稿）', '六、法律合规审查报告（17 项权要对齐版）', '七、专利布局策略与 FTO 风险评估', '八、汇编汇总', '一、检索结论', '二、对比文件清单']
+level2 42 ['· 检索结论', '· 对比文件清单', '· 特征比对表', '· 检索式与数据库', '· 分析说明', '· 建议', '· 检索记录与评分', '· 技术领域']
+=== first Heading1 after front matter ===
+64 一种基于全病管理的数字孪生患者构建与动态决策支持系统及方法
+85 第一部分 · 现有技术检索报告
+145 第二部分 · 权利要求书（17 项定稿）
+169 第三部分 · 说明书
+226 第四部分 · 附图说明与实施例设计（8 图终稿）
+300 第五部分 · 法律合规审查报告（17 项权要对齐版）
+364 第六部分 · 专利布局策略与 FTO 风险评估
+464 第七部分 · 汇编汇总
+=== style rPr snippets ===
+Normal :: <w:rPr><w:rFonts w:ascii="微软雅黑" w:cs="微软雅黑" w:eastAsia="微软雅黑" w:hAnsi="微软雅黑" /><w:color w:val="212121" /><w:sz w:val="18" /><w:szCs w:val="18" /><w:lang w:eastAsia="zh-CN" w:val="en-US" /></w:rPr>
+Compact :: <w:rPr><w:rFonts w:ascii="微软雅黑" w:cs="微软雅黑" w:eastAsia="微软雅黑" w:hAnsi="微软雅黑" /><w:color w:val="212121" /><w:sz w:val="18" /><w:szCs w:val="18" /><w:lang w:eastAsia="zh-CN" w:val="en-US" /></w:rPr>
+Heading1 :: <w:rPr><w:rFonts w:ascii="微软雅黑" w:cs="微软雅黑" w:eastAsia="微软雅黑" w:hAnsi="微软雅黑" /><w:b /><w:bCs /><w:color w:val="365F91" /><w:sz w:val="28" /><w:szCs w:val="28" /><w:lang w:eastAsia="zh-CN" w:val="en-US" /></w:rPr>
+Heading2 :: <w:rPr><w:rFonts w:ascii="微软雅黑" w:cs="微软雅黑" w:eastAsia="微软雅黑" w:hAnsi="微软雅黑" /><w:b /><w:bCs /><w:color w:val="4F81BD" /><w:sz w:val="26" /><w:szCs w:val="26" /><w:lang w:eastAsia="zh-CN" w:val="en-US" /></w:rPr>
+Heading3 :: <w:rPr><w:rFonts w:ascii="微软雅黑" w:cs="微软雅黑" w:eastAsia="微软雅黑" w:hAnsi="微软雅黑" /><w:b /><w:bCs /><w:color w:val="4F81BD" /><w:sz w:val="22" /><w:szCs w:val="22" /><w:lang w:eastAsia="zh-CN" w:val="en-US" /></w:rPr>
+Title :: <w:rPr><w:rFonts w:ascii="微软雅黑" w:cs="微软雅黑" w:eastAsia="微软雅黑" w:hAnsi="微软雅黑" /><w:color w:val="17365D" /><w:sz w:val="52" /><w:szCs w:val="52" /><w:lang w:eastAsia="zh-CN" w:val="en-US" /></w:rPr>
+Subtitle :: <w:rPr><w:rFonts w:ascii="微软雅黑" w:cs="微软雅黑" w:eastAsia="微软雅黑" w:hAnsi="微软雅黑" /><w:color w:val="4F81BD" /><w:sz w:val="24" /><w:szCs w:val="24" /><w:lang w:eastAsia="zh-CN" w:val="en-US" /></w:rPr>
+SourceCode :: <w:rPr><w:rFonts w:ascii="Consolas" w:cs="Consolas" w:eastAsia="等线" w:hAnsi="Consolas" /><w:sz w:val="18" /><w:szCs w:val="18" /></w:rPr>
+=== table header shd === 0 | borders 168
+=== footer text === 第 1 页

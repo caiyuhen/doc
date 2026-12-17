@@ -1,0 +1,48 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>05　合规硬要求</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>数据可靠性 ALCOA+：2026 版 GCP 新增数据治理的核心落点</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 26, gap: 28, alignItems: 'stretch' }}>
+    <Box style={{ width: 620, flexDirection: 'column', gap: 10 }}>
+      {[
+        { k: 'A', w: 'Attributable', cn: '可归因', d: '谁录入/修改，署名与账号唯一' },
+        { k: 'L', w: 'Legible', cn: '清晰', d: '可读、可辨，不涂改覆盖' },
+        { k: 'C', w: 'Contemporaneous', cn: '同步', d: '操作当时记录，不事后补记' },
+        { k: 'O', w: 'Original', cn: '原始', d: '保留原始记录，转录有据可查' },
+        { k: 'A', w: 'Accurate', cn: '准确', d: '无误、可复核，修正留轨迹' },
+      ].map((it, i) => (
+        <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 14, background: i === 0 ? '#1F3A5F' : '#F4F7FB', borderRadius: 6, padding: '10px 16px', height: 56 }}>
+          <Box style={{ width: 34, height: 34, borderRadius: 17, background: i === 0 ? '#5A7CB7' : '#D9E2F0', justifyContent: 'center', alignItems: 'center' }}>
+            <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 18, fontWeight: 'bold', color: i === 0 ? '#FFFFFF' : '#1F3A5F' }}>{it.k}</Text>
+          </Box>
+          <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 17, fontWeight: 'bold', color: i === 0 ? '#FFFFFF' : '#1F3A5F', width: 148 }}>{it.w}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, fontWeight: 'bold', color: i === 0 ? '#A1C6EA' : '#237584', width: 68 }}>{it.cn}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: i === 0 ? '#D9E2F0' : '#3B4A5B', flex: 1 }}>{it.d}</Text>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 14 }}>
+      <Box style={{ border: '1px solid #E0E3E6', borderRadius: 6, padding: 20 }}>
+        <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#5A7CB7' }}>+　延伸四项</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#3B4A5B', marginTop: 12, lineHeight: 1.65 }}>
+          <span style={{ fontWeight: 'bold', color: '#253649' }}>Complete</span> 完整 · <span style={{ fontWeight: 'bold', color: '#253649' }}>Consistent</span> 一致 · <span style={{ fontWeight: 'bold', color: '#253649' }}>Enduring</span> 持久 · <span style={{ fontWeight: 'bold', color: '#253649' }}>Available</span> 可及
+        </Text>
+      </Box>
+      <Box style={{ background: '#141E28', borderRadius: 6, padding: 20, flex: 1 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 19, fontWeight: 'bold', color: '#FFFFFF' }}>审计轨迹（Audit Trail）</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#D9E2F0', marginTop: 12, lineHeight: 1.6 }}>
+          每一次修改都留下：修改人 · 时间 · 原值 · 新值 · 原因。电子系统须关联电子签名与计算机化系统验证。
+        </Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#8FB0D6', marginTop: 14, lineHeight: 1.5 }}>
+          轨迹断裂或未解释的修改，是稽查最常见的高发现项——比数据错误本身更致命。
+        </Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 18 }}>
+    依据：《药物临床试验质量管理规范》（2026 年修订）数据治理相关要求；ICH E6(R3) 原则与附件 1。
+  </Text>
+</Slide>

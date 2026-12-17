@@ -1,0 +1,46 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>01　法规基准与角色定位</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>角色定位：CRC 与 CRA 的本质区别</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 26, gap: 20, alignItems: 'stretch' }}>
+    <Box style={{ flex: 1, border: '1px solid #E0E3E6', borderRadius: 6, padding: 24, borderTop: '4px solid #237584' }}>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 24, fontWeight: 'bold', color: '#237584' }}>CRC　临床研究协调员</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#87909B', marginTop: 4 }}>Clinical Research Coordinator</Text>
+      {[
+        ['归属', '受研究者 / 机构聘用，在 PI 领导下工作'],
+        ['使命', '把中心日常试验事务协调到位、记录完整'],
+        ['权限', '执行协调与文档事务，不独立作医学判断'],
+        ['对接', '受试者、PI/Sub-I、机构、伦理、CRA'],
+      ].map((r, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 12, marginTop: 16, paddingTop: 12, borderTop: '1px solid #E0E3E6' }}>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, fontWeight: 'bold', color: '#237584', width: 44 }}>{r[0]}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#3B4A5B', flex: 1, lineHeight: 1.4 }}>{r[1]}</Text>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ flex: 1, border: '1px solid #E0E3E6', borderRadius: 6, padding: 24, borderTop: '4px solid #5A7CB7' }}>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 24, fontWeight: 'bold', color: '#5A7CB7' }}>CRA　临床监查员</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#87909B', marginTop: 4 }}>Clinical Research Associate</Text>
+      {[
+        ['归属', '受申办方 / CRO 委派，代表申办方'],
+        ['使命', '核实数据真实、确保方案依从与受试者保护'],
+        ['权限', '监查、核查、报告与升级，不替代中心执行'],
+        ['对接', '中心、申办方、PM、DM、伦理与机构'],
+      ].map((r, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 12, marginTop: 16, paddingTop: 12, borderTop: '1px solid #E0E3E6' }}>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, fontWeight: 'bold', color: '#5A7CB7', width: 44 }}>{r[0]}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#3B4A5B', flex: 1, lineHeight: 1.4 }}>{r[1]}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+
+  <Box style={{ marginTop: 24, background: '#141E28', borderRadius: 6, padding: '16px 24px', flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#8FB0D6' }}>关键</Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 18, color: '#FFFFFF', lineHeight: 1.45, flex: 1 }}>
+      一条不可混：<span style={{ color: '#8FB0D6', fontWeight: 'bold' }}>CRC 是“中心的人”，CRA 是“申办方的眼睛”</span>——互不替代，也不得由一方签署另一方的记录。
+    </Text>
+  </Box>
+</Slide>

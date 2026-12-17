@@ -1,0 +1,44 @@
+const left = [
+  ['疲劳', 'DMS 闭眼/哈欠 + 方向盘握持变化'],
+  ['血压', '低电量长途焦虑时做趋势交叉验证'],
+];
+const right = [
+  ['情绪', '静谧座舱语音与心率变异性联合判断'],
+  ['续航焦虑', 'SOH、能耗与充电排队共同触发安抚策略'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>04 / 典型场景</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>网约车与车队：安全守护试点</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', alignItems: 'center', gap: 28 }}>
+      <Box style={{ width: 360, height: 420, justifyContent: 'space-between' }}>
+        {left.map((x, i) => (
+          <Box key={i} style={{ height: 190, background: i === 0 ? '#EAF0F8' : '#F1F5FA', padding: 20, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 10 }}>{x[0]}</Text>
+            <Text style={{ fontSize: 15, color: '#5B6B7B', lineHeight: 1.5 }}>{x[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ width: 300, height: 300, borderRadius: 150, background: '#0B3C8C', justifyContent: 'center', alignItems: 'center' }}>
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#FFFFFF', textAlign: 'center', lineHeight: 1.5 }}>四合一风险<br />联合判定</Text>
+        <Text style={{ fontSize: 14, color: '#8FB3E8', marginTop: 10 }}>安全判定锁端侧</Text>
+      </Box>
+      <Box style={{ width: 360, height: 420, justifyContent: 'space-between' }}>
+        {right.map((x, i) => (
+          <Box key={i} style={{ height: 190, background: i === 0 ? '#EAF0F8' : '#F1F5FA', padding: 20, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 10 }}>{x[0]}</Text>
+            <Text style={{ fontSize: 15, color: '#5B6B7B', lineHeight: 1.5 }}>{x[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>试点付费方：曹操/出行平台福利采购、车队 SaaS、保险风控（健康数据隔离）。</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>13 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

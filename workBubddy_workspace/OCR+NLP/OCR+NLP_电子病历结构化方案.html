@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCR + LNLP 电子病历结构化端到端方案</title>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --sub:#475569; --muted:#94a3b8;
+    --line:#e2e8f0; --train:#7c3aed; --train2:#8b5cf6; --main:#0d9488; --ocr:#06b6d4;
+    --up:#f59e0b; --map:#3b82f6; --ecrf:#10b981; --合规:#64748b;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,"Segoe UI",sans-serif;
+    font-size:14px;line-height:1.7;}
+  .wrap{max-width:1400px;margin:0 auto;padding:32px 28px 64px;}
+  h1{font-size:28px;margin:0 0 6px;letter-spacing:.5px;}
+  .lead{color:var(--sub);margin:0 0 28px;font-size:15px;}
+  .sec{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:26px 28px;margin-bottom:26px;box-shadow:0 2px 12px rgba(15,23,42,.04);}
+  .sec h2{font-size:20px;margin:0 0 4px;display:flex;align-items:center;gap:10px;}
+  .sec h2 .no{display:inline-flex;width:30px;height:30px;border-radius:9px;background:#0f172a;color:#fff;
+    align-items:center;justify-content:center;font-size:15px;}
+  .sec .desc{color:var(--sub);margin:0 0 18px;font-size:13px;}
+  svg{display:block;width:100%;height:auto;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .card{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff;}
+  .card h3{margin:0 0 10px;font-size:15px;display:flex;align-items:center;gap:9px;}
+  .dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none;}
+  table{width:100%;border-collapse:collapse;font-size:13px;}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+  th{background:#f1f5f9;color:#334155;font-weight:600;white-space:nowrap;}
+  tr:last-child td{border-bottom:none;}
+  ul{margin:6px 0 0;padding-left:18px;}
+  li{margin:3px 0;}
+  .tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:600;}
+  .t-train{background:#f3e8ff;color:#7c3aed;} .t-main{background:#ccfbf1;color:#0f766e;}
+  .note{background:#f8fafc;border-left:3px solid var(--main);padding:10px 14px;border-radius:0 8px 8px 0;
+    font-size:12.5px;color:var(--sub);margin-top:12px;}
+  .foot{text-align:center;color:var(--muted);font-size:12px;margin-top:8px;}
+  @media(max-width:980px){.grid{grid-template-columns:1fr;}}
+  @media print{body{background:#fff;}.sec{box-shadow:none;break-inside:avoid;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>OCR + LNLP 电子病历结构化端到端方案</h1>
+  <p class="lead">从影像上传、OCR 识别、NLP 结构化，到医院模板映射与 eCRF 数据落库的完整流程设计 · 含流程图、技术说明与开发甘特图</p>
+
+  <!-- ============ 1 流程图 ============ -->
+  <section class="sec">
+    <h2><span class="no">1</span>端到端流程图</h2>
+    <p class="desc">上半部分为离线模型训练流水线（一次性构建），产出的 NLP 模型下发给下半部分的在线结构化流水线，对每一份上传病历实时执行。</p>
+    <svg viewBox="0 0 1400 880" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L9,3 L0,6 Z" fill="#94a3b8"/>
+        </marker>
+        <marker id="arPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L9,3 L0,6 Z" fill="#7c3aed"/>
+        </marker>
+      </defs>
+
+      <!-- 标题 -->
+      <text x="700" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">电子病历影像 → 结构化数据 → eCRF 落库 · 全流程</text>
+      <text x="700" y="66" text-anchor="middle" font-size="13" fill="#64748b">训练流水线（离线）产出模型，在线推理流水线调用模型完成结构化</text>
+
+      <!-- 训练区背景 -->
+      <rect x="30" y="92" width="1340" height="208" rx="16" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1.5"/>
+      <text x="52" y="122" font-size="15" font-weight="700" fill="#6b21a8">① NLP 模型训练流水线（离线 · 一次性构建）</text>
+      <text x="1348" y="122" text-anchor="end" font-size="12" fill="#9333ea">约 3 万份标注病历</text>
+
+      <!-- 训练节点 -->
+      <g font-family="inherit">
+        <!-- n1 -->
+        <g>
+          <rect x="55" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#0ea5e9" stroke-width="2"/>
+          <rect x="55" y="150" width="6" height="128" rx="3" fill="#0ea5e9"/>
+          <circle cx="84" cy="181" r="14" fill="#0ea5e9"/><text x="84" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+          <text x="106" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据采集</text>
+          <text x="69" y="220" font-size="12.5" fill="#334155">院内采集约 3 万份</text>
+          <text x="69" y="240" font-size="12.5" fill="#334155">电子病历（HIS/EMR/</text>
+          <text x="69" y="258" font-size="12.5" fill="#334155">LIS/PACS），伦理审批</text>
+        </g>
+        <!-- n2 -->
+        <g>
+          <rect x="268" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#0284c7" stroke-width="2"/>
+          <rect x="268" y="150" width="6" height="128" rx="3" fill="#0284c7"/>
+          <circle cx="297" cy="181" r="14" fill="#0284c7"/><text x="297" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+          <text x="319" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据清洗治理</text>
+          <text x="282" y="220" font-size="12.5" fill="#334155">去重 · 去噪 · 格式统一</text>
+          <text x="282" y="240" font-size="12.5" fill="#334155">隐私脱敏 · 文本规范化</text>
+          <text x="282" y="258" font-size="12.5" fill="#334155">质量评分与过滤</text>
+        </g>
+        <!-- n3 -->
+        <g>
+          <rect x="481" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#6366f1" stroke-width="2"/>
+          <rect x="481" y="150" width="6" height="128" rx="3" fill="#6366f1"/>
+          <circle cx="510" cy="181" r="14" fill="#6366f1"/><text x="510" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+          <text x="532" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据标注</text>
+          <text x="495" y="220" font-size="12.5" fill="#334155">实体 / 关系 / 属性标注</text>
+          <text x="495" y="240" font-size="12.5" fill="#334155">BIOES 标注体系</text>
+          <text x="495" y="258" font-size="12.5" fill="#334155">双人标注 + 仲裁质检</text>
+        </g>
+        <!-- n4 -->
+        <g>
+          <rect x="694" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#8b5cf6" stroke-width="2"/>
+          <rect x="694" y="150" width="6" height="128" rx="3" fill="#8b5cf6"/>
+          <circle cx="723" cy="181" r="14" fill="#8b5cf6"/><text x="723" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+          <text x="745" y="186" font-size="14.5" font-weight="700" fill="#0f172a">数据集划分</text>
+          <text x="708" y="218" font-size="12.5" fill="#334155">分层抽样：</text>
+          <text x="708" y="238" font-size="12.5" font-weight="700" fill="#7c3aed">60% 训练</text>
+          <text x="708" y="256" font-size="12.5" font-weight="700" fill="#7c3aed">20% 测试 / 20% 验证</text>
+        </g>
+        <!-- n5 -->
+        <g>
+          <rect x="907" y="150" width="185" height="128" rx="13" fill="#fff" stroke="#a855f7" stroke-width="2"/>
+          <rect x="907" y="150" width="6" height="128" rx="3" fill="#a855f7"/>
+          <circle cx="936" cy="181" r="14" fill="#a855f7"/><text x="936" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+          <text x="958" y="186" font-size="14.5" font-weight="700" fill="#0f172a">模型训练调优</text>
+          <text x="921" y="220" font-size="12.5" fill="#334155">分词 / NER / 关系抽取</text>
+          <text x="921" y="240" font-size="12.5" fill="#334155">实体归一化映射</text>
+          <text x="921" y="258" font-size="12.5" fill="#334155">超参搜索 · 版本管理</text>
+        </g>
+        <!-- n6 产出模型 -->
+        <g>
+          <rect x="1120" y="150" width="185" height="128" rx="13" fill="#7c3aed" stroke="#5b21b6" stroke-width="2.5"/>
+          <circle cx="1149" cy="181" r="14" fill="#fff"/><text x="1149" y="186" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">6</text>
+          <text x="1171" y="186" font-size="14.5" font-weight="700" fill="#fff">NLP 模型产出</text>
+          <text x="1135" y="220" font-size="12.5" fill="#ede9fe">评估达标后冻结</text>
+          <text x="1135" y="240" font-size="12.5" fill="#ede9fe">F1 ≥ 0.90，可部署</text>
+          <text x="1135" y="258" font-size="12.5" fill="#ede9fe">模型注册 / 灰度发布</text>
+        </g>
+        <!-- 训练箭头 -->
+        <line x1="240" y1="214" x2="266" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="453" y1="214" x2="479" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="666" y1="214" x2="692" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="879" y1="214" x2="905" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="1092" y1="214" x2="1118" y2="214" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+      </g>
+
+      <!-- 模型下发曲线箭头 -->
+      <path d="M1212 278 C1212 360, 786 350, 786 429" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arPurple)"/>
+      <rect x="966" y="333" width="150" height="26" rx="13" fill="#faf5ff" stroke="#e9d5ff"/>
+      <text x="1041" y="351" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">模型下发 / 加载</text>
+
+      <!-- 主流程区背景 -->
+      <rect x="30" y="432" width="1340" height="208" rx="16" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+      <text x="52" y="462" font-size="15" font-weight="700" fill="#0f766e">② 在线结构化流水线（推理 · 每份病历执行）</text>
+      <text x="1348" y="462" text-anchor="end" font-size="12" fill="#0d9488">端到端自动化 + 人工复核兜底</text>
+
+      <g font-family="inherit">
+        <!-- n1 upload -->
+        <g>
+          <rect x="55" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#f59e0b" stroke-width="2"/>
+          <rect x="55" y="490" width="6" height="128" rx="3" fill="#f59e0b"/>
+          <circle cx="84" cy="521" r="14" fill="#f59e0b"/><text x="84" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+          <text x="106" y="526" font-size="14.5" font-weight="700" fill="#0f172a">客户端上传</text>
+          <text x="69" y="560" font-size="12.5" fill="#334155">电子病历影像上传</text>
+          <text x="69" y="580" font-size="12.5" fill="#334155">JPG/PNG/PDF/DICOM</text>
+          <text x="69" y="598" font-size="12.5" fill="#334155">分片上传·断点续传</text>
+        </g>
+        <!-- n2 clean -->
+        <g>
+          <rect x="268" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#f97316" stroke-width="2"/>
+          <rect x="268" y="490" width="6" height="128" rx="3" fill="#f97316"/>
+          <circle cx="297" cy="521" r="14" fill="#f97316"/><text x="297" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+          <text x="319" y="526" font-size="14.5" font-weight="700" fill="#0f172a">数据清洗</text>
+          <text x="282" y="560" font-size="12.5" fill="#334155">图像预处理：去噪</text>
+          <text x="282" y="580" font-size="12.5" fill="#334155">纠偏·二值化·增强</text>
+          <text x="282" y="598" font-size="12.5" fill="#334155">版面分析与切分</text>
+        </g>
+        <!-- n3 ocr -->
+        <g>
+          <rect x="481" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#06b6d4" stroke-width="2"/>
+          <rect x="481" y="490" width="6" height="128" rx="3" fill="#06b6d4"/>
+          <circle cx="510" cy="521" r="14" fill="#06b6d4"/><text x="510" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+          <text x="532" y="526" font-size="14.5" font-weight="700" fill="#0f172a">OCR 文字提取</text>
+          <text x="495" y="560" font-size="12.5" fill="#334155">文本检测 + 识别</text>
+          <text x="495" y="580" font-size="12.5" fill="#334155">输出文字与坐标</text>
+          <text x="495" y="598" font-size="12.5" fill="#334155">置信度阈值判定</text>
+        </g>
+        <!-- n4 nlp -->
+        <g>
+          <rect x="694" y="490" width="185" height="128" rx="13" fill="#0d9488" stroke="#115e59" stroke-width="2.5"/>
+          <circle cx="723" cy="521" r="14" fill="#fff"/><text x="723" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">4</text>
+          <text x="745" y="526" font-size="14.5" font-weight="700" fill="#fff">NLP 分词结构化</text>
+          <text x="708" y="560" font-size="12.5" fill="#ccfbf1">调用已训练 NLP 模型</text>
+          <text x="708" y="580" font-size="12.5" fill="#ccfbf1">分词·NER·关系抽取</text>
+          <text x="708" y="598" font-size="12.5" fill="#ccfbf1">实体标准编码归一</text>
+        </g>
+        <!-- n5 template -->
+        <g>
+          <rect x="907" y="490" width="185" height="128" rx="13" fill="#fff" stroke="#3b82f6" stroke-width="2"/>
+          <rect x="907" y="490" width="6" height="128" rx="3" fill="#3b82f6"/>
+          <circle cx="936" cy="521" r="14" fill="#3b82f6"/><text x="936" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">5</text>
+          <text x="958" y="526" font-size="14.5" font-weight="700" fill="#0f172a">医院模板 Mapping</text>
+          <text x="921" y="560" font-size="12.5" fill="#334155">结构化文字与院内</text>
+          <text x="921" y="580" font-size="12.5" fill="#334155">模板字段映射</text>
+          <text x="921" y="598" font-size="12.5" fill="#334155">值域 / 术语归一</text>
+        </g>
+        <!-- n6 ecrf -->
+        <g>
+          <rect x="1120" y="490" width="185" height="128" rx="13" fill="#10b981" stroke="#047857" stroke-width="2.5"/>
+          <circle cx="1149" cy="521" r="14" fill="#fff"/><text x="1149" y="526" text-anchor="middle" font-size="13" font-weight="700" fill="#10b981">6</text>
+          <text x="1171" y="526" font-size="14.5" font-weight="700" fill="#fff">eCRF 映射落库</text>
+          <text x="1135" y="560" font-size="12.5" fill="#d1fae5">映射至 eCRF 字段</text>
+          <text x="1135" y="580" font-size="12.5" fill="#d1fae5">写入对应数据表</text>
+          <text x="1135" y="598" font-size="12.5" fill="#d1fae5">审计追踪·SDTM 导出</text>
+        </g>
+        <!-- 主流程箭头 -->
+        <line x1="240" y1="554" x2="266" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="453" y1="554" x2="479" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="666" y1="554" x2="692" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="879" y1="554" x2="905" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+        <line x1="1092" y1="554" x2="1118" y2="554" stroke="#94a3b8" stroke-width="2" marker-end="url(#ar)"/>
+      </g>
+
+      <!-- 合规贯穿条 -->
+      <rect x="30" y="672" width="1340" height="58" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+      <circle cx="62" cy="701" r="11" fill="#64748b"/><text x="62" y="706" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">§</text>
+      <text x="86" y="697" font-size="13.5" font-weight="700" fill="#334155">全程合规与安全基线</text>
+      <text x="86" y="718" font-size="12.5" fill="#475569">数据脱敏与去标识化 · 最小权限与访问控制 · 传输/存储加密 · 全链路审计追踪（21 CFR Part 11 / ICH GCP）· 结构化结果支持 CDISC SDTM 导出</text>
+
+      <!-- 图例 -->
+      <g font-size="12" fill="#475569">
+        <text x="52" y="772" font-weight="700" fill="#0f172a">图例：</text>
+        <rect x="110" y="760" width="16" height="16" rx="4" fill="#e9d5ff" stroke="#7c3aed"/><text x="134" y="773">训练流水线</text>
+        <rect x="248" y="760" width="16" height="16" rx="4" fill="#ccfbf1" stroke="#0d9488"/><text x="272" y="773">在线推理流水线</text>
+        <line x1="430" y1="768" x2="470" y2="768" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4"/><text x="480" y="773">模型下发 / 依赖</text>
+        <rect x="650" y="760" width="16" height="16" rx="4" fill="#f1f5f9" stroke="#94a3b8"/><text x="674" y="773">合规与安全贯穿</text>
+      </g>
+      <text x="700" y="846" text-anchor="middle" font-size="11.5" fill="#94a3b8">OCR + LNLP 电子病历结构化方案 · 训练/推理双流水线视图</text>
+    </svg>
+    <div class="note">关键点：训练与推理解耦——模型离线训练、评估达标（F1 ≥ 0.90）后冻结并注册下发；在线服务仅加载模型做推理，保证低时延与可追溯。低置信度 OCR/NLP 结果与映射冲突项进入人工复核队列，复核结果回流标注库用于模型迭代。</div>
+  </section>
+
+  <!-- ============ 2 技术说明 ============ -->
+  <section class="sec">
+    <h2><span class="no">2</span>流程技术说明</h2>
+    <p class="desc">按两条流水线展开，逐环节说明关键活动、技术选型与交付物。</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3><span class="dot" style="background:#7c3aed"></span>① 数据治理与模型训练（离线）</h3>
+        <table>
+          <tr><th>环节</th><th>技术要点</th><th>输出</th></tr>
+          <tr><td>数据采集</td><td>对接 HIS / EMR / LIS / PACS，采集门诊、住院、检验、检查、处方等文本；伦理审批与院内脱敏后入湖；按患者去重，避免同一患者跨数据集泄漏。</td><td>约 3 万份原始病历语料</td></tr>
+          <tr><td>清洗与治理</td><td>格式统一（HTML/PDF/纯文本→规范化文本）、噪声与重复段落过滤、命名实体占位替换（姓名/证件/电话）、文本规范化（全半角、繁简、错别字），质量评分分级。</td><td>高质量训练语料库</td></tr>
+          <tr><td>数据标注</td><td>定义实体体系：症状体征、疾病诊断、药品、检验检查、手术操作、时间、解剖部位、数值单位等；采用 BIOES 标注；双人独立标注 + 仲裁，标注一致性 Kappa ≥ 0.85。</td><td>BIOES 标注数据集</td></tr>
+          <tr><td>数据集划分</td><td>按病种与来源分层抽样，严格划分为 <b>60% 训练集 / 20% 测试集 / 20% 验证集</b>；患者级隔离，确保无数据泄漏。</td><td>train / test / val 三集</td></tr>
+          <tr><td>模型训练</td><td>分词：医疗词典 + jieba / HanLP；实体识别：BERT / RoBERTa + BiLSTM-CRF；关系抽取；实体归一化映射至 ICD-10、ICD-9-CM-3、ATC、LOINC、SNOMED CT / OMOP CDM；超参搜索与版本管理。</td><td>NLP 模型（可部署）</td></tr>
+          <tr><td>评估验证</td><td>按实体类别评估 Precision / Recall / F1；测试集盲评，总体 F1 门槛 ≥ 0.90；验证集用于早停与超参选择；模型冻结、注册与灰度发布。</td><td>评估报告 + 冻结模型</td></tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3><span class="dot" style="background:#0d9488"></span>② 在线结构化流水线（推理）</h3>
+        <table>
+          <tr><th>环节</th><th>技术要点</th><th>输出</th></tr>
+          <tr><td>客户端上传</td><td>支持 JPG/PNG/TIFF/PDF/DICOM；对象存储分片上传、断点续传、MD5 哈希去重；格式与大小校验、病毒扫描；上传即分配唯一影像 ID。</td><td>标准化影像对象</td></tr>
+          <tr><td>数据清洗（图像）</td><td>去噪、透视纠偏、二值化、对比度增强、倾斜校正；版面分析与表格/文本区域切分；低质量影像触发重传或人工介入。</td><td>高质量待识别图像</td></tr>
+          <tr><td>OCR 文字提取</td><td>文本检测 + 识别（PaddleOCR / 领域微调模型）；输出文字、坐标框与行/段落结构；置信度阈值判定，低置信片段进入人工复核。</td><td>带坐标的文本 + 置信度</td></tr>
+          <tr><td>NLP 分词结构化</td><td>加载已训练模型，执行分词、命名实体识别、关系抽取与实体标准化编码；输出结构化 JSON（实体文本、类别、位置、标准编码、置信度）。</td><td>结构化 JSON 结果</td></tr>
+          <tr><td>医院模板 Mapping</td><td>医院模板字段字典 + 映射规则引擎（精确匹配 + 相似度 + 词典）；本地术语→标准术语值域映射；缺失值、多值冲突按规则处理或转人工复核。</td><td>模板字段对齐数据</td></tr>
+          <tr><td>eCRF 映射落库</td><td>eCRF 字段映射表；按 CDISC 映射至 SDTM 域（DM/AE/EX/LB 等）；写入 EDC 对应数据表（Prisma/PostgreSQL）；电子签名与审计追踪，支持 SDTM/ADaM 导出。</td><td>eCRF 数据 + 审计日志</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid" style="margin-top:18px;">
+      <div class="card">
+        <h3><span class="dot" style="background:#64748b"></span>合规与安全基线</h3>
+        <ul>
+          <li><b>隐私</b>：去标识化处理，符合《个人信息保护法》与 GDPR 要求。</li>
+          <li><b>权限</b>：RBAC 最小权限，操作按角色隔离与留痕。</li>
+          <li><b>审计</b>：全链路审计日志与电子签名，满足 FDA 21 CFR Part 11 与 ICH GCP。</li>
+          <li><b>标准</b>：结构化结果支持 CDISC SDTM 导出，术语对齐 OMOP CDM。</li>
+          <li><b>可控</b>：模型版本可回溯，低置信结果与冲突项人工复核闭环。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><span class="dot" style="background:#3b82f6"></span>建议技术栈</h3>
+        <ul>
+          <li><b>前端/上传</b>：React + 对象存储分片上传 SDK。</li>
+          <li><b>后端/服务</b>：Node.js(Express/TS) 或 Python(FastAPI)，任务队列异步编排。</li>
+          <li><b>图像/OCR</b>：OpenCV 预处理 + PaddleOCR / 领域 OCR 服务。</li>
+          <li><b>NLP</b>：PyTorch + Transformers（BERT/RoBERTa-CRF）、HanLP/jieba、MLflow。</li>
+          <li><b>存储/数据</b>：PostgreSQL + Prisma，对象存储，向量库（术语相似匹配）。</li>
+          <li><b>标准映射</b>：CDISC SDTM/ADaM、OMOP CDM、ICD/ATC/LOINC 术语服务。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3 甘特图 ============ -->
+  <section class="sec">
+    <h2><span class="no">3</span>开发工作计划（甘特图 · 24 周）</h2>
+    <p class="desc">四阶段推进：数据治理与标注 → 模型训练 → 工程开发（与数据阶段并行）→ 集成验收。里程碑以 ◆ 标注。</p>
+    <svg viewBox="0 0 1400 700" xmlns="http://www.w3.org/2000/svg">
+      <text x="700" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">OCR + LNLP 电子病历结构化 · 24 周开发计划甘特图</text>
+
+      <!-- 图例 -->
+      <g font-size="12" fill="#475569">
+        <rect x="300" y="52" width="14" height="14" rx="3" fill="#3b82f6"/><text x="320" y="64">数据治理与标注</text>
+        <rect x="470" y="52" width="14" height="14" rx="3" fill="#8b5cf6"/><text x="490" y="64">模型训练</text>
+        <rect x="610" y="52" width="14" height="14" rx="3" fill="#0d9488"/><text x="630" y="64">工程开发</text>
+        <rect x="750" y="52" width="14" height="14" rx="3" fill="#f59e0b"/><text x="770" y="64">集成验收</text>
+        <path d="M900 59 l6 -6 l6 6 l-6 6 Z" fill="#ef4444"/><text x="920" y="64">里程碑</text>
+      </g>
+
+      <!-- 周刻度 -->
+      <g font-size="10.5" fill="#64748b" text-anchor="middle">
+        <!-- generated below -->
+      </g>
+      <!-- 周刻度标题行 -->
+      <g id="weeks"></g>
+
+      <!-- 静态绘制的刻度与网格由脚本注入 -->
+      <g id="grid"></g>
+      <g id="bars"></g>
+      <g id="mile"></g>
+    </svg>
+    <div class="note">并行策略：数据清洗治理（W6–W12）与图像预处理/OCR 工程开发（W8–W14）并行推进，缩短总周期；标注数据集完成（W16）后立即进入模型训练，推理服务开发在数据阶段后期启动，最终于 W22–W24 完成集成与验收。</div>
+  </section>
+
+  <p class="foot">OCR + LNLP 电子病历结构化方案 · 流程图 / 技术说明 / 甘特图</p>
+</div>
+
+<script>
+(function(){
+  const SVGNS="http://www.w3.org/2000/svg";
+  const X0=340, WEEK=42, N=24, Y0=104, RH=26, BH=17;
+  const tasks=[
+    {n:"需求调研与方案设计",s:1,e:2,c:"#3b82f6"},
+    {n:"数据合规审批与脱敏方案",s:2,e:4,c:"#3b82f6"},
+    {n:"电子病历数据采集（约3万份）",s:4,e:10,c:"#3b82f6"},
+    {n:"数据清洗与治理",s:6,e:12,c:"#3b82f6"},
+    {n:"标注规范制定与人员培训",s:9,e:11,c:"#3b82f6"},
+    {n:"数据标注与质量校验",s:11,e:16,c:"#3b82f6"},
+    {n:"数据集划分(60/20/20)与基线",s:16,e:17,c:"#8b5cf6"},
+    {n:"NLP模型训练与调优",s:17,e:20,c:"#8b5cf6"},
+    {n:"模型评估、验证与冻结",s:20,e:21,c:"#8b5cf6"},
+    {n:"图像预处理模块开发",s:8,e:12,c:"#0d9488"},
+    {n:"OCR引擎集成与领域调优",s:10,e:14,c:"#0d9488"},
+    {n:"医院模板Mapping引擎开发",s:13,e:18,c:"#0d9488"},
+    {n:"NLP推理服务开发",s:19,e:22,c:"#0d9488"},
+    {n:"eCRF映射与数据表导入",s:17,e:21,c:"#0d9488"},
+    {n:"端到端系统集成与联调",s:22,e:23,c:"#f59e0b"},
+    {n:"试点验证与项目验收",s:23,e:24,c:"#f59e0b"}
+  ];
+  const miles=[
+    {w:4,t:"M1 方案与合规通过"},
+    {w:16,t:"M2 标注数据集完成"},
+    {w:21,t:"M3 模型精度达标"},
+    {w:24,t:"M4 上线验收"}
+  ];
+  const weeks=document.getElementById("weeks"),grid=document.getElementById("grid"),bars=document.getElementById("bars"),mile=document.getElementById("mile");
+  const mk=(tag,attrs)=>{const e=document.createElementNS(SVGNS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);return e;};
+  // header weeks
+  for(let i=0;i<N;i++){
+    const cx=X0+i*WEEK+WEEK/2;
+    const t=mk("text",{x:cx,y:96,"text-anchor":"middle","font-size":"10.5",fill:"#64748b"});t.textContent="W"+(i+1);weeks.appendChild(t);
+    grid.appendChild(mk("line",{x1:X0+i*WEEK,y1:100,x2:X0+i*WEEK,y2:Y0+tasks.length*RH+6,stroke:"#eef2f7","stroke-width":"1"}));
+  }
+  grid.appendChild(mk("line",{x1:X0+N*WEEK,y1:100,x2:X0+N*WEEK,y2:Y0+tasks.length*RH+6,stroke:"#eef2f7","stroke-width":"1"}));
+  // phase separators & bars
+  tasks.forEach((t,i)=>{
+    const y=Y0+i*RH+ (RH-BH)/2;
+    const lab=mk("text",{x:X0-12,y:y+BH/2+4,"text-anchor":"end","font-size":"11.5",fill:"#334155"});lab.textContent=t.n;
+    bars.appendChild(lab);
+    const bx=X0+(t.s-1)*WEEK, bw=(t.e-t.s+1)*WEEK-2;
+    const r=mk("rect",{x:bx,y:y,width:bw,height:BH,rx:5,fill:t.c,opacity:"0.92"});bars.appendChild(r);
+    const tx=mk("text",{x:bx+7,y:y+BH/2+4,"font-size":"10.5",fill:"#fff","font-weight":"600"});tx.textContent="W"+t.s+"–"+t.e;bars.appendChild(tx);
+  });
+  // phase divider lines
+  [6,9,15,22].forEach((idx)=>{
+    const y=Y0+idx*RH;
+    grid.appendChild(mk("line",{x1:30,y1:y,x2:X0+N*WEEK,y2:y,stroke:"#cbd5e1","stroke-width":"1","stroke-dasharray":"4 4"}));
+  });
+  // milestones
+  const my=Y0+tasks.length*RH+30;
+  const ml=mk("text",{x:26,y:my+4,"font-size":"11.5","font-weight":"700",fill:"#334155"});ml.textContent="里程碑";mile.appendChild(ml);
+  miles.forEach((m)=>{
+    const cx=X0+(m.w-1)*WEEK+WEEK/2;
+    grid.appendChild(mk("line",{x1:cx,y1:100,x2:cx,y2:my+16,stroke:"#fecaca","stroke-width":"1","stroke-dasharray":"3 3"}));
+    const d=mk("path",{d:`M${cx} ${my-8} l8 8 l-8 8 l-8 -8 Z`,fill:"#ef4444"});mile.appendChild(d);
+    const t=mk("text",{x:cx+12,y:my+4,"font-size":"10.5",fill:"#b91c1c","font-weight":"600"});t.textContent=m.t;mile.appendChild(t);
+  });
+  // current date marker
+})();
+</script>
+</body>
+</html>

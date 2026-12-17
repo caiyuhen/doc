@@ -1,0 +1,15 @@
+﻿P2 st=标题 1 text='一种基于大语言模型的患者院外智能健康管理方法及系'
+    Bold=0 Italic=0 Size=22 Color=8266522 NameFarEast=微软雅黑 Name=微软雅黑 SpB=24 SpA=16.5 KeepWithNext=-1 LineSp=15.6 Rule=5 LeftIndent=0 Outline=1
+P49 st=标题 2 text='一、基本信息'
+    Bold=0 Italic=0 Size=11 Color=8266522 NameFarEast=微软雅黑 Name=微软雅黑 SpB=27.5 SpA=8.25 KeepWithNext=-1 LineSp=16.3 Rule=5 LeftIndent=0 Outline=2
+P97 st=标题 3 text='5.1 系统总体架构'
+    Bold=0 Italic=0 Size=10 Color=12608789 NameFarEast=微软雅黑 Name=微软雅黑 SpB=7.5 SpA=3 KeepWithNext=-1 LineSp=16.3 Rule=5 LeftIndent=0 Outline=3
+P201 st=标题 3 text='5.12 有效性判断（判断有效性与干预有效性）及'
+    Bold=0 Italic=0 Size=10 Color=12608789 NameFarEast=微软雅黑 Name=微软雅黑 SpB=7.5 SpA=3 KeepWithNext=-1 LineSp=16.3 Rule=5 LeftIndent=0 Outline=3
+P314 st=标题 3 text='实施例一：乳腺癌患者术后院外管理全流程'
+    Bold=0 Italic=0 Size=10 Color=12608789 NameFarEast=微软雅黑 Name=微软雅黑 SpB=7.5 SpA=3 KeepWithNext=-1 LineSp=16.3 Rule=5 LeftIndent=0 Outline=3
+--- LIST FORMATS ---
+P11 style=列表编号 listStr='1.' listLevel=1 leftInd=18 firstInd=0 fontColor=9999999 underline=9999999 text=''
+P16 style=列表项目符号 2 listStr='' listLevel=1 leftInd=36 firstInd=0 fontColor=9999999 underline=9999999 text=''
+P46 style=正文 listStr='' listLevel=1 leftInd=0 firstInd=0 fontColor=12608789 underline=0 text=''
+P47 style=正文 listStr='' listLevel=1 leftInd=0 firstInd=0 fontColor=12608789 underline=0 text=''

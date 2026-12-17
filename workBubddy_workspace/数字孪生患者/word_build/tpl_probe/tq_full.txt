@@ -1,0 +1,47 @@
+﻿PAGE w=595.3 h=841.9 L=89.85 R=89.85 T=72 B=72 hdr=36 ftr=36 contentW=415.6
+pages=32 tables=10 imgs=11 paras=487 fields=24 toc=0
+HEADER='' FOOTER=''
+--- FIELD TYPES ---
+  F1 type=88 code='HYPERLINK \l "section-1" \h'
+  F2 type=88 code='HYPERLINK \l "section-2" \h'
+  F3 type=88 code='HYPERLINK \l "section-3" \h'
+  F4 type=88 code='HYPERLINK \l "section-4" \h'
+  F5 type=88 code='HYPERLINK \l "section-5" \h'
+  F6 type=88 code='HYPERLINK \l "sec-5-11" \h'
+  F7 type=88 code='HYPERLINK \l "sec-5-12" \h'
+  F8 type=88 code='HYPERLINK \l "sec-5-13" \h'
+  F9 type=88 code='HYPERLINK \l "sec-5-14" \h'
+  F10 type=88 code='HYPERLINK \l "sec-5-15" \h'
+  F11 type=88 code='HYPERLINK \l "sec-5-16" \h'
+  F12 type=88 code='HYPERLINK \l "sec-5-17" \h'
+  F13 type=88 code='HYPERLINK \l "sec-5-18" \h'
+  F14 type=88 code='HYPERLINK \l "sec-5-19" \h'
+  F15 type=88 code='HYPERLINK \l "sec-5-19-8" \h'
+  F16 type=88 code='HYPERLINK \l "section-6" \h'
+  F17 type=88 code='HYPERLINK \l "section-7" \h'
+  F18 type=88 code='HYPERLINK \l "section-8" \h'
+  F19 type=88 code='HYPERLINK \l "section-9" \h'
+  F20 type=88 code='HYPERLINK \l "section-10" \h'
+  F21 type=88 code='HYPERLINK \l "section-11" \h'
+  F22 type=88 code='HYPERLINK \l "section-12" \h'
+  F23 type=88 code='HYPERLINK \l "section-13" \h'
+  F24 type=88 code='HYPERLINK \l "section-14" \h'
+--- TABLES ---
+  T1 cols=4 rows=2 pg=2 autofit=2 w=100 hdrRepeat=0 hdr=信息采集通道|功能模块|综合评估维度|分级预警级别
+  T2 cols=2 rows=9 pg=3 autofit=2 w=100 hdrRepeat=0 hdr=项目|内容
+  T3 cols=3 rows=9 pg=5 autofit=2 w=100 hdrRepeat=0 hdr=模块编号|模块名称|核心职责
+  T4 cols=4 rows=3 pg=7 autofit=2 w=100 hdrRepeat=0 hdr=预警级别|判定条件|通知对象|处置流程
+  T5 cols=4 rows=4 pg=16 autofit=2 w=100 hdrRepeat=0 hdr=服务包类型|服务对象|核心服务内容细则|交付方式
+  T6 cols=3 rows=7 pg=17 autofit=2 w=100 hdrRepeat=0 hdr=服务标准项|标准值|说明
+  T7 cols=2 rows=9 pg=29 autofit=2 w=100 hdrRepeat=0 hdr=术语|说明
+  T8 cols=4 rows=6 pg=29 autofit=2 w=100 hdrRepeat=0 hdr=序号|差异事项|图中  /  原文表述|本交底书规范化表述
+  T9 cols=2 rows=4 pg=30 autofit=2 w=100 hdrRepeat=0 hdr=检索维度|建议关键词  /  分类号
+  T10 cols=4 rows=6 pg=31 autofit=2 w=100 hdrRepeat=0 hdr=序号|现有的常规做法|本方案的区别技术特征|实际解决的技术问题  /  技术效果
+--- STYLES USED (count) ---
+  正文 = 340
+  列表编号 = 50
+  列表项目符号 = 40
+  标题 3 = 31
+  标题 2 = 13
+  列表项目符号 2 = 12
+  标题 1 = 1

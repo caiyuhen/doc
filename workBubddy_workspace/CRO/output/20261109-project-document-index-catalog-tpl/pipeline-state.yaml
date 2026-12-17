@@ -1,0 +1,70 @@
+request_id: "20261109-project-document-index-catalog-tpl"
+created_at: 2026-11-09T16:07:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 27
+genre: document-index-catalog-specification
+topic: "项目文档管理 / 文档索引目录（模板，元层第六份、检索导航维度）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-document-index-catalog-tpl\\stage3\\项目文档索引目录模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T16:07:00+08:00
+    completed_at: 2026-11-09T16:11:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "元层第六份，检索导航维度。与元层前五份分工：受控文件清单=状态台账、版本规则说明=规则、电子归档包=数字轨、纸质卷宗=纸张轨、留存台账=时间轴、本索引=怎么找到（多维检索入口→目标编号+版本→实体定位路径）。1.2 七者边界表写死：不是台账/卷内目录/manifest/留存台账/全文检索，不证明内容正确、不构成放行或稽查结论；系统自带全文检索不构成受控索引；索引只增不删、归档对象为签署后实例。10 章正文 + 4 附录：1.x 索引控制（1.4 生效十项判定唯一口径、范围码 X-IN1~X-EX3、1.5 关键字段禁止划线更正）/ 2.x 12 类依据（条款号留填写位）、RACI 与八项权限互斥、2.3 四项基本原则（唯一入口/编号+版本/位置可达/可复算）、2.4 密级 M1~M4 与分发级别 D1~D4、2.5 复核周期与触发式复核、2.6 争议升级 / 3.x 阶段码 P-01~P-08、职能码 F-01~F-10、类型码 T-01~T-12、载体轨 W-E/W-P/W-B/W-X、状态 I-1~I-8 与允许迁移矩阵、3.4 索引项编号结构（版本段不写入固定编号）、**3.5 索引项五件套（唯一有效性口径）**、3.6 模板族与排除项单列 / **4.x 核心**：4.1 六维检索矩阵（阶段/职能/类型/受试者/时间/密级，每条至少两个入口）、4.2 关键词同义词受控表（易混词强制区分）、4.3 受试者级索引与脱敏、4.4 跨阶段追踪链 L-01~L-09、4.5 N-1~N-4 检索路径可复算、4.6 定位路径书写规范 / **5.x 核心**：5.1 索引主表（16 列）、5.2 双轨定位指针（哈希仅引用不复算、正本轨唯一）、5.3 N-5~N-9 五条必闭合算式、5.4 本期变更与上期逐条结转、5.5 缺口多余重复登记、5.6 五维统计与交叉校验 / 6.x 目标升版触发的索引评估（8 类触发）、6.2 失效索引只迁移不删除并保留历史指向、6.3 作废旧版与停用入口、6.4 位置/系统/托管迁移留旧值新值、6.5 索引自身升版（自指适用）、6.6 与留存台账冻结状态一致性 / 7.x 密级过滤、7.2 对外分发版索引（与 MVR 9.4 互证）、7.3 身份信息与盲态隔离、7.4 Part 11 审计追踪、7.5 与 MVR 密级结论一致性 / 8.x 28 项完整性核查、NC-1~NC-9 不符合项、8.3 检索抽验 100% 命中与断链立案、8.4 偏差 5 Why 与 CAPA 有效性、8.5 迎检八步回查链 / 9.x 维护摘要与预警、AC-1~AC-4 接收判定、9.3 关中心与 CSR 后冻结、9.4 封存与再开启、9.5 四处回填 / 10.x 五级签署七日期时序、分发培训、附件清单、三句适用边界；附录 A 代码速查（含 D1~D4 语义歧义提示）+ 九条必闭合算式 + 三条红线 + 迎检定位路径 + 写法对照、B 28 项自查、C 术语、D 三句声明 + **17 类跨文件引用索引**"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T16:11:00+08:00
+    completed_at: 2026-11-09T16:12:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目文档索引目录模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: no real signature / date / number", "HTML 614224 bytes"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T16:12:00+08:00
+    completed_at: 2026-11-09T16:13:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目文档索引目录模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    note: "HTML 614224 字节（约 614 KB），沿用 working/convert_long.py 长超时驱动（tools/call 300s），一次转换成功 success:true / aigc_tag:true。未改官方脚本。补丁 16/4/4/3 全部命中。"
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T16:13:00+08:00
+  verified:
+    tables: 95
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 60
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 24601
+    fill_slots: 704
+    wide_table_font_cells: { "8.5pt": 282, "9pt": 342, "10pt": 2080 }
+    source_table_rows: 706
+    source_lines: 1075
+    document_tail_intact: true
+  errors: []

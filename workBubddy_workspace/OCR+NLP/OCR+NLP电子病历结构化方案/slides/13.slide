@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, background: '#123637', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    <Box style={{ position: 'absolute', top: -160, right: -100, width: 560, height: 560, borderRadius: 280, background: '#175A5B', opacity: 0.5 }} />
+    <Text style={{ position: 'absolute', top: 70, left: 80, fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 44, color: '#FFFFFF' }}>关键结论</Text>
+    <Box style={{ position: 'absolute', top: 146, left: 80, width: 64, height: 4, background: '#E98770' }} />
+
+    <Box style={{ position: 'absolute', top: 200, left: 80, width: 1120, gap: 26 }}>
+      {[
+        { n: '01', t: '链路完整，端到端可落地', d: '影像上传 → OCR → NLP 结构化 → 模板映射 → eCRF 落库，六步贯通临床数据生产全流程。' },
+        { n: '02', t: '训练与推理解耦，可持续迭代', d: '离线训练保证模型质量，在线推理保证低时延；复核结果回流标注库，形成效果闭环。' },
+        { n: '03', t: '合规内建，对接临床标准', d: '全链路审计与去标识化满足 GCP / 21 CFR Part 11，结果支持 CDISC SDTM 导出。' },
+      ].map((s, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 24, alignItems: 'flex-start' }}>
+          <Text style={{ fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontSize: 36, fontWeight: 'bold', color: '#E98770', width: 64 }}>{s.n}</Text>
+          <Box>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#FFFFFF' }}>{s.t}</Text>
+            <Text style={{ fontSize: 17, color: '#A9D3D0', lineHeight: 1.6, marginTop: 6 }}>{s.d}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+
+    <Box style={{ position: 'absolute', bottom: 60, left: 80, width: 1120, height: 1, background: '#2E7F7E' }} />
+    <Text style={{ position: 'absolute', bottom: 34, left: 80, fontSize: 15, color: '#8FBBB9' }}>OCR + LNLP 电子病历结构化方案</Text>
+    <Text style={{ position: 'absolute', bottom: 34, right: 80, fontSize: 15, color: '#8FBBB9' }}>2026 · 12</Text>
+  </Box>
+</Slide>

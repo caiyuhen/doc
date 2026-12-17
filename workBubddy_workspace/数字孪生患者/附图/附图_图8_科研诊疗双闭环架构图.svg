@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.00cm" height="9.23cm" viewBox="0 0 1880 1240">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,1 L10,5 L0.5,9 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="1880" height="1240" fill="#ffffff"/>
+<rect x="36.0" y="120.0" width="196.0" height="70.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="134.0" y="164.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">111  EMR</text>
+<rect x="36.0" y="210.0" width="196.0" height="70.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="134.0" y="254.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">112  EDC</text>
+<rect x="36.0" y="300.0" width="196.0" height="70.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="134.0" y="344.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">113  院外随访</text>
+<rect x="36.0" y="390.0" width="196.0" height="70.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="134.0" y="434.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">114  可穿戴</text>
+<rect x="36.0" y="480.0" width="196.0" height="70.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="134.0" y="524.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">115  LIS/PACS</text>
+<rect x="296.0" y="96.0" width="268.0" height="494.0" rx="4.0" fill="none" stroke="#000" stroke-width="2.8"/>
+<text x="430.0" y="134.0" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000" font-weight="bold">110</text>
+<text x="430.0" y="164.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">多源数据接入与标准化</text>
+<rect x="322.0" y="200.0" width="216.0" height="96.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="430.0" y="241.7" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">116</text>
+<text x="430.0" y="267.6" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">术语映射与归一化</text>
+<text x="430.0" y="336.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">CDISC SDTM</text>
+<text x="430.0" y="364.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">OMOP CDM</text>
+<text x="430.0" y="556.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">五源统一接入 · 归一化</text>
+<line x1="232.0" y1="155.0" x2="292.0" y2="155.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="232.0" y1="245.0" x2="292.0" y2="245.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="232.0" y1="335.0" x2="292.0" y2="335.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="232.0" y1="425.0" x2="292.0" y2="425.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="232.0" y1="515.0" x2="292.0" y2="515.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<path d="M296.0,684.7 L296.0,825.3 A134.0,24.7 0 0 0 564.0,825.3 L564.0,684.7" fill="none" stroke="#000" stroke-width="2.4"/>
+<ellipse cx="430.0" cy="684.7" rx="134.0" ry="24.7" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="430.0" y="775.4" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000">统一数据湖</text>
+<line x1="430.0" y1="590.0" x2="430.0" y2="656.0" stroke="#000" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="630.0" y="96.0" width="264.0" height="140.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="173.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">120  患者画像模块</text>
+<rect x="630.0" y="270.0" width="264.0" height="250.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="310.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000" font-weight="bold">130  知识图谱模块</text>
+<rect x="650.0" y="336.0" width="224.0" height="62.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="374.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">134  语义推理引擎</text>
+<rect x="650.0" y="414.0" width="224.0" height="62.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="452.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">135  一致性约束单元</text>
+<rect x="630.0" y="560.0" width="264.0" height="250.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="600.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000" font-weight="bold">150  动态校准闭环</text>
+<rect x="650.0" y="626.0" width="224.0" height="52.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="660.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">151  院外数据回流通道</text>
+<rect x="650.0" y="690.0" width="224.0" height="52.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="724.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">152  参数辨识器</text>
+<rect x="650.0" y="754.0" width="224.0" height="46.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="762.0" y="784.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">153  反馈推送单元</text>
+<rect x="956.0" y="180.0" width="292.0" height="300.0" rx="4.0" fill="none" stroke="#000" stroke-width="2.8"/>
+<text x="1102.0" y="218.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000" font-weight="bold">140  数字孪生体构建</text>
+<rect x="978.0" y="236.0" width="248.0" height="44.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1102.0" y="264.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">141  机理模型骨架</text>
+<rect x="978.0" y="294.0" width="248.0" height="44.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1102.0" y="322.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">142  数据驱动校准</text>
+<rect x="978.0" y="352.0" width="248.0" height="44.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1102.0" y="380.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">143  融合引擎</text>
+<rect x="978.0" y="410.0" width="248.0" height="44.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1102.0" y="438.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">144  状态更新器</text>
+<line x1="560.0" y1="166.0" x2="626.0" y2="166.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<line x1="560.0" y1="390.0" x2="596.0" y2="390.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<polyline points="596.0,390.0 596.0,200.0 626.0,200.0" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<line x1="894.0" y1="200.0" x2="952.0" y2="220.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<line x1="894.0" y1="340.0" x2="952.0" y2="320.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<ellipse cx="1102.0" cy="560.0" rx="132.0" ry="52.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1102.0" y="567.4" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">数字孪生患者</text>
+<line x1="1102.0" y1="482.0" x2="1102.0" y2="506.0" stroke="#000" stroke-width="2.4" marker-end="url(#ar)"/>
+<polyline points="894.0,700.0 926.0,700.0 926.0,432.0 972.0,432.0" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="9,7" marker-end="url(#ar)"/>
+<text x="0.0" y="0.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000" transform="translate(938.0,560.0) rotate(-90)">参数后验回写</text>
+<line x1="564.0" y1="755.0" x2="626.0" y2="755.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<text x="595.0" y="792.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">院外数据</text>
+<rect x="1330.0" y="96.0" width="434.0" height="128.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="1547.0" y="132.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000" font-weight="bold">160  决策支持模块</text>
+<text x="1547.0" y="168.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">161 用药方案推演　|　162 不良反应预警</text>
+<rect x="1330.0" y="268.0" width="434.0" height="82.0" rx="41.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1547.0" y="318.0" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">临床终端</text>
+<polyline points="1236.0,548.0 1284.0,548.0 1284.0,160.0 1326.0,160.0" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<line x1="1547.0" y1="226.0" x2="1547.0" y2="264.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="1330.0" y="560.0" width="434.0" height="92.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1547.0" y="604.0" font-family="SimSun,serif" font-size="20" text-anchor="middle" fill="#000">163  临床试验入组筛选与富集</text>
+<rect x="1330.0" y="690.0" width="434.0" height="84.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1547.0" y="740.0" font-family="SimSun,serif" font-size="20" text-anchor="middle" fill="#000">临床试验 / EDC</text>
+<rect x="1330.0" y="812.0" width="434.0" height="92.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1547.0" y="856.0" font-family="SimSun,serif" font-size="20" text-anchor="middle" fill="#000">RWE  真实世界疗效</text>
+<text x="1547.0" y="884.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">反哺试验设计与诊疗</text>
+<polyline points="1236.0,578.0 1268.0,578.0 1268.0,606.0 1326.0,606.0" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<line x1="1547.0" y1="654.0" x2="1547.0" y2="686.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="1547.0" y1="776.0" x2="1547.0" y2="808.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<text x="0.0" y="0.0" font-family="SimSun,serif" font-size="20" text-anchor="middle" fill="#000" transform="translate(1810.0,300.0) rotate(-90)">① 诊疗闭环</text>
+<text x="0.0" y="0.0" font-family="SimSun,serif" font-size="20" text-anchor="middle" fill="#000" transform="translate(1810.0,700.0) rotate(-90)">② 科研闭环</text>
+<line x1="1547.0" y1="354.0" x2="1547.0" y2="556.0" stroke="#000" stroke-width="2.2" stroke-dasharray="9,7" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<text x="0.0" y="0.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000" transform="translate(1600.0,455.0) rotate(-90)">共享孪生体 · 相互反哺</text>
+<polyline points="1330.0,858.0 1268.0,858.0 1268.0,966.0 762.0,966.0 762.0,814.0" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="9,7" marker-end="url(#ar)"/>
+<text x="1010.0" y="946.0" font-family="SimSun,serif" font-size="18" text-anchor="middle" fill="#000">RWE 反哺：模型结构与先验更新</text>
+<polyline points="430.0,966.0 430.0,858.0" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="9,7" marker-end="url(#ar)"/>
+<text x="36.0" y="1060.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">注：① 诊疗闭环由 160 之 161、162 输出直达临床终端；② 科研闭环由 163 入组筛选经临床试验/EDC 产生 RWE，再反哺 150 的校准与统一数据湖的标准层。</text>
+<text x="36.0" y="1092.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">两闭环共享同一 140 数字孪生体，故称「全病管理 + 科研诊疗互赋能」架构。</text>
+</svg>

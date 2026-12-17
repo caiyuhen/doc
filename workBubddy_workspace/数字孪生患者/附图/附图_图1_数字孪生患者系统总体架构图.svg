@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="14.00cm" height="10.45cm" viewBox="0 0 1420 1060">
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 4 L 0 8 z" fill="#000000"/></marker></defs>
+<rect x="0" y="0" width="1420" height="1060" fill="#ffffff" stroke="none"/>
+<rect x="140" y="40" width="1000" height="980" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="160" y="62" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="start" font-weight="bold">100 数字孪生患者系统</text>
+<rect x="250" y="120" width="620" height="175" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="560" y="145" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle" font-weight="bold">110 多源数据接入与标准化模块</text>
+<text x="560" y="186" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">111 EMR</text>
+<text x="560" y="206" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">112 EDC</text>
+<text x="560" y="226" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">113 院外随访</text>
+<text x="560" y="246" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">114 可穿戴</text>
+<text x="560" y="266" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">115 LIS/PACS</text>
+<text x="560" y="286" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">116 术语映射与归一化单元</text>
+<rect x="250" y="320" width="620" height="52" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="560" y="344" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle" font-weight="bold">120 患者画像模块</text>
+<rect x="250" y="420" width="620" height="86" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="560" y="440.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle" font-weight="bold">130 知识图谱模块</text>
+<text x="560" y="481.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">134 语义推理引擎</text>
+<text x="560" y="501.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">135 一致性约束单元</text>
+<rect x="250" y="556" width="620" height="150" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="560" y="588.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle" font-weight="bold">140 数字孪生体构建模块</text>
+<text x="560" y="629.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">141 机理模型骨架</text>
+<text x="560" y="649.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">142 数据驱动校准子模型</text>
+<text x="560" y="669.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">143 融合引擎</text>
+<text x="560" y="689.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">144 状态更新器</text>
+<rect x="250" y="724" width="620" height="104" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="560" y="743.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle" font-weight="bold">150 动态校准闭环模块</text>
+<text x="560" y="784.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">151 院外数据回流通道</text>
+<text x="560" y="804.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">152 参数辨识器</text>
+<text x="560" y="824.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">153 反馈推送单元</text>
+<rect x="250" y="878" width="620" height="104" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="560" y="897.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle" font-weight="bold">160 决策支持模块</text>
+<text x="560" y="938.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">161 用药方案推演</text>
+<text x="560" y="958.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">162 不良反应预警</text>
+<text x="560" y="978.5" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="17" fill="#000000" text-anchor="middle">163 临床试验入组筛选单元</text>
+<path d="M 20 242 C 24.3333 168.4 59 168.4 63.3333 242 C 67.6667 168.4 102.333 168.4 106.667 242 C 111 168.4 145.667 168.4 150 242 Z" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="85" y="207.8" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle" font-weight="bold">真实患者</text>
+<text x="22" y="132" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="start" font-weight="bold">真实患者侧</text>
+<rect x="1190" y="770" width="200" height="50" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1290" y="793" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle">临床诊疗端</text>
+<rect x="1190" y="836" width="200" height="50" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1290" y="859" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle">研究端</text>
+<rect x="1190" y="902" width="200" height="50" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+<text x="1290" y="925" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="middle">临床试验</text>
+<text x="1190" y="726" font-family="SimSun, 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#000000" text-anchor="start" font-weight="bold">孪生体侧/决策侧</text>
+<path d="M 560 295 L 560 320" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#ar)"/>
+<path d="M 560 372 L 560 420" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#ar)"/>
+<path d="M 560 506 L 560 556" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#ar)"/>
+<path d="M 560 706 L 560 724" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#ar)"/>
+<path d="M 560 828 L 560 878" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#ar)"/>
+<path d="M 870 760.4 L 930 760 L 930 630 L 870 653.5" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#ar)"/>
+<path d="M 150 196 L 250 207.5" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#ar)"/>
+<path d="M 870 898.8 L 1190 795" stroke="#000000" stroke-width="1" fill="none" stroke-dasharray="6 3" marker-end="url(#ar)"/>
+<path d="M 870 930 L 1190 861" stroke="#000000" stroke-width="1" fill="none" stroke-dasharray="6 3" marker-end="url(#ar)"/>
+<path d="M 870 961.2 L 1190 927" stroke="#000000" stroke-width="1" fill="none" stroke-dasharray="6 3" marker-end="url(#ar)"/>
+</svg>

@@ -1,0 +1,83 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>质量过程证明与合作方式</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 20 }} />
+
+    <Box style={{ width: '100%', height: 116, flexDirection: 'row', gap: 12 }}>
+        {[
+            ['01', '培训', '词表与边界规则考核'],
+            ['02', '试标', '小批 POC 一致性评估'],
+            ['03', '复核', '100% 双人交叉盲审'],
+            ['04', '仲裁', '专家终裁争议病例'],
+            ['05', '返工', '停线、更新指南、复标'],
+        ].map((s, i) => (
+            <Box key={i} style={{ width: 216, height: 116, background: i === 4 ? '#12505A' : '#FFFFFF', border: i === 4 ? 'none' : '1px solid #D5E0DE', borderRadius: 4, padding: 12, flexDirection: 'column' }}>
+                <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, fontWeight: 'bold', color: '#E4763C', marginBottom: 8 }}>{s[0]}</Text>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, fontWeight: 'bold', color: i === 4 ? '#FFFFFF' : '#142D33', marginBottom: 8 }}>{s[1]}</Text>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: i === 4 ? '#DCE8E7' : '#33535B', lineHeight: 1.4 }}>{s[2]}</Text>
+            </Box>
+        ))}
+    </Box>
+
+    <Box style={{ width: '100%', height: 356, flexDirection: 'row', gap: 40, marginTop: 24 }}>
+        <Box style={{ width: 560, flexDirection: 'column' }}>
+            <Box style={{ width: 560, height: 150, background: '#0B2B32', borderRadius: 4, position: 'relative', overflow: 'hidden' }}>
+                <svg width="560" height="150" viewBox="0 0 560 176">
+                    <rect x="0" y="0" width="560" height="176" fill="#0B2B32" />
+                    <circle cx="180" cy="88" r="64" fill="#16343B" stroke="#436169" strokeWidth="1" />
+                    <circle cx="180" cy="88" r="44" fill="#1D4149" stroke="#436169" strokeWidth="1" />
+                    <circle cx="180" cy="88" r="22" fill="#2B5A62" stroke="#6FA8A3" strokeWidth="1" />
+                    <path d="M172 66 C188 62 202 72 204 88 C206 104 192 114 176 112 C162 110 156 96 160 84 C164 74 168 68 172 66 Z" fill="none" stroke="#E4763C" strokeWidth="2.2" />
+                    <rect x="284" y="34" width="118" height="108" rx="2" fill="#FFFFFF" opacity="0.92" />
+                    <rect x="296" y="48" width="94" height="10" fill="#12505A" opacity="0.85" />
+                    <rect x="296" y="68" width="78" height="7" fill="#9EC2C2" />
+                    <rect x="296" y="84" width="88" height="7" fill="#9EC2C2" />
+                    <rect x="296" y="100" width="64" height="7" fill="#9EC2C2" />
+                    <rect x="296" y="118" width="52" height="12" fill="#E4763C" opacity="0.9" />
+                    <path d="M180 10 L180 30 M180 146 L180 166 M100 88 L120 88 M240 88 L260 88" stroke="#6FA8A3" strokeWidth="1" />
+                </svg>
+            </Box>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', marginTop: 8 }}>脱敏标注界面示意（非真实病例，可替换为项目截图）</Text>
+
+            <Box style={{ width: 560, height: 156, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 6, marginTop: 12 }}>
+                <Table
+                    style={{ width: '100%', height: 142 }}
+                    defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#33535B' }}
+                    defaultCellStyle={{ border: { bottom: { width: 1, color: '#D5E0DE' } } }}
+                    cells={[
+                        [
+                            { text: '质量报告样例', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '结果（示例）', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                        ],
+                        ['Dice 相似系数', { text: '0.91', textStyle: { bold: true, color: '#12505A' } }],
+                        ['Kappa 一致性', { text: '0.84', textStyle: { bold: true, color: '#12505A' } }],
+                        ['返工率', { text: '3.2%', textStyle: { bold: true, color: '#12505A' } }],
+                    ]}
+                />
+            </Box>
+        </Box>
+
+        <Box style={{ width: 560, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, fontWeight: 'bold', color: '#142D33', marginBottom: 12 }}>合作要点</Text>
+            {[
+                ['产能', '月均 3,000 例标注 / 800 例专家复核（示例）'],
+                ['交付周期', 'POC 约 2 周；规模批次 3–4 周'],
+                ['报价口径', '标注例数 × 难度系数 + 专家审校工时；POC 单独报价'],
+                ['保密', '签署 NDA、最小权限、操作留痕，结项出具销毁证明'],
+            ].map((r, i) => (
+                <Box key={i} style={{ height: 70, borderTop: '1px solid #D5E0DE', paddingTop: 10, flexDirection: 'column' }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#12505A', marginBottom: 6 }}>{r[0]}</Text>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.4 }}>{r[1]}</Text>
+                </Box>
+            ))}
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', lineHeight: 1.5, marginTop: 'auto' }}>以上产能、周期与报价均为示例口径，最终以项目评估为准</Text>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>17</Text>
+</Slide>

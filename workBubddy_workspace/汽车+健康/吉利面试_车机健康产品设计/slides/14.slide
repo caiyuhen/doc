@@ -1,0 +1,51 @@
+const risks = [
+  ['疲劳', 'DMS + HRV'],
+  ['血压', '趋势异常'],
+  ['情绪', '声纹识别'],
+  ['驾驶行为', '急刹 / 偏离'],
+];
+const pay = [
+  ['平台', '福利采购'],
+  ['车队', 'SaaS 风控'],
+  ['保险', '风险减量分成'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#0B3C8C', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>04 / 场景与消息分级</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>网约车与车队：安全守护试点</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 30, alignItems: 'center' }}>
+      <Box style={{ width: 300, justifyContent: 'center', gap: 14 }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>车机交互约束</Text>
+        <Text style={{ fontSize: 15, color: '#D6E4F7', lineHeight: 1.6 }}>语音免操作</Text>
+        <Text style={{ fontSize: 15, color: '#D6E4F7', lineHeight: 1.6 }}>大按钮 + 碎片化提示</Text>
+        <Text style={{ fontSize: 15, color: '#D6E4F7', lineHeight: 1.6 }}>不干扰营运接单</Text>
+      </Box>
+      <Box style={{ width: 320, height: 320, borderRadius: 160, background: '#071E46', justifyContent: 'center', alignItems: 'center' }}>
+        <Box style={{ justifyContent: 'center', alignItems: 'center', gap: 8 }}>
+          <Text style={{ fontSize: 18, color: '#E8B46A', fontWeight: 'bold' }}>四合一风险</Text>
+          {risks.map((r, i) => (
+            <Text key={i} style={{ fontSize: 14, color: '#C9D9EF' }}>{r[0]} · {r[1]}</Text>
+          ))}
+        </Box>
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'center', gap: 14 }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>B 端付费方</Text>
+        {pay.map((p, i) => (
+          <Box key={i} style={{ height: 66, background: '#168A9C', borderRadius: 8, padding: 14, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#FFFFFF' }}>{p[0]}</Text>
+            <Text style={{ fontSize: 14, color: '#EAF0F8' }}>{p[1]}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 13, color: '#8FB3E8', lineHeight: 1.5 }}>首试点：单城 1 平台 × 100–200 名司机【可替换】；保险与健康数据隔离。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>14 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

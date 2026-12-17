@@ -1,0 +1,24 @@
+﻿MATCH hwnd=2361118 1909x1262 'MedAg - 登录页设置入口测试'
+attempt 1: PrintWindow=True 1909x1262 colors=155
+SAVED d:\d\solo\medAg\.gui_evidence\test18\A_entry.png (134471 bytes)
+OK A_entry.png 134471 bytes
+MATCH hwnd=2361118 1909x1262 'MedAg - 登录页设置入口测试'
+attempt 1: PrintWindow=True 1909x1262 colors=262
+SAVED d:\d\solo\medAg\.gui_evidence\test18\B_modal_local.png (269212 bytes)
+OK B_modal_local.png 269212 bytes
+MATCH hwnd=2361118 1909x1262 'MedAg - 登录页设置入口测试'
+attempt 1: PrintWindow=True 1909x1262 colors=261
+SAVED d:\d\solo\medAg\.gui_evidence\test18\C_test_ok.png (270873 bytes)
+OK C_test_ok.png 270873 bytes
+MATCH hwnd=2361118 1909x1262 'MedAg - 登录页设置入口测试'
+attempt 1: PrintWindow=True 1909x1262 colors=259
+SAVED d:\d\solo\medAg\.gui_evidence\test18\D_test_bad.png (270269 bytes)
+OK D_test_bad.png 270269 bytes
+MATCH hwnd=2361118 1909x1262 'MedAg - 登录页设置入口测试'
+attempt 1: PrintWindow=True 1909x1262 colors=272
+SAVED d:\d\solo\medAg\.gui_evidence\test18\E_remote.png (271412 bytes)
+OK E_remote.png 271412 bytes
+MATCH hwnd=2361118 1909x1262 'MedAg - 登录页设置入口测试'
+attempt 1: PrintWindow=True 1909x1262 colors=261
+SAVED d:\d\solo\medAg\.gui_evidence\test18\F_cleared.png (268569 bytes)
+OK F_cleared.png 268569 bytes

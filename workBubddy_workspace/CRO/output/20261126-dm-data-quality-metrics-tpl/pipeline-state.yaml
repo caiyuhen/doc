@@ -1,0 +1,57 @@
+request_id: 20261126-dm-data-quality-metrics-tpl
+title: DM数据质量指标与月会分层报告清单
+doc_type: 指标清单/月会报告模板
+created: 2026-11-26
+pipeline: full_pipeline (S1→S2→S3)
+
+stage1:
+  status: completed
+  draft: stage1/final_draft.md
+  h1_count: 8
+  h2_count: 15
+  table_rows: 159
+
+stage2:
+  status: completed
+  html: stage2/formatted-DM数据质量指标与月会分层报告清单.html
+  html_bytes: 182761
+  theme: business-modern / clinical-dm-quality-metrics
+  genre: dm-quality-metrics-checklist
+  wide_table_font: 6列表格自动9pt
+
+stage3:
+  status: completed
+  docx: stage3/DM数据质量指标与月会分层报告清单.docx
+  root_copy: ../DM数据质量指标与月会分层报告清单.docx
+  size_bytes: 28873
+
+verification:
+  xml_wellformed: true
+  sections: 3  # 封面+目录+正文
+  tables: 19
+  paragraphs: 879
+  toc_field: true
+  page_field: true
+  update_fields: true
+  has_cover_title: true
+  key_sections_all_present: true
+  closing_intact: true
+
+content_scope:
+  - DM指标全集(启动/进行/结束/R3新增)
+  - 申办方月会指标包(12+5中心分层)
+  - PI与中心指标包(12)
+  - CRA/CRC指标包(11)
+  - 阈值判定/升级/口径维护
+  - 责任角色定义/依据边界
+key_design:
+  - 每条指标六要素: 指标/计算口径/责任人/绿/黄/红
+  - 阈值标注为建议基线, 需DMP/SOP确认, 非法规红线
+  - 关键数据不设黄区容忍
+  - 四套清单同源, 口径一致
+
+source_references:
+  - 中国临床试验数据管理学组《临床试验数据管理质量评价指标体系》药学学报 2015;50(11):1374-1379
+  - ICH E6(R3) 第4节数据治理 / 2.12.2 / ALCOA+
+  - NMPA《临床试验计算机化系统与电子数据指导原则》2025-11
+  - CDISC SDTM/ADaM

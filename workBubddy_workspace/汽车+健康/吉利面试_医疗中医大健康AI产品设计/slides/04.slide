@@ -1,0 +1,47 @@
+const shifts = [
+  { from: '加油 5 分钟，人车分离', to: '充电 15–60 分钟 / 家充 6–8 小时', why: '出现可履约的服务窗口' },
+  { from: '发动机噪声掩盖交互', to: '静谧座舱支持语音倾诉与细腻提示', why: '心理与中医问答可进入车内' },
+  { from: '端侧算力有限，数据后传为主', to: '端侧 NPU 富余 + 驻车供电 + OTA', why: '安全判定锁端侧，知识服务端云分级' },
+  { from: '健康数据多停留在手机 App', to: 'PIPL / 行踪轨迹 / 医疗器械边界收紧', why: '必须做分级授权与审计留痕' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>01 / 战略定位</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>为什么是现在：EV 改写健康服务的四个条件</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 40 }}>
+      <Box style={{ width: 800, justifyContent: 'space-between', paddingTop: 6, paddingBottom: 6 }}>
+        {shifts.map((s, i) => (
+          <Box key={i} style={{ height: 100, borderBottom: i < 3 ? '1px solid #DCE3EC' : 'none', flexDirection: 'row', alignItems: 'center', gap: 18 }}>
+            <Text style={{ fontSize: 16, color: '#8A99A8', width: 230, lineHeight: 1.45 }}>{s.from}</Text>
+            <Text style={{ fontSize: 22, color: '#0B3C8C', fontWeight: 'bold', width: 300, lineHeight: 1.35 }}>{s.to}</Text>
+            <Text style={{ fontSize: 16, color: '#168A9C', flex: 1, lineHeight: 1.45 }}>{s.why}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ flex: 1, background: '#EAF0F8', padding: 24, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 16, color: '#2E6FB7', fontWeight: 'bold' }}>关键窗口</Text>
+        <Box>
+          <Text style={{ fontSize: 42, fontWeight: 'bold', color: '#0B3C8C' }}>15–60</Text>
+          <Text style={{ fontSize: 16, color: '#5B6B7B' }}>分钟公共充电</Text>
+        </Box>
+        <Box>
+          <Text style={{ fontSize: 42, fontWeight: 'bold', color: '#0B3C8C' }}>6–8</Text>
+          <Text style={{ fontSize: 16, color: '#5B6B7B' }}>小时家充夜间</Text>
+        </Box>
+        <Box>
+          <Text style={{ fontSize: 42, fontWeight: 'bold', color: '#B9742E' }}>3</Text>
+          <Text style={{ fontSize: 16, color: '#5B6B7B' }}>分钟换电窗口</Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#5B6B7B' }}>时长来自 EV 场景分析；具体站点以试点为准。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>04 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

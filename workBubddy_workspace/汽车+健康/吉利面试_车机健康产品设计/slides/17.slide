@@ -1,0 +1,35 @@
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#0B3C8C', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>05 / 技术实现与规划</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>技术架构：端 — 云两层</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, justifyContent: 'center', gap: 16 }}>
+      <Box style={{ flexDirection: 'row', gap: 24, height: 190 }}>
+        <Box style={{ flex: 1, background: '#071E46', borderRadius: 10, padding: 20 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#E8B46A' }}>端侧 · 座舱 SoC</Text>
+          <Text style={{ fontSize: 15, color: '#FFFFFF', marginTop: 12, lineHeight: 1.7 }}>· 多模态感知（视觉 / 声纹 / 体征）</Text>
+          <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.7 }}>· 安全判定锁端侧，离线可用、低延时</Text>
+          <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.7 }}>· 端侧快答与禁忌规则</Text>
+        </Box>
+        <Box style={{ flex: 1, background: '#071E46', borderRadius: 10, padding: 20 }}>
+          <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#168A9C' }}>云端 · 知识与服务</Text>
+          <Text style={{ fontSize: 15, color: '#FFFFFF', marginTop: 12, lineHeight: 1.7 }}>· 健康档案与趋势报告</Text>
+          <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.7 }}>· RAG 知识库、长尾问答、辨证解释</Text>
+          <Text style={{ fontSize: 15, color: '#FFFFFF', lineHeight: 1.7 }}>· 模型再训练、B 端脱敏看板</Text>
+        </Box>
+      </Box>
+      <Box style={{ background: '#168A9C', borderRadius: 8, padding: 14, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
+        <Text style={{ fontSize: 16, color: '#FFFFFF', fontWeight: 'bold' }}>驻车 / 联网空闲窗口</Text>
+        <Text style={{ fontSize: 18, color: '#FFFFFF' }}>→</Text>
+        <Text style={{ fontSize: 15, color: '#FFFFFF' }}>档案同步 · 模型刷新 · 断点续传 · QoS 分级传输（最小必要上云）</Text>
+      </Box>
+      <Text style={{ fontSize: 14, color: '#AFC8E8', textAlign: 'center' }}>行车中仅本地轻量处理；不依赖任何充电场站，数据同步发生在日常联网 / 驻车时段。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>17 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

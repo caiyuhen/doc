@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="docx-page-size" content="A4">
+<title>缺失文件跟进与关闭台账</title>
+<style>
+@page {
+  @bottom-center { content: "第 " counter(page) " 页"; }
+}
+@page cover {
+  @bottom-center { content: none; }
+}
+section[role="cover"] { page: cover; }
+:root {
+  --ff-body: "SimSun", 宋体, serif;
+  --ff-heading: "SimHei", 黑体, sans-serif;
+  --fs-body: 12pt;
+  --fs-small: 10pt;
+  --color-primary: #1F3A5F;
+  --color-accent: #2C5282;
+  --color-muted: #5A6675;
+  --color-border: #B9C6D6;
+  --color-head-bg: #E8EEF5;
+  --page-content-width: 15.6cm;
+}
+body {
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: #000000;
+}
+.toc-title {
+  font-family: var(--ff-heading);
+  font-size: 18pt;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  margin-bottom: 14pt;
+}
+.toc-list, .toc-list ol, .toc-list ul {
+  list-style: none;
+  list-style-type: none;
+  padding-left: 1.2em;
+}
+.toc-list li {
+  font-family: var(--ff-body);
+  font-size: 11pt;
+  text-indent: 0;
+  text-align: left;
+  line-height: 1.7;
+  margin-bottom: 2pt;
+}
+.toc-list ol li { font-size: 10pt; color: var(--color-muted); }
+.toc-list a { color: var(--color-primary); text-decoration: none; }
+.cover-kicker {
+  font-family: var(--ff-heading);
+  font-size: 11pt;
+  font-weight: bold;
+  color: var(--color-accent);
+  text-align: center;
+  text-indent: 0;
+  letter-spacing: 0.1em;
+  margin-top: 120pt;
+  margin-bottom: 26pt;
+}
+.cover-title {
+  font-family: var(--ff-heading);
+  font-size: 30pt;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.4;
+  margin-bottom: 14pt;
+}
+.cover-subtitle {
+  font-family: var(--ff-body);
+  font-size: 13pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  margin-bottom: 54pt;
+}
+.cover-note {
+  font-family: var(--ff-body);
+  font-size: 10.5pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.7;
+  margin-bottom: 6pt;
+}
+.cover-meta {
+  font-family: var(--ff-body);
+  font-size: 10.5pt;
+  color: var(--color-muted);
+  text-align: center;
+  text-indent: 0;
+  line-height: 1.9;
+  margin-top: 40pt;
+}
+.src-note {
+  font-family: var(--ff-body);
+  font-size: 10pt;
+  color: var(--color-muted);
+  text-indent: 0;
+}
+</style>
+</head>
+<body>
+<section role="cover">
+  <p class="cover-kicker" style="font-family:"SimHei", 黑体, sans-serif;font-size:11pt;font-weight:bold;color:#2C5282;text-align:center;text-indent:0;letter-spacing:0.1em;margin-top:120pt;margin-bottom:26pt;">TMF DELIVERABLE · TMF MANAGER / CRA</p>
+  <p class="cover-title" style="font-family:"SimHei", 黑体, sans-serif;font-size:30pt;font-weight:bold;color:#1F3A5F;text-align:center;text-indent:0;line-height:1.4;margin-bottom:14pt;">缺失文件跟进与关闭台账</p>
+  <p class="cover-subtitle" style="font-family:"SimSun", 宋体, serif;font-size:13pt;color:#5A6675;text-align:center;text-indent:0;margin-bottom:54pt;">期望文件 · 缺失原因 · 责任人 · 期限 · 状态 · 升级</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">本台账由 TMF 管理员维护，逐条跟进缺失文件的补齐与关闭，CRA 督促中心提交。</p>
+  <p class="cover-note" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.7;margin-bottom:6pt;">缺失文件须标注原因与预计补齐日期；长期缺失须升级并记录影响评估。</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:40pt;margin-bottom:2pt;">文件编号：〔填写〕　　版本：V1.0</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:0;margin-bottom:2pt;">生效日期：〔填写〕　　保密级别：内部 / 保密</p>
+  <p class="cover-meta" style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-align:center;text-indent:0;line-height:1.9;margin-top:0;">编制部门：〔填写〕　　适用项目：〔填写，或写"通用"〕</p>
+</section>
+<section role="cover">
+  <nav class="doc-toc" aria-label="文档目录">
+    <p class="toc-title" style="font-family:"SimHei", 黑体, sans-serif;font-size:18pt;font-weight:bold;color:#1F3A5F;text-align:center;text-indent:0;margin-bottom:14pt;">目　录</p>
+<ol class="toc-list">
+<li><a href="#section-1">一、文件控制与基本信息</a>
+</li>
+<li><a href="#section-2">二、填写内容</a>
+<ol>
+<li><a href="#section-2-1">2.1 缺失文件登记</a></li>
+<li><a href="#section-2-2">2.2 跟进与关闭</a></li>
+</ol>
+</li>
+<li><a href="#section-3">三、签署与复核</a>
+</li>
+<li><a href="#section-4">四、适用边界</a>
+</li>
+</ol>
+  </nav>
+</section>
+<section role="body" data-page-restart="1">
+<h1 id="section-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">一、文件控制与基本信息</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">项目名称</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;"><span style="color:#98A3B2">〔填写〕</span></th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">项目编号</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;"><span style="color:#98A3B2">〔填写〕</span></th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">维护人（TMF 管理员）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;"><span style="color:#98A3B2">〔填写〕</span></th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">督促人（CRA）</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;"><span style="color:#98A3B2">〔填写〕</span></th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">本期统计区间</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;"><span style="color:#98A3B2">〔填写〕</span></th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">数据截止时点</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;"><span style="color:#98A3B2">〔填写〕</span></th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">台账版本</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">V1.0</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;">适用中心范围</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:8.5pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:3pt 4pt;"><span style="color:#98A3B2">〔填写〕</span></th>
+</tr>
+</table>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;本表为 <strong>缺失文件跟进与关闭台账</strong>（编号 A-TMF-08），由 <strong>TMF 管理员</strong> 填写。含<span style="color:#98A3B2">〔填写〕</span>者为待填项；签署版为正本，须归入 TMF 对应区域。本模板不含真实数据，填写后即为受控记录。</p>
+<h1 id="section-2" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">二、填写内容</h1>
+<h2 id="section-2-1" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.1 缺失文件登记</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">序号</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">TMF 区域</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">期望文件</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">责任中心/角色</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">缺失原因</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">预计补齐日期</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:9pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">状态</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">1</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">2</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">3</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">4</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">5</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">6</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">7</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">8</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">9</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">10</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:9pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span>（缺失/已补/关闭/升级）</td>
+</tr>
+</table>
+<h2 id="section-2-2" style="font-family:"SimHei", 黑体, sans-serif;font-size:12.5pt;font-weight:bold;color:#2C5282;text-indent:0;text-align:left;border-left:3px solid #2C5282;padding-left:8pt;margin-top:12pt;margin-bottom:6pt;">2.2 跟进与关闭</h2>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">事项</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">填写内容</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本期新增缺失数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">本期已补齐数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">长期缺失数（&gt;约定时限）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">升级数</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">影响评估记录</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">关闭证据编号</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+</table>
+<h1 id="section-3" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">三、签署与复核</h1>
+<table style="width:100%;border-collapse:collapse;margin-top:4pt;margin-bottom:10pt;">
+<tr>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">角色</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">姓名</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">签字</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">日期</th>
+<th style="font-family:"SimSun", 宋体, serif;font-size:10pt;font-weight:bold;color:#1F3A5F;text-indent:0;text-align:left;line-height:1.4;background-color:#E8EEF5;border:1px solid #B9C6D6;padding:4pt 6pt;">意见</th>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">填写（TMF 管理员）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">复核</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+<tr>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;">批准（如适用）</td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+<td style="font-family:"SimSun", 宋体, serif;font-size:10pt;color:#000000;text-indent:0;text-align:left;line-height:1.4;border:1px solid #B9C6D6;padding:4pt 6pt;"><span style="color:#98A3B2">〔填写〕</span></td>
+</tr>
+</table>
+<h1 id="section-4" style="font-family:"SimHei", 黑体, sans-serif;font-size:15pt;font-weight:bold;color:#FFFFFF;background-color:#1F3A5F;text-indent:0;text-align:left;padding:6pt 10pt;margin-top:18pt;margin-bottom:10pt;">四、适用边界</h1>
+<p style="font-family:"SimSun", 宋体, serif;font-size:10.5pt;color:#5A6675;text-indent:0;text-align:left;line-height:1.5;border-left:3px solid #2C5282;background-color:#F3F6FA;padding:6pt 8pt;margin-bottom:8pt;">&nbsp;&nbsp;本台账由 TMF 管理员维护，逐条跟进缺失文件的补齐与关闭，CRA 督促中心提交。缺失须标注原因与预计补齐日期；长期缺失须升级并记录影响评估。</p>
+</section>
+</body>
+</html>

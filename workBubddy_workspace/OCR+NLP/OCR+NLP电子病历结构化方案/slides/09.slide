@@ -1,0 +1,46 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    <Text style={{ position: 'absolute', top: 60, left: 64, fontSize: 14, color: '#5E7B7C' }}>02 / 技术实现方案</Text>
+    <Box style={{ position: 'absolute', top: 86, left: 64, width: 1152, height: 1, background: '#C8DFD9' }} />
+    <Text style={{ position: 'absolute', top: 106, left: 64, fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 33, color: '#1D3739' }}>模板 Mapping 与 eCRF 落库</Text>
+    <Text style={{ position: 'absolute', top: 160, left: 64, fontSize: 16, color: '#5E7B7C' }}>结构化实体先对齐院内模板字段，再映射 eCRF 写入数据表，全程留痕</Text>
+
+    {/* 主链 */}
+    <Box style={{ position: 'absolute', top: 208, left: 64, width: 1152, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+      {[
+        { t: '结构化 JSON', d: 'NLP 输出', c: '#E2F1ED' },
+        { t: '医院模板', d: '字段字典匹配', c: '#E2F1ED' },
+        { t: '值域归一', d: '本地→标准术语', c: '#E2F1ED' },
+        { t: 'eCRF 映射', d: '对齐 eCRF 字段', c: '#087F80' },
+        { t: '数据表落库', d: 'Prisma/PostgreSQL', c: '#087F80' },
+      ].map((s, i) => (
+        <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+          <Box style={{ width: 200, height: 96, background: s.c, borderRadius: 10, padding: 16, justifyContent: 'center', border: i < 3 ? '1px solid #C8DFD9' : 'none' }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: i >= 3 ? '#FFFFFF' : '#1D3739', lineHeight: 1.3 }}>{s.t}</Text>
+            <Text style={{ fontSize: 14, color: i >= 3 ? '#CDE9E7' : '#5E7B7C', marginTop: 6 }}>{s.d}</Text>
+          </Box>
+          {i < 4 ? <Text style={{ fontSize: 22, color: '#087F80' }}>›</Text> : null}
+        </Box>
+      ))}
+    </Box>
+
+    {/* 下方三块 */}
+    <Box style={{ position: 'absolute', top: 340, left: 64, width: 1152, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ flex: 1, background: '#F5FAF9', borderRadius: 10, border: '1px solid #C8DFD9', padding: 20, height: 250 }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#087F80' }}>映射规则引擎</Text>
+        <Text style={{ fontSize: 15, color: '#1D3739', lineHeight: 1.65, marginTop: 10 }}>精确匹配 + 相似度计算 + 词典映射三层策略；缺失值、多值冲突按规则处理或转人工复核。</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F5FAF9', borderRadius: 10, border: '1px solid #C8DFD9', padding: 20, height: 250 }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#087F80' }}>CDISC 标准对齐</Text>
+        <Text style={{ fontSize: 15, color: '#1D3739', lineHeight: 1.65, marginTop: 10 }}>按 SDTM 域（DM / AE / EX / LB 等）组织数据，支持 SDTM / ADaM 导出，对接临床研究数据标准。</Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#FDF4F1', borderRadius: 10, border: '1px solid #F0D5C9', padding: 20, height: 250 }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#C96A53' }}>合规与审计</Text>
+        <Text style={{ fontSize: 15, color: '#1D3739', lineHeight: 1.65, marginTop: 10 }}>电子签名、全链路审计追踪，满足 21 CFR Part 11 与 ICH GCP；每次写入可回溯到原文与操作人。</Text>
+      </Box>
+    </Box>
+
+    <Text style={{ position: 'absolute', bottom: 24, left: 64, fontSize: 14, color: '#5E7B7C' }}>OCR + LNLP · 电子病历结构化</Text>
+    <Text style={{ position: 'absolute', bottom: 24, right: 64, fontSize: 14, color: '#5E7B7C' }}>09</Text>
+  </Box>
+</Slide>

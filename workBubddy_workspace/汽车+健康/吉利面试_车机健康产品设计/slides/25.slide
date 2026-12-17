@@ -1,0 +1,49 @@
+const cmp = [
+  ['车载健康 App', '有感知，但缺座舱执行器，只能"问"不能"干预"'],
+  ['手机健康应用', '不在驾驶场景，读不到 DMS / HRV'],
+  ['单品牌车企', '价格带单一，难做分层复制'],
+];
+const adv = [
+  ['座舱执行器', '香氛 / 座椅 / 新风 / 语音即干预触点'],
+  ['全品牌矩阵', '9–40 万价格带，分层健康包可复制'],
+  ['端云闭环', '安全锁端侧、知识上云端，边界清晰'],
+  ['合规前置', '每阶段设医学与合规门槛'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#0B3C8C', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>06 / 生态、合规与表达</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>差异化对比：为什么吉利能做</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 34 }}>
+      <Box style={{ flex: 1, justifyContent: 'center', gap: 12 }}>
+        {cmp.map((c, i) => (
+          <Box key={i} style={{ height: 96, background: '#071E46', borderRadius: 8, padding: 18, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>{c[0]}</Text>
+            <Text style={{ fontSize: 15, color: '#AFC8E8', marginTop: 8, lineHeight: 1.5 }}>{c[1]}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#E8B46A', marginBottom: 14 }}>吉利独有优势</Text>
+        {adv.map((a, i) => (
+          <Box key={i} style={{ height: 88, flexDirection: 'row', gap: 14, alignItems: 'center', borderBottom: '1px solid #2E6FB7' }}>
+            <Box style={{ width: 44, height: 44, borderRadius: 22, background: '#168A9C', justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>{i + 1}</Text>
+            </Box>
+            <Box style={{ flex: 1 }}>
+              <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#FFFFFF' }}>{a[0]}</Text>
+              <Text style={{ fontSize: 14, color: '#AFC8E8', marginTop: 2 }}>{a[1]}</Text>
+            </Box>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>25 / 27　【竞品口径可替换】</Text>
+    </Box>
+  </Box>
+</Slide>

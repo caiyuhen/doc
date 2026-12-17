@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="900" viewBox="0 0 1560 900">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,1 L10,5 L0.5,9 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="1560" height="900" fill="#ffffff"/>
+<rect x="56.0" y="70.0" width="780.0" height="760.0" rx="6.0" fill="none" stroke="#000" stroke-width="2.6" stroke-dasharray="12,8"/>
+<text x="80.0" y="116.0" font-family="SimSun,serif" font-size="24" text-anchor="start" fill="#000" font-weight="bold">140  数字孪生体构建模块</text>
+<rect x="96.0" y="150.0" width="156.0" height="92.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="174.0" y="206.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000">141</text>
+<rect x="288.0" y="150.0" width="156.0" height="92.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="366.0" y="206.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000">142</text>
+<rect x="480.0" y="150.0" width="156.0" height="92.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="558.0" y="206.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000">143</text>
+<rect x="672.0" y="150.0" width="156.0" height="92.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="750.0" y="206.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000">144</text>
+<line x1="174.0" y1="246.0" x2="476.0" y2="322.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="366.0" y1="246.0" x2="366.0" y2="322.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="558.0" y1="246.0" x2="558.0" y2="322.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<line x1="750.0" y1="246.0" x2="476.0" y2="322.0" stroke="#000" stroke-width="2.2" marker-end="url(#ar)"/>
+<ellipse cx="446.0" cy="456.0" rx="236.0" ry="116.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="446.0" y="465.1" font-family="SimSun,serif" font-size="26" text-anchor="middle" fill="#000">数字孪生患者</text>
+<text x="446.0" y="504.0" font-family="SimSun,serif" font-size="17" text-anchor="middle" fill="#000">（个体化状态向量，不编号）</text>
+<rect x="940.0" y="150.0" width="570.0" height="170.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1225.0" y="202.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">161  用药方案推演单元</text>
+<text x="1225.0" y="250.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">AC-T 与 AC-T+G-CSF 方案</text>
+<text x="1225.0" y="290.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">疗效—毒性对比推演</text>
+<line x1="682.0" y1="456.0" x2="934.0" y2="235.0" stroke="#000" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="940.0" y="390.0" width="570.0" height="170.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1225.0" y="442.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">162  不良反应预警单元</text>
+<text x="1225.0" y="490.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">中性粒细胞减少：谷值 1.1×10⁹/L</text>
+<text x="1225.0" y="530.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">窗口 d8–12，P=0.78</text>
+<line x1="682.0" y1="456.0" x2="934.0" y2="475.0" stroke="#000" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="940.0" y="630.0" width="570.0" height="170.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1225.0" y="682.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000" font-weight="bold">163  临床试验入组筛选单元</text>
+<text x="1225.0" y="730.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">CDK4/6 抑制剂维持治疗</text>
+<text x="1225.0" y="770.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">试验条件匹配与富集</text>
+<line x1="682.0" y1="456.0" x2="934.0" y2="715.0" stroke="#000" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="918.0" y="128.0" width="614.0" height="696.0" rx="4.0" fill="none" stroke="#000" stroke-width="2.4" stroke-dasharray="10,6"/>
+<text x="936.0" y="120.0" font-family="SimSun,serif" font-size="22" text-anchor="start" fill="#000" font-weight="bold">160  决策支持模块</text>
+<text x="60.0" y="872.0" font-family="SimSun,serif" font-size="17" text-anchor="start" fill="#000">注：161–163 三类仿真共用同一数字孪生体，仅在状态推演的目标函数与输出形式上不同。</text>
+</svg>

@@ -1,0 +1,62 @@
+request_id: "20261109-project-progress-report-tpl"
+created_at: 2026-11-09T11:20:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 20
+genre: business-report
+topic: "临床试验项目进度汇报（模板）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-progress-report-tpl\\stage3\\项目进度汇报模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T11:20:00+08:00
+    completed_at: 2026-11-09T11:24:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "10 章正文 + 4 附录的周期性进度汇报模板，含 RAG 健康度、计划/实际/预测三列基线对比、偏差归因、下期预测与决策请求"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T11:24:00+08:00
+    completed_at: 2026-11-09T11:26:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目进度汇报模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T11:26:00+08:00
+    completed_at: 2026-11-09T11:28:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目进度汇报模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T11:28:00+08:00
+  verified:
+    tables: 46
+    sections: 3
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 15627
+    fill_slots: 1140
+  errors: []

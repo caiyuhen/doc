@@ -1,0 +1,27 @@
+{
+  "package": {
+    "status": "planned"
+  },
+  "delivery": {
+    "status": "not_started"
+  },
+  "progress": {
+    "stage": "build",
+    "nextAction": "render + verify 第3版连续读数成片",
+    "inputs": {
+      "assets/vendor/gsap.min.js": "c3a03a345e45bc954cd48c43f11572891f5dca7a5d99348d5bc14753a728618c",
+      "assets/video/shot_1.mp4": "31f8e54068cac435a38ff405b5126feb74ef5e9c2c15c740095da8011ef82438",
+      "assets/video/shot_2.mp4": "8d96337666ab1dc1987398ca6b0417048d66a3507383b45dff7b79fd5abe9016",
+      "assets/video/shot_3.mp4": "912e15b521030391a7f25687e9418406783336da8f84c4e01b3f675230d7afc7",
+      "assets/video/shot_4.mp4": "1b83f1acb6ea61510cdacbb5d4049ee1c38b1ca27a9daecbcf25b982a19c55ff",
+      "clip-plan.json": "932322c96300c6a83de3748381038257be53a9633e954f95b5ee9653af23910d",
+      "index.html": "7dc658f6288ac6f766acf6b869efcf8ff69a70cf807fa1ad9eae0aebed31e29c",
+      "scenes/S01.css": "d73e8b8aae2aa73cde793ce88b46ed6faef2c00669f1f8c04745db8968e618b2",
+      "scenes/S01.html": "53f09b25dce71e2a9d1893640dc5fa655b858924e9b522ad749f71a219c060a0",
+      "scenes/S01.js": "afa49bfc24bde9b5870944d5be358fc5e8ffc41d2263c95073a72ca955d3ee97",
+      "STORYBOARD.md": "3adf3182f04dc72c62a89924024ec5faefe053089c28770e2018b976e113ea5f",
+      "video-spec.md": "7a72d7a9b3452f7bfe3807e107e5963609ec326e64b1523d0e457769ea2afa75"
+    },
+    "readReferences": {}
+  }
+}

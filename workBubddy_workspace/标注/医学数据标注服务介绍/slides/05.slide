@@ -1,0 +1,88 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>临床医生主导的三层协作团队</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 300, height: 500, background: '#12505A', borderRadius: 4, padding: 26, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#9EC2C2', letterSpacing: 2, marginBottom: 26 }}>OUR TEAM</Text>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 76, fontWeight: 'bold', color: '#E4763C', lineHeight: 1.1 }}>60%+</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#F2F7F6', marginTop: 12, marginBottom: 30 }}>临床医师占比</Text>
+            <Box style={{ width: 56, height: 2, background: '#9EC2C2', marginBottom: 22 }} />
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#DCE8E7', lineHeight: 1.65 }}>
+                由临床医生主导，而不是通用标注众包。病灶边界的判断，本质是临床判断。
+            </Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#9EC2C2', lineHeight: 1.5, marginTop: 'auto' }}>人数为示例配置，请按实际团队替换</Text>
+        </Box>
+
+        <Box style={{ width: 820, height: 500, flexDirection: 'column', gap: 16 }}>
+            <Box style={{ width: '100%', height: 160, flexDirection: 'column', gap: 8 }}>
+                {[
+                    { tag: 'L3 · 终审', t: '专家仲裁层', d: '疑难病例终裁、金标准确认与多中心口径校准' },
+                    { tag: 'L2 · 复核', t: '质控审校层', d: '100% 逐层盲审，修正边界瑕疵与属性错挂' },
+                    { tag: 'L1 · 执行', t: '标注执行层', d: '医师初标、结构化与自审，考核后上岗' },
+                ].map((item, i) => (
+                    <Box key={i} style={{ width: '100%', height: 48, flexDirection: 'row', alignItems: 'center', background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, paddingLeft: 16, paddingRight: 16, gap: 16 }}>
+                        <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', width: 92 }}>{item.tag}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, fontWeight: 'bold', color: '#142D33', width: 140 }}>{item.t}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', flex: 1 }}>{item.d}</Text>
+                    </Box>
+                ))}
+            </Box>
+
+            <Box style={{ width: '100%', height: 324, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 8, flexDirection: 'column' }}>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#12505A', marginBottom: 6 }}>团队人员构成</Text>
+                <Table
+                    style={{ width: '100%', height: 280 }}
+                    defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#33535B' }}
+                    defaultCellStyle={{ border: { bottom: { width: 1, color: '#D5E0DE' } } }}
+                    cells={[
+                        [
+                            { text: '团队 / 科室', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '主任', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '副主任', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '主治', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '副主治', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                            { text: '住院医', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                        ],
+                        [
+                            { text: '医学院', textStyle: { bold: true, color: '#142D33' } },
+                            '4', '9', '10', '12', '26',
+                        ],
+                        [
+                            { text: '影像科', textStyle: { bold: true, color: '#12505A' } },
+                            { text: '6', textStyle: { color: '#12505A' } },
+                            { text: '6', textStyle: { color: '#12505A' } },
+                            { text: '10', textStyle: { color: '#12505A' } },
+                            { text: '14', textStyle: { color: '#12505A' } },
+                            { text: '20', textStyle: { color: '#12505A' } },
+                        ],
+                        [
+                            { text: '临床科室', textStyle: { bold: true, color: '#12505A' } },
+                            { text: '4', textStyle: { color: '#12505A' } },
+                            { text: '9', textStyle: { color: '#12505A' } },
+                            { text: '12', textStyle: { color: '#12505A' } },
+                            { text: '15', textStyle: { color: '#12505A' } },
+                            { text: '34', textStyle: { color: '#12505A' } },
+                        ],
+                        [
+                            { text: '合计', textStyle: { bold: true, color: '#142D33' }, cellStyle: { background: { color: '#F0F6F5' } } },
+                            { text: '14', textStyle: { bold: true, color: '#142D33' }, cellStyle: { background: { color: '#F0F6F5' } } },
+                            { text: '24', textStyle: { bold: true, color: '#142D33' }, cellStyle: { background: { color: '#F0F6F5' } } },
+                            { text: '32', textStyle: { bold: true, color: '#142D33' }, cellStyle: { background: { color: '#F0F6F5' } } },
+                            { text: '41', textStyle: { bold: true, color: '#142D33' }, cellStyle: { background: { color: '#F0F6F5' } } },
+                            { text: '80', textStyle: { bold: true, color: '#142D33' }, cellStyle: { background: { color: '#F0F6F5' } } },
+                        ],
+                    ]}
+                />
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>05</Text>
+</Slide>

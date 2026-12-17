@@ -1,0 +1,56 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>02　全周期职责与产出物</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>全周期职责地图：六个阶段，两类角色始终在场</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 34, alignItems: 'stretch', gap: 10 }}>
+    {[
+      { n: '01', t: '立项与启动', s: 'SSU / SIV', c: '#5A7CB7' },
+      { n: '02', t: '入组与筛选', s: 'Enrollment', c: '#507DBC' },
+      { n: '03', t: '治疗与随访', s: 'Treatment', c: '#43608C' },
+      { n: '04', t: '数据管理', s: 'Data Mgmt', c: '#2E4A70' },
+      { n: '05', t: '安全性报告', s: 'Safety', c: '#237584' },
+      { n: '06', t: '关闭与归档', s: 'Close-out', c: '#171F2E' },
+    ].map((st, i) => (
+      <Box key={i} style={{ flex: 1 }}>
+        <Box style={{ background: st.c, borderRadius: 6, padding: '16px 12px', height: 150, justifyContent: 'space-between' }}>
+          <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 28, fontWeight: 'bold', color: '#FFFFFF' }}>{st.n}</Text>
+          <Box>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3 }}>{st.t}</Text>
+            <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 13, color: '#D9E2F0', marginTop: 4 }}>{st.s}</Text>
+          </Box>
+        </Box>
+        {i < 5 && (
+          <Box style={{ position: 'relative', height: 30, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 22, color: '#B5C4DF' }}>▼</Text>
+          </Box>
+        )}
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ marginTop: 22, flexDirection: 'column', gap: 12 }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 14 }}>
+      <Box style={{ width: 76, height: 32, background: '#237584', borderRadius: 4, justifyContent: 'center', alignItems: 'center' }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, fontWeight: 'bold', color: '#FFFFFF' }}>CRC</Text>
+      </Box>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 18, color: '#3B4A5B', flex: 1, lineHeight: 1.45 }}>
+        全程在场：协调受试者与中心事务、采集与录入数据、维护源文件与 ISF、回复质疑、协助伦理与机构沟通。
+      </Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 14 }}>
+      <Box style={{ width: 76, height: 32, background: '#5A7CB7', borderRadius: 4, justifyContent: 'center', alignItems: 'center' }}>
+        <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#FFFFFF' }}>CRA</Text>
+      </Box>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 18, color: '#3B4A5B', flex: 1, lineHeight: 1.45 }}>
+        全程在场：启动核查与培训、入组资格监查、源文件核对（SDV）、方案偏离与 SAE 核查、数据核查、关中心核查与报告。
+      </Text>
+    </Box>
+  </Box>
+
+  <Box style={{ marginTop: 22, background: '#E8ECEF', borderRadius: 6, padding: '14px 24px' }}>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#253649', lineHeight: 1.45 }}>
+      <span style={{ fontWeight: 'bold', color: '#5A7CB7' }}>阶段输出：</span>每阶段结束都留下可追溯交付物——启动核查表 / 知情同意记录 / 监查报告 / 数据核查表 / 安全性一致性 / 归档台账，逐一回链证据编号。
+    </Text>
+  </Box>
+</Slide>

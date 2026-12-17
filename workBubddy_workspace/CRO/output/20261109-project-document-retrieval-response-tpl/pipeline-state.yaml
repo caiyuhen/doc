@@ -1,0 +1,70 @@
+request_id: "20261109-project-document-retrieval-response-tpl"
+created_at: 2026-11-09T16:21:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 28
+genre: document-retrieval-response-record
+topic: "项目文档管理 / 文档调取响应记录（模板，元层第七份、调取执行维度）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-document-retrieval-response-tpl\\stage3\\项目文档调取响应记录模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T16:21:00+08:00
+    completed_at: 2026-11-09T16:25:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "元层第七份，调取执行维度。与第十七份《文档索引目录》分工：索引=静态导航（多维入口→编号+版本→定位路径），本记录=动态执行凭证（受理→定位→审批→提供→送达→归还关闭）。1.2 八者边界表写死：不是索引/台账/归档包/卷内目录/留存台账/借阅登记/副本本身/稽查结论；稽查调卷 ≠ 稽查通过；索引目录 4.1/5.1 为唯一检索入口，eTMF 全文搜索只作线索。10 章正文 + 4 附录：1.x 记录控制（1.1 全部前序 17 份关联编号、1.3 范围码 R-IN1~R-IN8 / R-EX1~R-EX4、1.4 生效十项判定唯一口径、1.5 关键字段禁止划线更正、1.6 修订升版）/ 2.x 12 类依据（条款号留填写位）、2.2 RACI 与八项权限互斥、2.3 请求类型码 Q-01~Q-10 与响应时限、2.4 时限起算/暂停/逾期升级、2.5 复核与争议升级、2.6 密级 M1~M4 与分发级别 D1~D4 / 3.x 请求受理（3.1 身份核验、3.2 十项要素、3.3 逐项拆解 R-001~、3.4 受理回执与范围书面确认、3.5 不予受理 A-1~A-7、3.6 合并拆分）/ 4.x 检索定位（**4.1 强制经索引目录 5.1**、4.2 六维检索命中、4.3 逐件定位结果、4.4 断链 L-1~L-8 先立案后修复、4.5 正本判定 O-1~O-5、4.6 第三人实走抽验 100%）/ **5.x 核心**：5.1 逐件调取主表 16 列 + 状态 S-1~S-8、5.2 请求项—索引项—提供项三方对应、5.3 N-1~N-7 七条必闭合算式、5.4 页数份数双人清点、5.5 上期逐条结转、5.6 五维统计 / 6.x 审批（L1~L4 分级、先批后给）、6.2 M3/M4 专项会签与越权隔离、6.3 脱敏盲态、6.4 对外过滤可复现与母版留存、6.5 第三方/跨境/法定披露、6.6 只读导出与 Part 11 / 7.x 提供形式 P-1~P-6 与副本章、7.2 正本不离库与陪同阅览、7.3 当场查阅现场记录、7.4 送达签收与 AC-1~AC-4、7.5 分批 B1/B2 与在途 S-6、7.6 答疑与 Q-09 补充请求 / 8.x 未提供理由 U-1~U-9 逐条登记、**8.2 部分提供不得写成全部提供**、8.3 冻结优先、8.4 偏差与 CAPA 有效性、8.5 逾期升级、8.6 断链回填索引 / 9.x 阅览件逐页归还、9.2 复制件去向与回收销毁、9.3 逾期遗失、9.4 关闭十项判定、9.5 四处回填、9.6 自身归档 / 10.x 28 项核查、NC-1~NC-9、10.3 抽验与 CAPA、10.4 迎检八步回查链、10.5 预警、10.6 五级签署与七日期时序、10.7 三句边界；附录 A 代码速查 + 七式 + 三红线 + 迎检回查链 + 写法对照、B 28 项自查、C 术语、D 三句声明 + **18 类跨文件引用索引**"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T16:25:00+08:00
+    completed_at: 2026-11-09T16:26:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目文档调取响应记录模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: no real signature / date / number", "HTML 968517 bytes (largest in suite)"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T16:26:00+08:00
+    completed_at: 2026-11-09T16:28:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目文档调取响应记录模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    note: "排版 HTML 968517 字节（约 946 KB，本套最大）。预先把本轮 working/convert_long.py 的 tools/call 长超时上限从 300s 放宽到 480s，一次转换成功 success:true / aigc_tag:true，未触发超时、未残留空会话。未改官方脚本。补丁 16/4/4/3 全部命中。"
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T16:28:00+08:00
+  verified:
+    tables: 128
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 68
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 34524
+    fill_slots: 1734
+    wide_table_font_cells: { "8.5pt": 1526, "9pt": 1197, "10pt": 1566 }
+    source_table_rows: 886
+    source_lines: 1319
+    document_tail_intact: true
+  errors: []

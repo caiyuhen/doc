@@ -1,0 +1,53 @@
+const ok = [
+  'DMS 摄像头（面部 / 眼睑 / 头姿）',
+  '方向盘 HRV / 握持压力',
+  '座椅压力 / 接触式体征',
+  '座舱麦克风（声纹 / 语音）',
+  '环境传感器（PM2.5 / CO₂ / 温湿度）',
+  '可穿戴 / 手机健康 App（授权接入）',
+];
+const auth = [
+  ['L0', '仅本地处理，不落盘'],
+  ['L1', '脱敏统计，不含身份'],
+  ['L2', '授权上云，可撤回'],
+  ['L3', '敏感数据单独同意'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>05 / 技术实现与规划</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>技术实现路径：传感器与数据入口</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 30 }}>
+      <Box style={{ flex: 1, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#168A9C' }}>允许：座舱低压域可用数据源</Text>
+        {ok.map((o, i) => (
+          <Box key={i} style={{ height: 58, flexDirection: 'row', gap: 12, alignItems: 'center', background: '#FFFFFF', borderRadius: 6, paddingHorizontal: 14, borderLeft: '4px solid #168A9C' }}>
+            <Text style={{ fontSize: 14, color: '#1F2933', lineHeight: 1.35 }}>{o}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ width: 400, justifyContent: 'space-between' }}>
+        <Box style={{ background: '#FDEDEC', borderRadius: 8, padding: 18 }}>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#C0392B' }}>红线：高压域禁止接入</Text>
+          <Text style={{ fontSize: 15, color: '#1F2933', marginTop: 8, lineHeight: 1.5 }}>健康域只读取座舱低压域与授权外设，绝不触碰动力 / 高压系统；间接特征只作行为辅助，不作医疗诊断。</Text>
+        </Box>
+        <Box style={{ background: '#EAF0F8', borderRadius: 8, padding: 18, flex: 1, marginTop: 14 }}>
+          <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 10 }}>数据授权分级 L0–L3</Text>
+          {auth.map((a, i) => (
+            <Box key={i} style={{ flexDirection: 'row', gap: 12, alignItems: 'center', height: 46, borderBottom: i < 3 ? '1px solid #DCE3EC' : 'none' }}>
+              <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#2E6FB7', width: 30 }}>{a[0]}</Text>
+              <Text style={{ fontSize: 14, color: '#1F2933' }}>{a[1]}</Text>
+            </Box>
+          ))}
+        </Box>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>16 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

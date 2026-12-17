@@ -1,0 +1,51 @@
+const head = ['人群 \\ 车型', '星愿 / 银河', '领克', '极氪', '远程 / 曹操'];
+const rows = [
+  ['疲劳通勤者', '●●', '●●', '●', '●●'],
+  ['家庭健康管理者', '●●', '●', '●', '—'],
+  ['二级预防 / 慢病', '●', '●●', '●●', '●'],
+  ['职业 / 网约车司机', '—', '—', '—', '●●'],
+  ['高净值全维健康', '—', '●', '●●', '—'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#071E46', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#8FB3E8', letterSpacing: 2 }}>03 / 车型分层策略</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#FFFFFF', marginTop: 8 }}>车型 — 人群 — 服务包匹配矩阵</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2E6FB7', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 36 }}>
+      <Box style={{ width: 780, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 16, color: '#FFFFFF', textAlign: 'center' }}
+          defaultParagraphStyle={{ lineHeight: 1.3 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#2E6FB7' }, right: { width: 1, color: '#2E6FB7' } }, padding: 10 }}
+          cells={[
+            head.map((h) => ({ text: h, textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } })),
+            ...rows.map((r, ri) => r.map((cell, ci) => ({
+              text: cell,
+              textStyle: { bold: cell === '●●', color: cell === '●●' ? '#E8B46A' : (cell === '—' ? '#5B6B7B' : '#FFFFFF') },
+              cellStyle: { background: { color: ri % 2 === 0 ? '#0B3C8C' : '#0A2E63' } },
+            }))),
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#FFFFFF' }}>优先落点</Text>
+        <Box style={{ background: '#0B3C8C', borderRadius: 8, padding: 18, gap: 12 }}>
+          <Text style={{ fontSize: 15, color: '#E8B46A', fontWeight: 'bold' }}>第一梯队</Text>
+          <Text style={{ fontSize: 15, color: '#D6E4F7', lineHeight: 1.5 }}>G1 家庭 + B 端车队，先跑通闭环。</Text>
+          <Text style={{ fontSize: 15, color: '#E8B46A', fontWeight: 'bold' }}>旗舰展示</Text>
+          <Text style={{ fontSize: 15, color: '#D6E4F7', lineHeight: 1.5 }}>G3 极氪做品牌旗舰与技术秀。</Text>
+        </Box>
+        <Text style={{ fontSize: 13, color: '#8FB3E8' }}>●● 主打　● 覆盖　— 暂不投放</Text>
+        <Text style={{ fontSize: 13, color: '#8FB3E8' }}>【可替换：按真实用户数据校准】</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#8FB3E8' }}>10 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

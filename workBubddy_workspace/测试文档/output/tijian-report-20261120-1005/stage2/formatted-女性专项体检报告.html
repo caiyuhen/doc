@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="docx-page-size" content="A4">
+<title>女性专项健康体检报告</title>
+<style>
+:root {
+  --ff-body: "微软雅黑", "Microsoft YaHei", "PingFang SC";
+  --ff-heading: "微软雅黑", "Microsoft YaHei", "PingFang SC";
+  --fs-cover-title: 26pt;
+  --fs-cover-sub: 14pt;
+  --fs-h1: 16pt;
+  --fs-h2: 13pt;
+  --fs-body: 12pt;
+  --fs-small: 9pt;
+  --fs-toc: 11pt;
+  --fw-bold: 700;
+  --fw-normal: 400;
+  --color-primary: #1565C0;
+  --color-secondary: #0288D1;
+  --color-accent: #00897B;
+  --color-text: #212121;
+  --color-muted: #616161;
+  --color-heading: #1A237E;
+  --color-border: #E0E0E0;
+  --color-bg: #FFFFFF;
+  --color-surface: #F5F7FA;
+  --color-note-bg: #EEF4FB;
+  --color-abnormal: #C62828;
+  --spacing-paragraph: 0.75em;
+  --spacing-section: 2em;
+  --page-content-width: 16cm;
+  --margin-page: 2.5cm;
+}
+@page { margin: var(--margin-page); @bottom-center { content: counter(page); } }
+@page cover { @bottom-center { content: none; } }
+section[role="cover"] { page: cover; }
+body { font-family: var(--ff-body); font-size: var(--fs-body); color: var(--color-text); max-width: var(--page-content-width); margin-left: auto; margin-right: auto; }
+h1 { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-bg); background: var(--color-primary); padding: 8px 12px; margin-top: var(--spacing-section); margin-bottom: 0.6em; text-indent: 0; }
+h2 { font-family: var(--ff-heading); font-size: var(--fs-h2); font-weight: var(--fw-bold); color: var(--color-heading); border-bottom: 1px solid var(--color-border); padding-bottom: 4px; margin-top: 1.2em; margin-bottom: 0.5em; text-indent: 0; }
+p.para { font-family: var(--ff-body); font-size: var(--fs-body); color: var(--color-text); line-height: 1.6; text-indent: 2em; margin: 0.5em 0; text-align: justify; }
+p.note { font-family: var(--ff-body); font-size: var(--fs-small); color: var(--color-muted); background: var(--color-note-bg); padding: 8px 10px; margin: 0.5em 0; text-indent: 0; }
+table { width: 100%; border-collapse: collapse; margin: 0.8em 0; font-family: var(--ff-body); font-size: var(--fs-small); }
+th { background: var(--color-primary); color: var(--color-bg); font-weight: var(--fw-bold); border: 1px solid var(--color-border); padding: 6px 8px; text-align: center; }
+td { border: 1px solid var(--color-border); padding: 6px 8px; color: var(--color-text); text-align: left; }
+td.k { background: var(--color-surface); font-weight: var(--fw-bold); }
+ul, ol { font-family: var(--ff-body); font-size: var(--fs-body); line-height: 1.6; margin: 0.5em 0; }
+li { margin: 0.3em 0; }
+.toc-list, .toc-list ol, .toc-list ul { list-style: none; }
+.toc-list a { color: var(--color-text); text-decoration: none; font-size: var(--fs-toc); }
+.toc-list ol a { color: var(--color-muted); }
+.toc-title { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-heading); text-align: center; margin-bottom: 1.2em; }
+.executive-summary { background: var(--color-surface); border: 1px solid var(--color-border); padding: 12px; margin: 1em 0; }
+.executive-summary p.para { text-indent: 0; }
+.cover-tag { font-family: var(--ff-body); font-size: var(--fs-cover-sub); color: var(--color-accent); text-align: center; margin-top: 3em; }
+.cover-title { font-family: var(--ff-heading); font-size: var(--fs-cover-title); font-weight: var(--fw-bold); color: var(--color-heading); text-align: center; margin-top: 2em; }
+.cover-subtitle { font-family: var(--ff-body); font-size: var(--fs-cover-sub); color: var(--color-muted); text-align: center; margin-top: 0.8em; }
+.cover-date { font-family: var(--ff-body); font-size: var(--fs-body); color: var(--color-text); text-align: center; margin-top: 4em; }
+.cover-info { margin-top: 5em; font-size: var(--fs-body); }
+.sign-line { font-family: var(--ff-body); font-size: var(--fs-body); color: var(--color-text); text-align: right; margin-top: 2em; text-indent: 0; }
+</style>
+</head>
+<body>
+
+<section role="cover" class="cover-page">
+  <p class="cover-tag" style="text-align: center;">某某健康管理中心 · HEALTH MANAGEMENT CENTER</p>
+  <p class="cover-title" style="text-align: center;">女性专项健康体检报告</p>
+  <p class="cover-subtitle" style="text-align: center;">Women's Specialized Health Examination Report</p>
+  <table class="cover-info">
+    <tbody>
+      <tr><td class="k">受检者</td><td>王某某</td><td class="k">性别</td><td>女</td></tr>
+      <tr><td class="k">年龄</td><td>38 岁</td><td class="k">体检编号</td><td>TJ-2026-1105-0287</td></tr>
+      <tr><td class="k">体检日期</td><td>2026 年 11 月 05 日</td><td class="k">报告日期</td><td>2026 年 11 月 12 日</td></tr>
+      <tr><td class="k">体检套餐</td><td colspan="3">女性专项深度体检（B 档）</td></tr>
+    </tbody>
+  </table>
+  <p class="cover-date" style="text-align: center;">2026 年 11 月 12 日</p>
+</section>
+
+<section role="cover">
+<nav class="doc-toc" aria-label="文档目录">
+  <p class="toc-title" style="text-align: center;">目　录</p>
+  <ol class="toc-list">
+    <li><a href="#sec-1">一、受检者基本信息</a></li>
+    <li><a href="#sec-2">二、体检项目总览</a></li>
+    <li><a href="#sec-3">三、各项检查结果明细</a>
+      <ol>
+        <li><a href="#sec-3-1">3.1 一般检查</a></li>
+        <li><a href="#sec-3-2">3.2 内科与外科检查</a></li>
+        <li><a href="#sec-3-3">3.3 眼科与口腔科检查</a></li>
+        <li><a href="#sec-3-4">3.4 血常规</a></li>
+        <li><a href="#sec-3-5">3.5 尿常规</a></li>
+        <li><a href="#sec-3-6">3.6 肝功能</a></li>
+        <li><a href="#sec-3-7">3.7 肾功能</a></li>
+        <li><a href="#sec-3-8">3.8 血脂检查</a></li>
+        <li><a href="#sec-3-9">3.9 糖代谢</a></li>
+        <li><a href="#sec-3-10">3.10 甲状腺功能</a></li>
+        <li><a href="#sec-3-11">3.11 女性肿瘤标志物</a></li>
+        <li><a href="#sec-3-12">3.12 妇科常规检查</a></li>
+        <li><a href="#sec-3-13">3.13 宫颈筛查</a></li>
+        <li><a href="#sec-3-14">3.14 乳腺检查</a></li>
+        <li><a href="#sec-3-15">3.15 腹部超声</a></li>
+        <li><a href="#sec-3-16">3.16 妇科超声</a></li>
+        <li><a href="#sec-3-17">3.17 心电图与胸部 X 线</a></li>
+      </ol>
+    </li>
+    <li><a href="#sec-4">四、异常指标汇总</a></li>
+    <li><a href="#sec-5">五、总检结论与健康评估</a></li>
+    <li><a href="#sec-6">六、健康指导建议</a>
+      <ol>
+        <li><a href="#sec-6-1">6.1 饮食与营养</a></li>
+        <li><a href="#sec-6-2">6.2 运动与体重管理</a></li>
+        <li><a href="#sec-6-3">6.3 异常项专项管理</a></li>
+        <li><a href="#sec-6-4">6.4 女性专项健康建议</a></li>
+        <li><a href="#sec-6-5">6.5 复查计划</a></li>
+      </ol>
+    </li>
+    <li><a href="#sec-7">七、医学声明</a></li>
+  </ol>
+</nav>
+</section>
+
+<section role="body" data-page-restart="1">
+
+<h1 id="sec-1">一、受检者基本信息</h1>
+<table>
+  <thead><tr><th>项目</th><th>内容</th><th>项目</th><th>内容</th></tr></thead>
+  <tbody>
+    <tr><td class="k">姓名</td><td>王某某</td><td class="k">性别</td><td>女</td></tr>
+    <tr><td class="k">年龄</td><td>38 岁</td><td class="k">民族</td><td>汉</td></tr>
+    <tr><td class="k">体检编号</td><td>TJ-2026-1105-0287</td><td class="k">体检日期</td><td>2026 年 11 月 05 日</td></tr>
+    <tr><td class="k">报告日期</td><td>2026 年 11 月 12 日</td><td class="k">样本状态</td><td>合格</td></tr>
+    <tr><td class="k">体检套餐</td><td>女性专项深度体检（B 档）</td><td class="k">体检机构</td><td>某某健康管理中心</td></tr>
+  </tbody>
+</table>
+<p class="note">说明：本报告为演示用示例，受检者姓名、编号及全部检查结果均为模拟数据，仅用于展示报告结构与呈现方式，不构成任何临床诊断或健康结论。</p>
+
+<h1 id="sec-2">二、体检项目总览</h1>
+<p class="para">本次体检共完成 20 个检查大类、132 项指标，覆盖一般检查、实验室检查、影像学检查、功能检查及女性专项筛查。各系统检查完成情况如下。</p>
+<table>
+  <thead><tr><th>序号</th><th>检查大类</th><th>主要项目</th><th>结果</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>一般检查</td><td>身高、体重、BMI、血压、脉搏</td><td>已完成</td></tr>
+    <tr><td>2</td><td>内科检查</td><td>心肺听诊、腹部触诊、神经系统</td><td>已完成</td></tr>
+    <tr><td>3</td><td>外科检查</td><td>浅表淋巴结、脊柱四肢、甲状腺触诊</td><td>已完成</td></tr>
+    <tr><td>4</td><td>眼科检查</td><td>视力、色觉、眼压、眼底</td><td>已完成</td></tr>
+    <tr><td>5</td><td>口腔科检查</td><td>口腔黏膜、牙齿、牙周</td><td>已完成</td></tr>
+    <tr><td>6</td><td>血常规</td><td>白细胞、红细胞、血红蛋白、血小板等 18 项</td><td>已完成</td></tr>
+    <tr><td>7</td><td>尿常规</td><td>蛋白、糖、潜血、比重等 12 项</td><td>已完成</td></tr>
+    <tr><td>8</td><td>肝功能</td><td>ALT、AST、胆红素、白蛋白等</td><td>已完成</td></tr>
+    <tr><td>9</td><td>肾功能</td><td>肌酐、尿素、尿酸、eGFR</td><td>已完成</td></tr>
+    <tr><td>10</td><td>血脂检查</td><td>总胆固醇、甘油三酯、HDL-C、LDL-C</td><td>已完成</td></tr>
+    <tr><td>11</td><td>糖代谢</td><td>空腹血糖、糖化血红蛋白</td><td>已完成</td></tr>
+    <tr><td>12</td><td>甲状腺功能</td><td>TSH、FT3、FT4</td><td>已完成</td></tr>
+    <tr><td>13</td><td>女性肿瘤标志物</td><td>CEA、AFP、CA125、CA153</td><td>已完成</td></tr>
+    <tr><td>14</td><td>妇科常规检查</td><td>外阴、阴道、宫颈、子宫、附件、白带</td><td>已完成</td></tr>
+    <tr><td>15</td><td>宫颈筛查</td><td>TCT 液基细胞学、HPV DNA 分型</td><td>已完成</td></tr>
+    <tr><td>16</td><td>乳腺检查</td><td>乳腺超声、乳腺钼靶建议评估</td><td>已完成</td></tr>
+    <tr><td>17</td><td>腹部超声</td><td>肝、胆、胰、脾、肾</td><td>已完成</td></tr>
+    <tr><td>18</td><td>妇科超声</td><td>子宫、内膜、双侧卵巢</td><td>已完成</td></tr>
+    <tr><td>19</td><td>心电图</td><td>12 导联常规心电图</td><td>已完成</td></tr>
+    <tr><td>20</td><td>胸部 X 线</td><td>胸部正位 DR</td><td>已完成</td></tr>
+  </tbody>
+</table>
+
+<h1 id="sec-3">三、各项检查结果明细</h1>
+<p class="para">以下按检查类别逐项列示结果。带 &ldquo;↑&rdquo; 或 &ldquo;↓&rdquo; 标记并以红色显示的数值为超出参考范围的异常项，其余为正常或基本正常结果。</p>
+
+<h2 id="sec-3-1">3.1 一般检查</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>身高</td><td>162</td><td>cm</td><td>—</td><td>—</td></tr>
+    <tr><td>体重</td><td>58.5</td><td>kg</td><td>—</td><td>—</td></tr>
+    <tr><td>体质指数（BMI）</td><td>22.3</td><td>kg/m²</td><td>18.5 ～ 23.9</td><td>正常</td></tr>
+    <tr><td>收缩压</td><td>118</td><td>mmHg</td><td>90 ～ 139</td><td>正常</td></tr>
+    <tr><td>舒张压</td><td>76</td><td>mmHg</td><td>60 ～ 89</td><td>正常</td></tr>
+    <tr><td>脉搏</td><td>72</td><td>次/分</td><td>60 ～ 100</td><td>正常</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-2">3.2 内科与外科检查</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>心肺听诊</td><td>双肺呼吸音清，未闻及干湿性啰音；心率齐，无病理性杂音</td><td>未见异常</td></tr>
+    <tr><td>腹部触诊</td><td>腹软，无压痛及反跳痛，肝脾未触及肿大</td><td>未见异常</td></tr>
+    <tr><td>神经系统</td><td>生理反射存在，病理反射未引出</td><td>未见异常</td></tr>
+    <tr><td>浅表淋巴结</td><td>颈部、腋窝、腹股沟未触及肿大淋巴结</td><td>未见异常</td></tr>
+    <tr><td>脊柱四肢</td><td>脊柱生理弯曲存在，活动度正常，四肢关节无畸形</td><td>未见异常</td></tr>
+    <tr><td>甲状腺触诊</td><td>甲状腺Ⅰ度肿大，质地柔软，未触及明显结节</td><td>建议结合超声</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-3">3.3 眼科与口腔科检查</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>裸眼视力（左/右）</td><td>1.0 / 1.0</td><td>正常</td></tr>
+    <tr><td>色觉</td><td>正常</td><td>正常</td></tr>
+    <tr><td>眼压（左/右）</td><td>15.2 / 15.8 mmHg</td><td>正常</td></tr>
+    <tr><td>眼底</td><td>双眼底视盘边界清，视网膜未见出血及渗出</td><td>未见异常</td></tr>
+    <tr><td>口腔黏膜</td><td>黏膜完整，无溃疡及白斑</td><td>未见异常</td></tr>
+    <tr><td>牙周</td><td>牙龈轻度红肿，牙结石（+）</td><td>建议洁治</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-4">3.4 血常规</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>白细胞计数（WBC）</td><td>6.2</td><td>×10⁹/L</td><td>3.5 ～ 9.5</td><td>正常</td></tr>
+    <tr><td>红细胞计数（RBC）</td><td>4.12</td><td>×10¹²/L</td><td>3.8 ～ 5.1</td><td>正常</td></tr>
+    <tr><td>血红蛋白（HGB）</td><td><span style="color: var(--color-abnormal);"><strong>112 ↓</strong></span></td><td>g/L</td><td>115 ～ 150</td><td><span style="color: var(--color-abnormal);">偏低</span></td></tr>
+    <tr><td>红细胞压积（HCT）</td><td><span style="color: var(--color-abnormal);">34.8 ↓</span></td><td>%</td><td>35 ～ 45</td><td><span style="color: var(--color-abnormal);">略低</span></td></tr>
+    <tr><td>平均红细胞体积（MCV）</td><td>84.5</td><td>fL</td><td>82 ～ 100</td><td>正常</td></tr>
+    <tr><td>血小板计数（PLT）</td><td>236</td><td>×10⁹/L</td><td>125 ～ 350</td><td>正常</td></tr>
+    <tr><td>中性粒细胞百分比</td><td>62.3</td><td>%</td><td>40 ～ 75</td><td>正常</td></tr>
+    <tr><td>淋巴细胞百分比</td><td>28.6</td><td>%</td><td>20 ～ 50</td><td>正常</td></tr>
+  </tbody>
+</table>
+<p class="note">血红蛋白 112 g/L 略低于女性参考下限，结合 MCV 正常，提示轻度正细胞性贫血倾向，建议结合月经情况及铁代谢指标进一步评估。</p>
+
+<h2 id="sec-3-5">3.5 尿常规</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>尿蛋白</td><td>阴性</td><td>—</td><td>阴性</td><td>正常</td></tr>
+    <tr><td>尿糖</td><td>阴性</td><td>—</td><td>阴性</td><td>正常</td></tr>
+    <tr><td>尿潜血</td><td>阴性</td><td>—</td><td>阴性</td><td>正常</td></tr>
+    <tr><td>尿白细胞</td><td>阴性</td><td>—</td><td>阴性</td><td>正常</td></tr>
+    <tr><td>尿比重</td><td>1.018</td><td>—</td><td>1.005 ～ 1.030</td><td>正常</td></tr>
+    <tr><td>尿 pH 值</td><td>6.2</td><td>—</td><td>4.5 ～ 8.0</td><td>正常</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-6">3.6 肝功能</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>丙氨酸氨基转移酶（ALT）</td><td>32</td><td>U/L</td><td>7 ～ 40</td><td>正常</td></tr>
+    <tr><td>天门冬氨酸氨基转移酶（AST）</td><td>24</td><td>U/L</td><td>13 ～ 35</td><td>正常</td></tr>
+    <tr><td>总胆红素（TBIL）</td><td>13.5</td><td>μmol/L</td><td>3.4 ～ 20.5</td><td>正常</td></tr>
+    <tr><td>白蛋白（ALB）</td><td>46</td><td>g/L</td><td>40 ～ 55</td><td>正常</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-7">3.7 肾功能</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>肌酐（Cr）</td><td>62</td><td>μmol/L</td><td>41 ～ 73</td><td>正常</td></tr>
+    <tr><td>尿素（Urea）</td><td>4.8</td><td>mmol/L</td><td>2.6 ～ 7.5</td><td>正常</td></tr>
+    <tr><td>尿酸（UA）</td><td>268</td><td>μmol/L</td><td>155 ～ 357</td><td>正常</td></tr>
+    <tr><td>估算肾小球滤过率（eGFR）</td><td>98</td><td>mL/min/1.73m²</td><td>&gt; 90</td><td>正常</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-8">3.8 血脂检查</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>总胆固醇（TC）</td><td><span style="color: var(--color-abnormal);"><strong>5.32 ↑</strong></span></td><td>mmol/L</td><td>&lt; 5.18</td><td><span style="color: var(--color-abnormal);">边缘升高</span></td></tr>
+    <tr><td>甘油三酯（TG）</td><td>1.68</td><td>mmol/L</td><td>&lt; 1.70</td><td>正常高值</td></tr>
+    <tr><td>高密度脂蛋白胆固醇（HDL-C）</td><td>1.12</td><td>mmol/L</td><td>&gt; 1.00</td><td>正常</td></tr>
+    <tr><td>低密度脂蛋白胆固醇（LDL-C）</td><td><span style="color: var(--color-abnormal);"><strong>3.42 ↑</strong></span></td><td>mmol/L</td><td>&lt; 3.37</td><td><span style="color: var(--color-abnormal);">边缘升高</span></td></tr>
+  </tbody>
+</table>
+<p class="note">总胆固醇与低密度脂蛋白胆固醇处于边缘升高区间，甘油三酯接近上限，提示血脂代谢轻度异常，与不良生活方式相关，建议干预后复查。</p>
+
+<h2 id="sec-3-9">3.9 糖代谢</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>空腹血糖（FPG）</td><td>5.42</td><td>mmol/L</td><td>3.9 ～ 6.1</td><td>正常</td></tr>
+    <tr><td>糖化血红蛋白（HbA1c）</td><td>5.7</td><td>%</td><td>4.0 ～ 6.0</td><td>正常高值</td></tr>
+  </tbody>
+</table>
+<p class="note">糖化血红蛋白 5.7% 处于正常高值区间（糖尿病前期参考区间 5.7% ～ 6.4%），结合血脂异常及脂肪肝，提示存在代谢综合征风险，需生活方式干预。</p>
+
+<h2 id="sec-3-10">3.10 甲状腺功能</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>促甲状腺激素（TSH）</td><td>2.76</td><td>mIU/L</td><td>0.27 ～ 4.20</td><td>正常</td></tr>
+    <tr><td>游离三碘甲状腺原氨酸（FT3）</td><td>4.52</td><td>pmol/L</td><td>3.10 ～ 6.80</td><td>正常</td></tr>
+    <tr><td>游离甲状腺素（FT4）</td><td>15.3</td><td>pmol/L</td><td>12.0 ～ 22.0</td><td>正常</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-11">3.11 女性肿瘤标志物</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>单位</th><th>参考范围</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>癌胚抗原（CEA）</td><td>2.1</td><td>ng/mL</td><td>&lt; 5.0</td><td>正常</td></tr>
+    <tr><td>甲胎蛋白（AFP）</td><td>3.4</td><td>ng/mL</td><td>&lt; 10.0</td><td>正常</td></tr>
+    <tr><td>糖类抗原 125（CA125）</td><td>18.6</td><td>U/mL</td><td>&lt; 35.0</td><td>正常</td></tr>
+    <tr><td>糖类抗原 153（CA153）</td><td>11.2</td><td>U/mL</td><td>&lt; 25.0</td><td>正常</td></tr>
+  </tbody>
+</table>
+<p class="note">四项肿瘤标志物均在正常范围内，未见明显异常升高。肿瘤标志物仅供辅助参考，不能单独用于肿瘤的筛查诊断或排除。</p>
+
+<h2 id="sec-3-12">3.12 妇科常规检查</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>外阴</td><td>发育正常，无异常赘生物</td><td>未见异常</td></tr>
+    <tr><td>阴道</td><td>黏膜光滑，分泌物色味正常</td><td>未见异常</td></tr>
+    <tr><td>宫颈</td><td>光滑，无糜烂、息肉及肿物</td><td>未见异常</td></tr>
+    <tr><td>子宫</td><td>前位，大小正常，质地中等，无压痛</td><td>未见异常</td></tr>
+    <tr><td>双侧附件</td><td>未触及包块及压痛</td><td>未见异常</td></tr>
+    <tr><td>白带常规</td><td>清洁度Ⅱ度，未见滴虫及霉菌</td><td>基本正常</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-13">3.13 宫颈筛查</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>TCT 液基薄层细胞学</td><td>未见上皮内病变或恶性病变（NILM）</td><td>正常</td></tr>
+    <tr><td>HPV DNA 检测</td><td>未检出高危型人乳头瘤病毒</td><td>阴性</td></tr>
+  </tbody>
+</table>
+<p class="note">宫颈细胞学与高危型 HPV 联合筛查均为阴性，宫颈癌风险低，建议按规范间隔定期复查。</p>
+
+<h2 id="sec-3-14">3.14 乳腺检查</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>乳腺超声</td><td>双侧乳腺腺体层增厚、结构紊乱，符合乳腺增生表现；右乳外上象限见一低回声结节，约 8 mm × 5 mm，边界清、形态规则</td><td><span style="color: var(--color-abnormal);">乳腺增生；右乳结节 BI-RADS 3 类</span></td></tr>
+    <tr><td>钼靶检查</td><td>受检者 38 岁，乳腺腺体较致密，暂不建议常规钼靶</td><td>40 岁后纳入常规筛查</td></tr>
+  </tbody>
+</table>
+<p class="note">右乳结节体积较小、形态学特征良性，BI-RADS 3 类恶性风险低于 2%，建议 3 ～ 6 个月复查乳腺超声，观察大小及形态变化。</p>
+
+<h2 id="sec-3-15">3.15 腹部超声</h2>
+<table>
+  <thead><tr><th>脏器</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>肝脏</td><td>肝实质回声增强、细密，肝内管道结构显示欠清</td><td><span style="color: var(--color-abnormal);">轻度脂肪肝</span></td></tr>
+    <tr><td>胆囊</td><td>大小形态正常，壁光滑，内未见异常回声</td><td>未见异常</td></tr>
+    <tr><td>胰腺</td><td>形态大小正常，回声均匀</td><td>未见异常</td></tr>
+    <tr><td>脾脏</td><td>大小正常，回声均匀</td><td>未见异常</td></tr>
+    <tr><td>肾脏</td><td>双肾大小形态正常，集合系统未见分离</td><td>未见异常</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sec-3-16">3.16 妇科超声</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>子宫</td><td>前位，大小约 52 mm × 46 mm × 40 mm，肌壁间见一低回声结节，约 12 mm × 10 mm，边界清</td><td><span style="color: var(--color-abnormal);">考虑子宫肌瘤</span></td></tr>
+    <tr><td>子宫内膜</td><td>厚约 8 mm，回声均匀</td><td>未见异常</td></tr>
+    <tr><td>双侧卵巢</td><td>大小正常，未见占位性病变</td><td>未见异常</td></tr>
+  </tbody>
+</table>
+<p class="note">子宫肌壁间小肌瘤，体积较小且无明显症状，建议 6 ～ 12 个月复查妇科超声，观察其生长情况。</p>
+
+<h2 id="sec-3-17">3.17 心电图与胸部 X 线</h2>
+<table>
+  <thead><tr><th>项目</th><th>检查结果</th><th>提示</th></tr></thead>
+  <tbody>
+    <tr><td>12 导联心电图</td><td>窦性心律，心率 72 次/分，各导联未见 ST-T 异常改变</td><td>正常范围心电图</td></tr>
+    <tr><td>胸部正位 DR</td><td>双肺纹理清晰，未见实质性病变；心影大小形态正常；膈面光滑</td><td>未见异常</td></tr>
+  </tbody>
+</table>
+
+<h1 id="sec-4">四、异常指标汇总</h1>
+<p class="para">本次体检共发现 7 项需要关注的异常或临界结果，按临床意义汇总如下，便于随访管理。</p>
+<table>
+  <thead><tr><th>序号</th><th>异常项目</th><th>检查结果</th><th>参考范围</th><th>临床意义</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>血红蛋白（HGB）</td><td>112 g/L</td><td>115 ～ 150</td><td>轻度贫血倾向，需结合铁代谢评估</td></tr>
+    <tr><td>2</td><td>总胆固醇（TC）</td><td>5.32 mmol/L</td><td>&lt; 5.18</td><td>边缘升高，心血管风险因素</td></tr>
+    <tr><td>3</td><td>低密度脂蛋白胆固醇（LDL-C）</td><td>3.42 mmol/L</td><td>&lt; 3.37</td><td>边缘升高，动脉粥样硬化风险因素</td></tr>
+    <tr><td>4</td><td>糖化血红蛋白（HbA1c）</td><td>5.7 %</td><td>4.0 ～ 6.0</td><td>正常高值，糖尿病前期预警</td></tr>
+    <tr><td>5</td><td>乳腺超声</td><td>右乳结节 8 mm × 5 mm</td><td>—</td><td>BI-RADS 3 类，良性可能大，需随访</td></tr>
+    <tr><td>6</td><td>肝脏超声</td><td>轻度脂肪肝</td><td>—</td><td>与代谢异常相关，可逆</td></tr>
+    <tr><td>7</td><td>妇科超声</td><td>子宫肌瘤 12 mm × 10 mm</td><td>—</td><td>体积小，观察随访</td></tr>
+  </tbody>
+</table>
+
+<h1 id="sec-5">五、总检结论与健康评估</h1>
+<div class="executive-summary">
+  <p class="para">本次体检总体健康状况良好，心、肺、肝、肾等重要脏器功能指标基本正常，血常规、尿常规、肿瘤标志物、宫颈筛查、心电图及胸部影像均未见明显异常。</p>
+  <p class="para">需要关注的健康问题集中在以下三个方面：</p>
+  <ol>
+    <li><strong>代谢异常：</strong>总胆固醇、低密度脂蛋白胆固醇边缘升高，糖化血红蛋白处于正常高值，合并轻度脂肪肝，提示代谢综合征风险，是本次体检最需要干预的问题。</li>
+    <li><strong>乳腺健康：</strong>双侧乳腺增生伴右乳一枚小结节（BI-RADS 3 类），恶性风险低，但需规律随访观察。</li>
+    <li><strong>其他：</strong>轻度贫血倾向、子宫肌瘤（小）、牙周问题，均属轻度异常，可通过生活方式调整与定期复查管理。</li>
+  </ol>
+  <p class="para">综合评估：受检者当前无明确器质性重大疾病证据，主要健康风险为可干预的代谢性问题，建议以生活方式干预为主，按期复查。</p>
+</div>
+
+<h1 id="sec-6">六、健康指导建议</h1>
+<p class="para">针对本次体检发现的问题，给出以下分层健康指导，供受检者日常管理与复查参考。</p>
+
+<h2 id="sec-6-1">6.1 饮食与营养</h2>
+<ol>
+  <li><strong>控制总热量摄入：</strong>根据身高体重计算，每日总热量建议控制在 1800 kcal 左右，避免过量精制碳水化合物与高脂食物。</li>
+  <li><strong>优化脂肪摄入：</strong>减少动物油脂、油炸食品及反式脂肪，烹调油每日不超过 25 g，增加深海鱼类、坚果等富含不饱和脂肪酸的食物。</li>
+  <li><strong>增加膳食纤维：</strong>每日蔬菜 500 g、水果 200 ～ 350 g，主食中增加全谷物与杂豆比例，有助于改善血脂与血糖。</li>
+  <li><strong>改善贫血：</strong>适量增加瘦红肉、动物肝脏、血制品等富含铁的食物，搭配富含维生素 C 的果蔬促进铁吸收；避免餐后立即饮浓茶、咖啡。</li>
+  <li><strong>限盐限糖：</strong>每日食盐不超过 5 g，减少含糖饮料与甜点摄入。</li>
+</ol>
+
+<h2 id="sec-6-2">6.2 运动与体重管理</h2>
+<ol>
+  <li>每周进行不少于 150 分钟中等强度有氧运动（快走、慢跑、游泳、骑行等），每次 30 ～ 40 分钟，每周 4 ～ 5 次。</li>
+  <li>每周安排 2 次抗阻训练，增加肌肉量，改善基础代谢与胰岛素敏感性。</li>
+  <li>当前 BMI 22.3 处于正常范围，重点是控制腰围（建议 &lt; 85 cm），减少内脏脂肪。</li>
+  <li>避免久坐，每工作 1 小时起身活动 5 分钟。</li>
+</ol>
+
+<h2 id="sec-6-3">6.3 异常项专项管理</h2>
+<ol>
+  <li><strong>血脂与脂肪肝：</strong>以生活方式干预为主，3 ～ 6 个月后复查血脂四项与腹部超声；若 LDL-C 持续升高或合并其他危险因素，至心内科评估是否需要药物干预。</li>
+  <li><strong>血糖：</strong>每年复查空腹血糖与糖化血红蛋白，必要时行口服葡萄糖耐量试验（OGTT）。</li>
+  <li><strong>贫血：</strong>1 ～ 3 个月后复查血常规，建议加查血清铁蛋白、转铁蛋白饱和度；若持续偏低，至血液科进一步明确病因。</li>
+  <li><strong>乳腺结节：</strong>3 ～ 6 个月复查乳腺超声；若结节增大、形态改变或出现新发结节，及时至乳腺专科就诊。保持情绪舒畅，避免长期熬夜与精神压力。</li>
+  <li><strong>子宫肌瘤：</strong>6 ～ 12 个月复查妇科超声；若出现月经量增多、经期延长、下腹坠胀等症状，及时就诊妇科。</li>
+</ol>
+
+<h2 id="sec-6-4">6.4 女性专项健康建议</h2>
+<ol>
+  <li><strong>宫颈癌筛查：</strong>本次 TCT 与 HPV 联合筛查阴性，建议每 3 ～ 5 年复查一次；30 岁以上女性推荐 TCT 联合 HPV 检测。</li>
+  <li><strong>乳腺癌筛查：</strong>40 岁起每年行乳腺超声 + 钼靶联合筛查；日常坚持每月一次乳房自检，熟悉自身乳腺状况。</li>
+  <li><strong>骨健康：</strong>35 岁后关注骨密度，建议保证每日钙摄入（牛奶、豆制品、深绿色蔬菜）与适量维生素 D，坚持负重运动。</li>
+  <li><strong>心理健康：</strong>关注工作压力与情绪状态，保证每日 7 ～ 8 小时睡眠，必要时寻求专业心理支持。</li>
+</ol>
+
+<h2 id="sec-6-5">6.5 复查计划</h2>
+<table>
+  <thead><tr><th>复查项目</th><th>建议时间</th><th>目的</th></tr></thead>
+  <tbody>
+    <tr><td>血脂四项、肝功能</td><td>3 ～ 6 个月</td><td>评估生活方式干预效果</td></tr>
+    <tr><td>血常规 + 铁代谢</td><td>1 ～ 3 个月</td><td>明确贫血原因及变化</td></tr>
+    <tr><td>乳腺超声</td><td>3 ～ 6 个月</td><td>观察右乳结节变化</td></tr>
+    <tr><td>腹部超声</td><td>6 个月</td><td>观察脂肪肝改善情况</td></tr>
+    <tr><td>妇科超声</td><td>6 ～ 12 个月</td><td>观察子宫肌瘤变化</td></tr>
+    <tr><td>糖化血红蛋白、空腹血糖</td><td>12 个月</td><td>监测糖代谢状态</td></tr>
+    <tr><td>TCT + HPV</td><td>3 ～ 5 年</td><td>宫颈癌筛查</td></tr>
+  </tbody>
+</table>
+
+<h1 id="sec-7">七、医学声明</h1>
+<ol>
+  <li>本报告为结构演示用示例文档，所载受检者信息、检查数值及结论均为模拟数据，不对应任何真实个人，不作为临床诊断、治疗依据或健康证明使用。</li>
+  <li>检验检查结果受检测方法、仪器、个体差异等多种因素影响，实际报告应以出具机构盖章的正式报告为准。</li>
+  <li>本报告中的健康建议为一般性健康管理参考，不能替代执业医师的面诊与专业判断。如有不适或指标持续异常，请及时前往正规医疗机构就诊。</li>
+  <li>肿瘤标志物、影像学检查等均存在假阴性与假阳性可能，单次检查结果正常不等于完全排除疾病，应结合病史、体征及其他检查综合判断。</li>
+</ol>
+<p class="sign-line">主检医师：（示例）李某某　　审核医师：（示例）张某某</p>
+<p class="sign-line">报告出具日期：2026 年 11 月 12 日</p>
+
+</section>
+</body>
+</html>

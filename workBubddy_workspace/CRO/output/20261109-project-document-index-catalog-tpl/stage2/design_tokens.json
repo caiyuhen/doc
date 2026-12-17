@@ -1,0 +1,31 @@
+{
+  "theme_name": "business-modern / clinical-document-index",
+  "genre": "document-index-catalog-specification",
+  "typography": {
+    "fontFamily": {
+      "body": "SimSun",
+      "heading": "SimHei"
+    },
+    "fontSize": {
+      "h1": "15pt",
+      "h2": "12.5pt",
+      "body": "12pt",
+      "small": "10pt"
+    },
+    "lineHeight": {
+      "body": 1.6
+    }
+  },
+  "color": {
+    "primary": "#1F3A5F",
+    "accent": "#2C5282",
+    "muted": "#5A6675",
+    "border": "#B9C6D6",
+    "headBg": "#E8EEF5",
+    "noteBg": "#F3F6FA"
+  },
+  "layout": {
+    "pageSize": "A4",
+    "contentWidth": "15.6cm"
+  }
+}

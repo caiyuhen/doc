@@ -1,0 +1,63 @@
+{
+  "model": "model-ppt-validate",
+  "endpoint": "http://127.0.0.1:52466/api/qianfanproxy/apis/v1/chat/completions",
+  "workers": 1,
+  "thinking": {
+    "type": "disabled"
+  },
+  "max_tokens": 2048,
+  "stream": false,
+  "timeout": 120,
+  "scope": "all",
+  "expected_pages": 1,
+  "requested_pages": [
+    1
+  ],
+  "check_signature": {
+    "version": 2,
+    "model": "model-ppt-validate",
+    "endpoint": "http://127.0.0.1:52466/api/qianfanproxy/apis/v1/chat/completions",
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2048,
+    "stream": false,
+    "prompt_sha256": "abdf8d20a12e312e5b5c398c6195d031127ed16792d8c978fcb6731e2c0b879e"
+  },
+  "started_at": "2026-10-30T07:00:09.806135+00:00",
+  "state": "completed",
+  "pages": [
+    {
+      "page": 1,
+      "image": "D:\\d\\solo\\乳腺癌\\.dumate\\pptx-digital-twin-20261030-1154\\render\\p01.jpg",
+      "sha256": "15c0349bc7c411a76d20979faa3648574845b4aa33aa8ce5132ad4e9521b1fd9",
+      "status": "fix",
+      "attempts": 1,
+      "reused": false,
+      "issues": [
+        {
+          "severity": "error",
+          "location": "左侧中部流程图（数字孪生医生问诊 × 维塔医疗大模型 + AI Agent）",
+          "problem": "流程箭头断裂且错位。‘数字孪生医生’指向‘数字孪生乳腺癌患者’的箭头起点被‘+’号遮挡，且路径未连接到‘数字孪生乳腺癌患者’节点；‘数字孪生乳腺癌患者’指向‘AI Agent’的箭头起点位置错误，未从节点引出。",
+          "action": "重绘箭头，确保起点和终点准确连接对应节点，并调整路径避开中间符号。"
+        }
+      ],
+      "elapsed_seconds": 5.201,
+      "checked_at": "2026-10-30T07:00:15.020292+00:00"
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "pass": 0,
+    "warning": 0,
+    "fix": 1,
+    "error": 0,
+    "pending": 0,
+    "unchecked": 0,
+    "reused": 0,
+    "missing_pages": []
+  },
+  "coverage_complete": true,
+  "updated_at": "2026-10-30T07:00:15.024448+00:00",
+  "elapsed_seconds": 5.24
+}

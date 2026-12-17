@@ -1,0 +1,20 @@
+﻿MATCH hwnd=3935654 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=85
+SAVED d:\d\solo\medAg\.gui_evidence\test15\A_boot.png (69595 bytes)
+OK A_boot.png 69595 bytes
+MATCH hwnd=3935654 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=87
+SAVED d:\d\solo\medAg\.gui_evidence\test15\B_ok.png (71118 bytes)
+OK B_ok.png 71118 bytes
+MATCH hwnd=3935654 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=86
+SAVED d:\d\solo\medAg\.gui_evidence\test15\C_bad.png (71163 bytes)
+OK C_bad.png 71163 bytes
+MATCH hwnd=3935654 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=90
+SAVED d:\d\solo\medAg\.gui_evidence\test15\D_remote.png (66219 bytes)
+OK D_remote.png 66219 bytes
+MATCH hwnd=3935654 949x902 'MedAg - 服务器设置'
+attempt 1: PrintWindow=True 949x902 colors=94
+SAVED d:\d\solo\medAg\.gui_evidence\test15\E_cleared.png (66676 bytes)
+OK E_cleared.png 66676 bytes

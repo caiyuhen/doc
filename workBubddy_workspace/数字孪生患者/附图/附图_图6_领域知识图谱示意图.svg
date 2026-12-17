@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.00cm" height="9.33cm" viewBox="0 0 1560 1040">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,1 L10,5 L0.5,9 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="1560" height="1040" fill="#ffffff"/>
+<ellipse cx="760.0" cy="158.0" rx="176.0" ry="78.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="760.0" y="149.6" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">乳腺癌</text>
+<text x="760.0" y="183.2" font-family="SimSun,serif" font-size="24" text-anchor="middle" fill="#000">（疾病）</text>
+<rect x="210.0" y="330.0" width="232.0" height="92.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="326.0" y="369.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">蒽环类</text>
+<text x="326.0" y="397.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">（药物）</text>
+<rect x="560.0" y="330.0" width="232.0" height="92.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="676.0" y="369.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">紫杉类</text>
+<text x="676.0" y="397.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">（药物）</text>
+<rect x="910.0" y="330.0" width="260.0" height="92.0" rx="2.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1040.0" y="369.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">CDK4/6 抑制剂</text>
+<text x="1040.0" y="397.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">（药物）</text>
+<rect x="178.0" y="565.8" width="304.0" height="188.5" rx="6.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<rect x="185.0" y="572.8" width="290.0" height="174.5" rx="4.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="330.0" y="652.6" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">中性粒细胞减少</text>
+<text x="330.0" y="682.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">（不良反应）</text>
+<rect x="560.0" y="612.0" width="260.0" height="96.0" rx="44.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="690.0" y="653.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">恶心呕吐</text>
+<text x="690.0" y="681.7" font-family="SimSun,serif" font-size="22" text-anchor="middle" fill="#000">（症状）</text>
+<rect x="920.0" y="560.8" width="320.0" height="198.4" rx="6.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<rect x="927.0" y="567.8" width="306.0" height="184.4" rx="4.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1080.0" y="652.6" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">周围神经病变</text>
+<text x="1080.0" y="682.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">（不良反应）</text>
+<ellipse cx="200.0" cy="158.0" rx="140.0" ry="68.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="200.0" y="150.7" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">肝功能不全</text>
+<text x="200.0" y="180.1" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">（合并疾病）</text>
+<line x1="700.0" y1="226.0" x2="380.0" y2="328.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="496.0" y="246.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="520.0" y="262.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">治疗</text>
+<line x1="760.0" y1="236.0" x2="676.0" y2="328.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="712.0" y="272.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="736.0" y="288.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">治疗</text>
+<line x1="830.0" y1="226.0" x2="1010.0" y2="328.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="916.0" y="246.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="940.0" y="262.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">治疗</text>
+<line x1="320.0" y1="424.0" x2="330.0" y2="552.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="276.0" y="480.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="300.0" y="496.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">引起</text>
+<line x1="400.0" y1="424.0" x2="600.0" y2="608.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="500.0" y="484.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="524.0" y="500.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">引起</text>
+<line x1="676.0" y1="424.0" x2="690.0" y2="610.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="682.0" y="496.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="706.0" y="512.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">引起</text>
+<line x1="790.0" y1="424.0" x2="1010.0" y2="552.0" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="920.0" y="480.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="944.0" y="496.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">引起</text>
+<polyline points="948.0,424.0 830.0,540.0 470.0,640.0" fill="none" stroke="#000" stroke-width="2.3" marker-end="url(#ar)"/>
+<rect x="576.0" y="590.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="600.0" y="606.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">引起</text>
+<line x1="254.0" y1="208.0" x2="268.0" y2="328.0" stroke="#000" stroke-width="2.3" stroke-dasharray="9,7" marker-end="url(#ar)"/>
+<rect x="208.0" y="270.4" width="48.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="232.0" y="286.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">禁忌</text>
+<line x1="446.0" y1="376.0" x2="556.0" y2="376.0" stroke="#000" stroke-width="2.2" stroke-dasharray="9,7" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<rect x="458.0" y="332.4" width="86.0" height="23.6" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="501.0" y="348.0" font-family="SimSun,serif" font-size="19" text-anchor="middle" fill="#000">相互作用</text>
+<rect x="1080.0" y="810.0" width="400.0" height="90.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1280.0" y="863.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000">134  语义推理引擎</text>
+<rect x="640.0" y="810.0" width="400.0" height="90.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="840.0" y="863.0" font-family="SimSun,serif" font-size="23" text-anchor="middle" fill="#000">135  一致性约束单元</text>
+<line x1="1280.0" y1="806.0" x2="1230.0" y2="712.0" stroke="#000" stroke-width="2.0" stroke-dasharray="7,6" marker-end="url(#ar)"/>
+<line x1="840.0" y1="806.0" x2="760.0" y2="712.0" stroke="#000" stroke-width="2.0" stroke-dasharray="7,6" marker-end="url(#ar)"/>
+<rect x="618.0" y="782.0" width="902.0" height="140.0" rx="4.0" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="10,6"/>
+<text x="636.0" y="804.0" font-family="SimSun,serif" font-size="20" text-anchor="start" fill="#000" font-weight="bold">130  知识图谱模块</text>
+<text x="60.0" y="1012.0" font-family="SimSun,serif" font-size="18" text-anchor="start" fill="#000">注：矩形＝药物节点，椭圆＝疾病节点，圆角矩形＝症状节点，双边框矩形＝不良反应节点；虚线箭头表示 134 的推理路径与 135 的冲突校验作用。</text>
+</svg>

@@ -1,0 +1,280 @@
+$ /opt/hf-worker/node_modules/.bin/hyperframes render --quality high --fps 30 --output /work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/final.mp4
+exitCode=0 signal=none timedOut=false
+durationMs=39402
+
+--- stdout ---
+
+◆  Rendering project → /work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/final.mp4
+   30fps · high · auto workers (192 cores detected)
+   GPU: browser GPU (auto-detect)
+
+[?25l│
+◇  Browser: cache
+[?25h  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] page.goto complete (1041ms)
+[initSession:screenshot] GSAP proxy flush complete (1073ms)
+[initSession:screenshot] pollHfReady complete (1093ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1097ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1098ms)
+[initSession:screenshot] media + fonts + tailwind ready (1100ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1107ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1108ms)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7928.2, screenshot, gl=--use-gl=angle --use-angle=swiftshader, headlessShell=true, platform=linux)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] page.goto complete (975ms)
+[initSession:screenshot] page.goto complete (976ms)
+[initSession:screenshot] page.goto complete (978ms)
+[initSession:screenshot] page.goto complete (976ms)
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] page.goto complete (981ms)
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] page.goto complete (994ms)
+[initSession:screenshot] page.goto complete (990ms)
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] page.goto complete (995ms)
+[initSession:screenshot] page.goto complete (997ms)
+[initSession:screenshot] page.goto complete (1013ms)
+[initSession:screenshot] GSAP proxy flush complete (1009ms)
+[initSession:screenshot] GSAP proxy flush complete (1010ms)
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] page.goto complete (1007ms)
+[initSession:screenshot] page.goto complete (1011ms)
+[HyperFrames] render runtime fps [object Object]
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] GSAP proxy flush complete (1021ms)
+[initSession:screenshot] page.goto complete (1023ms)
+[initSession:screenshot] page.goto complete (1018ms)
+[initSession:screenshot] GSAP proxy flush complete (1038ms)
+[initSession:screenshot] pollHfReady complete (1037ms)
+[initSession:screenshot] GSAP proxy flush complete (1032ms)
+[initSession:screenshot] GSAP proxy flush complete (1035ms)
+[initSession:screenshot] GSAP proxy flush complete (1039ms)
+[initSession:screenshot] GSAP proxy flush complete (1035ms)
+[initSession:screenshot] GSAP proxy flush complete (1050ms)
+[initSession:screenshot] GSAP proxy flush complete (1039ms)
+[initSession:screenshot] pollHfReady complete (1041ms)
+[initSession:screenshot] pollHfReady complete (1055ms)
+[initSession:screenshot] GSAP proxy flush complete (1041ms)
+[initSession:screenshot] GSAP proxy flush complete (1045ms)
+[initSession:screenshot] pollHfReady complete (1044ms)
+[initSession:screenshot] GSAP proxy flush complete (1051ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1049ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1053ms)
+[initSession:screenshot] pollHfReady complete (1052ms)
+[initSession:screenshot] pollHfReady complete (1056ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1068ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1053ms)
+[initSession:screenshot] GSAP proxy flush complete (1055ms)
+[initSession:screenshot] pollHfReady complete (1062ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1093ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1078ms)
+[initSession:screenshot] pollHfReady complete (1089ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1080ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1084ms)
+[initSession:screenshot] pollHfReady complete (1087ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1090ms)
+[initSession:screenshot] pollHfReady complete (1084ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1085ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1089ms)
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] applyVideoMetadataHints complete (1094ms)
+[initSession:screenshot] page.goto complete (1094ms)
+[initSession:screenshot] media + fonts + tailwind ready (1092ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1091ms)
+[initSession:screenshot] pollHfReady complete (1104ms)
+[initSession:screenshot] media + fonts + tailwind ready (1096ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1096ms)
+[initSession:screenshot] media + fonts + tailwind ready (1114ms)
+[initSession:screenshot] media + fonts + tailwind ready (1102ms)
+[initSession:screenshot] media + fonts + tailwind ready (1108ms)
+[initSession:screenshot] pollHfReady complete (1119ms)
+[initSession:screenshot] media + fonts + tailwind ready (1115ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1119ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1119ms)
+[initSession:screenshot] pollHfReady complete (1121ms)
+[initSession:screenshot] pollHfReady complete (1124ms)
+[initSession:screenshot] GSAP proxy flush complete (1126ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1142ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1142ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1130ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1130ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1126ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1126ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1138ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1138ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1141ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1141ms)
+[initSession:screenshot] pollHfReady complete (1149ms)
+[initSession:screenshot] media + fonts + tailwind ready (1156ms)
+[HyperFrames] render runtime fps [object Object]
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1177ms)
+[initSession:screenshot] page.goto complete (1187ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1209ms)
+[initSession:screenshot] media + fonts + tailwind ready (1248ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (1281ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (1281ms)
+[initSession:screenshot] GSAP proxy flush complete (1315ms)
+[initSession:screenshot] pollHfReady complete (1325ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1327ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1357ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1364ms)
+[initSession:screenshot] media + fonts + tailwind ready (1393ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1505ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1541ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1736ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1756ms)
+[initSession:screenshot] applyVideoMetadataHints complete (1816ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (1891ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (2045ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2046ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2043ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2046ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2057ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2051ms)
+[initSession:screenshot] applyVideoMetadataHints complete (2063ms)
+[initSession:screenshot] media + fonts + tailwind ready (2063ms)
+[initSession:screenshot] media + fonts + tailwind ready (2064ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2064ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2064ms)
+[initSession:screenshot] media + fonts + tailwind ready (2066ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2065ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2065ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2066ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2066ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2068ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2068ms)
+[initSession:screenshot] media + fonts + tailwind ready (2059ms)
+[initSession:screenshot] media + fonts + tailwind ready (2064ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2061ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2061ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2065ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2065ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2066ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2066ms)
+[initSession:screenshot] media + fonts + tailwind ready (2064ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2066ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2066ms)
+[initSession:screenshot] media + fonts + tailwind ready (2129ms)
+[initSession:screenshot] captureBeyondViewport downgraded: page content fits the capture viewport (2136ms)
+[initSession:screenshot] static-frame dedup: disabled (before-capture hook / video injection active) (2136ms)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 30/540 (16 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 60/540 (16 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 90/540 (16 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 120/540 (16 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 150/540 (16 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 180/540 (16 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 210/540 (16 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 240/540 (16 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 270/540 (16 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 300/540 (16 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 330/540 (16 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 360/540 (16 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 390/540 (16 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 420/540 (16 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 450/540 (16 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 480/540 (16 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 510/540 (16 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 540/540 (16 workers)
+  ██████████████████░░░░░░░  75%  Encoding video
+  ██████████████████████░░░  90%  Assembling final video
+  █████████████████████████  100%  Render complete
+
+◇  /work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/final.mp4
+   8.4 MB · 18.0s video · rendered in 37.8s
+
+
+--- stderr ---
+[SystemMemory] cgroup memory limit detected: 240640 MiB — it governs memory-adaptive render behaviour instead of host RAM.
+[INFO] [Render] Pipeline started {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","platform":"linux","arch":"x64","nodeVersion":"v22.23.2","fps":{"num":30,"den":1},"format":"mp4","quality":"high","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeout":300000,"browserTimeout":120000,"pageNavigationTimeout":60000,"playerReadyTimeout":45000}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"pipeline","status":"checkpoint","elapsedMs":2,"message":"started","format":"mp4","quality":"high","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeoutMs":300000,"pageNavigationTimeoutMs":60000,"playerReadyTimeoutMs":45000,"requestedWorkers":"auto"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"compile","status":"start","elapsedMs":4,"needsAlpha":false}
+[INFO] Compiled composition metadata {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","entryFile":"index.html","staticDuration":18,"width":1920,"height":1080,"videoCount":4,"audioCount":0,"renderModeHints":{"recommendScreenshot":false,"reasons":[]}}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"compile","status":"end","elapsedMs":274,"durationMs":270,"needsAlpha":false}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"compile","status":"checkpoint","elapsedMs":275,"message":"composition metadata resolved","width":1920,"height":1080,"videoCount":4,"audioCount":0,"imageCount":0,"deviceScaleFactor":1,"forceScreenshot":false,"compositionHash":"22deacf489bcfbc9"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"browser_probe","status":"start","elapsedMs":275,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"browser_probe","status":"end","elapsedMs":280,"durationMs":4,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"browser_probe","status":"checkpoint","elapsedMs":281,"message":"duration resolved","durationSeconds":18,"totalFrames":540,"compositionHash":"22deacf489bcfbc9","beginFrameStalled":false}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"video_extract","status":"start","elapsedMs":281,"videoCount":4}
+[INFO] Probing video color spaces... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","videoCount":4}
+[INFO] Extracting frames from video 1/4: assets/video/shot_1.mp4 {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Extracting frames from video 2/4: assets/video/shot_2.mp4 {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Extracting frames from video 3/4: assets/video/shot_3.mp4 {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Extracting frames from video 4/4: assets/video/shot_4.mp4 {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"video_extract","status":"end","elapsedMs":3695,"durationMs":3414,"videoCount":4}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"video_extract","status":"checkpoint","elapsedMs":3697,"message":"frames resolved","videoCount":4,"extractedVideoCount":4,"totalFramesExtracted":1084,"maxFramesPerVideo":271,"avgFramesPerExtractedVideo":271,"vfrPreflightCount":0,"vfrPreflightMs":0,"cacheHits":0,"cacheMisses":4,"transientRetries":0,"minVideoFrameCoverageRatio":1,"authoredTimedClipCount":6}
+[INFO] [Render] No HDR sources detected — rendering SDR {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"hdr_detection","status":"checkpoint","elapsedMs":3698,"message":"resolved","requestedHdrMode":"auto","effectiveHdr":"sdr","nativeHdrVideoCount":0,"nativeHdrImageCount":0}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"audio_process","status":"start","elapsedMs":3698,"audioCount":0}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"audio_process","status":"end","elapsedMs":3698,"durationMs":0,"audioCount":0}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"file_server","status":"start","elapsedMs":3698,"reused":false}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"file_server","status":"end","elapsedMs":3701,"durationMs":3}
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"capture_calibration","status":"start","elapsedMs":4966,"stagePhase":"calibrating","forceScreenshot":true,"totalFrames":540,"framesCompleted":0,"captureMode":"screenshot","captureOperation":"captureScreenshot"}
+[INFO] [Render] Calibration config {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","protocolTimeout":30000,"parentProtocolTimeout":300000,"forceScreenshot":true,"totalFrames":540}
+[INFO] Launching browser for capture calibration... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Initializing calibration session... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Calibration session ready, capturing test frames... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Calibration: capturing test frame 1/5... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Calibration: capturing test frame 2/5... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Calibration: capturing test frame 3/5... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Calibration: capturing test frame 4/5... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Calibration: capturing test frame 5/5... {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] Calibration complete, estimated cost: 288ms/frame (p95) {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"capture_calibration","status":"end","elapsedMs":7387,"durationMs":2420,"stagePhase":"calibrating","forceScreenshot":true,"totalFrames":540,"framesCompleted":0,"captureMode":"screenshot","captureOperation":"captureScreenshot"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"capture_calibration","status":"checkpoint","elapsedMs":7387,"message":"resolved","forceScreenshot":true,"multiplier":1,"p95Ms":288}
+[WARN] [Render] 16 capture workers may exceed this process's V8 heap (limit 4144MB supports ~4). If the render dies with "JavaScript heap out of memory", raise the heap (NODE_OPTIONS=--max-old-space-size=8192) or pass --workers 4. {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","heapLimitMb":4144,"heapBasedWorkers":4}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"worker_resolution","status":"checkpoint","elapsedMs":7404,"message":"resolved","workerCount":16}
+[INFO] streaming-encode gate {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","enabled":false,"configFlag":true,"outputFormat":"mp4","workerCount":16,"durationSeconds":18,"maxDurationSeconds":240}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"capture_strategy","status":"checkpoint","elapsedMs":7405,"message":"resolved","workerCount":16,"forceScreenshot":true,"captureBeyondViewport":true,"useStreamingEncode":false,"useLayeredComposite":false,"usePageSideCompositing":false,"hasHdrContent":false,"hasShaderTransitions":false,"isPngSequence":false}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"capture_disk","status":"start","elapsedMs":7405,"stagePhase":"capturing","needsAlpha":false,"workerCount":16,"forceScreenshot":true,"totalFrames":540,"framesCompleted":0,"captureMode":"screenshot","captureOperation":"captureScreenshot"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"capture_disk","status":"end","elapsedMs":31928,"durationMs":24523,"stagePhase":"capturing","needsAlpha":false,"workerCount":16,"forceScreenshot":true,"totalFrames":540,"framesCompleted":540,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"encode","status":"start","elapsedMs":31928,"stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":16,"forceScreenshot":true,"totalFrames":540,"framesCompleted":540,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"encode","status":"end","elapsedMs":37562,"durationMs":5634,"stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":16,"forceScreenshot":true,"totalFrames":540,"framesCompleted":540,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"assemble","status":"start","elapsedMs":37563,"stagePhase":"capturing","hasAudio":false,"workerCount":16,"forceScreenshot":true,"totalFrames":540,"framesCompleted":540,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"assemble","status":"end","elapsedMs":37692,"durationMs":129,"stagePhase":"capturing","hasAudio":false,"workerCount":16,"forceScreenshot":true,"totalFrames":540,"framesCompleted":540,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"c45af231-3637-4a46-af71-70b32ca6a0a5","phase":"pipeline","status":"checkpoint","elapsedMs":37745,"message":"artifact validated","totalElapsedMs":37693}
+

@@ -1,0 +1,64 @@
+project: 临床试验数据采集SOP及交付物模板
+request_id: 20261130-data-collection-sop
+created: 2026-11-30
+status: completed
+
+deliverables:
+  total: 14
+  sop: 1
+  templates: 12
+  index: 1
+
+stages:
+  stage1:
+    status: completed
+    drafts: 13
+    note: SOP草稿1份 + 12份角色交付物模板（gen_templates.py 参数化生成）
+  stage2:
+    status: completed
+    html: 13
+    note: 配置驱动 build_html.py 批量排版；SOP 注入 base64 内嵌流程图（图4-1）
+  stage3:
+    status: completed
+    docx: 13
+    note: convert_all.py 长超时批量转换；索引另转，共14份
+  delivery:
+    status: completed
+    dir: 交付/
+    note: 01-DataCollection-SOP(1) + 02-DataCollection-交付物(12) + 总索引(1)
+
+flowchart:
+  image: working/flow_dc_crop.png
+  source: working/gen_flowcharts.py
+  size: 3000x3896
+  embedded: true
+  caption: 图 4-1 临床试验数据采集流程泳道图（角色 × 步骤，含锁库放行决策）
+  steps: 11
+  swimlanes: 7
+  decision: 锁库放行判定（质疑清零/编码完成/关键SDV关闭/缺失确认）
+
+verification:
+  xml_ok: 13/13
+  sections: 3
+  toc_field: true
+  page_field: true
+  ivrs_residual: 0
+  sop_tables: 20
+  sop_embedded_media: 1
+  template_tables: 4-5
+  fill_slots_range: 50-163
+
+scripts:
+  - config.py        # 13份文档元数据
+  - gen_templates.py # 12份模板Markdown参数化生成
+  - build_html.py    # 配置驱动批量排版（复用render_base）
+  - gen_flowcharts.py# 数据采集流程图HTML生成
+  - crop_png.py      # 纯标准库PNG底部空白裁剪
+  - inject_flow.py   # base64流程图注入SOP第四章
+  - convert_all.py   # 长超时批量转DOCX
+  - verify_all.py    # 批量只读核验
+
+notes:
+  - 标题含斜杠（CRF/eCRF 设计审核表）会被当路径分隔符，交付文件名用 CRF-eCRF 替代，文档内部标题保留原样。
+  - 指标口径引用《DM数据质量指标与月会分层报告清单》与项目DMP，交付物内不自行改写。
+  - 具体阈值（SDV覆盖率/质疑时限/录入周期）须写入项目DMP/SOP后生效。

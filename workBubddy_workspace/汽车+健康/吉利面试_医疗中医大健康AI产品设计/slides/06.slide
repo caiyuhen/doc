@@ -1,0 +1,42 @@
+const forms = [
+  { t: '车端', w: 270, c: '#0B3C8C', items: ['DMS 疲劳/情绪识别', '方向盘/座椅接触体征', '语音 HMI 与座舱干预', '安全判定锁端侧'] },
+  { t: '场站', w: 270, c: '#168A9C', items: ['充电等待健康驿站', '血压/血氧触摸复测', '中医问答与香氛', '站点资质与急停联动'] },
+  { t: '边缘', w: 230, c: '#2E6FB7', items: ['充电即同步窗口', 'QoS 分级传输', '断点续传', '本地缓存模型'] },
+  { t: '云端', w: 250, c: '#1F2933', items: ['健康档案与报告', 'RAG 知识库', '长尾问答与再训练', 'B 端脱敏看板'] },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>01 / 产品形态</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>产品形态与核心功能</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'stretch', gap: 0 }}>
+        {forms.map((f, i) => (
+          <Box key={i} style={{ flexDirection: 'row', alignItems: 'stretch' }}>
+            <Box style={{ width: f.w, height: 350, background: f.c, padding: 22, justifyContent: 'space-between' }}>
+              <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#FFFFFF' }}>{f.t}</Text>
+              <Box style={{ gap: 14 }}>
+                {f.items.map((it, j) => (
+                  <Text key={j} style={{ fontSize: 16, color: '#EAF0F8', lineHeight: 1.4 }}>· {it}</Text>
+                ))}
+              </Box>
+            </Box>
+            {i < forms.length - 1 ? (
+              <Box style={{ width: 36, justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: 26, color: '#9DB1C8' }}>→</Text>
+              </Box>
+            ) : null}
+          </Box>
+        ))}
+      </Box>
+      <Text style={{ fontSize: 16, color: '#5B6B7B', marginTop: 22, lineHeight: 1.5 }}>核心闭环：车端发现异常 → 场站完成复测与服务 → 边缘在充电窗口同步 → 云端生成报告与转诊建议，全程提示—确认—记录—留痕。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>06 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

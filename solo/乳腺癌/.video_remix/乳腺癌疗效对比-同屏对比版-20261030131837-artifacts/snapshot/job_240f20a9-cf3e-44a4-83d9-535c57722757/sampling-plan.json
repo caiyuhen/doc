@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "duration": 18.0,
+  "count": 7,
+  "csv": "0.5,4.75,5.4,9,12.96,13.25,17.5",
+  "times": [
+    {
+      "t": 0.5,
+      "kind": "even",
+      "detail": "等距兜底采样点",
+      "sampleId": "sample-001",
+      "file": "snapshots/frame-00-at-0.5s.png"
+    },
+    {
+      "t": 4.75,
+      "kind": "even",
+      "detail": "等距兜底采样点",
+      "sampleId": "sample-002",
+      "file": "snapshots/frame-01-at-4.75s.png"
+    },
+    {
+      "t": 5.4,
+      "kind": "entry",
+      "detail": "S01 的入场后状态（与 hold 成对，仅作视觉审查线索）",
+      "clipId": "S01",
+      "sampleId": "sample-003",
+      "file": "snapshots/frame-02-at-5.4s.png"
+    },
+    {
+      "t": 9.0,
+      "kind": "even",
+      "detail": "等距兜底采样点",
+      "sampleId": "sample-004",
+      "file": "snapshots/frame-03-at-9s.png"
+    },
+    {
+      "t": 12.96,
+      "kind": "hold",
+      "detail": "S01 的 72% 处（揭示应已落位）",
+      "clipId": "S01",
+      "sampleId": "sample-005",
+      "file": "snapshots/frame-04-at-12.96s.png"
+    },
+    {
+      "t": 13.25,
+      "kind": "even",
+      "detail": "等距兜底采样点",
+      "sampleId": "sample-006",
+      "file": "snapshots/frame-05-at-13.25s.png"
+    },
+    {
+      "t": 17.5,
+      "kind": "even",
+      "detail": "等距兜底采样点",
+      "sampleId": "sample-007",
+      "file": "snapshots/frame-06-at-17.5s.png"
+    }
+  ],
+  "coverage": {
+    "sceneCount": 1,
+    "pairedSceneCount": 1,
+    "pairedSceneIds": [
+      "S01"
+    ],
+    "unpairedSceneIds": [],
+    "sampledTransitions": 0,
+    "totalTransitions": 0
+  },
+  "clips": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "duration": 18.0,
+      "end": 18.0,
+      "track": 1
+    }
+  ],
+  "transitions": [],
+  "storyboard": "D:\\d\\solo\\乳腺癌\\.video_remix\\乳腺癌疗效对比-同屏对比版-20261030131837\\STORYBOARD.md",
+  "declaredTransitions": 0,
+  "warnings": [],
+  "source": "snapshot_times.py",
+  "fileBinding": {
+    "bound": 7,
+    "requested": 7,
+    "complete": true
+  }
+}

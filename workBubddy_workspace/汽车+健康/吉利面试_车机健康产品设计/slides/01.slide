@@ -1,0 +1,25 @@
+<Slide style={{ width: '1280px', height: '720px', padding: 0, background: '#071E46', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei', position: 'relative' }}>
+  <Box style={{ position: 'absolute', right: -40, top: 40, width: 620, height: 620, opacity: 0.9 }}>
+    <svg width={620} height={620} viewBox='0 0 620 620'>
+      <circle cx='360' cy='310' r='230' fill='none' stroke='#2E6FB7' strokeWidth='2' opacity='0.55' />
+      <circle cx='360' cy='310' r='170' fill='none' stroke='#168A9C' strokeWidth='2' opacity='0.45' />
+      <rect x='250' y='210' width='260' height='150' rx='14' fill='none' stroke='#8FB3E8' strokeWidth='3' opacity='0.8' />
+      <path d='M275 250 L410 250 M275 285 L360 285 M275 320 L390 320' stroke='#8FB3E8' strokeWidth='3' opacity='0.55' />
+      <path d='M150 430 C220 430 240 360 310 360 C380 360 400 430 470 430 C510 430 530 405 570 405' fill='none' stroke='#168A9C' strokeWidth='3' opacity='0.7' />
+      <circle cx='360' cy='310' r='9' fill='#E8B46A' opacity='0.9' />
+      <circle cx='310' cy='360' r='7' fill='#E8B46A' />
+    </svg>
+  </Box>
+  <Box style={{ position: 'relative', zIndex: 1, width: 780, height: '100%', padding: 60, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 16, color: '#8FB3E8', letterSpacing: 2, marginBottom: 26 }}>GEELY × HEALTH · INTERVIEW DECK</Text>
+    <Text style={{ fontSize: 46, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.18 }}>医疗 + 中医 + 大健康 + AI</Text>
+    <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#E8B46A', lineHeight: 1.18, marginTop: 6 }}>+ 吉利汽车</Text>
+    <Text style={{ fontSize: 26, color: '#D6E4F7', marginTop: 18 }}>产品设计提案 · 车机座舱版</Text>
+    <Box style={{ width: 80, height: 2, background: '#2E6FB7', marginTop: 30, marginBottom: 22 }} />
+    <Text style={{ fontSize: 21, color: '#AFC8E8', lineHeight: 1.5 }}>座舱即健康空间——把车机变成随车移动的健康管家</Text>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: 64, width: 660 }}>
+      <Text style={{ fontSize: 18, color: '#C9D9EF' }}>面试汇报｜蔡宇衡</Text>
+      <Text style={{ fontSize: 16, color: '#8FB3E8' }}>2026.12</Text>
+    </Box>
+  </Box>
+</Slide>

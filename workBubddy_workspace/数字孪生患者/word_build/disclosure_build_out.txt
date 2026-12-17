@@ -1,0 +1,47 @@
+pandoc rc=3221226505 size=45789
+attach_page_breaks_inserted=2
+toc_items=17
+  - 交底要点摘要 | subs: 0
+  - 一、基本信息 | subs: 0
+  - 二、技术领域 | subs: 0
+  - 三、背景技术 | subs: 3
+  - 四、发明目的 | subs: 0
+  - 五、技术方案 | subs: 8
+  - 六、有益效果 | subs: 0
+  - 七、附图说明 | subs: 0
+  - 八、具体实施方式 | subs: 2
+  - 九、关键点及欲保护点（发明人建议） | subs: 0
+  - 十、术语与缩略语 | subs: 0
+  - 十一、发明人注记 | subs: 0
+  - 十二、创造性支撑与效果验证（发明人理解） | subs: 4
+  - 十三、数据安全与隐私合规 | subs: 0
+  - 十四、专利查新建议（发明人建议方向） | subs: 0
+  - 附件一、权利要求书建议稿（供专利代理人参考，非发明人定稿） | subs: 0
+  - 附件二、说明书摘要草稿（供专利代理人参考） | subs: 0
+zip_ok                   True
+xml_bad_parts            []
+heading1                 1
+heading2                 17
+heading3                 17
+tables                   16
+table_borders            16
+table_header_shd         55
+attach_page_breaks       2
+footer_ref               True
+no_header                True
+a4_margin                True
+body_font                True
+h2_blue                  True
+cover_present            True
+toc_present              True
+declaration              True
+toc_items                17
+toc_subs                 17
+docx_text_chars          25957
+md_chars                 26645
+verbatim_checked         30
+verbatim_lost            []
+residue                  []
+missing_keys             ['第25条']
+claim1_inner_breaks      0
+OUTPUT D:/d/workBubddy_workspace/数字孪生患者\数字孪生患者_技术交底书_发明人版.docx

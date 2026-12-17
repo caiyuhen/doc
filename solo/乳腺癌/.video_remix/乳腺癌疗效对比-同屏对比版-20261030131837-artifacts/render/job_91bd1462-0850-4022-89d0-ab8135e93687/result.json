@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "operation": "render",
+  "stage": "completed",
+  "startedAt": "2026-10-30T06:01:39.604Z",
+  "project": {
+    "root": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/workspace",
+    "fileCount": 14,
+    "totalBytes": 49651631
+  },
+  "commands": [
+    {
+      "command": "/opt/hf-worker/node_modules/.bin/hyperframes",
+      "args": [
+        "check"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "durationMs": 14975
+    },
+    {
+      "command": "/opt/hf-worker/node_modules/.bin/hyperframes",
+      "args": [
+        "render",
+        "--quality",
+        "high",
+        "--fps",
+        "30",
+        "--output",
+        "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/final.mp4"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "durationMs": 39402
+    }
+  ],
+  "artifacts": {
+    "checkLog": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/check.log",
+    "checkReport": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/check-report.json",
+    "video": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/final.mp4",
+    "renderLog": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/render.log",
+    "mediaInfo": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/media-info.json",
+    "ffprobeLog": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/ffprobe.log",
+    "result": "/work/jobs/job_91bd1462-0850-4022-89d0-ab8135e93687/artifacts/result.json"
+  },
+  "finishedAt": "2026-10-30T06:02:34.578Z",
+  "durationMs": 54974,
+  "environment": {
+    "containerized": true,
+    "evidence": {
+      "dockerEnvFile": false,
+      "cgroupHint": true,
+      "hostArtifactsDir": false
+    },
+    "hostname": "dumate-hyperframes-server-54d594cdbb-7zvq2",
+    "platform": "linux/x64",
+    "nodeVersion": "v22.23.2",
+    "user": "node(1000)",
+    "memoryLimitBytes": 252329328640
+  }
+}

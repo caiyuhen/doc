@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#237584', marginTop: 4 }}>04　关键注意事项</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>CRC 六条红线：协调事务可以快，记录底线不能破</Text>
+  <Box style={{ width: 1160, height: 1, background: '#237584', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 26, gap: 18, alignItems: 'stretch' }}>
+    {[
+      ['01', '知情同意', '由 PI 本人签署，时间早于任何筛选与试验操作；版本为现行批准版，不代签、不补签。'],
+      ['02', '不越权', '不代替 PI 作入排判定、不作医疗判断；医嘱与医学结论必须由研究者签署。'],
+      ['03', '真实同步', '源数据同步录入，不事后补记；缺失单列，不按“无”、不按“正常”填写。'],
+      ['04', '盲态保持', '不向申办方/统计透露治疗分组；揭盲信息与盲态数据严格隔离。'],
+      ['05', '隐私与授权', '受试者个人信息最小必要使用；仅在授权范围内操作系统与文件。'],
+      ['06', '实时归档', '签署件当日入 ISF，版本正确；撤权及时，不留过期授权在系统中。'],
+    ].map((it, i) => (
+      <Box key={i} style={{ flex: 1, flexDirection: 'column', gap: 12 }}>
+        <Box style={{ background: i < 2 ? '#237584' : '#F4F7FB', border: i < 2 ? 'none' : '1px solid #E0E3E6', borderRadius: 6, padding: 16, height: 118, justifyContent: 'space-between' }}>
+          <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 26, fontWeight: 'bold', color: i < 2 ? '#FFFFFF' : '#237584' }}>{it[0]}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 18, fontWeight: 'bold', color: i < 2 ? '#FFFFFF' : '#253649' }}>{it[1]}</Text>
+        </Box>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#3B4A5B', lineHeight: 1.5, padding: '0 4px' }}>{it[2]}</Text>
+      </Box>
+    ))}
+  </Box>
+
+  <Box style={{ marginTop: 26, background: '#141E28', borderRadius: 6, padding: '16px 24px', flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+    <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#8FB0D6' }}>一句话</Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 18, color: '#FFFFFF', lineHeight: 1.45, flex: 1 }}>
+      CRC 的价值在于“把事协调到位且留下痕迹”——凡是需要签名与医学判断的动作，都不是 CRC 的权限。
+    </Text>
+  </Box>
+</Slide>

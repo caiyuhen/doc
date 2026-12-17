@@ -1,0 +1,101 @@
+<Slide style={{
+    width: 1280,
+    height: 720,
+    padding: 60,
+    background: '#F5F8FA',
+    flexDirection: 'column',
+    fontFamily: '微软雅黑',
+}}>
+    <Box style={{ height: 112, flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#12263A', lineHeight: 1.2, fontFamily: '微软雅黑' }}>管理越管越好，靠的是一个闭环</Text>
+        <Box style={{ width: 1160, height: 1, background: '#DBE4EA' }} />
+        <Text style={{ fontSize: 18, color: '#6B8296', lineHeight: 1.4, fontFamily: '微软雅黑' }}>计划 · 任务 · 随访 · 评估 · 迭代，覆盖院前—院中—院后</Text>
+    </Box>
+    <Box style={{ height: 444, flexDirection: 'column', gap: 12 }}>
+        <Box style={{ height: 190, flexDirection: 'row' }}>
+            <Box style={{ width: 218, height: 190, padding: 16, borderRadius: 8, background: '#FFFFFF', border: '1px solid #C9E6E1', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E9C8E', lineHeight: 1.3, fontFamily: '微软雅黑' }}>01</Text>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>计划</Text>
+                <Text style={{ fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>LLM 生成，人工确认</Text>
+            </Box>
+            <Box style={{ width: 15, height: 190, alignItems: 'center', justifyContent: 'center' }}>
+                <svg width={15} height={20} viewBox='0 0 15 20'>
+                    <path d='M2 10H11M8 6L12 10L8 14' fill='none' stroke='#0E9C8E' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' />
+                </svg>
+            </Box>
+            <Box style={{ width: 218, height: 190, padding: 16, borderRadius: 8, background: '#FFFFFF', border: '1px solid #C9E6E1', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E9C8E', lineHeight: 1.3, fontFamily: '微软雅黑' }}>02</Text>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>任务</Text>
+                <Text style={{ fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>双通道执行与追踪</Text>
+            </Box>
+            <Box style={{ width: 15, height: 190, alignItems: 'center', justifyContent: 'center' }}>
+                <svg width={15} height={20} viewBox='0 0 15 20'>
+                    <path d='M2 10H11M8 6L12 10L8 14' fill='none' stroke='#0E9C8E' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' />
+                </svg>
+            </Box>
+            <Box style={{ width: 218, height: 190, padding: 16, borderRadius: 8, background: '#FFFFFF', border: '1px solid #C9E6E1', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E9C8E', lineHeight: 1.3, fontFamily: '微软雅黑' }}>03</Text>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>随访</Text>
+                <Text style={{ fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>主动 + 被动采集</Text>
+            </Box>
+            <Box style={{ width: 15, height: 190, alignItems: 'center', justifyContent: 'center' }}>
+                <svg width={15} height={20} viewBox='0 0 15 20'>
+                    <path d='M2 10H11M8 6L12 10L8 14' fill='none' stroke='#0E9C8E' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' />
+                </svg>
+            </Box>
+            <Box style={{ width: 218, height: 190, padding: 16, borderRadius: 8, background: '#FFFFFF', border: '1px solid #C9E6E1', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0E9C8E', lineHeight: 1.3, fontFamily: '微软雅黑' }}>04</Text>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#12263A', lineHeight: 1.3, fontFamily: '微软雅黑' }}>评估</Text>
+                <Text style={{ fontSize: 18, color: '#3E5468', lineHeight: 1.5, fontFamily: '微软雅黑' }}>七维评估与归因</Text>
+            </Box>
+            <Box style={{ width: 15, height: 190, alignItems: 'center', justifyContent: 'center' }}>
+                <svg width={15} height={20} viewBox='0 0 15 20'>
+                    <path d='M2 10H11M8 6L12 10L8 14' fill='none' stroke='#0E9C8E' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' />
+                </svg>
+            </Box>
+            <Box style={{ width: 218, height: 190, padding: 16, borderRadius: 8, background: '#0E3350', border: '1px solid #2DD4BF', flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>05</Text>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>迭代</Text>
+                <Text style={{ fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>不佳则重生成计划</Text>
+            </Box>
+        </Box>
+        <Box style={{ height: 50 }}>
+            <svg width={1160} height={50} viewBox='0 0 1160 50'>
+                <path d='M1041 2V26Q1041 40 1025 40H125Q109 40 109 26V12' fill='none' stroke='#0E9C8E' strokeWidth='2' strokeLinecap='round' />
+                <path d='M101 22L109 8L117 22' fill='none' stroke='#0E9C8E' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' />
+            </svg>
+        </Box>
+        <Box style={{ height: 180, borderRadius: 8, background: '#082238', flexDirection: 'row', gap: 32, padding: 20, alignItems: 'center' }}>
+            <Box style={{ width: 580, flexDirection: 'column', gap: 12 }}>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>闭环如何自我修正</Text>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>评估不佳时由 LLM 重新生成管理计划，<br />进入新一轮「计划—任务—随访—评估」循环</Text>
+            </Box>
+            <Box style={{ width: 508, flexDirection: 'column', gap: 12, justifyContent: 'center' }}>
+                <Box style={{ flexDirection: 'row', gap: 16 }}>
+                    <Box style={{ width: 246, flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+                        <Text style={{ width: 56, fontSize: 36, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.2, fontFamily: '微软雅黑' }}>3</Text>
+                        <Text style={{ width: 178, fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>类数据源</Text>
+                    </Box>
+                    <Box style={{ width: 246, flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+                        <Text style={{ width: 56, fontSize: 36, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.2, fontFamily: '微软雅黑' }}>2</Text>
+                        <Text style={{ width: 178, fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>项 AI 能力（OCR + NLP）</Text>
+                    </Box>
+                </Box>
+                <Box style={{ flexDirection: 'row', gap: 16 }}>
+                    <Box style={{ width: 246, flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+                        <Text style={{ width: 56, fontSize: 36, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.2, fontFamily: '微软雅黑' }}>7</Text>
+                        <Text style={{ width: 178, fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>维综合评估</Text>
+                    </Box>
+                    <Box style={{ width: 246, flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+                        <Text style={{ width: 56, fontSize: 36, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.2, fontFamily: '微软雅黑' }}>2</Text>
+                        <Text style={{ width: 178, fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>级预警（一般 / 危重）</Text>
+                    </Box>
+                </Box>
+            </Box>
+        </Box>
+    </Box>
+    <Box style={{ height: 24, marginTop: 20, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#6B8296', lineHeight: 1.4, fontFamily: '微软雅黑' }}>03 / 全病程闭环 · 持续改善患者依从性与疾病预后，降低再入院率</Text>
+        <Text style={{ fontSize: 14, color: '#6B8296', lineHeight: 1.4, fontFamily: '微软雅黑' }}>04 / 05</Text>
+    </Box>
+</Slide>

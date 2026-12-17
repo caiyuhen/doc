@@ -1,0 +1,70 @@
+request_id: "20261109-project-archive-package-tpl"
+created_at: 2026-11-09T15:10:00+08:00
+entry_type: full_pipeline
+chain: [S1, S2, S3]
+current_stage: 3
+user_intent_length: 27
+genre: archive-package-specification
+topic: "项目文档管理 / 完整电子文档归档包（模板，元层交付与移交层文件）"
+output_docx_path: "D:\\d\\workBubddy_workspace\\CRO\\output\\20261109-project-archive-package-tpl\\stage3\\项目完整电子文档归档包模板.docx"
+output_docx_user_specified: false
+stages:
+  stage_1:
+    status: completed
+    started_at: 2026-11-09T15:10:00+08:00
+    completed_at: 2026-11-09T15:13:00+08:00
+    executor: role-switch / doc-writer
+    expert: general-writer
+    output_path: "stage1/final_draft.md"
+    output_format: md
+    summary: "元层第三份，交付/移交/封存层。与第十二份《受控文件清单》（状态台账）、第十三份《版本规则说明》（规则口径）严格分工：本份把分散文件实体集结成可移交、可校验、可长期读取、可复现的归档包，是总控与移交凭证，不复制实体内容、不登记日常版本状态。1.2 六者边界表明确「本文件不是压缩包」，只压缩不校验视为未完成；1.3 明确归档对象为已签署实例而非空白模板族。10 章正文 + 4 附录：1.x 归档包控制（1.4 生效十项判定唯一口径、1.3 触发码 A1-A7 / 范围码 PLN~EX-4、1.5 关键字段禁止划线更正与倒签）/ 2.x 12 类依据（条款号留填写位）、RACI 8 角色、2.3 八项权限互斥（打包≠校验、封存≠解封、移交≠接收）、复核周期、2.5 保存期限取最长者与四类冻结销毁情形 / 3.x D-00~D-14 十五个顶层目录码、3.2 命名规范与禁用字符、3.3 逐目录应有/实有登记（空目录数与散放文件数须为 0）、3.4 元数据 15 项必填、3.5 格式白名单与禁止项（PDF/A/TIFF/CSV/XML、禁专有格式作唯一件、禁个人信息） / 4.x 核心：4.1 清单—实体—目录三方闭合（N-1~N-6 六条可复算算式，禁止调平、按缺失报告）、4.2 逐文件 manifest 主表（14 列，含 SHA-256、字节数、模板编号+版本）、4.3 SHA-256 生成规则（禁 MD5/CRC32 单用、manifest 自身哈希）、4.4 T1/T2/T3 三次独立校验一致率须 100%、4.5 缺口/多余/重复/排除登记、4.6 版本与签署完整性核对 / 5.x 可读性与独立性验证（洁净环境、关键文件 100% 全检）、5.2 脱敏、5.3 安全扫描、5.4 格式迁移与长期可读性（原件与派生件并存、重新校验升包版本）、5.5 Part 11 系统验证/审计追踪全期间导出/电子签名可验证、5.6 全检与抽样范围 / 6.x 介质份数与 3-2-1 备份、6.2 写入后读回校验与恢复演练、6.4 加密密钥双人托管与权限回收、6.5 传输交接 / 7.x 封存时点与冻结基线、**7.1 封存哈希锁**（manifest 聚合值证明封存后未改动）、7.2 九项封存后禁止、7.3 再开启触发码 R1-R7 与九步重新封存、7.4 登记表、7.5 台账同步 / 8.x 移交说明与 7 类随附文件、8.2 接收方四级判定 AC-1~AC-4（AC-2/3 不得视同接收）、8.3 差异调查与偏差、8.4 eTMF Zone 定位、8.5 复检迁移与销毁边界（本包不授权销毁）/ 9.x 28 项完整核查、NC-1~NC-9 常见不符合项、9.3 偏差 CAPA 有效性、9.4 例外（不得豁免 1.4 第 4/5/6/9 项）、9.5 与监查稽查及前序台账联动 / 10.x 归档包摘要与禁止表述、10.2 遗留限制、10.3 五级签署与七日期时序、10.4 分发（研究中心不分发）与更正、10.5 三句适用边界；附录 A 代码速查 + 九条必闭合算式 + 三条红线 + A.4 迎检定位路径、B 28 项自查、C 术语（eTMF/Manifest/WORM/PDF-A/3-2-1/OCR 等）、D 三句声明 + **14 类跨文件引用索引**"
+    fallback: false
+    fallback_reason: null
+  stage_2:
+    status: completed
+    started_at: 2026-11-09T15:13:00+08:00
+    completed_at: 2026-11-09T15:14:00+08:00
+    executor: role-switch / doc-formatter
+    route: html
+    html_sub: template
+    output_path: "stage2/formatted-项目完整电子文档归档包模板.html"
+    output_format: html
+    skills_invoked: [design-token, doc-typeset, html-review]
+    design_tokens_path: "stage2/design_tokens.json"
+    enhancements: ["wide-table adaptive font: >=8 cols -> 8.5pt, >=6 cols -> 9pt", "verify regex fixed in patch", "cover note: hash-recomputable + no real signature", "HTML 704 KB"]
+    fallback: false
+    fallback_reason: null
+  stage_3:
+    status: completed
+    started_at: 2026-11-09T15:14:00+08:00
+    completed_at: 2026-11-09T15:15:00+08:00
+    executor: role-switch / doc-converter
+    input_format: html
+    output_path: "stage3/项目完整电子文档归档包模板.docx"
+    skill_used: [html-to-doc]
+    present_files_opened: true
+    note: "HTML 721025 字节，沿用 working/convert_long.py 长超时驱动（tools/call 300s），一次转换成功 success:true / aigc_tag:true，未触发 30s 超时。未改官方脚本。"
+    fallback: false
+    fallback_reason: null
+consistency_check:
+  output_files_exist: true
+  stage_chain_complete: true
+  last_checked_at: 2026-11-09T15:15:00+08:00
+  verified:
+    tables: 89
+    sections: 3
+    h1_chapters: 14
+    h2_sections: 58
+    page_field: true
+    update_fields: true
+    toc_field: true
+    cover_title: true
+    key_sections_all_present: true
+    xml_wellformed: true
+    text_chars: 26154
+    fill_slots: 1238
+    wide_table_font_cells: { "8.5pt": 589, "9pt": 822, "10pt": 1770 }
+    source_table_rows: 694
+    source_lines: 1051
+    document_tail_intact: true
+  errors: []

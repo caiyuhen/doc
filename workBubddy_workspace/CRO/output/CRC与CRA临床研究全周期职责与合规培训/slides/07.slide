@@ -1,0 +1,43 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>02　全周期职责与产出物 · 阶段一</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>立项启动：把“能不能开”核清楚，把启动证据留齐全</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 28, gap: 24, alignItems: 'stretch' }}>
+    <Box style={{ width: 300, background: '#141E28', borderRadius: 6, padding: 26, justifyContent: 'space-between' }}>
+      <Box>
+        <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 56, fontWeight: 'bold', color: '#FFFFFF' }}>SSU</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 20, color: '#A1C6EA', marginTop: 8 }}>Study Start-Up</Text>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#B5C4DF', marginTop: 16, lineHeight: 1.5 }}>从中心筛选到启动放行，横跨机构立项、伦理、合同、遗传办与 SIV。</Text>
+      </Box>
+      <Box style={{ marginTop: 20, borderTop: '1px solid #425C86', paddingTop: 16 }}>
+        <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#8FB0D6', lineHeight: 1.6 }}>放行条件：伦理批件 · 合同签署 · 遗传办批件 · 首款到账 · 人员授权齐备，缺一不得入组。</Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 14 }}>
+      {[
+        { role: 'CRC', c: '#237584', t: '机构 / 伦理 / 合同事务', d: '协助资质收集与签章、伦理递交与跟进、CRC 协议确认，回执与批件实时归档 ISF。', o: '伦理递交资料核对清单（A-SSU-03）' },
+        { role: 'CRA', c: '#5A7CB7', t: '调研 / 核查 / 启动访谈', d: '中心可行性调研、启动前准备核查、主持 SIV、确认设备与人员资质、关闭遗留项。', o: '可行性调研表 / 启动前核查表 / SIV 执行核查表（A-SSU-01·06·07）' },
+        { role: '共同', c: '#171F2E', t: '授权与培训留痕', d: '授权表、培训签到与记录须在 SIV 当场完成并签署，禁止事后倒签或代签。', o: '人员授权表 · 培训签到/记录 · 里程碑台账' },
+      ].map((it, i) => (
+        <Box key={i} style={{ border: '1px solid #E0E3E6', borderRadius: 6, padding: '14px 18px', flexDirection: 'row', gap: 16, alignItems: 'flex-start' }}>
+          <Box style={{ width: 62, height: 30, background: it.c, borderRadius: 4, justifyContent: 'center', alignItems: 'center' }}>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, fontWeight: 'bold', color: '#FFFFFF' }}>{it.role}</Text>
+          </Box>
+          <Box style={{ flex: 1 }}>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 19, fontWeight: 'bold', color: '#253649' }}>{it.t}</Text>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#3B4A5B', marginTop: 5, lineHeight: 1.4 }}>{it.d}</Text>
+            <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: it.c, marginTop: 7 }}>产出物 → {it.o}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+
+  <Box style={{ marginTop: 22, background: '#E8ECEF', borderRadius: 6, padding: '14px 24px' }}>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#253649', lineHeight: 1.45 }}>
+      <span style={{ fontWeight: 'bold', color: '#5A7CB7' }}>注意事项：</span>伦理批件与签署版合同先于任何受试者筛选；授权/培训记录与 SIV 核查表互引；遗传办按现行路径申报并留存凭证。
+    </Text>
+  </Box>
+</Slide>

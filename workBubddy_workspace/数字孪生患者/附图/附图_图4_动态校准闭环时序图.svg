@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14.00cm" height="7.92cm" viewBox="0 0 1820 1030">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,1 L10,5 L0.5,9 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="1820" height="1030" fill="#ffffff"/>
+<rect x="28.0" y="56.0" width="304.0" height="108.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="180.0" y="103.5" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">院外设备 / 随访</text>
+<text x="180.0" y="130.5" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">113 / 114</text>
+<line x1="180.0" y1="164.0" x2="180.0" y2="960.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,7"/>
+<rect x="388.0" y="56.0" width="304.0" height="108.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="540.0" y="103.5" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">152</text>
+<text x="540.0" y="130.5" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">参数辨识器</text>
+<line x1="540.0" y1="164.0" x2="540.0" y2="960.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,7"/>
+<rect x="748.0" y="56.0" width="304.0" height="108.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="900.0" y="90.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">140</text>
+<text x="900.0" y="117.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">数字孪生体构建模块</text>
+<text x="900.0" y="144.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">（144 状态更新器）</text>
+<line x1="900.0" y1="164.0" x2="900.0" y2="960.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,7"/>
+<rect x="1108.0" y="56.0" width="304.0" height="108.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1260.0" y="103.5" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">153</text>
+<text x="1260.0" y="130.5" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">反馈推送单元</text>
+<line x1="1260.0" y1="164.0" x2="1260.0" y2="960.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,7"/>
+<rect x="1468.0" y="56.0" width="304.0" height="108.0" rx="3.0" fill="none" stroke="#000" stroke-width="2.4"/>
+<text x="1620.0" y="117.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">临床 / 科研终端</text>
+<line x1="1620.0" y1="164.0" x2="1620.0" y2="960.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,7"/>
+<line x1="180.0" y1="250.0" x2="540.0" y2="250.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="360.0" y="234.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">① 院外数据经 151 回流通道上报</text>
+<line x1="540.0" y1="380.0" x2="900.0" y2="380.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="720.0" y="364.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">② 参数在线辨识与更新（142）</text>
+<line x1="900.0" y1="620.0" x2="1260.0" y2="620.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="1080.0" y="604.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">④ 预测结果（预后 / 不良反应概率）</text>
+<line x1="1260.0" y1="750.0" x2="1620.0" y2="750.0" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="1440.0" y="734.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">⑤ 预警与方案建议推送</text>
+<line x1="1620.0" y1="880.0" x2="540.0" y2="880.0" stroke="#000" stroke-width="2.5" stroke-dasharray="9,7" marker-end="url(#ar)"/>
+<rect x="842.6" y="847.6" width="474.8" height="24.8" rx="0.0" fill="#ffffff" stroke="#000" stroke-width="0.6"/>
+<text x="1080.0" y="864.0" font-family="SimSun,serif" font-size="21" text-anchor="middle" fill="#000">⑥ 临床 / 科研反馈（依从、方案调整、疗效结局）</text>
+<path d="M908,470 L1010,470 L1010,560 L916,560" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="1018.0" y="520.0" font-family="SimSun,serif" font-size="21" text-anchor="start" fill="#000">③ 状态推演（144）</text>
+<text x="60.0" y="1000.0" font-family="SimSun,serif" font-size="21" text-anchor="start" fill="#000">注：⑥ 为虚线，表示由终端的真实结局回流触发下一轮再校准，构成外环；①②③④⑤构成内环。</text>
+</svg>

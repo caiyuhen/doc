@@ -1,0 +1,121 @@
+{
+  "passed": false,
+  "score": 50,
+  "dimensions": {
+    "design_token_compliance": {
+      "passed": false,
+      "score": 20,
+      "issues": [
+        "[DT-02] style 中 font-size 使用了裸字号 \"13pt\"，请替换为 var(--fs-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"1em\"，请替换为 var(--spacing-*)",
+        "[DT-02] style 中 font-size 使用了裸字号 \"22pt\"，请替换为 var(--fs-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.8em\"，请替换为 var(--spacing-*)",
+        "[DT-02] style 中 font-size 使用了裸字号 \"13pt\"，请替换为 var(--fs-*)",
+        "[DT-03] style 中 padding 使用了裸间距 \"4px 12px\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.35em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 padding-left 使用了裸间距 \"1.6em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 margin-top 使用了裸间距 \"0.2em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.15em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.5em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 padding 使用了裸间距 \"0.6em 0.9em\"，请替换为 var(--spacing-*)",
+        "[DT-01] style 中 background 使用了裸色值 \"#ffffff\"，请替换为 var(--color-*)",
+        "[DT-02] style 中 font-size 使用了裸字号 \"9pt\"，请替换为 var(--fs-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.2em\"，请替换为 var(--spacing-*)",
+        "[DT-02] style 中 font-size 使用了裸字号 \"9pt\"，请替换为 var(--fs-*)",
+        "[DT-03] style 中 padding-bottom 使用了裸间距 \"0.3em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.25em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 padding-left 使用了裸间距 \"2em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 padding 使用了裸间距 \"6px 10px\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.3em\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 margin 使用了裸间距 \"0.5em 0  0\"，请替换为 var(--spacing-*)",
+        "[DT-03] style 中 padding 使用了裸间距 \"4px 7px\"，请替换为 var(--spacing-*)",
+        "[DT-04] style 中 font-family 直接指定字体族 \"\"宋体\", SimSun, \"Courier New\", monospace\"，请替换为 var(--ff-*)",
+        "[DT-02] style 中 font-size 使用了裸字号 \"9.5pt\"，请替换为 var(--fs-*)",
+        "[DT-03] style 中 padding 使用了裸间距 \"8px 10px\"，请替换为 var(--spacing-*)",
+        "[DT-04] style 中 font-family 直接指定字体族 \"\"Courier New\", monospace\"，请替换为 var(--ff-*)",
+        "[DT-02] style 中 font-size 使用了裸字号 \"10.5pt\"，请替换为 var(--fs-*)"
+      ]
+    },
+    "structural_integrity": {
+      "passed": false,
+      "score": 50,
+      "issues": [
+        "[SI-01] <h1> 后直接出现 <h3>，标题层级跳级，请补充中间层级",
+        "[SI-01] <h1> 后直接出现 <h3>，标题层级跳级，请补充中间层级",
+        "[SI-02] 第 1 个 <table> 缺少 <thead>/<tbody>，请补全表格结构"
+      ]
+    },
+    "typographic_quality": {
+      "passed": false,
+      "score": 10,
+      "issues": [
+        "[TQ-01] 存在 <p> 含 505 字符，超出 500 字上限，请断段",
+        "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+        "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+        "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+        "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+        "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+        "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+        "[TQ-04] 文档出现 8 个 <h1>，每个文档只应有 1 个主标题",
+        "[TQ-05] 文档出现 42 个 <h2>（WARNING），建议检查是否过于碎片化"
+      ]
+    },
+    "genre_fit": {
+      "passed": true,
+      "score": 100,
+      "issues": []
+    },
+    "decoration_usage": {
+      "passed": true,
+      "score": 100,
+      "issues": []
+    },
+    "security": {
+      "passed": true,
+      "score": 100,
+      "issues": []
+    }
+  },
+  "actionable_feedback": [
+    "[DT-02] style 中 font-size 使用了裸字号 \"13pt\"，请替换为 var(--fs-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"1em\"，请替换为 var(--spacing-*)",
+    "[DT-02] style 中 font-size 使用了裸字号 \"22pt\"，请替换为 var(--fs-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.8em\"，请替换为 var(--spacing-*)",
+    "[DT-02] style 中 font-size 使用了裸字号 \"13pt\"，请替换为 var(--fs-*)",
+    "[DT-03] style 中 padding 使用了裸间距 \"4px 12px\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.35em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 padding-left 使用了裸间距 \"1.6em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 margin-top 使用了裸间距 \"0.2em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.15em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.5em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 padding 使用了裸间距 \"0.6em 0.9em\"，请替换为 var(--spacing-*)",
+    "[DT-01] style 中 background 使用了裸色值 \"#ffffff\"，请替换为 var(--color-*)",
+    "[DT-02] style 中 font-size 使用了裸字号 \"9pt\"，请替换为 var(--fs-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.2em\"，请替换为 var(--spacing-*)",
+    "[DT-02] style 中 font-size 使用了裸字号 \"9pt\"，请替换为 var(--fs-*)",
+    "[DT-03] style 中 padding-bottom 使用了裸间距 \"0.3em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.25em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 padding-left 使用了裸间距 \"2em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 padding 使用了裸间距 \"6px 10px\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 margin-bottom 使用了裸间距 \"0.3em\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 margin 使用了裸间距 \"0.5em 0  0\"，请替换为 var(--spacing-*)",
+    "[DT-03] style 中 padding 使用了裸间距 \"4px 7px\"，请替换为 var(--spacing-*)",
+    "[DT-04] style 中 font-family 直接指定字体族 \"\"宋体\", SimSun, \"Courier New\", monospace\"，请替换为 var(--ff-*)",
+    "[DT-02] style 中 font-size 使用了裸字号 \"9.5pt\"，请替换为 var(--fs-*)",
+    "[DT-03] style 中 padding 使用了裸间距 \"8px 10px\"，请替换为 var(--spacing-*)",
+    "[DT-04] style 中 font-family 直接指定字体族 \"\"Courier New\", monospace\"，请替换为 var(--ff-*)",
+    "[DT-02] style 中 font-size 使用了裸字号 \"10.5pt\"，请替换为 var(--fs-*)",
+    "[SI-01] <h1> 后直接出现 <h3>，标题层级跳级，请补充中间层级",
+    "[SI-01] <h1> 后直接出现 <h3>，标题层级跳级，请补充中间层级",
+    "[SI-02] 第 1 个 <table> 缺少 <thead>/<tbody>，请补全表格结构",
+    "[TQ-01] 存在 <p> 含 505 字符，超出 500 字上限，请断段",
+    "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+    "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+    "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+    "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+    "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+    "[TQ-03] <h2> 后直接出现 <h3>，中间无正文，请补充章节导语",
+    "[TQ-04] 文档出现 8 个 <h1>，每个文档只应有 1 个主标题",
+    "[TQ-05] 文档出现 42 个 <h2>（WARNING），建议检查是否过于碎片化"
+  ]
+}

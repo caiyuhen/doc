@@ -1,0 +1,45 @@
+const rules = [
+  ['角色定位', '知识脑 + 交互界面；不是安全判定器，不直接控车。'],
+  'RAG 接地：回答必须引用权威指南/院内知识库；无依据即拒答。',
+  '输出审核：医疗表述经规则与医学词表校验，禁止诊断级措辞。',
+  '端云分级：高频、隐私敏感、低时延问答下沉车端；长尾上云。',
+  '中医边界：节气、香氛、按摩仅作养生建议，不替代辨证论治。',
+];
+const chain = ['用户语音提问', '端侧意图与风险识别', '本地 RAG 快答 / 云端长尾检索', '引用 + 拒答 + 输出审核', '车机或驿站可读回执'];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>05 / 技术路径</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>大模型与 RAG：知识脑，不替代安全判定</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 40 }}>
+      <Box style={{ width: 520, justifyContent: 'space-between', paddingTop: 4, paddingBottom: 4 }}>
+        {rules.map((r, i) => (
+          <Box key={i} style={{ height: 74, borderBottom: i < rules.length - 1 ? '1px solid #DCE3EC' : 'none', justifyContent: 'center' }}>
+            <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.5 }}>
+              <span style={{ fontWeight: 'bold', color: '#0B3C8C' }}>{i === 0 ? r[0] : '· '}</span>{i === 0 ? r[1] : r}
+            </Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ flex: 1, background: '#EAF0F8', padding: 24, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 8 }}>调用链</Text>
+        {chain.map((c, i) => (
+          <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Box style={{ width: 26, height: 26, borderRadius: 13, background: i === 4 ? '#B9742E' : '#2E6FB7', justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ fontSize: 13, color: '#FFFFFF' }}>{i + 1}</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#1F2933', flex: 1 }}>{c}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 14, color: '#5B6B7B' }}>安全类判定始终端侧完成；大模型只解释与陪伴，不下结论。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>17 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

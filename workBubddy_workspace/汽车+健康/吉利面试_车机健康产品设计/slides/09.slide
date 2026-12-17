@@ -1,0 +1,49 @@
+const brands = [
+  ['中国星 / HEV', '10–15 万家用基本盘', 'G0 安全提示：疲劳、空气质量、紧急呼叫'],
+  ['吉利银河 / NEV', '星愿、E5、E8、星舰7，9–20 万', 'G1 健康座舱：香氛、座椅按摩、声纹、档案'],
+  ['领克 / 高端 NEV', 'Z10、08、900，20–30 万', 'G2 主动健康：血压趋势、情绪疏导、EAP'],
+  ['极氪 / 豪华 EV', '001、007、009，30 万+', 'G3 全维健康：静谧问诊、SR 座舱、贵宾管家'],
+  ['极星·沃尔沃', '全球豪华、高合规', 'G3+ 隐私优先、GDPR 兼容'],
+  ['远程·曹操', '商用与出行、车队', 'B端 SaaS：疲劳风控、健康看板、福利采购'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>03 / 车型分层策略</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>吉利全系车型分层策略</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 32 }}>
+      <Box style={{ width: 850, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 14, color: '#1F2933', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.2 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 7 }}
+          cells={[
+            [
+              { text: '品牌 / 动力', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '代表车型与市场位置', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '健康产品包', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            ],
+            ...brands,
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, background: '#EAF0F8', padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C' }}>分层逻辑</Text>
+        <Box style={{ gap: 16 }}>
+          <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.5 }}>价格带决定权益深度。</Text>
+          <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.5 }}>座舱硬件决定功能上限。</Text>
+          <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.5 }}>车辆角色决定付费方。</Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#5B6B7B', lineHeight: 1.5 }}>【可替换】车型清单、价格带与健康包命名按吉利官方口径更新。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>09 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

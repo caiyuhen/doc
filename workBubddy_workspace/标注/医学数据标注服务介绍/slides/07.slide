@@ -1,0 +1,41 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>四层质控，每一笔标注都有据可查</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 280, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 8 }}>QUALITY CONTROL</Text>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 120, fontWeight: 'bold', color: '#12505A', lineHeight: 1.1 }}>4</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 24, fontWeight: 'bold', color: '#142D33', marginBottom: 20 }}>层质控闭环</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.6 }}>
+                自动校验 → 标注员自审 → 双人盲审 → 专家终审，每层留下人员、时间与指南版本记录。
+            </Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', lineHeight: 1.5, marginTop: 'auto' }}>抽检比例为示例口径，按项目难度与样本量冻结</Text>
+        </Box>
+
+        <Box style={{ width: 840, height: 500, flexDirection: 'column', gap: 20 }}>
+            {[
+                { n: 'L1', x: 10, w: 820, t: '自动校验', d: '文件数量、DICOM 标签、序列完整性、矩阵与掩码空间映射', dark: false },
+                { n: 'L2', x: 45, w: 750, t: '标注员自审', d: '漏标、错标、层间跳变与标签冲突自查', dark: false },
+                { n: 'L3', x: 80, w: 680, t: '双人交叉盲审', d: '第二位医师 100% 逐层复核，拦截假阳性与边界漂移', dark: false },
+                { n: 'L4', x: 115, w: 610, t: '专家抽检与仲裁', d: '副主任级盲审 10%–20%，争议工单由专家组终裁', dark: true },
+            ].map((item, i) => (
+                <Box key={i} style={{ width: item.w, marginLeft: item.x, height: 104, background: item.dark ? '#12505A' : '#FFFFFF', border: item.dark ? 'none' : '1px solid #D5E0DE', borderRadius: 4, padding: '16px 20px', flexDirection: 'row', alignItems: 'center', gap: 24 }}>
+                    <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 24, fontWeight: 'bold', color: item.dark ? '#E4763C' : '#E4763C', width: 52 }}>{item.n}</Text>
+                    <Box style={{ flex: 1 }}>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: item.dark ? '#FFFFFF' : '#142D33', lineHeight: 1.2, marginBottom: 6 }}>{item.t}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: item.dark ? '#DCE8E7' : '#33535B', lineHeight: 1.35 }}>{item.d}</Text>
+                    </Box>
+                </Box>
+            ))}
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>07</Text>
+</Slide>

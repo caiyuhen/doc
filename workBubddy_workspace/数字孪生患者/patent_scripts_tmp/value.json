@@ -1,0 +1,20 @@
+{
+  "tech": {
+    "advancement": 8,
+    "irreplaceability": 7,
+    "maturity": 6,
+    "lifecycle": 8
+  },
+  "legal": {
+    "stability": 5,
+    "scope": 7,
+    "remaining": 7,
+    "family": 3
+  },
+  "econ": {
+    "market": 8,
+    "cost": 6,
+    "licensing": 5,
+    "detectability": 4
+  }
+}

@@ -1,0 +1,66 @@
+=== boot pid=13676 ts=2026-07-24 09:40:23.484 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-start.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx ===
+[2026-07-24 09:40:23.483] [INFO ] [pid=13676] [start] invoked pid=13676 cwd=d:\d\workBubddy_workspace\Med-aiagent daemonChild=no dev=no argv=[--project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx]
+[2026-07-24 09:40:23.486] [INFO ] [pid=13676] [start] spawning daemon projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project filename=医疗AI-Agent产品战略.pptx
+[2026-07-24 09:40:23.645] [INFO ] [pid=13676] [start] daemon spawned childPid=14168; waiting started ipc
+[2026-07-24 09:40:27.283] [INFO ] [pid=13676] [start] daemon started childPid=14168 ms=3797
+=== boot pid=13560 ts=2026-07-24 09:47:21.056 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-validate.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 09:47:21.055] [INFO ] [pid=13560] [validate] start file=<none> projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project checkOverflow=true
+[2026-07-24 09:47:21.057] [WARN ] [pid=13560] [validate] no file specified ms=2
+=== boot pid=10248 ts=2026-07-24 09:48:55.790 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-stop.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 09:48:55.789] [INFO ] [pid=10248] [stop] invoked pid=10248 cwd=d:\d\workBubddy_workspace\Med-aiagent projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project force=no timeoutMs=10000
+[2026-07-24 09:48:55.791] [INFO ] [pid=10248] [stop] killing targetPid=14168 signal=SIGTERM timeoutMs=10000 projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project
+[2026-07-24 09:48:57.332] [INFO ] [pid=10248] [stop] ok targetPid=14168 signal=SIGTERM ms=1543
+=== boot pid=22376 ts=2026-07-24 09:51:00.500 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-start.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx ===
+[2026-07-24 09:51:00.499] [INFO ] [pid=22376] [start] invoked pid=22376 cwd=d:\d\workBubddy_workspace\Med-aiagent daemonChild=no dev=no argv=[--project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx]
+[2026-07-24 09:51:00.501] [INFO ] [pid=22376] [start] spawning daemon projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project filename=医疗AI-Agent产品战略.pptx
+[2026-07-24 09:51:00.566] [INFO ] [pid=22376] [start] daemon spawned childPid=15168; waiting started ipc
+[2026-07-24 09:51:03.410] [INFO ] [pid=22376] [start] daemon started childPid=15168 ms=2909
+=== boot pid=23248 ts=2026-07-24 09:52:46.360 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-stop.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 09:52:46.359] [INFO ] [pid=23248] [stop] invoked pid=23248 cwd=d:\d\workBubddy_workspace\Med-aiagent projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project force=no timeoutMs=10000
+[2026-07-24 09:52:46.362] [INFO ] [pid=23248] [stop] killing targetPid=15168 signal=SIGTERM timeoutMs=10000 projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project
+[2026-07-24 09:52:47.080] [INFO ] [pid=23248] [stop] ok targetPid=15168 signal=SIGTERM ms=721
+=== boot pid=23532 ts=2026-07-24 10:06:51.017 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-start.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx ===
+[2026-07-24 10:06:51.016] [INFO ] [pid=23532] [start] invoked pid=23532 cwd=d:\d\workBubddy_workspace\Med-aiagent daemonChild=no dev=no argv=[--project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx]
+[2026-07-24 10:06:51.023] [INFO ] [pid=23532] [start] spawning daemon projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project filename=医疗AI-Agent产品战略.pptx
+[2026-07-24 10:06:51.041] [INFO ] [pid=23532] [start] daemon spawned childPid=10376; waiting started ipc
+[2026-07-24 10:06:53.832] [INFO ] [pid=23532] [start] daemon started childPid=10376 ms=2809
+=== boot pid=10716 ts=2026-07-24 10:08:15.282 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-stop.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 10:08:15.281] [INFO ] [pid=10716] [stop] invoked pid=10716 cwd=d:\d\workBubddy_workspace\Med-aiagent projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project force=no timeoutMs=10000
+[2026-07-24 10:08:15.285] [INFO ] [pid=10716] [stop] killing targetPid=10376 signal=SIGTERM timeoutMs=10000 projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project
+[2026-07-24 10:08:16.398] [INFO ] [pid=10716] [stop] ok targetPid=10376 signal=SIGTERM ms=1117
+=== boot pid=23248 ts=2026-07-24 10:15:16.861 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-start.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx ===
+[2026-07-24 10:15:16.860] [INFO ] [pid=23248] [start] invoked pid=23248 cwd=d:\d\workBubddy_workspace\Med-aiagent daemonChild=no dev=no argv=[--project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx]
+[2026-07-24 10:15:16.914] [INFO ] [pid=23248] [start] spawning daemon projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project filename=医疗AI-Agent产品战略.pptx
+[2026-07-24 10:15:16.932] [INFO ] [pid=23248] [start] daemon spawned childPid=22072; waiting started ipc
+[2026-07-24 10:15:19.871] [INFO ] [pid=23248] [start] daemon started childPid=22072 ms=2957
+=== boot pid=20984 ts=2026-07-24 10:16:50.453 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-stop.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 10:16:50.452] [INFO ] [pid=20984] [stop] invoked pid=20984 cwd=d:\d\workBubddy_workspace\Med-aiagent projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project force=no timeoutMs=10000
+[2026-07-24 10:16:50.456] [INFO ] [pid=20984] [stop] killing targetPid=22072 signal=SIGTERM timeoutMs=10000 projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project
+[2026-07-24 10:16:51.502] [INFO ] [pid=20984] [stop] ok targetPid=22072 signal=SIGTERM ms=1050
+=== boot pid=6260 ts=2026-07-24 10:19:51.206 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-start.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx ===
+[2026-07-24 10:19:51.205] [INFO ] [pid=6260] [start] invoked pid=6260 cwd=d:\d\workBubddy_workspace\Med-aiagent daemonChild=no dev=no argv=[--project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx]
+[2026-07-24 10:19:51.211] [INFO ] [pid=6260] [start] spawning daemon projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project filename=医疗AI-Agent产品战略.pptx
+[2026-07-24 10:19:51.226] [INFO ] [pid=6260] [start] daemon spawned childPid=21752; waiting started ipc
+[2026-07-24 10:19:53.884] [INFO ] [pid=6260] [start] daemon started childPid=21752 ms=2673
+=== boot pid=6344 ts=2026-07-24 10:21:26.187 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-stop.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 10:21:26.187] [INFO ] [pid=6344] [stop] invoked pid=6344 cwd=d:\d\workBubddy_workspace\Med-aiagent projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project force=no timeoutMs=10000
+[2026-07-24 10:21:26.191] [INFO ] [pid=6344] [stop] killing targetPid=21752 signal=SIGTERM timeoutMs=10000 projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project
+[2026-07-24 10:21:27.450] [INFO ] [pid=6344] [stop] ok targetPid=21752 signal=SIGTERM ms=1264
+=== boot pid=24404 ts=2026-07-24 10:44:58.437 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-start.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx ===
+[2026-07-24 10:44:58.436] [INFO ] [pid=24404] [start] invoked pid=24404 cwd=d:\d\workBubddy_workspace\Med-aiagent daemonChild=no dev=no argv=[--project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx]
+[2026-07-24 10:44:58.444] [INFO ] [pid=24404] [start] spawning daemon projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project filename=医疗AI-Agent产品战略.pptx
+[2026-07-24 10:44:58.463] [INFO ] [pid=24404] [start] daemon spawned childPid=24392; waiting started ipc
+[2026-07-24 10:45:01.464] [INFO ] [pid=24404] [start] daemon started childPid=24392 ms=3020
+=== boot pid=21480 ts=2026-07-24 10:48:55.576 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-stop.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 10:48:55.576] [INFO ] [pid=21480] [stop] invoked pid=21480 cwd=d:\d\workBubddy_workspace\Med-aiagent projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project force=no timeoutMs=10000
+[2026-07-24 10:48:55.578] [INFO ] [pid=21480] [stop] killing targetPid=24392 signal=SIGTERM timeoutMs=10000 projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project
+[2026-07-24 10:48:56.944] [INFO ] [pid=21480] [stop] ok targetPid=24392 signal=SIGTERM ms=1369
+=== boot pid=23856 ts=2026-07-24 10:50:02.269 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-start.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx ===
+[2026-07-24 10:50:02.268] [INFO ] [pid=23856] [start] invoked pid=23856 cwd=d:\d\workBubddy_workspace\Med-aiagent daemonChild=no dev=no argv=[--project D:/d/workBubddy_workspace/Med-aiagent/ppt-project --filename 医疗AI-Agent产品战略.pptx]
+[2026-07-24 10:50:02.270] [INFO ] [pid=23856] [start] spawning daemon projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project filename=医疗AI-Agent产品战略.pptx
+[2026-07-24 10:50:02.284] [INFO ] [pid=23856] [start] daemon spawned childPid=23968; waiting started ipc
+[2026-07-24 10:50:05.184] [INFO ] [pid=23856] [start] daemon started childPid=23968 ms=2914
+=== boot pid=2244 ts=2026-07-24 10:50:54.213 cwd=d:\d\workBubddy_workspace\Med-aiagent argv=C:\Users\Administrator\.workbuddy\binaries\node\workspace\node_modules\@tencent\slidep\dist\slidep-stop.js --project D:/d/workBubddy_workspace/Med-aiagent/ppt-project ===
+[2026-07-24 10:50:54.212] [INFO ] [pid=2244] [stop] invoked pid=2244 cwd=d:\d\workBubddy_workspace\Med-aiagent projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project force=no timeoutMs=10000
+[2026-07-24 10:50:54.214] [INFO ] [pid=2244] [stop] killing targetPid=23968 signal=SIGTERM timeoutMs=10000 projectDir=D:\d\workBubddy_workspace\Med-aiagent\ppt-project
+[2026-07-24 10:50:55.357] [INFO ] [pid=2244] [stop] ok targetPid=23968 signal=SIGTERM ms=1145

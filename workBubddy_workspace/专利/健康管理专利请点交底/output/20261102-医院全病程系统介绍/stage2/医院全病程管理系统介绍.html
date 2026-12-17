@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="docx-page-size" content="A4">
+  <title>面向医院的全病程智能管理系统介绍（私有化部署版）</title>
+  <style>
+  /* --- Design Token（business-modern 预编译产物，与专利技术交底书同源） --- */
+  :root {
+    --typography-fontFamily-heading: 微软雅黑, Microsoft YaHei, PingFang SC;
+    --typography-fontFamily-body: 微软雅黑, Microsoft YaHei, PingFang SC;
+    --typography-fontSize-title: 28pt;
+    --typography-fontSize-subtitle: 18pt;
+    --typography-fontSize-h1: 20pt;
+    --typography-fontSize-coverTitle: 22pt;
+    --typography-fontSize-coverCategory: 14pt;
+    --typography-fontSize-h2: 14pt;
+    --typography-fontSize-h3: 11pt;
+    --typography-fontSize-body: 10pt;
+    --typography-fontSize-small: 9pt;
+    --typography-fontSize-caption: 9pt;
+    --typography-lineHeight-title: 1.3;
+    --typography-lineHeight-body: 1.6;
+    --typography-fontWeight-heading: 600;
+    --color-primary: #1565C0;
+    --color-accent: #00897B;
+    --color-text: #212121;
+    --color-textSecondary: #616161;
+    --color-heading: #1A237E;
+    --color-divider: #E0E0E0;
+    --color-background: #FFFFFF;
+    --color-surface: #F5F7FA;
+    --spacing-paragraph: 0.6em;
+    --spacing-sectionGap: 1.8em;
+    --spacing-cardPadding: 1.2em;
+    --layout-marginTop: 2.5cm;
+    --layout-marginBottom: 2.0cm;
+    --layout-marginLeft: 2.5cm;
+    --layout-marginRight: 2.5cm;
+    --layout-pageSize: A4;
+    --layout-maxContentWidth: 160mm;
+    --decoration-headingBorderWidth: 4px;
+    --ff-heading: var(--typography-fontFamily-heading, "微软雅黑");
+    --ff-body: var(--typography-fontFamily-body, "微软雅黑");
+    --fs-cover-category: var(--typography-fontSize-coverCategory, 14pt);
+    --fs-cover-title: var(--typography-fontSize-coverTitle, 22pt);
+    --fs-cover-subtitle: var(--typography-fontSize-subtitle, 18pt);
+    --fs-h2: var(--typography-fontSize-h2, 14pt);
+    --fs-h3: var(--typography-fontSize-h3, 11pt);
+    --fs-body: var(--typography-fontSize-body, 10pt);
+    --fs-small: var(--typography-fontSize-small, 9pt);
+    --lh-title: var(--typography-lineHeight-title, 1.3);
+    --lh-body: var(--typography-lineHeight-body, 1.6);
+    --fw-heading: var(--typography-fontWeight-heading, 600);
+    --c-primary: var(--color-primary, #1565C0);
+    --c-accent: var(--color-accent, #00897B);
+    --c-text: var(--color-text, #212121);
+    --c-muted: var(--color-textSecondary, #616161);
+    --c-heading: var(--color-heading, #1A237E);
+    --c-border: var(--color-divider, #E0E0E0);
+    --c-bg: var(--color-background, #FFFFFF);
+    --c-surface: var(--color-surface, #F5F7FA);
+    --sp-paragraph: var(--spacing-paragraph, 0.6em);
+    --sp-section: var(--spacing-sectionGap, 1.8em);
+    --sp-card: var(--spacing-cardPadding, 1.2em);
+    --li-gap: 0.3em;
+    --cell-gap-y: 0.35em;
+    --cell-gap-x: 0.8em;
+    --border-w: var(--decoration-headingBorderWidth, 4px);
+    --margin-page: var(--layout-marginLeft, 2.5cm);
+    --page-content-width: var(--layout-maxContentWidth, 15.6cm);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--c-text); background: var(--c-bg); max-width: var(--page-content-width); margin-left: auto; margin-right: auto; }
+
+  .report-cover { padding: var(--margin-page); background: var(--c-surface); }
+  .cover-category { text-align: center; font-family: var(--ff-heading); font-size: var(--fs-cover-category); font-weight: var(--fw-heading); color: var(--c-primary); letter-spacing: 0.08em; margin-bottom: var(--sp-paragraph); }
+  .cover-title { text-align: center; font-family: var(--ff-heading); font-size: var(--fs-cover-title); font-weight: var(--fw-heading); color: var(--c-heading); line-height: var(--lh-title); margin-bottom: var(--sp-paragraph); }
+  .cover-subtitle { text-align: center; font-family: var(--ff-body); font-size: var(--fs-cover-subtitle); color: var(--c-muted); margin-bottom: var(--sp-section); }
+  .cover-meta p { text-align: center; font-size: var(--fs-small); color: var(--c-muted); margin-bottom: var(--li-gap); }
+
+  .doc-toc { border: 1px solid var(--c-border); background: var(--c-surface); padding: var(--sp-paragraph) var(--sp-card); margin-bottom: var(--sp-section); }
+  .toc-title { font-family: var(--ff-heading); font-weight: var(--fw-heading); color: var(--c-heading); margin-bottom: var(--li-gap); }
+  .toc-list { list-style: none; list-style-type: none; padding-left: 0; margin: 0; }
+  .toc-list li { margin-bottom: var(--li-gap); text-indent: 0; }
+  .toc-list ul { padding-left: 1.5em; list-style: none; }
+  .toc-list ul li { font-size: var(--fs-small); }
+  .toc-list a { color: var(--c-primary); text-decoration: none; }
+
+  .executive-summary { border-left: var(--border-w) solid var(--c-primary); background: var(--c-surface); padding: var(--sp-paragraph) var(--sp-card); margin-bottom: var(--sp-section); }
+  .summary-title { font-family: var(--ff-heading); font-size: var(--fs-h3); font-weight: var(--fw-heading); color: var(--c-heading); margin-bottom: var(--li-gap); }
+  .summary-lead { text-align: justify; }
+
+  .data-table { width: 100%; border-collapse: collapse; margin-bottom: var(--sp-paragraph); }
+  .data-table th, .data-table td { border: 1px solid var(--c-border); padding: var(--cell-gap-y) var(--cell-gap-x); text-align: left; vertical-align: top; }
+  .data-table th { background: var(--c-surface); color: var(--c-heading); font-family: var(--ff-heading); font-weight: var(--fw-heading); font-size: var(--fs-small); }
+  .data-table td { font-size: var(--fs-body); }
+  .kv-table td:first-child { background: var(--c-surface); color: var(--c-heading); font-weight: var(--fw-heading); width: 9em; }
+  .metrics th { text-align: center; }
+  .metrics td { text-align: center; font-family: var(--ff-heading); font-weight: var(--fw-heading); color: var(--c-primary); }
+
+  .report-body { padding: var(--sp-section) var(--margin-page); }
+  .report-body h2 { font-family: var(--ff-heading); font-size: var(--fs-h2); font-weight: var(--fw-heading); color: var(--c-heading); border-bottom: 2px solid var(--c-primary); padding-bottom: var(--li-gap); margin-top: var(--sp-section); margin-bottom: var(--sp-paragraph); }
+  .report-body h3 { font-family: var(--ff-heading); font-size: var(--fs-h3); font-weight: var(--fw-heading); color: var(--c-primary); margin-top: var(--sp-paragraph); margin-bottom: var(--li-gap); }
+  .report-body p { margin-bottom: var(--sp-paragraph); text-align: justify; }
+  .report-body ul, .report-body ol { margin: 0 0 var(--sp-paragraph) 0; padding-left: 2em; }
+  .report-body li { margin-bottom: var(--li-gap); text-align: justify; }
+  .report-body strong { font-weight: var(--fw-heading); color: var(--c-heading); }
+
+  .note-callout { border-left: var(--border-w) solid var(--c-accent); background: var(--c-surface); padding: var(--sp-paragraph) var(--sp-card); margin-bottom: var(--sp-paragraph); text-align: justify; }
+  </style>
+</head>
+<body>
+  <section role="cover" class="report-cover">
+    <p class="cover-category">智慧医院建设 · 系统方案介绍</p>
+    <h1 class="cover-title">面向医院的全病程智能管理系统介绍（私有化部署版）</h1>
+    <p class="cover-subtitle">基于大语言模型的患者院外智能健康管理平台 · 院内私有化交付</p>
+    <div class="cover-meta">
+      <p>适用对象：医院信息科 / 医务科 / 临床科室 / 院领导</p>
+      <p>系统形态：院内私有化部署（数据不出院）</p>
+      <p>编制日期：2026年11月2日</p>
+    </div>
+  </section>
+
+  <section role="body" class="report-body" data-page-restart="1">
+    <nav class="doc-toc" aria-label="文档目录">
+      <p class="toc-title">目录</p>
+      <ol class="toc-list">
+        <li>一、背景与医院痛点</li>
+        <li>二、系统定位与建设目标</li>
+        <li>三、总体架构（私有化部署）
+          <ul>
+            <li>3.1 部署形态与合规底座</li>
+            <li>3.2 四层技术架构</li>
+          </ul>
+        </li>
+        <li>四、数据来源与采集（三类数据源）</li>
+        <li>五、前期数据治理：OCR + NLP 能力</li>
+        <li>六、医院前期可产出的标准与规范（重点）
+          <ul>
+            <li>6.1 数据标注质量 SOP</li>
+            <li>6.2 NLP 生成结构化电子病历的质量检查要求与标准</li>
+            <li>6.3 数据质量标准（EMR 与硬件）</li>
+          </ul>
+        </li>
+        <li>七、系统功能及描述
+          <ul>
+            <li>7.1 患者主索引与入组建档</li>
+            <li>7.2 多源数据采集与汇聚</li>
+            <li>7.3 数据治理（OCR + NLP 结构化）</li>
+            <li>7.4 患者整体信息视图</li>
+            <li>7.5 有效期校验与服务包管理</li>
+            <li>7.6 大模型管理计划生成</li>
+            <li>7.7 AI-Agent 智能编排与 MCP 工具调用</li>
+            <li>7.8 任务推送与双通道执行</li>
+            <li>7.9 动态监测与两级预警</li>
+            <li>7.10 七维综合评估与闭环迭代</li>
+            <li>7.11 个案管理师工作台</li>
+            <li>7.12 患者端 / 家属端应用</li>
+            <li>7.13 运营看板与数据报表</li>
+            <li>7.14 系统管理、权限与审计</li>
+          </ul>
+        </li>
+        <li>八、全病程管理闭环：管理计划—任务—随访—评估
+          <ul>
+            <li>8.1 全病程管理计划</li>
+            <li>8.2 任务管理与双通道执行</li>
+            <li>8.3 随访管理</li>
+            <li>8.4 综合评估与闭环迭代</li>
+            <li>8.5 闭环运行示意</li>
+          </ul>
+        </li>
+        <li>九、数据安全与合规</li>
+        <li>十、实施路径（分期建设）</li>
+        <li>十一、给医院的价值</li>
+        <li>附录：术语表与对应专利技术交底书</li>
+      </ol>
+    </nav>
+
+    <p class="summary-title">要点摘要</p>
+    <p class="summary-lead">&nbsp;&nbsp;本系统是一套面向医院的<strong>全病程智能管理平台</strong>，以"院内私有化部署、数据不出院"为前提，围绕患者"院前—院中—院后"全流程，打通<strong>医院电子病历提取、患者自主上传历史病历、智能硬件/可穿戴设备</strong>三类数据源；在建设前期以 <strong>OCR + NLP</strong> 能力将非结构化医疗文本转化为结构化电子病历，并以医院提供的标注语料训练领域 NLP 模型；医院在前期可同步产出<strong>数据标注质量 SOP、NLP 生成结构化病历的质量检查标准、以及整体数据质量标准</strong>三类规范，形成"数据治理—智能引擎—闭环管理"的可持续建设路径。</p>
+    <table class="data-table metrics">
+      <thead>
+        <tr><th>数据源类型</th><th>前期 AI 能力</th><th>医院可产出规范</th><th>评估/预警</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>3 类</td><td>OCR + NLP（2 项）</td><td>3 类</td><td>7 维评估 / 2 级预警</td></tr>
+      </tbody>
+    </table>
+
+    <main>
+      <h2>一、背景与医院痛点</h2>
+      <p>肿瘤及各类慢病患者出院后进入长期院外康复与管理阶段，需要持续跟踪生理指标、症状、用药依从性、运动与营养状况等，并按需干预。当前多数医院在院外管理上面临以下共性痛点：</p>
+      <ol>
+        <li><strong>随访依赖人工</strong>：电话、微信随访高度依赖个人经验，缺乏标准化流程；管理师单人服务患者数有限，人力成本高、覆盖面窄；随访记录散落难沉淀。</li>
+        <li><strong>数据分散割裂</strong>：医院 HIS/EMR/LIS/PACS 中的就诊记录、患者自行保存的历史病历、以及可穿戴设备采集的连续体征，分属不同系统且格式各异，难以汇聚为统一的患者视图。</li>
+        <li><strong>非结构化文本难利用</strong>：大量就诊记录、检查报告、出院小结为自由文本或扫描件，无法直接用于风险评估、计划生成与科研分析。</li>
+        <li><strong>管理缺乏闭环</strong>：缺少自动生成个性化管理计划、分级预警、多维综合评估与方案迭代的一体化能力，患者依从性随时间显著衰减。</li>
+        <li><strong>数据安全与合规压力</strong>：病历等敏感信息上云存在合规风险，医院对"数据不出院"有刚性要求。</li>
+      </ol>
+
+      <h2>二、系统定位与建设目标</h2>
+      <p>本系统定位为<strong>医院私有的全病程智能管理底座</strong>：在院内信创/等保环境下闭环运行，以患者为中心汇聚多源健康数据，基于大语言模型（LLM）自动生成个性化院外管理计划，并通过"任务推送—双通道执行—动态监测—分级预警—多维评估—方案迭代"形成管理闭环。建设目标包括：</p>
+      <ul>
+        <li>提升患者依从性与疾病预后，降低再入院率；</li>
+        <li>将分散的多源数据转化为可用的结构化患者整体信息；</li>
+        <li>以 AI 自动生成与持续优化替代高成本的人工方案制定；</li>
+        <li>满足医院对数据主权、隐私合规与可审计的刚性要求。</li>
+      </ul>
+
+      <h2>三、总体架构（私有化部署）</h2>
+      <h3>3.1 部署形态与合规底座</h3>
+      <p>系统以<strong>私有化方式部署于医院院内网络</strong>，所有数据存储、模型推理与接口调用均在院内部署环境完成，<strong>数据不出院</strong>。支持信创环境（国产 CPU / 操作系统 / 数据库）与等保 2.0 三级、密评等合规要求；对外仅通过医院授权的数据接口（如标准 HIS/EMR 接口、MCP 受控通道）进行受控访问，全程留痕可审计。</p>
+      <h3>3.2 四层技术架构</h3>
+      <table class="data-table">
+        <thead>
+          <tr><th>层级</th><th>组成</th><th>核心职责</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>数据采集层</td><td>医院 EMR 提取接口、患者上传通道、智能硬件/IoT 接入</td><td>汇聚三类数据源，建立患者整体信息视图</td></tr>
+          <tr><td>数据治理层</td><td>OCR 引擎、NLP 引擎、标注平台、质量校验</td><td>非结构化→结构化，标注训练，质量门禁</td></tr>
+          <tr><td>智能引擎层</td><td>LLM 计划生成、AI-Agent 编排、MCP 工具调用、RAG 知识库</td><td>生成管理计划、自动编排与调用、规则校验</td></tr>
+          <tr><td>应用服务层</td><td>任务推送、双通道执行、分级预警、七维评估、家属协同</td><td>面向管理师/患者/家属的闭环管理应用</td></tr>
+        </tbody>
+      </table>
+
+      <h2>四、数据来源与采集（三类数据源）</h2>
+      <p>系统通过三类受控通道汇聚患者全量健康数据，形成统一的患者整体信息（记忆层）。</p>
+      <h3>4.1 医院电子病历提取</h3>
+      <p>经医院授权，通过标准接口或受控 MCP 通道，从 <strong>HIS / EMR / LIS / PACS</strong> 及区域健康、医保平台提取结构化与半结构化就诊记录、检查检验报告、用药与诊断信息。提取过程遵循最小必要与去标识化原则，仅取与院外管理相关的字段。</p>
+      <h3>4.2 患者自主上传的历史电子病历</h3>
+      <p>患者（或其家属）可自主上传<strong>既往电子病历、出院小结、检查报告</strong>等文件（图片/PDF/扫描件）。该类数据由<strong>患者显式授权</strong>后进入系统，经 OCR 识别与 NLP 结构化后并入患者整体信息。系统对上传内容做完整性校验与来源标注。</p>
+      <h3>4.3 智能硬件 / 可穿戴设备</h3>
+      <p>通过受控接口接入<strong>智能穿戴与家用医疗器械</strong>，自动连续采集体征数据（心率、血压、血氧、睡眠、运动等），作为院外动态监测的核心实时数据源。</p>
+      <div class="note-callout"><strong>入组与注册说明：</strong>本系统不提供开放式自助注册。患者须由接诊医生或合作医疗机构<strong>转入、推荐</strong>后，由个案管理师建档入组，并建立"患者—管理师—机构"关联。上述三类数据均在此受控前提下归集。</div>
+
+      <h2>五、前期数据治理：OCR + NLP 能力</h2>
+      <p>鉴于医疗文本高度非结构化，系统建设<strong>前期</strong>即以 OCR 与 NLP 两项能力打通"数据可用"的必经路径。</p>
+      <h3>5.1 OCR：纸质/扫描/图片结构化</h3>
+      <p>面向患者上传的扫描件、图片、PDF，OCR 引擎完成版面分析、文本与表格识别、关键字段抽取，将图像化病历转化为机器可读文本，作为 NLP 的结构化输入。</p>
+      <h3>5.2 NLP：非结构化文本 → 结构化电子病历</h3>
+      <p>NLP 引擎将自由文本（就诊记录、出院小结、报告）解析为<strong>结构化电子病历</strong>：实体（诊断、症状、用药、检验指标）、关系（疾病—症状—用药）与时间轴，输出标准化字段供下游计划生成与评估使用。</p>
+      <h3>5.3 标注数据与模型训练（关键）</h3>
+      <p>NLP 模型需要领域语料支撑。<strong>数据必须经过 NLP 处理，并基于标注数据开展 NLP 模型训练</strong>：</p>
+      <ul>
+        <li><strong>标注语料建设</strong>：由临床专家对真实病历文本进行实体/关系标注，形成高质量训练与评测集；</li>
+        <li><strong>模型训练与迭代</strong>：以标注数据训练/微调院内领域 NLP 模型，逐步替代通用模型；</li>
+        <li><strong>冷启动策略</strong>：建设初期以"规则引擎 + RAG 检索 + 通用大模型"支撑可用产出，随标注数据积累逐步切换为院内自训练模型；</li>
+        <li><strong>闭环回流</strong>：NLP 产出经质量校验后回流至患者整体信息，并作为 LLM 计划生成的输入。</li>
+      </ul>
+      <h3>5.4 数据流向与隐私</h3>
+      <p>所有原始文本与识别结果均在院内私有环境处理，标注数据脱敏后用于训练，模型权重留院，杜绝外泄。</p>
+
+      <h2>六、医院前期可产出的标准与规范（重点）</h2>
+      <p>在系统建设前期，医院侧可同步沉淀以下三类规范性文件，既是数据质量的"门禁"，也是后续模型与系统可信运行的依据。</p>
+
+      <h3>6.1 数据标注质量 SOP</h3>
+      <table class="data-table">
+        <thead>
+          <tr><th>环节</th><th>规范要求</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>标注对象</td><td>明确纳入标注的文本类型（出院小结、门诊记录、检查报告等）与标注范围（实体/关系/事件）</td></tr>
+          <tr><td>角色与分工</td><td>标注员（临床/医学背景）、审核员（副高及以上）、仲裁机制；双人独立标注</td></tr>
+          <tr><td>标注规范</td><td>统一的标注指南、标签体系、边界定义与示例库；版本化管理（指南版本号）</td></tr>
+          <tr><td>一致性控制</td><td>采用一致率（如 Kappa）阈值，低于阈值回流重标；定期校准会议</td></tr>
+          <tr><td>抽检与质检</td><td>按既定抽检比例（如 ≥10%）随机复核，记录缺陷类型与返工率</td></tr>
+          <tr><td>交付与留存</td><td>标注数据集命名/切分（训练/验证/测试）、脱敏留存、可追溯至标注员与版本</td></tr>
+        </tbody>
+      </table>
+
+      <h3>6.2 NLP 生成结构化电子病历的质量检查要求与标准</h3>
+      <table class="data-table">
+        <thead>
+          <tr><th>检查维度</th><th>质量检查要求与标准</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>字段完整率</td><td>必填结构化字段（诊断、主诉、关键检验、用药）覆盖率 ≥ 规定阈值，缺失项须标记</td></tr>
+          <tr><td>实体准确率</td><td>实体识别准确率/召回率 ≥ 验收阈值；与标注评测集比对，越界即告警</td></tr>
+          <tr><td>关系与归属</td><td>症状—疾病—用药的归属关系正确，禁止错配；时间轴相对顺序正确</td></tr>
+          <tr><td>矛盾检测</td><td>对文本内部及与医院 EMR 之间的数值/诊断矛盾进行一致性校验并告警</td></tr>
+          <tr><td>临床合理性</td><td>结构化结果须通过临床规则校验（单位、参考区间、编码映射 ICD/LOINC 正确）</td></tr>
+          <tr><td>可追溯</td><td>每条结构化输出可回溯至原文片段与所用模型版本，支持人工抽检复核</td></tr>
+          <tr><td>验收门槛</td><td>设定阶段性验收指标；未达门槛不进入下游计划生成，回流重处理</td></tr>
+        </tbody>
+      </table>
+
+      <h3>6.3 数据质量标准（EMR 与硬件）</h3>
+      <table class="data-table">
+        <thead>
+          <tr><th>数据域</th><th>质量维度与标准</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>电子病历数据</td><td>完整性（字段齐备）、准确性（与源一致）、时效性（提取时点可追溯）、一致性（跨系统口径统一）、可追溯（来源与操作留痕）</td></tr>
+          <tr><td>患者上传数据</td><td>来源真实性（授权留痕）、OCR 识别置信度阈值、关键字段人工复核比例</td></tr>
+          <tr><td>硬件/可穿戴数据</td><td>采样率与连续性、丢包/缺失率上限、设备校准与量值一致性、异常值过滤规则</td></tr>
+          <tr><td>统一治理</td><td>主数据（患者主索引）唯一性、去标识化合规、质量月报与问题闭环</td></tr>
+        </tbody>
+      </table>
+
+      <h2>七、系统功能及描述</h2>
+      <p>本系统围绕患者"院前—院中—院后"全病程，提供从数据汇聚、智能治理、计划生成到闭环管理的一整套功能。下表给出功能全景与对应使用角色，便于医院快速理解系统能力边界。</p>
+      <table class="data-table">
+        <thead>
+          <tr><th>功能模块</th><th>核心功能</th><th>主要使用角色</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>7.1 患者主索引与入组建档</td><td>跨源身份匹配、受控入组、关联绑定</td><td>管理师 / 医生</td></tr>
+          <tr><td>7.2 多源数据采集与汇聚</td><td>EMR 提取、患者上传、硬件接入</td><td>系统 / 患者</td></tr>
+          <tr><td>7.3 数据治理（OCR + NLP）</td><td>结构化、标注训练、质量门禁</td><td>信息科 / 临床专家</td></tr>
+          <tr><td>7.4 患者整体信息视图</td><td>360° 统一患者视图、溯源</td><td>管理师 / 医生</td></tr>
+          <tr><td>7.5 有效期校验与服务包</td><td>有效期、服务包匹配与边界</td><td>管理师</td></tr>
+          <tr><td>7.6 大模型管理计划生成</td><td>个性化计划、RAG + 规则校验</td><td>AI / 管理师</td></tr>
+          <tr><td>7.7 AI-Agent + MCP</td><td>智能编排、受控工具调用</td><td>AI / 管理师</td></tr>
+          <tr><td>7.8 任务推送与双通道执行</td><td>差异推送、设备/人工分流</td><td>患者 / 设备 / 管理师</td></tr>
+          <tr><td>7.9 动态监测与两级预警</td><td>实时监测、一般/危重分级</td><td>系统 / 三方</td></tr>
+          <tr><td>7.10 七维评估与闭环迭代</td><td>七维评估、方案重生成</td><td>AI / 管理师</td></tr>
+          <tr><td>7.11 个案管理师工作台</td><td>患者队列、任务处置、审核</td><td>管理师</td></tr>
+          <tr><td>7.12 患者端 / 家属端</td><td>任务执行、查看、协同</td><td>患者 / 家属</td></tr>
+          <tr><td>7.13 运营看板与报表</td><td>依从/预后/质量指标</td><td>医务科 / 院领导</td></tr>
+          <tr><td>7.14 系统管理与审计</td><td>权限、日志、接口配置</td><td>信息科</td></tr>
+        </tbody>
+      </table>
+
+      <h3>7.1 患者主索引与入组建档</h3>
+      <p><strong>功能描述：</strong>以患者主索引（EMPI）打通院内 HIS/EMR、患者上传与硬件设备中的同一患者身份，形成唯一患者档案。患者须由接诊医生或合作医疗机构<strong>转入、推荐</strong>后，由个案管理师建档入组，本系统不提供开放式自助注册。</p>
+      <ul>
+        <li><strong>身份匹配：</strong>基于姓名、证件号、就诊号等多要素进行跨源身份匹配与去重，建立唯一患者主索引；</li>
+        <li><strong>受控入组：</strong>以医生/医院转入、推荐作为入组前提，建立"患者—管理师—机构"三方关联；</li>
+        <li><strong>授权绑定：</strong>入组即明确数据授权范围，支撑后续最小必要采集与全流程可追溯。</li>
+      </ul>
+
+      <h3>7.2 多源数据采集与汇聚</h3>
+      <p><strong>功能描述：</strong>通过三类受控通道持续汇聚患者全量健康数据（详见第四章），统一归集为可计算的数据流，建立患者整体信息的数据底座。</p>
+      <ul>
+        <li><strong>EMR 提取：</strong>经授权从 HIS/EMR/LIS/PACS 等提取就诊、检验、用药、诊断等结构化与半结构化记录；</li>
+        <li><strong>患者上传：</strong>图片/PDF 病历经患者显式授权进入，转 OCR/NLP 结构化；</li>
+        <li><strong>硬件接入：</strong>智能穿戴与家用医疗器械连续体征自动同步；</li>
+        <li><strong>统一汇聚：</strong>按患者主索引归集，采集时点与来源全程可追溯。</li>
+      </ul>
+
+      <h3>7.3 数据治理（OCR + NLP 结构化）</h3>
+      <p><strong>功能描述：</strong>将非结构化/图像化文本转化为结构化电子病历，并通过标注与训练持续提升质量（详见第五章），是"数据可用"的核心前置能力。</p>
+      <ul>
+        <li><strong>OCR 结构化：</strong>完成版面分析、文本与表格识别、关键字段抽取；</li>
+        <li><strong>NLP 解析：</strong>抽取实体（诊断/症状/用药/检验）、关系与时间轴，输出标准化字段；</li>
+        <li><strong>标注与训练：</strong>临床专家标注语料驱动院内领域 NLP 模型训练与迭代；</li>
+        <li><strong>质量门禁：</strong>未达质检标准（见 6.2）不进入下游计划生成，回流重处理。</li>
+      </ul>
+
+      <h3>7.4 患者整体信息视图（360°）</h3>
+      <p><strong>功能描述：</strong>以患者为中心整合多源数据，形成统一、可检索、可追踪的"患者整体信息"（记忆层），为智能引擎与人工管理提供一致视图。</p>
+      <ul>
+        <li><strong>时间轴视图：</strong>就诊、监测、任务、预警按时间线统一呈现；</li>
+        <li><strong>维度聚合：</strong>生理指标、症状、用药、生活方式等多维度集中展示；</li>
+        <li><strong>溯源能力：</strong>任一数据项可回溯来源、采集时点与处理模型版本。</li>
+      </ul>
+
+      <h3>7.5 有效期校验与服务包管理</h3>
+      <p><strong>功能描述：</strong>校验院外管理有效期，按患者情况匹配并绑定相应服务包，明确服务边界与续期机制，避免超范围服务与空档期。</p>
+      <ul>
+        <li><strong>有效期管理：</strong>起止时点、到期提醒、续期/退出形成闭环；</li>
+        <li><strong>服务包匹配：</strong>基础/团体/个案等服务包按规则自动匹配绑定；</li>
+        <li><strong>边界约束：</strong>服务内容、频次、责任主体清晰界定，超期自动降级或提醒。</li>
+      </ul>
+
+      <h3>7.6 大模型管理计划生成</h3>
+      <p><strong>功能描述：</strong>基于患者整体信息与循证知识，由大语言模型（LLM）自动生成个性化院外管理计划，经知识增强与规则校验保证可执行、可解释与合规。</p>
+      <ul>
+        <li><strong>个性化生成：</strong>结合病种、分期、风险分层与患者偏好生成方案；</li>
+        <li><strong>知识增强：</strong>通过 RAG 检索临床指南/路径，并用规则引擎做合规与可行性校验；</li>
+        <li><strong>人工确认：</strong>计划经个案管理师审核确认后下发，保留人工兜底；</li>
+        <li><strong>可解释：</strong>给出计划依据与建议来源，便于管理师与患者理解。</li>
+      </ul>
+
+      <h3>7.7 AI-Agent 智能编排与 MCP 工具调用</h3>
+      <p><strong>功能描述：</strong>AI-Agent 承担规划、工具调用、记忆与反思四项能力，通过模型上下文协议（MCP）受控调用院内功能模块与外部系统，实现复杂任务的自动编排。</p>
+      <ul>
+        <li><strong>能力编排：</strong>将复杂管理任务拆解为可调用、可校验的执行步骤；</li>
+        <li><strong>MCP 调用：</strong>以标准化 tools/list、tools/call 完成能力发现与调用，结果结构化回传；</li>
+        <li><strong>人工兜底：</strong>关键写操作（修改方案、外发通知）需人工审核确认后方可执行；</li>
+        <li><strong>反思迭代：</strong>基于执行反馈自我校正，持续提升编排质量。</li>
+      </ul>
+
+      <h3>7.8 任务推送与双通道执行</h3>
+      <p><strong>功能描述：</strong>按管理路径差异化推送监测/宣教/用药等任务，并以"能否由设备完成 / 是否逾期"双判据分流执行通道，提升执行效率与覆盖。</p>
+      <ul>
+        <li><strong>差异推送：</strong>按病种与管理路径向患者推送个性化任务；</li>
+        <li><strong>设备自动执行：</strong>可由可穿戴/IoT 完成的监测自动执行并回传；</li>
+        <li><strong>人工执行：</strong>需主观评估或操作的交由管理师/患者完成；</li>
+        <li><strong>逾期处置：</strong>逾期任务触发提醒与预警升级。</li>
+      </ul>
+
+      <h3>7.9 动态监测与两级预警</h3>
+      <p><strong>功能描述：</strong>对回流数据实时动态监测，建立"一般预警—危重"两级分级响应机制，保障风险事件的及时处置。</p>
+      <ul>
+        <li><strong>动态监测：</strong>指标、症状、依从性等持续跟踪与阈值比对；</li>
+        <li><strong>一般预警：</strong>由个案管理师评估处置并干预；</li>
+        <li><strong>危重预警：</strong>向患者、家属、管理师三方并发紧急通知；</li>
+        <li><strong>闭环处置：</strong>预警—处置—复核—关闭全程留痕。</li>
+      </ul>
+
+      <h3>7.10 七维综合评估与闭环迭代</h3>
+      <p><strong>功能描述：</strong>从多维度综合评估干预效果，定位干预缺口，并驱动管理方案的自动迭代，形成"评估—优化—再评估"的闭环。</p>
+      <ul>
+        <li><strong>七维评估：</strong>指标、症状、认知、运动、营养、生活方式、预警因素综合评估；</li>
+        <li><strong>原因分析：</strong>归因不佳维度，定位干预缺口与风险点；</li>
+        <li><strong>方案重生成：</strong>评估不佳时由 LLM 重新生成管理计划；</li>
+        <li><strong>闭环迭代：</strong>新方案下发执行后再次进入评估循环。</li>
+      </ul>
+
+      <h3>7.11 个案管理师工作台</h3>
+      <p><strong>功能描述：</strong>面向个案管理师的统一作业台，承接患者队列、任务处置、预警审核与管理计划确认，是"人工协同兜底"的主阵地。</p>
+      <ul>
+        <li><strong>患者队列：</strong>按风险/病种/阶段分组建档与日常管理；</li>
+        <li><strong>任务处置：</strong>查看、分派、跟踪任务执行与逾期情况；</li>
+        <li><strong>审核确认：</strong>审核 AI 生成计划与预警处置建议；</li>
+        <li><strong>协同记录：</strong>与医疗团队、上级留痕协同。</li>
+      </ul>
+
+      <h3>7.12 患者端 / 家属端应用</h3>
+      <p><strong>功能描述：</strong>面向患者与家属的轻量应用，支撑任务执行、结果查看与协同照护，提升依从性与安全感。</p>
+      <ul>
+        <li><strong>任务执行：</strong>接收任务、录入自评、查看健康指导；</li>
+        <li><strong>数据查看：</strong>体征趋势、管理计划与预警提示一览；</li>
+        <li><strong>家属协同：</strong>授权家属查看并接收危重通知；</li>
+        <li><strong>互动宣教：</strong>健康教育内容按需推送。</li>
+      </ul>
+
+      <h3>7.13 运营看板与数据报表</h3>
+      <p><strong>功能描述：</strong>面向医务科与院领导的运营视图，量化管理成效与数据质量，支撑持续改进与决策。</p>
+      <ul>
+        <li><strong>依从性指标：</strong>任务完成率、随访覆盖率、活跃度；</li>
+        <li><strong>预后指标：</strong>再入院率、关键指标改善幅度；</li>
+        <li><strong>质量看板：</strong>数据质量、NLP 质检、标注合格率；</li>
+        <li><strong>运营报表：</strong>可导出，支撑阶段性复盘。</li>
+      </ul>
+
+      <h3>7.14 系统管理、权限与审计</h3>
+      <p><strong>功能描述：</strong>支撑私有化环境下的系统配置、分级授权与全程审计，满足医院对数据主权与安全合规的刚性要求。</p>
+      <ul>
+        <li><strong>权限管理：</strong>基于角色的访问控制（RBAC），最小授权；</li>
+        <li><strong>接口与 MCP 配置：</strong>受控通道注册、鉴权与版本管理；</li>
+        <li><strong>日志审计：</strong>操作、调用、预警全留痕，可追溯；</li>
+        <li><strong>运维监控：</strong>服务健康检查与异常告警。</li>
+      </ul>
+
+      <h2>八、全病程管理闭环：管理计划—任务—随访—评估</h2>
+      <p>系统以"<strong>管理计划 → 任务执行 → 随访监测 → 综合评估 → 方案迭代</strong>"为主线，将第七章的各功能模块串联为覆盖"院前—院中—院后"的连续管理闭环。下表给出闭环各阶段的动作、责任角色与关键产出。</p>
+      <table class="data-table">
+        <thead>
+          <tr><th>阶段</th><th>核心动作</th><th>主要角色</th><th>关键产出</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>计划（Plan）</td><td>基于患者整体信息生成个性化院外管理计划</td><td>AI / 管理师</td><td>经确认的管理计划</td></tr>
+          <tr><td>任务（Task）</td><td>按路径差异推送并双通道执行</td><td>患者 / 设备 / 管理师</td><td>执行记录与完成率</td></tr>
+          <tr><td>随访（Follow-up）</td><td>主动 + 被动随访，异常触发预警</td><td>管理师 / 患者 / 家属</td><td>随访记录与异常事件</td></tr>
+          <tr><td>评估（Evaluate）</td><td>七维综合评估与归因分析</td><td>AI / 管理师</td><td>评估报告与干预缺口</td></tr>
+          <tr><td>迭代（Iterate）</td><td>不佳方案由 LLM 重新生成</td><td>AI / 管理师</td><td>更新后的管理计划</td></tr>
+        </tbody>
+      </table>
+
+      <h3>8.1 全病程管理计划</h3>
+      <p><strong>功能描述：</strong>管理计划是院外管理的"总纲"，由大语言模型基于患者整体信息（多源汇聚的疾病、风险与偏好数据）自动生成，并经个案管理师确认后下发。</p>
+      <ul>
+        <li><strong>生成逻辑：</strong>结合病种、临床分期、风险分层与循证路径，由 LLM 生成个性化方案，并经 RAG 与规则引擎校验其可执行与合规（详见 7.6）；</li>
+        <li><strong>计划构成：</strong>管理目标设定、监测项目与频次、用药与康复指导、营养/运动/生活方式处方、复诊安排与预警阈值；</li>
+        <li><strong>服务包绑定：</strong>计划与基础/团体/个案等服务包挂钩，并受管理有效期约束（详见 7.5）；</li>
+        <li><strong>受控确认：</strong>计划经个案管理师审核确认后下发，关键调整须人工确认，本系统不提供开放式自助变更；</li>
+        <li><strong>版本管理：</strong>每次迭代生成新版本，历史版本可追溯，支撑疗效对比与质控。</li>
+      </ul>
+
+      <h3>8.2 任务管理与双通道执行</h3>
+      <p><strong>功能描述：</strong>管理计划被拆解为可执行任务，按病种管理路径与患者风险分层差异化推送，并以"能否由设备完成 / 是否逾期"双判据分流执行通道。</p>
+      <ul>
+        <li><strong>任务类型：</strong>监测任务（体征/症状）、用药提醒、康复与运动任务、健康教育任务、复诊预约；</li>
+        <li><strong>差异推送：</strong>按病种路径与风险分层向患者推送个性化任务序列；</li>
+        <li><strong>双通道执行：</strong>可由可穿戴/IoT 完成的监测自动执行并回传；需主观评估或操作的交由患者/管理师人工完成（详见 7.8）；</li>
+        <li><strong>执行追踪：</strong>任务完成率、逾期、缺失实时跟踪，逾期触发提醒并升级为预警。</li>
+      </ul>
+
+      <h3>8.3 随访管理</h3>
+      <p><strong>功能描述：</strong>随访是连接"任务执行"与"评估"的桥梁，通过主动与被动相结合的方式持续掌握患者状态，并将结果沉淀为再评估依据。</p>
+      <ul>
+        <li><strong>随访模式：</strong>主动随访（系统按计划触发问卷/话术，管理师复核发送）与被动随访（患者/家属自主上报症状、体征、不良事件）；</li>
+        <li><strong>随访内容：</strong>症状变化、体征趋势、用药依从性、不良事件、生活质量与满意度；</li>
+        <li><strong>智能辅助：</strong>AI 生成随访话术与结构化问卷，自动汇总随访结果并提取异常信号；</li>
+        <li><strong>记录沉淀：</strong>随访结果纳入患者整体信息，支撑综合评估、科研分析与持续改进；</li>
+        <li><strong>预警联动：</strong>随访中发现异常即触发两级预警（一般/危重，详见 7.9），形成快速干预。</li>
+      </ul>
+
+      <h3>8.4 综合评估与闭环迭代</h3>
+      <p><strong>功能描述：</strong>评估衡量干预成效并驱动方案优化，是闭环得以"越管越好"的关键。</p>
+      <ul>
+        <li><strong>七维评估：</strong>从指标、症状、认知、运动、营养、生活方式、预警因素七个维度综合评估（详见 7.10）；</li>
+        <li><strong>评估时机：</strong>周期性评估（按管理计划节点）+ 事件触发评估（预警、重大不良事件、阶段结束）；</li>
+        <li><strong>归因分析：</strong>对评估不佳的维度定位干预缺口与风险根因；</li>
+        <li><strong>方案迭代：</strong>评估不佳时由 LLM 重新生成管理计划并更新下发，进入新一轮"计划—任务—随访—评估"；</li>
+        <li><strong>闭环价值：</strong>持续改善患者依从性与疾病预后，降低再入院率。</li>
+      </ul>
+
+      <h3>8.5 闭环运行示意</h3>
+      <p>系统以如下顺序持续运转，直至管理有效期结束或患者退出：</p>
+      <p style="text-align:center;"><strong>建档入组 → 生成管理计划 →（绑定服务包 / 设有效期）→ 推送任务 → 双通道执行 → 随访监测 → 两级预警（如需）→ 七维评估 → 归因分析 → 不佳则重生成计划 → 循环</strong></p>
+
+      <h2>九、数据安全与合规</h2>
+      <p>私有化部署天然支撑数据安全：数据全程不出院；最小必要与去标识化采集；传输与存储加密；基于角色的访问控制与全程审计；满足 PIPL、等保 2.0 三级及医疗数据管理要求；模型与知识库均院内留存。关键写操作（如修改管理方案、外发通知）保留人工确认环节。</p>
+
+      <h2>十、实施路径（分期建设）</h2>
+      <table class="data-table">
+        <thead>
+          <tr><th>阶段</th><th>建设内容</th><th>关键产出</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>一期（数据治理）</td><td>私有化底座、三类数据源接入、OCR/NLP 引擎、标注平台建设</td><td>数据标注质量 SOP、NLP 质检标准、数据质量标准；标注语料与初版领域模型</td></tr>
+          <tr><td>二期（智能引擎）</td><td>LLM 计划生成、AI-Agent/MCP、任务推送与双通道执行上线</td><td>试点科室闭环管理跑通，管理计划自动生成可用</td></tr>
+          <tr><td>三期（推广优化）</td><td>全量科室推广、两级预警与七维评估深化、家属协同</td><td>依从性与预后指标改善，标准持续迭代</td></tr>
+        </tbody>
+      </table>
+
+      <h2>十一、给医院的价值</h2>
+      <ul>
+        <li><strong>数据资产化</strong>：把分散、非结构化的院内外数据沉淀为可用的结构化患者资产，并产出可复用的标注与质量标准；</li>
+        <li><strong>降本增效</strong>：以 AI 自动生成与优化管理计划，释放管理师人力，扩大单师服务半径；</li>
+        <li><strong>质量可控</strong>：以 SOP 与质检标准把"数据—模型—系统"全链路质量门禁前移到医院侧；</li>
+        <li><strong>合规无忧</strong>：私有化部署与全程审计，满足数据主权与监管合规；</li>
+        <li><strong>可演进</strong>：分期建设与标准迭代，形成医院自主可控的智能管理能力。</li>
+      </ul>
+
+      <h2>附录：术语表与对应专利技术交底书</h2>
+      <table class="data-table kv-table">
+        <thead>
+          <tr><th>术语</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>OCR</td><td>光学字符识别，将图像/扫描件病历转为机器可读文本</td></tr>
+          <tr><td>NLP</td><td>自然语言处理，将非结构化文本解析为结构化电子病历</td></tr>
+          <tr><td>LLM / AI-Agent</td><td>大语言模型 / 智能体编排（规划、工具调用、记忆、反思）</td></tr>
+          <tr><td>MCP</td><td>模型上下文协议，AI-Agent 受控调用院内功能模块与外部系统的标准通道</td></tr>
+          <tr><td>两级预警</td><td>"一般预警—危重"分级，分别触达个案管理师与患/家/师三方</td></tr>
+          <tr><td>七维评估</td><td>指标、症状、认知、运动、营养、生活方式、预警因素综合评估</td></tr>
+          <tr><td>对应交底书</td><td>《一种基于大语言模型的患者院外智能健康管理方法及系统》技术交底书（含图11 全角色全流程泳道图）</td></tr>
+        </tbody>
+      </table>
+      <p class="note-callout">说明：本文档为面向医院的系统建设方案介绍，所述核心方法与该院"基于大语言模型的患者院外智能健康管理"专利技术交底书一致；其中乳腺癌院外管理为典型落地场景，系统能力可推广至其他病种的全病程管理。具体功能边界以正式部署方案与合同为准。</p>
+    </main>
+  </section>
+</body>
+</html>

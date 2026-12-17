@@ -1,0 +1,55 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 68 }}>
+        <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 6 }}>CASE 01 · EXAMPLE</Text>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 32, fontWeight: 'bold', color: '#142D33' }}>胸部 CT 肺结节分割数据集</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 480, flexDirection: 'row', gap: 48 }}>
+        <Box style={{ width: 380, flexDirection: 'column' }}>
+            {[
+                { k: '客户背景', v: '某医疗 AI 企业需要覆盖多厂商设备的肺结节分割训练集。' },
+                { k: '遇到的问题', v: '设备差异与边界模糊导致初标一致性不足，返工沟通成本高。' },
+                { k: '我们的做法', v: '3 名影像医师独立初标，交叉盲审后由专家仲裁，指南版本冻结。' },
+            ].map((b, i) => (
+                <Box key={i} style={{ borderTop: '1px solid #D5E0DE', paddingTop: 14, paddingBottom: 18 }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#E4763C', letterSpacing: 1, marginBottom: 8 }}>{b.k}</Text>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.55 }}>{b.v}</Text>
+                </Box>
+            ))}
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', lineHeight: 1.5, marginTop: 'auto' }}>案例名称、客户与数据均为示例，可替换</Text>
+        </Box>
+
+        <Box style={{ width: 732, flexDirection: 'column' }}>
+            <Box style={{ height: 220, flexDirection: 'row', gap: 32 }}>
+                <Box style={{ width: 350, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 24, flexDirection: 'column', justifyContent: 'center' }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#7E979B', marginBottom: 12 }}>分割一致性 Dice（示例）</Text>
+                    <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginBottom: 12 }}>
+                        <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 88, fontWeight: 'bold', color: '#12505A', lineHeight: 1 }}>0.91</Text>
+                    </Box>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#33535B' }}>基线 0.82 → 提升 0.09（示例口径）</Text>
+                </Box>
+                <Box style={{ width: 350, background: '#12505A', borderRadius: 4, padding: 24, flexDirection: 'column', justifyContent: 'center' }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#9EC2C2', marginBottom: 12 }}>交付周期（示例）</Text>
+                    <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginBottom: 12 }}>
+                        <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 72, fontWeight: 'bold', color: '#E4763C', lineHeight: 1 }}>-35%</Text>
+                    </Box>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#DCE8E7' }}>对比客户自建团队（示例基线）</Text>
+                </Box>
+            </Box>
+
+            <Box style={{ height: 1, background: '#D5E0DE', marginTop: 24, marginBottom: 24 }} />
+
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 22, fontWeight: 'bold', color: '#142D33', lineHeight: 1.55, marginBottom: 20 }}>
+                "把边界规则写进指南之后，返工沟通成本明显下降。争议病例有仲裁结论，不再反复拉齐口径。"
+            </Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#7E979B' }}>—— 项目方评价（示例）</Text>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>12</Text>
+</Slide>

@@ -1,0 +1,46 @@
+const axes = [
+  { t: 'A 健康状态', c: '#0B3C8C', d: 'A1健康 · A2亚健康疲劳 · A3慢病稳定 · A4慢病进展 · A5老年 · A6儿童孕产 · A7心理情绪 · A8急性事件' },
+  { t: 'B 预防阶段', c: '#2E6FB7', d: 'B1一级预防 · B2二级早筛 · B3三级诊疗康复' },
+  { t: 'C 车辆角色', c: '#168A9C', d: 'C1私家车主 · C2职业司机 · C3网约车 · C4家庭共用 · C6车队' },
+  { t: 'D 生命历程', c: '#B9742E', d: '家庭结构 · 职业阶段 · 年龄阶段' },
+];
+const rules = [
+  'A3 / A4 已确诊 → 归入 B3',
+  'B2 早筛只配 A2 / A3 早期',
+  'A7 情绪按 B1 / B3 分阶段',
+  '每类画像标注车机触点',
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>02 / 产品形态与用户</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>用户画像分层框架：四轴交叉</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 36 }}>
+      <Box style={{ flex: 1, justifyContent: 'space-between', paddingTop: 4, paddingBottom: 4 }}>
+        {axes.map((a, i) => (
+          <Box key={i} style={{ height: 106, flexDirection: 'row', gap: 16, alignItems: 'center', background: '#FFFFFF', borderRadius: 8, paddingHorizontal: 18, borderLeft: '5px solid ' + a.c }}>
+            <Text style={{ fontSize: 17, fontWeight: 'bold', color: a.c, width: 140 }}>{a.t}</Text>
+            <Text style={{ fontSize: 14, color: '#1F2933', flex: 1, lineHeight: 1.5 }}>{a.d}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ width: 320, background: '#0B3C8C', borderRadius: 8, padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#FFFFFF' }}>冻结规则</Text>
+        {rules.map((r, i) => (
+          <Box key={i} style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start', height: 78, borderBottom: i < 3 ? '1px solid #2E6FB7' : 'none' }}>
+            <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#E8B46A' }}>{i + 1}</Text>
+            <Text style={{ fontSize: 15, color: '#D6E4F7', lineHeight: 1.5, flex: 1 }}>{r}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 13, color: '#8FB3E8' }}>不用单一年龄或疾病切人群</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>07 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,37 @@
+<Slide style={{
+    width: 1280,
+    height: 720,
+    padding: 60,
+    background: '#082238',
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 40,
+    fontFamily: '微软雅黑',
+}}>
+    <Box style={{ width: 700, flexDirection: 'column', gap: 22, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#2DD4BF', lineHeight: 1.4, fontFamily: '微软雅黑' }}>智慧医院建设 · 系统方案介绍</Text>
+        <Text style={{ fontSize: 68, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.15, fontFamily: '微软雅黑' }}>数据不出院</Text>
+        <Text style={{ fontSize: 68, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.15, fontFamily: '微软雅黑' }}>管理不断线</Text>
+        <Box style={{ width: 640, height: 1, background: '#2DD4BF', opacity: 0.55 }} />
+        <Text style={{ fontSize: 24, color: '#FFFFFF', lineHeight: 1.4, fontFamily: '微软雅黑' }}>面向医院的全病程智能管理系统（私有化部署版）</Text>
+        <Text style={{ fontSize: 18, color: '#A9C0D4', lineHeight: 1.5, fontFamily: '微软雅黑' }}>基于大语言模型的患者院外智能健康管理平台 · 院内私有化交付</Text>
+        <Box style={{ height: 16 }} />
+        <Text style={{ fontSize: 14, color: '#7F9CB5', lineHeight: 1.5, fontFamily: '微软雅黑' }}>适用对象：医院信息科 / 医务科 / 临床科室 / 院领导</Text>
+        <Text style={{ fontSize: 14, color: '#7F9CB5', lineHeight: 1.5, fontFamily: '微软雅黑' }}>编制日期：2026年11月2日</Text>
+    </Box>
+    <Box style={{ width: 380, alignItems: 'center', justifyContent: 'center' }}>
+        <svg width={360} height={360} viewBox='0 0 360 360'>
+            <circle cx='180' cy='180' r='165' fill='none' stroke='#1A4A5E' strokeWidth='1' />
+            <circle cx='180' cy='180' r='128' fill='none' stroke='#2A7A7A' strokeWidth='1.5' />
+            <circle cx='180' cy='180' r='95' fill='none' stroke='#1F6270' strokeWidth='1' strokeDasharray='5 9' />
+            <circle cx='180' cy='180' r='58' fill='#0F3D4A' stroke='#2DD4BF' strokeWidth='2' />
+            <path d='M180 157V203M157 180H203' stroke='#2DD4BF' strokeWidth='5' strokeLinecap='round' />
+            <path d='M180 15A165 165 0 0 1 345 180' fill='none' stroke='#2DD4BF' strokeWidth='2.5' strokeLinecap='round' />
+            <path d='M336 168L345 180L336 192' fill='none' stroke='#2DD4BF' strokeWidth='2.5' strokeLinecap='round' strokeLinejoin='round' />
+            <circle cx='180' cy='15' r='5' fill='#2DD4BF' />
+            <circle cx='345' cy='180' r='5' fill='#2DD4BF' />
+            <circle cx='180' cy='345' r='5' fill='#12B8A6' />
+            <circle cx='15' cy='180' r='5' fill='#12B8A6' />
+        </svg>
+    </Box>
+</Slide>

@@ -1,0 +1,9 @@
+<Slide style={{ width: 1280, height: 720, background: '#123637', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    <Box style={{ position: 'absolute', top: 80, right: 90, width: 300, height: 300, borderRadius: 150, border: '2px solid #2E7F7E', opacity: 0.5 }} />
+    <Text style={{ position: 'absolute', top: 170, left: 100, fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontSize: 200, fontWeight: 'bold', color: '#1C5A5B', lineHeight: 1 }}>02</Text>
+    <Box style={{ position: 'absolute', top: 330, left: 108, width: 72, height: 5, background: '#E98770' }} />
+    <Text style={{ position: 'absolute', top: 380, left: 100, fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontSize: 58, fontWeight: 'bold', color: '#FFFFFF' }}>技术实现方案</Text>
+    <Text style={{ position: 'absolute', top: 470, left: 100, fontSize: 20, color: '#A9D3D0', lineHeight: 1.6 }}>影像处理、NLP 结构化、模板与 eCRF 映射的三段式工程实现</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,37 @@
+const layers = [
+  { t: '吉利汽车', d: '整车载体、品牌触点、门店与 OTA 渠道', w: 420, c: '#0B3C8C' },
+  { t: 'AI 连接', d: '多模态理解、Agent 调度、端云协同', w: 480, c: '#2E6FB7' },
+  { t: '大健康日常', d: '睡眠、运动、饮食、休息与习惯养成', w: 540, c: '#168A9C' },
+  { t: '中医调理', d: '节气香氛、按摩座椅、五音与辨证建议', w: 600, c: '#B9742E' },
+  { t: '医疗标准', d: '筛查分级、阈值、转诊红线、证据留痕', w: 660, c: '#1F2933' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>01 / 战略定位</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>产品定位与价值主张</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 56 }}>
+      <Box style={{ width: 700, justifyContent: 'center', gap: 12 }}>
+        {layers.map((l, i) => (
+          <Box key={i} style={{ width: l.w, height: 76, background: l.c, paddingLeft: 22, flexDirection: 'row', alignItems: 'center', gap: 22 }}>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF', width: 150 }}>{l.t}</Text>
+            <Text style={{ fontSize: 16, color: '#EAF0F8', flex: 1 }}>{l.d}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'center', gap: 22 }}>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0B3C8C', lineHeight: 1.45 }}>人在车中，<br />健康在途中。</Text>
+        <Text style={{ fontSize: 17, color: '#1F2933', lineHeight: 1.6 }}>医疗定标准，中医做调理，大健康管日常，AI 负责连接与解释，吉利提供可规模化的载体与触点。</Text>
+        <Box style={{ width: 60, height: 2, background: '#B9742E' }} />
+        <Text style={{ fontSize: 16, color: '#5B6B7B', lineHeight: 1.55 }}>价值主张：不增加驾驶负担，只在驻车与充电窗口提供可验证、可转诊、可留痕的服务。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>05 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

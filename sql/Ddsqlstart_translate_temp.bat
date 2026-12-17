@@ -1,0 +1,2 @@
+@echo off
+C:UsersAdministratorAppDataLocalProgramsPythonPython314python.exe D:dsqltranslate_concepts.py

@@ -1,0 +1,44 @@
+const eco = [
+  ['医疗 / 中医', '浙江中医药大学、互联网医院、体检机构', '联合研究中心、转诊与知识库共建'],
+  ['传感器 Tier1', '方向盘/座椅接触式体征、DMS、环境监测', '前装接入，低压域安全认证'],
+  ['充电运营商', '特来电、星星充电、极充/品牌自建站', '驿站共建、分账、场地电气安全责任'],
+  ['出行 / 车队', '曹操出行、滴滴、租赁与物流车队', '福利采购、SaaS 风控、司机服务包'],
+  ['保险 / 康养', '人保、平安、泰康与 EAP 服务商', '风险减量分成，健康数据与核保隔离'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>06 / 生态合作</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>合作商家与生态资源</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 32 }}>
+      <Box style={{ width: 820, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 15, color: '#1F2933', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.3 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 8 }}
+          cells={[
+            [
+              { text: '层级', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '代表合作方', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '合作模式', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            ],
+            ...eco,
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, height: 470, background: '#EAF0F8', padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C' }}>吉利内部协同</Text>
+        <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.6 }}>吉利创新设计院 / 汽车研究院、星睿智算中心、Flyme Auto 座舱、千里浩瀚智驾、曹操出行、远程新能源商用车。</Text>
+        <Text style={{ fontSize: 14, color: '#5B6B7B', lineHeight: 1.5 }}>【可替换】合作方名称仅作生态示意；面试时按吉利官方合作口径替换，避免暗示已存在合作。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>21 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

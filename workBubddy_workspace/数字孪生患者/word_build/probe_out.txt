@@ -1,0 +1,609 @@
+==============================================================================
+FILE: TEMPLATE B (交底书) D:/d/workBubddy_workspace/专利/健康管理专利请点交底/output/20260909-健康交底书-001/stage3/健康管理流程专利技术交底书_发明人版_图完整.docx
+exists: True bytes: 1801658
+------------------------------------------------------------------------------
+PARTS: 28
+  media: ['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png', 'word/media/image4.png', 'word/media/image5.png', 'word/media/image6.png', 'word/media/image7.png', 'word/media/image8.png', 'word/media/image9.png', 'word/media/image10.png', 'word/media/image11.png']
+  header/footer: []
+  numbering: True
+  settings: True
+------------------------------------------------------------------------------
+SECTPR: <w:sectPr w:rsidR="00FC693F" w:rsidRPr="0006063C" w:rsidSect="00034616"><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1797" w:bottom="1440" w:left="1797" w:header="720" w:footer="720" w:gutter="0"/><w:cols w:space="720"/><w:docGrid w:linePitch="360"/></w:sectPr>
+------------------------------------------------------------------------------
+STYLES total: 164
+  STYLE Normal | type= paragraph | name= Normal | based=  | fonts= {'ascii': '微软雅黑', 'hAnsi': '微软雅黑', 'eastAsia': '微软雅黑'} | sz= 18 | bold= None | color= 212121 | outline= None | jc= None | spacing= {'line': '326', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Header | type= paragraph | name= header | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE HeaderChar | type= character | name= Header Char | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Footer | type= paragraph | name= footer | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE FooterChar | type= character | name= Footer Char | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading1 | type= paragraph | name= heading 1 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 28 | bold= True | color= 365F91 | outline= 0 | jc= None | spacing= {'before': '480', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading2 | type= paragraph | name= heading 2 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 26 | bold= True | color= 4F81BD | outline= 1 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading3 | type= paragraph | name= heading 3 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= True | color= 4F81BD | outline= 2 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading4 | type= paragraph | name= heading 4 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= True | color= 4F81BD | outline= 3 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading5 | type= paragraph | name= heading 5 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 243F60 | outline= 4 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading6 | type= paragraph | name= heading 6 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 243F60 | outline= 5 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading7 | type= paragraph | name= heading 7 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 404040 | outline= 6 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading8 | type= paragraph | name= heading 8 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 20 | bold= None | color= 4F81BD | outline= 7 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE Heading9 | type= paragraph | name= heading 9 | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 20 | bold= None | color= 404040 | outline= 8 | jc= None | spacing= {'before': '200', 'after': '0'} | ind= None | numPr= None
+  STYLE DefaultParagraphFont | type= character | name= Default Paragraph Font | based=  | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE TableNormal | type= table | name= Normal Table | based=  | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE NoList | type= numbering | name= No List | based=  | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE NoSpacing | type= paragraph | name= No Spacing | based=  | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Heading1Char | type= character | name= Heading 1 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 28 | bold= True | color= 365F91 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading2Char | type= character | name= Heading 2 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 26 | bold= True | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading3Char | type= character | name= Heading 3 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= True | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Title | type= paragraph | name= Title | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 52 | bold= None | color= 17365D | outline= None | jc= None | spacing= {'after': '300', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE TitleChar | type= character | name= Title Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 52 | bold= None | color= 17365D | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Subtitle | type= paragraph | name= Subtitle | based= Normal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 24 | bold= None | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= ('1', None)
+  STYLE SubtitleChar | type= character | name= Subtitle Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 24 | bold= None | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE ListParagraph | type= paragraph | name= List Paragraph | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= {'left': '720'} | numPr= None
+  STYLE BodyText | type= paragraph | name= Body Text | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120'} | ind= None | numPr= None
+  STYLE BodyTextChar | type= character | name= Body Text Char | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE BodyText2 | type= paragraph | name= Body Text 2 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '480', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE BodyText2Char | type= character | name= Body Text 2 Char | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE BodyText3 | type= paragraph | name= Body Text 3 | based= Normal | fonts= None | sz= 16 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120'} | ind= None | numPr= None
+  STYLE BodyText3Char | type= character | name= Body Text 3 Char | based= DefaultParagraphFont | fonts= None | sz= 16 | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE List | type= paragraph | name= List | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= {'left': '360', 'hanging': '360'} | numPr= None
+  STYLE List2 | type= paragraph | name= List 2 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= {'left': '720', 'hanging': '360'} | numPr= None
+  STYLE List3 | type= paragraph | name= List 3 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= {'left': '1080', 'hanging': '360'} | numPr= None
+  STYLE ListBullet | type= paragraph | name= List Bullet | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= (None, '1')
+  STYLE ListBullet2 | type= paragraph | name= List Bullet 2 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= (None, '2')
+  STYLE ListBullet3 | type= paragraph | name= List Bullet 3 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= (None, '3')
+  STYLE ListNumber | type= paragraph | name= List Number | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= (None, '5')
+  STYLE ListNumber2 | type= paragraph | name= List Number 2 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= (None, '6')
+  STYLE ListNumber3 | type= paragraph | name= List Number 3 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= (None, '7')
+  STYLE ListContinue | type= paragraph | name= List Continue | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120'} | ind= {'left': '360'} | numPr= None
+  STYLE ListContinue2 | type= paragraph | name= List Continue 2 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120'} | ind= {'left': '720'} | numPr= None
+  STYLE ListContinue3 | type= paragraph | name= List Continue 3 | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120'} | ind= {'left': '1080'} | numPr= None
+  STYLE MacroText | type= paragraph | name= macro | based=  | fonts= {'ascii': 'Courier', 'hAnsi': 'Courier'} | sz= 20 | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE MacroTextChar | type= character | name= Macro Text Char | based= DefaultParagraphFont | fonts= {'ascii': 'Courier', 'hAnsi': 'Courier'} | sz= 20 | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Quote | type= paragraph | name= Quote | based= Normal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE QuoteChar | type= character | name= Quote Char | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading4Char | type= character | name= Heading 4 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= True | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading5Char | type= character | name= Heading 5 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 243F60 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading6Char | type= character | name= Heading 6 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 243F60 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading7Char | type= character | name= Heading 7 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 404040 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading8Char | type= character | name= Heading 8 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 20 | bold= None | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading9Char | type= character | name= Heading 9 Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= 20 | bold= None | color= 404040 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Caption | type= paragraph | name= caption | based= Normal | fonts= None | sz= 18 | bold= True | color= 4F81BD | outline= None | jc= None | spacing= {'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Strong | type= character | name= Strong | based= DefaultParagraphFont | fonts= None | sz= None | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Emphasis | type= character | name= Emphasis | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE IntenseQuote | type= paragraph | name= Intense Quote | based= Normal | fonts= None | sz= None | bold= True | color= 4F81BD | outline= None | jc= None | spacing= {'before': '200', 'after': '280'} | ind= {'left': '936', 'right': '936'} | numPr= None
+  STYLE IntenseQuoteChar | type= character | name= Intense Quote Char | based= DefaultParagraphFont | fonts= None | sz= None | bold= True | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE SubtleEmphasis | type= character | name= Subtle Emphasis | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= 808080 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE IntenseEmphasis | type= character | name= Intense Emphasis | based= DefaultParagraphFont | fonts= None | sz= None | bold= True | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE SubtleReference | type= character | name= Subtle Reference | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= C0504D | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE IntenseReference | type= character | name= Intense Reference | based= DefaultParagraphFont | fonts= None | sz= None | bold= True | color= C0504D | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE BookTitle | type= character | name= Book Title | based= DefaultParagraphFont | fonts= None | sz= None | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE TOCHeading | type= paragraph | name= TOC Heading | based= Heading1 | fonts= None | sz= None | bold= None | color= None | outline= 9 | jc= None | spacing= None | ind= None | numPr= None
+  STYLE TableGrid | type= table | name= Table Grid | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightShading | type= table | name= Light Shading | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightShading-Accent1 | type= table | name= Light Shading Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= 365F91 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightShading-Accent2 | type= table | name= Light Shading Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= 943634 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightShading-Accent3 | type= table | name= Light Shading Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= 76923C | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightShading-Accent4 | type= table | name= Light Shading Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= 5F497A | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightShading-Accent5 | type= table | name= Light Shading Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= 31849B | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightShading-Accent6 | type= table | name= Light Shading Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= E36C0A | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightList | type= table | name= Light List | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightList-Accent1 | type= table | name= Light List Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightList-Accent2 | type= table | name= Light List Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightList-Accent3 | type= table | name= Light List Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightList-Accent4 | type= table | name= Light List Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightList-Accent5 | type= table | name= Light List Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightList-Accent6 | type= table | name= Light List Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightGrid | type= table | name= Light Grid | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightGrid-Accent1 | type= table | name= Light Grid Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightGrid-Accent2 | type= table | name= Light Grid Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightGrid-Accent3 | type= table | name= Light Grid Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightGrid-Accent4 | type= table | name= Light Grid Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightGrid-Accent5 | type= table | name= Light Grid Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE LightGrid-Accent6 | type= table | name= Light Grid Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading1 | type= table | name= Medium Shading 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading1-Accent1 | type= table | name= Medium Shading 1 Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading1-Accent2 | type= table | name= Medium Shading 1 Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading1-Accent3 | type= table | name= Medium Shading 1 Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading1-Accent4 | type= table | name= Medium Shading 1 Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading1-Accent5 | type= table | name= Medium Shading 1 Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading1-Accent6 | type= table | name= Medium Shading 1 Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading2 | type= table | name= Medium Shading 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading2-Accent1 | type= table | name= Medium Shading 2 Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading2-Accent2 | type= table | name= Medium Shading 2 Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading2-Accent3 | type= table | name= Medium Shading 2 Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading2-Accent4 | type= table | name= Medium Shading 2 Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading2-Accent5 | type= table | name= Medium Shading 2 Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumShading2-Accent6 | type= table | name= Medium Shading 2 Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList1 | type= table | name= Medium List 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList1-Accent1 | type= table | name= Medium List 1 Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList1-Accent2 | type= table | name= Medium List 1 Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList1-Accent3 | type= table | name= Medium List 1 Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList1-Accent4 | type= table | name= Medium List 1 Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList1-Accent5 | type= table | name= Medium List 1 Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList1-Accent6 | type= table | name= Medium List 1 Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList2 | type= table | name= Medium List 2 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList2-Accent1 | type= table | name= Medium List 2 Accent 1 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList2-Accent2 | type= table | name= Medium List 2 Accent 2 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList2-Accent3 | type= table | name= Medium List 2 Accent 3 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList2-Accent4 | type= table | name= Medium List 2 Accent 4 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList2-Accent5 | type= table | name= Medium List 2 Accent 5 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumList2-Accent6 | type= table | name= Medium List 2 Accent 6 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid1 | type= table | name= Medium Grid 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid1-Accent1 | type= table | name= Medium Grid 1 Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid1-Accent2 | type= table | name= Medium Grid 1 Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid1-Accent3 | type= table | name= Medium Grid 1 Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid1-Accent4 | type= table | name= Medium Grid 1 Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid1-Accent5 | type= table | name= Medium Grid 1 Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid1-Accent6 | type= table | name= Medium Grid 1 Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid2 | type= table | name= Medium Grid 2 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid2-Accent1 | type= table | name= Medium Grid 2 Accent 1 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid2-Accent2 | type= table | name= Medium Grid 2 Accent 2 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid2-Accent3 | type= table | name= Medium Grid 2 Accent 3 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid2-Accent4 | type= table | name= Medium Grid 2 Accent 4 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid2-Accent5 | type= table | name= Medium Grid 2 Accent 5 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid2-Accent6 | type= table | name= Medium Grid 2 Accent 6 | based= TableNormal | fonts= {'asciiTheme': 'majorHAnsi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi', 'cstheme': 'majorBidi'} | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid3 | type= table | name= Medium Grid 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid3-Accent1 | type= table | name= Medium Grid 3 Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid3-Accent2 | type= table | name= Medium Grid 3 Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid3-Accent3 | type= table | name= Medium Grid 3 Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid3-Accent4 | type= table | name= Medium Grid 3 Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid3-Accent5 | type= table | name= Medium Grid 3 Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE MediumGrid3-Accent6 | type= table | name= Medium Grid 3 Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE DarkList | type= table | name= Dark List | based= TableNormal | fonts= None | sz= None | bold= None | color= FFFFFF | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE DarkList-Accent1 | type= table | name= Dark List Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= FFFFFF | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE DarkList-Accent2 | type= table | name= Dark List Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= FFFFFF | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE DarkList-Accent3 | type= table | name= Dark List Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= FFFFFF | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE DarkList-Accent4 | type= table | name= Dark List Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= FFFFFF | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE DarkList-Accent5 | type= table | name= Dark List Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= FFFFFF | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE DarkList-Accent6 | type= table | name= Dark List Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= FFFFFF | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulShading | type= table | name= Colorful Shading | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulShading-Accent1 | type= table | name= Colorful Shading Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulShading-Accent2 | type= table | name= Colorful Shading Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulShading-Accent3 | type= table | name= Colorful Shading Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulShading-Accent4 | type= table | name= Colorful Shading Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulShading-Accent5 | type= table | name= Colorful Shading Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulShading-Accent6 | type= table | name= Colorful Shading Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulList | type= table | name= Colorful List | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulList-Accent1 | type= table | name= Colorful List Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulList-Accent2 | type= table | name= Colorful List Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulList-Accent3 | type= table | name= Colorful List Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulList-Accent4 | type= table | name= Colorful List Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulList-Accent5 | type= table | name= Colorful List Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulList-Accent6 | type= table | name= Colorful List Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulGrid | type= table | name= Colorful Grid | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulGrid-Accent1 | type= table | name= Colorful Grid Accent 1 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulGrid-Accent2 | type= table | name= Colorful Grid Accent 2 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulGrid-Accent3 | type= table | name= Colorful Grid Accent 3 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulGrid-Accent4 | type= table | name= Colorful Grid Accent 4 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulGrid-Accent5 | type= table | name= Colorful Grid Accent 5 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE ColorfulGrid-Accent6 | type= table | name= Colorful Grid Accent 6 | based= TableNormal | fonts= None | sz= None | bold= None | color= 000000 | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= None | numPr= None
+------------------------------------------------------------------------------
+TBL count: 13 | drawing: 11 | br: 0 | pageBreak: 0
+PARAGRAPHS total: 279
+pStyle distribution: [('', 99), ('ListNumber', 67), ('ListBullet', 46), ('Heading3', 38), ('Heading2', 16), ('ListBullet2', 12), ('Heading1', 1)]
+------------------------------------------------------------------------------
+PARAGRAPH OUTLINE (first 160 non-empty):
+  [000] st=(none)             ol=                | 发明专利申请 · 技术交底书（发明人撰写）
+  [001] st=Heading1           ol=                | 一种基于大语言模型的患者院外智能健康管理方法及系统
+  [002] st=(none)             ol=                | 院外智能健康管理技术方案 · 发明人自行整理的技术披露
+  [003] st=(none)             ol=                | 发明人：【蔡宇衡】
+  [004] st=(none)             ol=                | 实施单位 / 科室：【待填，如：龙华医院 乳腺外科 / medAg 研发团队】
+  [005] st=(none)             ol=                | 建议申请类型：发明专利
+  [006] st=(none)             ol=                | 技术领域：智慧医疗 / 健康管理 / 人工智能
+  [007] st=(none)             ol=                | 撰写日期：2026年9月9日
+  [008] st=(none)             ol=                | 发明人声明：本人（蔡宇衡）系上述技术方案的实际提出者与实施参与者，以下正文系本人结合院外随访与健康管理一线（龙华医院乳腺外科 / medAg 平台）的实践自行整理、撰写，用于向
+  [009] st=(none)             ol=                | 目录
+  [010] st=ListNumber         ol=   num(0,10)    | 一、基本信息
+  [011] st=ListNumber         ol=   num(0,10)    | 二、技术领域
+  [012] st=ListNumber         ol=   num(0,10)    | 三、背景技术
+  [013] st=ListNumber         ol=   num(0,10)    | 四、发明目的
+  [014] st=ListNumber         ol=   num(0,10)    | 五、技术方案
+  [015] st=ListBullet2        ol=                | 5.11 信息采集数据逻辑及流程图
+  [016] st=ListBullet2        ol=                | 5.12 有效性判断（判断有效性与干预有效性）及流程图
+  [017] st=ListBullet2        ol=                | 5.13 服务包匹配逻辑及流程图
+  [018] st=ListBullet2        ol=                | 5.14 推送与执行评估逻辑及流程图
+  [019] st=ListBullet2        ol=                | 5.15 动态监测预警逻辑及流程图
+  [020] st=ListBullet2        ol=                | 5.16 综合评估与闭环干预评估逻辑及流程图
+  [021] st=ListBullet2        ol=                | 5.17 患者服务细则与服务标准
+  [022] st=ListBullet2        ol=                | 5.18 大语言模型生成管理计划的具体公开（充分性支撑）
+  [023] st=ListBullet2        ol=                | 5.19 全病程管理的 AI-Agent 管理流程及从数据调取到管理的全流程
+  [024] st=ListBullet2        ol=                | 5.19.8 全角色全流程泳道图（图11）
+  [025] st=ListNumber         ol=   num(0,11)    | 六、有益效果
+  [026] st=ListNumber         ol=   num(0,11)    | 七、附图说明
+  [027] st=ListNumber         ol=   num(0,11)    | 八、具体实施方式
+  [028] st=ListNumber         ol=   num(0,11)    | 九、关键点及欲保护点（发明人建议）
+  [029] st=ListNumber         ol=   num(0,11)    | 十、术语与缩略语
+  [030] st=ListNumber         ol=   num(0,11)    | 十一、发明人注记
+  [031] st=ListNumber         ol=   num(0,11)    | 十二、创造性支撑与效果验证（发明人理解）
+  [032] st=ListNumber         ol=   num(0,11)    | 十三、数据安全与隐私合规
+  [033] st=ListNumber         ol=   num(0,11)    | 十四、专利查新建议（发明人建议方向）
+  [034] st=ListNumber         ol=   num(0,11)    | 附件一、权利要求书建议稿（供专利代理人参考，非发明人定稿）
+  [035] st=ListNumber         ol=   num(0,11)    | 附件二、说明书摘要草稿（供专利代理人参考）
+  [036] st=(none)             ol=                | 交底要点摘要
+  [037] st=(none)             ol=                |   下面把整套做法用一段话先讲清楚：我们通过六类通道把患者信息汇成统一的"患者整体信息"，校验管理有效期、匹配服务包之后，用大模型自动生成个性化院外管理计划并绑定管理路径；再按
+  [038] st=Heading2           ol=                | 一、基本信息
+  [039] st=(none)             ol=                | 说明：本交底书供专利代理人撰写正式申请文件使用。文中"个案管理师""健康管理师""个人管理师"在无特别区分时统称"个案管理师"，均指对患者进行院外随访与干预的专业管理人员。
+  [040] st=Heading2           ol=                | 二、技术领域
+  [041] st=(none)             ol=                | 本发明涉及智慧医疗与数字健康管理技术领域，具体涉及一种基于大语言模型（Large Language Model，LLM）的患者院外智能健康管理方法及系统，尤其适用于肿瘤患者（优
+  [042] st=Heading2           ol=                | 三、背景技术
+  [043] st=(none)             ol=                | 我本人在龙华医院乳腺外科做乳腺癌等肿瘤患者的院外随访和管理，也参与了 medAg 院外健康管理平台的搭建。日常工作中我体会到，患者做完手术、结束住院后，要进入很长的康复期，这期
+  [044] st=ListNumber         ol=   num(0,12)    | 靠人盯：由护士或个案管理师打电话、发微信随访。很依赖个人经验，没有统一标准；一个人管不了多少患者，成本高、覆盖窄；随访记录散在聊天记录里，没法沉淀成结构化数据。
+  [045] st=ListNumber         ol=   num(0,12)    | 固定模板：一些随访 App 用固定问卷、固定计划，"千人一面"，不会按病种（比如不同分子分型的乳腺癌）和患者实际情况调整，也不会自动生成和优化计划。
+  [046] st=ListNumber         ol=   num(0,12)    | 只看设备：手环类设备能采体征、做单点报警，但和设备之外的随访任务、专业干预是脱节的；报警层级也单一，分不出"一般异常"和"危急"，更不会按对象分别通知。
+  [047] st=ListNumber         ol=   num(0,12)    | 管一阵就断：很多系统没把管理服务和服务包、管理有效期绑在一起，到期没有系统化的提醒和续期，患者慢慢就不跟着做了，依从性掉得快。
+  [048] st=(none)             ol=                | 说到底，缺的是一种能把"自动出个性化计划—按计划推送并执行任务—动态分级预警—多维评估后再改计划"串成闭环的做法。这也就是我们做这套系统的出发点。
+  [049] st=Heading2           ol=                | 四、发明目的
+  [050] st=(none)             ol=                | 针对上面这些痛点，我和团队做这套系统的目的很明确：
+  [051] st=ListNumber         ol=   num(0,13)    | 把院外管理的核心目标定在"让患者更愿意配合（依从性）"和"改善疾病预后"上，用系统化、连续化、闭环化的手段，解决出院后没人管、管不住的问题；
+  [052] st=ListNumber         ol=   num(0,13)    | 把分散在各处的患者数据汇聚起来，形成一个统一的患者整体信息；
+  [053] st=ListNumber         ol=   num(0,13)    | 用大模型根据患者整体信息自动生成个性化院外管理计划，并落到可执行的管理路径、绑定服务包，替代大量人工写方案的工作；
+  [054] st=ListNumber         ol=   num(0,13)    | 按病种、按计划路径自动推送监测任务，并按"能不能用设备自动做 / 有没有逾期"把任务分流到设备执行或人工执行，保证任务不漏；
+  [055] st=ListNumber         ol=   num(0,13)    | 对数据做动态监测，建立"一般预警—危急"两级预警，分别通知个案管理师和"患者 + 家属 + 管理师"三方；
+  [056] st=ListNumber         ol=   num(0,13)    | 做多维综合评估，评估不好就改方案、让大模型重出计划，形成"评估—干预—改方案"的闭环；
+  [057] st=ListNumber         ol=   num(0,13)    | 把服务包订阅、管理有效期和正向激励结合起来，让管理能长期跑下去。
+  [058] st=Heading2           ol=                | 五、技术方案
+  [059] st=Heading3           ol=                | 5.1 系统总体架构
+  [060] st=(none)             ol=                | 我们这套院外智能健康管理系统包括以下功能模块：
+  [061] st=(none)             ol=                | 各模块间的整体流程为：患者信息采集（M1）→ 管理有效期校验与服务包匹配（M2）→ 大语言模型生成院外管理计划并绑定管理路径与服务包（M3）→ 按管理路径推送监测任务（M4）→
+  [062] st=Heading3           ol=                | 5.2 步骤一：多源患者信息采集（M1）
+  [063] st=(none)             ol=                | 系统通过以下六类通道采集患者信息，形成结构化+非结构化并存的患者信息集合：
+  [064] st=ListNumber         ol=   num(0,14)    | 用户导入患者信息：由患者本人、家属或管理人员批量导入既有诊疗资料（如出院小结、病理报告、检查检验报告、用药方案）。
+  [065] st=ListNumber         ol=   num(0,14)    | 患者入组建档（非开放式注册）：本系统不提供开放式自助注册；患者由接诊医生或合作医疗机构转入、推荐进入院外管理，个案管理师在收到医生或医院转入/推荐后，于工作台为患者建档并录入基
+  [066] st=ListNumber         ol=   num(0,14)    | 患者在线测评：患者在患者端（小程序/App/H5）在线完成标准化量表测评（如症状自评、生活质量评分、心理评估、自评式功能状态评估等），测评结果自动结构化入库。
+  [067] st=ListNumber         ol=   num(0,14)    | 专属信息：接入患者在该管理机构下的专属诊疗信息（如病案专属资料、专科随访字段、个体化档案项）。
+  [068] st=ListNumber         ol=   num(0,14)    | 智能穿戴设备：对接智能穿戴设备与物联网监测设备，自动、连续采集体征数据（如心率、血压、血氧、体温、睡眠、运动数据等）。
+  [069] st=ListNumber         ol=   num(0,14)    | 患者主动上报：患者按提示或自主上报症状、体征自测值、用药情况、不良事件等日常健康数据。
+  [070] st=(none)             ol=                | 上述通道采集的数据经清洗、标准化与去重后，汇聚为患者信息采集结果，并进一步加工为患者整体信息（患者全维度画像），供后续有效期校验、服务包匹配、管理计划生成与综合评估使用。
+  [071] st=Heading3           ol=                | 5.3 步骤二：管理有效期校验（M2）
+  [072] st=(none)             ol=                | 系统对患者的管理有效期进行校验：
+  [073] st=ListBullet         ol=                | 管理有效期内：系统向患者给予正向鼓励（如依从性表扬、康复激励内容），同时向个案管理师推送管理提示/预警信息，保持管理连续性；
+  [074] st=ListBullet         ol=                | 管理有效期已到期（否）：系统通知患者已到期，提示续期或结束管理流程，避免无效资源占用与管理中断风险。
+  [075] st=Heading3           ol=                | 5.4 步骤三：服务包匹配与按需推送（M2）
+  [076] st=(none)             ol=                | 在管理有效期校验通过后，系统根据患者整体信息中的病种（本实施例中为乳腺疾病/乳腺癌）判断患者是否持有对应的团体服务包，并识别其订阅模式（按月订阅 / 整体打包 / 模块化打包）
+  [077] st=ListBullet         ol=                | 持有服务包：系统按订阅模式与患者需求，按需推送基础服务包及个案管理师服务包。基础服务包包含标准化监测任务、健康宣教与自动评估能力；个案管理师服务包在此基础上叠加人工个案管理、干
+  [078] st=ListBullet         ol=                | 未持有服务包：引导完成服务包订阅或按免费基础能力运行。
+  [079] st=(none)             ol=                | 服务包的绑定结果将作为后续管理路径执行与任务推送的服务边界（哪些任务由系统能力自动完成、哪些任务需个案管理师人工完成）。
+  [080] st=(none)             ol=                | 扩展迭代功能（可选实施方式）：系统可在检查检验结果出现异常时，自动通知患者及个案管理师，并由个人管理师（个案管理师）进行干预，实现"检查异常—通知—干预"的延伸闭环。
+  [081] st=Heading3           ol=                | 5.5 步骤四：大语言模型生成院外管理计划（M3）
+  [082] st=(none)             ol=                | 系统将患者整体信息输入大语言模型，由大语言模型自动生成该患者的院外管理计划。大语言模型的输入上下文至少包括：患者基本档案（年龄、诊断、分期/分子分型、手术与治疗史）、当前症状与
+  [083] st=(none)             ol=                | 大语言模型按预设的计划结构输出院外管理计划，该计划进一步落地为管理路径及服务包绑定结果，其中管理路径由一系列有序、可执行的监测与干预节点构成，每个节点定义了监测项目、执行频次、
+  [084] st=(none)             ol=                | 在闭环优化场景下（见 5.9），当综合评估判定需要修改管理方案时，系统同样将更新后的患者整体信息与干预记录回传给大语言模型，重新生成院外管理计划，实现方案的自适应迭代。
+  [085] st=Heading3           ol=                | 5.6 步骤五：管理路径驱动的监测任务推送（M4）
+  [086] st=(none)             ol=                | 系统根据管理路径及服务包绑定结果，判断是否推送任务：
+  [087] st=ListBullet         ol=                | 需要推送（是）：完成推送并生成监测任务；任务内容根据病种不同而差异化（例如乳腺癌患者的患侧上肢功能训练与淋巴水肿监测、内分泌用药依从性监测、骨健康监测；高血压患者的血压监测任务
+  [088] st=ListBullet         ol=                | 无需推送（否）：继续按计划周期轮询或等待触发条件。
+  [089] st=Heading3           ol=                | 5.7 步骤六：任务执行双通道分流与状态更新（M5）
+  [090] st=(none)             ol=                | 对已生成的监测任务，系统以"是否逾期 / 能否由设备完成"为双判据进行执行通道分流：
+  [091] st=ListBullet         ol=                | 可由智能穿戴设备/物联网设备自动完成且未逾期的任务：由设备自动执行（如自动测量并回传体征数据），无需患者人工操作；
+  [092] st=ListBullet         ol=                | 设备无法完成或已逾期的任务：转入人工完成任务通道，由患者按指引人工完成（自测、自评、拍照上传等），和/或由个案管理师人工随访完成，形成人工兜底机制。
+  [093] st=(none)             ol=                | 任务完成后，系统更新任务完成状态（已完成/已逾期/已转人工/已关闭），并将任务产出（设备数据、患者上报数据、随访记录）回流至患者整体信息。
+  [094] st=Heading3           ol=                | 5.8 步骤七：动态监测与分级预警（M6）
+  [095] st=(none)             ol=                | 系统基于任务回流的设备数据、患者上报数据与测评数据，动态监测患者数据，并执行两级判断：
+  [096] st=ListNumber         ol=   num(0,15)    | 是否存在预警（一般预警级）：当监测数据达到预设预警规则（如指标轻度异常、症状评分升高、任务连续逾期等）时，判定存在预警，系统预警通知个案管理师，由个案管理师评估处理；
+  [097] st=ListNumber         ol=   num(0,15)    | 是否存在危重（危重级）：当监测数据达到危重判定规则（如生命体征严重异常、疑似急症症状组合）时，判定存在危重，系统紧急通知患者、家属与个案管理师三方，实现危重事件的快速触达与应急
+  [098] st=(none)             ol=                | 两级预警相互独立判断、并行执行：一般预警走管理师侧的常规处置流程；危重级同时向患者端、家属端、管理师端多端并发紧急通知。预警与危重事件及处置结果均记录入档，供综合评估使用。两级
+  [099] st=Heading3           ol=                | 5.9 步骤八：多维综合评估与闭环优化（M7）
+  [100] st=(none)             ol=                | 系统定期或在触发条件下对患者的综合评估评价进行计算，评估维度包括：生理指标、症状、治疗依从性、运动、骨健康、认知功能、基因（检测信息）七个维度；并对评估结果进行原因分析，定位异
+  [101] st=(none)             ol=                | 综合评估产出评估结果与疾病推测结果（如复发转移风险推测与后续复查检查项目参考），该结果仅供个案管理师参考，辅助其专业判断，不直接送达患者。
+  [102] st=(none)             ol=                | 系统根据综合评估结果是否良好进行分流：
+  [103] st=ListBullet         ol=                | 评估结果良好（是）：系统给予患者正向鼓励（激励内容、阶段性反馈），同时向个案管理师推送例行提示/预警摘要，维持现有管理计划，返回动态监测持续运行；
+  [104] st=ListBullet         ol=                | 评估结果不佳（否）：系统预警通知个案管理师，由个人管理师（个案管理师）进行干预（随访、用药指导、心理疏导、调整监测强度等）；干预后系统判断是否需要修改管理方案：
+  [105] st=ListBullet2        ol=                | 需要修改（是）：返回步骤四，由大语言模型根据更新后的患者整体信息（含评估与干预结果）重新生成院外管理计划，经管理路径与服务包绑定后继续下发执行，形成"评估—干预—方案迭代"的完
+  [106] st=ListBullet2        ol=                | 无需修改（否）：维持现有管理计划，强化监测频次或继续观察。
+  [107] st=Heading3           ol=                | 5.10 正向激励与到期管理
+  [108] st=(none)             ol=                | 在上述流程运行的任意评估周期内，系统持续执行激励与到期管理：对依从性良好、评估结果良好的患者给予正向鼓励；对管理有效期届满的患者通知到期并引导续期，从而保障院外管理长期运行的连
+  [109] st=Heading3           ol=                | 5.11 信息采集数据逻辑及流程图（M1）
+  [110] st=(none)             ol=                | 数据逻辑：患者由接诊医生或合作医疗机构转入、推荐进入管理（本系统不提供开放式注册）；个案管理师据此在工作台为患者建档并维护患者—管理师—机构关联关系后，系统通过六类并行采集通道
+  [111] st=(none)             ol=                | 六类通道采集的数据（结构化与非结构化并存）经清洗、标准化与去重后汇聚为患者信息采集结果，并加工为患者整体信息（覆盖基本档案、诊疗信息、症状体征、测评结果、设备体征与行为记录的全
+  [112] st=Heading3           ol=                | 5.12 有效性判断（判断有效性与干预有效性）及流程图（M2/M7）
+  [113] st=(none)             ol=                | 本发明的有效性判断分为两级：判断有效性（管理有效期校验，属于服务资格层判断）与干预有效性（管理方案效果评估，属于临床管理层判断）。
+  [114] st=(none)             ol=                | 判断有效性（管理有效期校验，M2）：系统将当前时间与患者所购服务包的管理有效期进行比对——校验通过（在有效期内）时，向患者给予正向鼓励并向个案管理师推送管理提示/预警信息，流程
+  [115] st=(none)             ol=                | 干预有效性（管理方案效果评估，M7）：在每个评估周期，系统以综合评估结果判断现行管理方案是否有效——即患者的依从性指标（任务完成率、用药与训练执行情况）与预后相关指标（症状、生
+  [116] st=Heading3           ol=                | 5.13 服务包匹配逻辑及流程图（M2）
+  [117] st=(none)             ol=                | 匹配逻辑：在管理有效期校验通过后，系统根据患者整体信息中的病种与所属管理机构，判断患者是否持有对应的团体服务包。持有服务包时，系统识别其订阅模式（按月订阅/整体打包/模块化打包
+  [118] st=(none)             ol=                | 服务包匹配结果最终绑定为管理路径的服务边界：界定后续监测任务中哪些由系统能力自动完成、哪些需个案管理师人工完成，作为任务推送与执行分流的前置约束。图4　服务包匹配逻辑流程图
+  [119] st=Heading3           ol=                | 5.14 推送与执行评估逻辑及流程图（M4/M5）
+  [120] st=(none)             ol=                | 推送逻辑（M4）：系统按管理路径及服务包绑定结果轮询判断是否需要推送监测任务；需要推送时，按管理路径节点生成监测任务，任务内容按病种差异化（如乳腺癌的患肢功能训练与淋巴水肿监测
+  [121] st=(none)             ol=                | 执行评估逻辑（M5）：对已生成任务以"是否逾期/能否由设备完成"双判据分流——可由穿戴/物联网设备自动完成且未逾期的任务由设备自动执行并回传数据；设备无法完成或已逾期的任务转入
+  [122] st=Heading3           ol=                | 5.15 动态监测预警逻辑及流程图（M6）
+  [123] st=(none)             ol=                | 监测与预警逻辑：系统基于任务回流的设备数据、患者上报数据与测评数据，对患者的关键指标进行动态连续监测，并执行两级相互独立、并行执行的规则判断：一般预警级——监测数据达到预设预警
+  [124] st=Heading3           ol=                | 5.16 综合评估与闭环干预评估逻辑及流程图（M7）
+  [125] st=(none)             ol=                | 评估与闭环逻辑：系统按周期或在触发条件下启动综合评估：先对生理指标、症状、治疗依从性、运动、骨健康、认知功能、基因检测信息七个维度进行综合评估，再对评估结果进行原因分析（定位异
+  [126] st=(none)             ol=                | 系统按评估结果分流：良好时给予患者正向鼓励并向管理师推送例行提示，维持现有管理计划并回到动态监测；不佳时预警通知个案管理师进行干预（随访、用药指导、心理疏导、调整监测强度等），
+  [127] st=Heading3           ol=                | 5.17 患者服务细则与服务标准（M2/M3 服务层落地）
+  [128] st=(none)             ol=                | 设计目的：前述 5.13 服务包匹配逻辑仅界定了管理路径的"服务边界"（哪些由系统自动、哪些由人工完成），而"服务包内含哪些具体服务、应达到何种服务质量"是院外管理能否真正落地
+  [129] st=(none)             ol=                | 5.17.1 服务分级与内容细则
+  [130] st=(none)             ol=                | 5.17.2 服务标准（SLA）
+  [131] st=(none)             ol=                | 5.17.3 服务质量保障与监督
+  [132] st=ListBullet         ol=                | 依从性量化：以任务完成率、逾期率（5.14）作为核心依从性指标，按月复盘并驱动正向激励（5.10）；
+  [133] st=ListBullet         ol=                | 满意度：定期开展患者满意度问卷，目标值 ≥ 90%，结果纳入管理师绩效考核与管理方案迭代；
+  [134] st=ListBullet         ol=                | 预警准确率：建立预警复核与误报/漏报纠正机制，避免对患者造成不必要的焦虑或延误处置；
+  [135] st=ListBullet         ol=                | 数据安全与隐私合规：患者健康数据遵循《个人信息保护法》的最小必要、授权同意、加密存储与脱敏传输原则，并适配适用地区法规（如 HIPAA / GDPR）要求；
+  [136] st=ListBullet         ol=                | 投诉与持续改进：建立投诉受理与闭环反馈通道，投诉与建议纳入大语言模型方案迭代的知识库，持续优化服务细则与标准。
+  [137] st=Heading3           ol=                | 5.18 大语言模型生成管理计划的具体公开（充分性支撑）
+  [138] st=(none)             ol=                | 目的：为避免说明书对"将患者整体信息输入大语言模型生成院外管理计划"的公开被认为不充分，本发明进一步公开大语言模型调用的具体实现要点，使本领域技术人员能够再现该步骤。
+  [139] st=(none)             ol=                | 5.18.1 输入构造：将患者整体信息（来自 M1）结构化为模型输入，包含患者基本属性、诊断与分期、用药方案、既往监测序列、测评量表得分等字段；可选地结合病种知识库（RAG 检
+  [140] st=(none)             ol=                | 5.18.2 结构化输出与规则校验：要求大语言模型输出结构化管理计划（如 JSON / 节点序列），包含任务类型、频次、阈值与执行通道；模型输出须经规则校验层校验（如医学安全阈
+  [141] st=(none)             ol=                | 5.18.3 安全围栏：大语言模型仅生成管理建议与监测 / 干预任务，不输出针对患者的确诊结论或自动诊断；涉及"疾病推测结果"（复发转移风险等）仅向个案管理师呈现（见 §五 5
+  [142] st=(none)             ol=                | 5.18.4 模型形态：大语言模型可采用通用大模型云端 API、私有化部署的垂类医疗大模型或经微调的领域模型，本发明对具体模型架构与训练方式不作限定。
+  [143] st=Heading3           ol=                | 5.19 全病程管理的 AI-Agent 管理流程及从数据调取到管理的全流程
+  [144] st=(none)             ol=                | 定位：为进一步公开本发明的运行主体与端到端链路，本节说明全病程管理 AI-Agent（智能体）如何作为编排中枢，将 M1—M8 功能模块组织为覆盖患者从纳入管理到结案 / 续期
+  [145] st=(none)             ol=                | 5.19.1 AI-Agent 的角色与能力构成：我们在系统里实际跑的这个智能体（AI-Agent）以大语言模型为推理内核（调用要点见 5.18），主要承担四类能力：规划（生成
+  [146] st=(none)             ol=                | 5.19.2 AI-Agent 管理流程（图8）：AI-Agent 按六层闭环运行——① 感知 / 数据调取：通过工具调用对接外部系统获取患者数据；② 记忆：将调取与回流数据汇
+  [147] st=(none)             ol=                | 5.19.3 从数据调取到管理的全流程（图9）：端到端链路为——数据调取层经授权接口对接六类外部数据源（HIS / EMR 诊疗记录、LIS / PACS 检验影像、区域健康 
+  [148] st=(none)             ol=                | 5.19.4 数据调取的合规边界：外部系统数据调取以患者授权同意与最小必要为前提，传输与存储加密、调取行为留痕审计，敏感字段去标识化处理（详见 §十五），AI-Agent 的数
+  [149] st=(none)             ol=                | 5.19.5 AI-Agent 的 skill（技能单元）体系：我们把上述六层闭环拆成一组可复用的 skill（技能单元），每个 skill 就是一个能独立干一件事的原子能力。
+  [150] st=(none)             ol=                | 5.19.6 基于 MCP 的标准化工具调用协议：AI-Agent 与各功能模块、外部系统之间采用模型上下文协议（Model Context Protocol，MCP）作为统一
+  [151] st=(none)             ol=                | 5.19.7 AI-Agent 经 MCP 的调用流程（图10）：如图10 所示，AI-Agent 经 MCP 调用功能模块 / 外部系统的端到端时序为——① 规划生成调用意图
+  [152] st=Heading3           ol=                | 5.19.8 全角色全流程泳道图（图11）
+  [153] st=(none)             ol=                | 定位：前述 5.19.1—5.19.7 分别从 AI-Agent 能力、六层闭环、数据链路、skill 体系、MCP 协议与时序说明本发明；为呈现"哪些角色在何时、以何种方式参
+  [154] st=(none)             ol=                | 图11 沿七个泳道（转诊入口（医生/医院）、外部数据源系统、智能穿戴/IoT、AI-Agent·大模型（编排中枢）、个案管理师、患者、家属）展开，按 A 入组建档 → B 多源
+  [155] st=Heading2           ol=                | 六、有益效果
+  [156] st=(none)             ol=                | 和原来的做法比，我们实际用下来感受到的好处主要有：
+  [157] st=ListBullet         ol=                | 计划不用人工一个个写。大模型根据患者整体信息自动出个性化计划，还能持续优化，从"千人一面"变成"一人一策"，个案管理师的专业门槛和工作量都明显降下来；
+  [158] st=ListBullet         ol=                | 数据真正汇拢了。六类来源（导入资料、转入建档、在线测评、专属资料、穿戴设备、主动上报）拼成一个全维度画像，出计划和做评估都有了完整底座；
+  [159] st=ListBullet         ol=                | 任务能闭环、有人兜底。按病种差异化推送，再按"逾期 / 设备能不能做"分流设备和人工两条线，任务状态全程可追，基本不会漏执行；
+------------------------------------------------------------------------------
+
+==============================================================================
+FILE: TARGET A (全案) D:/d/workBubddy_workspace/数字孪生患者/数字孪生患者_专利申请全案_v1.0.docx
+exists: True bytes: 77374
+------------------------------------------------------------------------------
+PARTS: 18
+  media: []
+  header/footer: ['word/header1.xml', 'word/footer1.xml']
+  numbering: True
+  settings: True
+------------------------------------------------------------------------------
+SECTPR: <w:sectPr><w:headerReference w:type="default" r:id="rIdHdr1"/><w:footerReference w:type="default" r:id="rIdFtr1"/><w:footnotePr><w:numRestart w:val="eachSect"/></w:footnotePr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1418" w:right="1418" w:bottom="1418" w:left="1701" w:header="720" w:footer="720" w:gutter="0"/><w:cols w:space="720"/><w:docGrid w:linePitch="312"/></w:sectPr>
+------------------------------------------------------------------------------
+STYLES total: 81
+  STYLE Normal | type= paragraph | name= Normal | based=  | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE BodyText | type= paragraph | name= Body Text | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE FirstParagraph | type= paragraph | name= First Paragraph | based= BodyText | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Compact | type= paragraph | name= Compact | based= BodyText | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Title | type= paragraph | name= Title | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 44 | bold= True | color= None | outline= None | jc= {'val': 'center'} | spacing= {'after': '240', 'before': '0'} | ind= None | numPr= None
+  STYLE TitleChar | type= character | name= Title Char | based= DefaultParagraphFont | fonts= {'asciiTheme': 'majorHAnsi', 'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia', 'hAnsiTheme': 'majorHAnsi'} | sz= 56 | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Subtitle | type= paragraph | name= Subtitle | based= Title | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 28 | bold= True | color= None | outline= None | jc= {'val': 'center'} | spacing= None | ind= None | numPr= None
+  STYLE SubtitleChar | type= character | name= Subtitle Char | based= DefaultParagraphFont | fonts= {'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia'} | sz= 28 | bold= None | color= 595959 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Author | type= paragraph | name= Author | based= Title | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= {'val': 'center'} | spacing= None | ind= None | numPr= None
+  STYLE Date | type= paragraph | name= Date | based= Title | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= {'val': 'center'} | spacing= None | ind= None | numPr= None
+  STYLE AbstractTitle | type= paragraph | name= Abstract Title | based= Normal | fonts= None | sz= 20 | bold= True | color= None | outline= None | jc= {'val': 'center'} | spacing= {'after': '0', 'before': '300'} | ind= None | numPr= None
+  STYLE Abstract | type= paragraph | name= Abstract | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Bibliography | type= paragraph | name= Bibliography | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading1 | type= paragraph | name= heading 1 | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 32 | bold= True | color= None | outline= 0 | jc= None | spacing= {'after': '180', 'before': '360'} | ind= None | numPr= None
+  STYLE Heading2 | type= paragraph | name= heading 2 | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 28 | bold= True | color= None | outline= 1 | jc= None | spacing= {'after': '140', 'before': '280'} | ind= None | numPr= None
+  STYLE Heading3 | type= paragraph | name= heading 3 | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 25 | bold= True | color= None | outline= 2 | jc= None | spacing= {'after': '100', 'before': '200'} | ind= None | numPr= None
+  STYLE Heading4 | type= paragraph | name= heading 4 | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= True | color= None | outline= 3 | jc= None | spacing= {'after': '80', 'before': '160'} | ind= None | numPr= None
+  STYLE Heading5 | type= paragraph | name= heading 5 | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= True | color= None | outline= 4 | jc= None | spacing= {'after': '80', 'before': '160'} | ind= None | numPr= None
+  STYLE Heading6 | type= paragraph | name= heading 6 | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= True | color= None | outline= 5 | jc= None | spacing= {'after': '80', 'before': '160'} | ind= None | numPr= None
+  STYLE Heading7 | type= paragraph | name= heading 7 | based= Normal | fonts= {'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia'} | sz= None | bold= None | color= 595959 | outline= 6 | jc= None | spacing= {'after': '0', 'before': '40'} | ind= None | numPr= None
+  STYLE Heading8 | type= paragraph | name= heading 8 | based= Normal | fonts= {'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia'} | sz= None | bold= None | color= 272727 | outline= 7 | jc= None | spacing= {'after': '0'} | ind= None | numPr= None
+  STYLE Heading9 | type= paragraph | name= heading 9 | based= Normal | fonts= {'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia'} | sz= None | bold= None | color= 272727 | outline= 8 | jc= None | spacing= {'after': '0'} | ind= None | numPr= None
+  STYLE Heading1Char | type= character | name= Heading 1 Char | based= DefaultParagraphFont | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 32 | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading2Char | type= character | name= Heading 2 Char | based= DefaultParagraphFont | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 28 | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading3Char | type= character | name= Heading 3 Char | based= DefaultParagraphFont | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 25 | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading4Char | type= character | name= Heading 4 Char | based= DefaultParagraphFont | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading5Char | type= character | name= Heading 5 Char | based= DefaultParagraphFont | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading6Char | type= character | name= Heading 6 Char | based= DefaultParagraphFont | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= True | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading7Char | type= character | name= Heading 7 Char | based= DefaultParagraphFont | fonts= {'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia'} | sz= None | bold= None | color= 595959 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading8Char | type= character | name= Heading 8 Char | based= DefaultParagraphFont | fonts= {'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia'} | sz= None | bold= None | color= 272727 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Heading9Char | type= character | name= Heading 9 Char | based= DefaultParagraphFont | fonts= {'cstheme': 'majorBidi', 'eastAsiaTheme': 'majorEastAsia'} | sz= None | bold= None | color= 272727 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE BlockText | type= paragraph | name= Block Text | based= BodyText | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE FootnoteText | type= paragraph | name= Footnote Text | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE FootnoteBlockText | type= paragraph | name= Footnote Block Text | based= FootnoteText | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '100', 'before': '100'} | ind= {'firstLine': '0', 'left': '480', 'right': '480'} | numPr= None
+  STYLE DefaultParagraphFont | type= character | name= Default Paragraph Font | based=  | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Table | type= table | name= Table | based= TableNormal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE DefinitionTerm | type= paragraph | name= Definition Term | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Definition | type= paragraph | name= Definition | based= Normal | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '宋体', 'hAnsi': 'Times New Roman'} | sz= 24 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'line': '360', 'lineRule': 'auto'} | ind= None | numPr= None
+  STYLE Caption | type= paragraph | name= Caption | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= {'after': '120', 'before': '0'} | ind= None | numPr= None
+  STYLE TableCaption | type= paragraph | name= Table Caption | based= Caption | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE ImageCaption | type= paragraph | name= Image Caption | based= Caption | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Figure | type= paragraph | name= Figure | based= Normal | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE CaptionedFigure | type= paragraph | name= Captioned Figure | based= Figure | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE BodyTextChar | type= character | name= Body Text Char | based= DefaultParagraphFont | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE VerbatimChar | type= character | name= Verbatim Char | based= BodyTextChar | fonts= {'ascii': 'Consolas', 'cs': 'Consolas', 'eastAsia': '等线', 'hAnsi': 'Consolas'} | sz= 18 | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE SectionNumber | type= character | name= Section Number | based= BodyTextChar | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE FootnoteReference | type= character | name= Footnote Reference | based= BodyTextChar | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE Hyperlink | type= character | name= Hyperlink | based= BodyTextChar | fonts= None | sz= None | bold= None | color= 4F81BD | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE TOCHeading | type= paragraph | name= TOC Heading | based= Heading1 | fonts= {'ascii': 'Times New Roman', 'cs': 'Times New Roman', 'eastAsia': '黑体', 'hAnsi': 'Times New Roman'} | sz= 32 | bold= True | color= None | outline= 0 | jc= None | spacing= {'after': '160', 'before': '240'} | ind= None | numPr= None
+  STYLE SourceCode | type= paragraph | name= Source Code | based= Normal | fonts= {'ascii': 'Consolas', 'cs': 'Consolas', 'eastAsia': '等线', 'hAnsi': 'Consolas'} | sz= 18 | bold= None | color= None | outline= None | jc= None | spacing= {'after': '0', 'line': '240', 'lineRule': 'auto'} | ind= {'left': '240', 'right': '120'} | numPr= None
+  STYLE KeywordTok | type= character | name= KeywordTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= 007020 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE DataTypeTok | type= character | name= DataTypeTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 902000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE DecValTok | type= character | name= DecValTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 40a070 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE BaseNTok | type= character | name= BaseNTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 40a070 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE FloatTok | type= character | name= FloatTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 40a070 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE ConstantTok | type= character | name= ConstantTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 880000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE CharTok | type= character | name= CharTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 4070a0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE SpecialCharTok | type= character | name= SpecialCharTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 4070a0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE StringTok | type= character | name= StringTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 4070a0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE VerbatimStringTok | type= character | name= VerbatimStringTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 4070a0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE SpecialStringTok | type= character | name= SpecialStringTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= bb6688 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE ImportTok | type= character | name= ImportTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= 008000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE CommentTok | type= character | name= CommentTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 60a0b0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE DocumentationTok | type= character | name= DocumentationTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= ba2121 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE AnnotationTok | type= character | name= AnnotationTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= 60a0b0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE CommentVarTok | type= character | name= CommentVarTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= 60a0b0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE OtherTok | type= character | name= OtherTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 007020 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE FunctionTok | type= character | name= FunctionTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 06287e | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE VariableTok | type= character | name= VariableTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 19177c | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE ControlFlowTok | type= character | name= ControlFlowTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= 007020 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE OperatorTok | type= character | name= OperatorTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 666666 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE BuiltInTok | type= character | name= BuiltInTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 008000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE ExtensionTok | type= character | name= ExtensionTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE PreprocessorTok | type= character | name= PreprocessorTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= bc7a00 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE AttributeTok | type= character | name= AttributeTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= 7d9029 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE RegionMarkerTok | type= character | name= RegionMarkerTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE InformationTok | type= character | name= InformationTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= 60a0b0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE WarningTok | type= character | name= WarningTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= 60a0b0 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE AlertTok | type= character | name= AlertTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= ff0000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE ErrorTok | type= character | name= ErrorTok | based= VerbatimChar | fonts= None | sz= None | bold= True | color= ff0000 | outline= None | jc= None | spacing= None | ind= None | numPr= None
+  STYLE NormalTok | type= character | name= NormalTok | based= VerbatimChar | fonts= None | sz= None | bold= None | color= None | outline= None | jc= None | spacing= None | ind= None | numPr= None
+------------------------------------------------------------------------------
+TBL count: 28 | drawing: 0 | br: 123 | pageBreak: 0
+PARAGRAPHS total: 410
+pStyle distribution: [('Compact', 160), ('BodyText', 78), ('FirstParagraph', 56), ('Heading2', 44), ('Heading3', 37), ('SourceCode', 14), ('', 11), ('Heading1', 8), ('BlockText', 2)]
+------------------------------------------------------------------------------
+PARAGRAPH OUTLINE (first 160 non-empty):
+  [000] st=Heading1           ol=                | 一种基于全病管理的数字孪生患者构建与动态决策支持系统及方法
+  [001] st=Heading2           ol=                | 专利申请全案
+  [002] st=FirstParagraph     ol=                | 编制：专利写作专家团（主理人汇编）版本：v1.0日期：2026-11-03状态：申请前工作底稿，待发明人蔡宇衡确认技术细节与提交日后定稿
+  [004] st=Heading2           ol=                | 卷首 · 这份材料怎么用
+  [005] st=FirstParagraph     ol=                | 这是一份申请前的完整工作底稿，覆盖查新检索、权利要求书、说明书、附图与实施例、法律合规审查、专利布局与 FTO（自由实施）风险评估六块。各部分保留撰稿人原稿，只做了权项编号对齐
+  [006] st=BodyText           ol=                | 先说三句结论：
+  [007] st=Heading3           ol=                | 关键假设（写全案时按这些口径走，定稿前逐条核实）
+  [008] st=Heading3           ol=                | 定稿前必须由发明人拍板的事
+  [009] st=Compact            ol=   num(0,1001)  | 实际提交日。这是全案答辩策略的开关。D1（CN122025133A）公开日 2026-05-12、D2 2026-02-17、D3 2025-11-28，若本案提交日晚于这些日
+  [010] st=Compact            ol=   num(0,1001)  | 机理模型与数据驱动校准的真实算法形式。是状态空间/微分方程组还是别的？在线估计用贝叶斯、粒子滤波还是卡尔曼？这关系到说明书能不能过专利法第 26 条第 3 款（充分公开），含糊
+  [011] st=Compact            ol=   num(0,1001)  | 实施例里的临床数值与阈值。CDK4/6 维持试验的入排标准、各参数先验分布与噪声协方差、PRO/可穿戴回流触发阈值（NRS 疲乏≥6、步数下降>30% 持续 3 天）、ANC 
+  [012] st=Compact            ol=   num(0,1001)  | 发明人、申请人、地址、联系人，以及要不要走 PCT 海外布局（涉及预算）。
+  [013] st=Compact            ol=   num(0,1001)  | 合规意见里那个取舍：张正法建议把"不良反应预警/入组筛选/预后预测"改写成数据处理表述、把"不替代医生诊断与治疗方案决策"从权 1 下沉到说明书。这能稳客体，但会削弱 F6 这
+  [014] st=Heading3           ol=                | 文件清单与一处勘误
+  [015] st=Compact            ol=   num(0,1002)  | 本案权威版本：本文件（数字孪生患者_专利申请全案_v1.0.md），自洽、可直接交代理师。
+  [016] st=Compact            ol=   num(0,1002)  | 同目录 03_现有技术检索报告.md、04_附图与实施例设计.md 写的是另一套"全病程管理医疗信息处理系统 + 医疗大模型 RAG"方案（S1–S5、CN112420140A
+  [017] st=Compact            ol=   num(0,1002)  | 专利布局策略与风险评估报告_赵布新.md 原稿同样串到了那套方案（14 项权项、UPDM 归一化、指南混合检索、KG 约束解码、证据链审计闭环），已作废；本案正确的布局与 FT
+  [018] st=Compact            ol=   num(0,1002)  | 测算参数与输出：patent_scripts_tmp/ 下 novelty.json、value.json、layout.json、fto.json，均为按本案重填后的版本，可
+  [019] st=Heading3           ol=                | 全案结构
+  [021] st=Heading1           ol=                | 第一部分 · 现有技术检索报告
+  [022] st=FirstParagraph     ol=                | 发明名称（暂定）：一种基于全病管理的数字孪生患者构建与动态决策支持系统及方法检索人：陈溯远（现有技术检索与分析）检索日期：2026-11-03（法规/审查标准引用均标注检索日，
+  [023] st=Heading2           ol=                | 一、检索结论
+  [024] st=BodyText           ol=                | 三态说明：对比文件著录项来自于 WebSearch 对 Google Patents、天眼查、万方的检索结果（检索日 2026-11-03），属"有来源"；D4（CN12139
+  [025] st=Heading2           ol=                | 二、对比文件清单
+  [026] st=BodyText           ol=                | 补充旁证（仅说明"院外/可穿戴监测闭环"已是常见方向）：CN121812209A（肿瘤护理智能监测，公开 2026-04-07，可穿戴 + 院外随访闭环）、CN12188507
+  [027] st=Heading2           ol=                | 三、特征比对表
+  [028] st=FirstParagraph     ol=                | 本方案独立权利要求拆为 6 个技术特征（F1–F6），逐篇比对是否被单独公开：
+  [029] st=BodyText           ol=                | 关键观察：没有任何一份单独对比文件在 F1 与 F6 上达到"完全公开"——F1 的"EMR+EDC+院外+可穿戴+LIS-PACS+CDISC/OMOP 统一标准化"与 F6
+  [030] st=Heading2           ol=                | 四、检索式与数据库
+  [031] st=FirstParagraph     ol=                | 检索环境说明（如实记录）：本次通过 WebSearch 执行检索，命中源包括 Google Patents、天眼查、万方数据、ScienceDirect、Nature、Fron
+  [032] st=BodyText           ol=                | 命中数均为 WebSearch 单次返回条数（摘要层级），经筛选保留 D1–D8 共 8 篇，属"有来源 + 假设估算（筛选后数量）"。
+  [033] st=Heading2           ol=                | 五、分析说明
+  [034] st=Heading3           ol=                | 5.1 新颖性分析（依据《专利法》第 22 条第 2 款，检索日 2026-11-03）
+  [035] st=FirstParagraph     ol=                | 新颖性判断的是"是否有一份现有技术单独公开权利要求全部技术特征"。逐一看最接近文献：
+  [036] st=Compact            ol=   num(0,1003)  | D1（CN122025133A）公开了 F2、F3、F4、F5，但面向居家/老年人健康预警，没有把临床试验 EDC、EMR、LIS/PACS 纳入，也没有 CDISC/OMOP
+  [037] st=Compact            ol=   num(0,1003)  | D2（CN121545762A）公开了 F2、F4、F5，做临床决策支持，但未明确知识图谱（F3 弱），同样未涉及临床试验 EDC/RWE/入组筛选（F1、F6 弱）。
+  [038] st=Compact            ol=   num(0,1003)  | D3（CN121031367A）在 F1 上最接近（含临床试验数据 + 标准化/语义映射 + 机制融合 + 自适应校准），但是"药物数据分析"视角，未把院外/可穿戴/EMR/L
+  [039] st=Compact            ol=   num(0,1003)  | D6（TWIN）在"EDC→数字孪生"上相关（F1 部分、F2），但纯数据驱动，无 F3/F4 的机理与知识图谱、无 F5 闭环。
+  [040] st=FirstParagraph     ol=                | 结论：不存在单篇文献同时公开 F1–F6。只要权利要求 1 把 F1 的"临床试验 EDC 数据 + CDISC/OMOP 标准化"和 F6 的"临床试验入组筛选 + RWE/
+  [041] st=Heading3           ol=                | 5.2 创造性分析（依据《专利法》第 22 条第 3 款"三步法"，检索日 2026-11-03）
+  [042] st=Compact            ol=   num(0,1004)  | 最接近现有技术：D1 或 D2，均已公开"机理-数据混合数字孪生 +（D1 还含）知识图谱 + 闭环"的核心骨架。
+  [043] st=Compact            ol=   num(0,1004)  | 区别技术特征：相对 D1/D2 的区别在于 F1（纳入临床试验 EDC 数据并按 CDISC/OMOP 标准化）与 F6（以孪生仿真做临床试验入组筛选，并用 RWE 把科研证据
+  [044] st=Compact            ol=   num(0,1004)  | 实际解决的技术问题：不是"再做一个患者数字孪生"，而是解决发明背景里提的"科研与诊疗脱节"——让临床试验产生的证据（RWE）与真实诊疗互相赋能。
+  [045] st=Compact            ol=   num(0,1004)  | 是否显而易见：这是真正的难点。D3（临床试验药物数据 + 机制融合）与 D6（EDC 数字孪生）已显示"把临床试验数据接进孪生体"的方向，CDISC/OMOP 标准化是常规手段
+  [046] st=Compact            ol=   num(0,1004)  | 可争辩的协同效果：D1 是消费级健康预警、D2 是治疗模拟、D3 是药物数据分析，三者各自解决正交子问题，没有任何一篇教示或暗示"用统一孪生体打通科研与诊疗"这一整体架构。本方
+  [047] st=FirstParagraph     ol=                | 结论：创造性存疑、风险中等。能否站住取决于（a）权利要求把 F1/F6 落到具体手段而非上位概括；（b）说明书提供"科研-诊疗双闭环"可量化技术效果的实施例与数据。
+  [048] st=Heading2           ol=                | 六、建议
+  [049] st=FirstParagraph     ol=                | 可争辩方向
+  [050] st=Compact            ol=   num(0,1005)  | 强调 D1/D2/D3/D6 各自解决不同子问题，均未公开也未暗示"全病管理视角下科研与诊疗数据在同一孪生体闭环"的整体方案，尤其 F6 的"临床试验入组筛选 + RWE 反哺
+  [051] st=Compact            ol=   num(0,1005)  | 强调四要素（机理模型/数据驱动/知识图谱/院外闭环校准）的协同而非简单并列：机理提供可解释与外推、数据提供个体化精度、KG 提供语义一致性、院外闭环提供实时校准，缺一难以同时满
+  [052] st=Compact            ol=   num(0,1005)  | 强调 CDISC/OMOP 标准化不是装饰：它是把 EDC（临床试验）与 EMR/LIS/PACS（诊疗）两类语义体系打通、使 RWE 可回流的前提，具有技术必要性。
+  [053] st=FirstParagraph     ol=                | 需修改方向
+  [054] st=Compact            ol=   num(0,1006)  | 权利要求 1 必须写入 F1 与 F6 的具体手段：明确"对接 EDC 与 EMR/LIS/PACS 并按 CDISC/OMOP 术语映射归一化""院外随访/可穿戴数据实时回流
+  [055] st=Compact            ol=   num(0,1006)  | 把"机理模型骨架 + 数据驱动个体化参数校准 + 知识图谱约束"分层保护：独立权利要求写整体架构，从属权利要求分别限定机理模型类型、KG 的语义推理/一致性约束、校准触发条件。
+  [056] st=Compact            ol=   num(0,1006)  | 说明书应给出至少一个端到端实施例（如某肿瘤/慢病：EDC 试验数据 + 院外可穿戴 → 孪生体 → 入组筛选 + 不良反应预警 + RWE 回流），并尽量附效果数据，支撑创造性
+  [057] st=FirstParagraph     ol=                | 风险提示
+  [058] st=Compact            ol=   num(0,1007)  | 撰写范围风险（最高）：权利要求 1 若上位过宽，D1 单独即破坏新颖性；若过于依赖 F1/F6 的上位表述，D3+D6 的组合易破坏创造性。
+  [059] st=Compact            ol=   num(0,1007)  | 客体风险：若方法权利要求被解读为"疾病的诊断/治疗方法"（作用于人体），可能触发《专利法》第 25 条排除客体。建议定位为"计算机实现的医疗信息处理/决策支持系统及方法"，强调
+  [060] st=Compact            ol=   num(0,1007)  | 时间风险：D1（2026-05-12 公开）、D2（2026-02-17 公开）均为 2026 年公开的中国申请。本报告假设本申请于 2026-11-03 之后提交，则二者构成
+  [061] st=Compact            ol=   num(0,1007)  | 检索局限风险：本次未读 Google Patents 全文（环境拦截），D4 著录项缺失，CNKI/PubMed 未做专业库检索。建议正式提交前补做 CNIPA 专业库、CNK
+  [062] st=Heading2           ol=                | 七、检索记录与评分
+  [063] st=Heading3           ol=                | 7.1 检索记录
+  [064] st=Heading3           ol=                | 7.2 新颖性 / 创造性评分（脚本确定性输出）
+  [065] st=FirstParagraph     ol=                | 脚本路径：C:/Users/Administrator/.workbuddy/plugins/marketplaces/experts/plugins/patent-writi
+  [066] st=BodyText           ol=                | 命令：
+  [067] st=SourceCode         ol=                | python novelty_score_calc.py --init patent_scripts_tmp/novelty.jsonpython novelty_score_
+  [068] st=FirstParagraph     ol=                | 参数文件 novelty.json（三态标注）：
+  [069] st=SourceCode         ol=                | {  "total_features": 6,  "disclosed_features": 4,  "surprise_effect": 5,  "technical_eff
+  [070] st=Compact            ol=   num(0,1008)  | total_features=6：独立权利要求拆为 F1–F6 六个技术特征（有来源：本方案技术特征分解）。
+  [071] st=Compact            ol=   num(0,1008)  | disclosed_features=4：最接近单篇 D1 单独公开了 F2、F3、F4、F5，F1 与 F6 未被单篇完整公开（有来源：第三节特征比对表）。
+  [072] st=Compact            ol=   num(0,1008)  | surprise_effect=5、technical_effect=6：假设估算，检索人基于"四要素协同 + 科研-诊疗双闭环"协同效果的主观评分（非行业基准值）。
+  [073] st=FirstParagraph     ol=                | 原始输出（脚本 stdout，公式确定性结果）：
+  [074] st=SourceCode         ol=                | {  "total_features": 6,  "disclosed_features": 4,  "diff_features": 2,  "novelty_ratio":
+  [075] st=FirstParagraph     ol=                | 结果解读：novelty_score 4.83、creativity_score 5.3，风险等级"中"。与定性判断一致——组合整体保有一定新颖空间（单篇未覆盖 F1/F6），
+  [077] st=FirstParagraph     ol=                | 检索人：陈溯远｜日期：2026-11-03｜法规引用声明：本报告引用《专利法》第 22 条、第 25 条，检索日 2026-11-03，具体内容以官方最新文本为准。
+  [079] st=Heading1           ol=                | 第二部分 · 权利要求书（17 项定稿）
+  [080] st=FirstParagraph     ol=                | 撰稿：李权准版本说明：修订定稿版。已按陈溯远检索结论把 F1（EDC + CDISC/OMOP 打通）与 F6（入组筛选 + RWE 科研-诊疗双闭环）写入独立权项；系统权项嵌
+  [081] st=BodyText           ol=                | 1. 一种计算机实现的全病管理数字孪生患者构建与动态决策支持方法，其特征在于，包括以下步骤：步骤S1，多源数据接入与标准化：对接电子病历 EMR、电子数据采集系统 EDC、院外
+  [082] st=BodyText           ol=                | 2. 根据权利要求1所述的方法，其特征在于，所述步骤S1具体包括：建立数据源适配层分别对接 EMR、EDC、院外随访系统、可穿戴设备及 LIS/PACS；对来源于不同系统的同一
+  [083] st=BodyText           ol=                | 3. 根据权利要求1所述的方法，其特征在于，所述步骤S2进一步包括：将所述基因组数据与所述用药记录关联，生成药物代谢与疗效敏感性特征；将所述生活方式数据与所述可穿戴设备采集的生
+  [084] st=BodyText           ol=                | 4. 根据权利要求1所述的方法，其特征在于，所述步骤S3包括：从药品说明书、临床指南及文献中抽取疾病、药物、症状、不良反应实体及其相互关系，构建所述领域知识图谱；并将所述领域知
+  [085] st=BodyText           ol=                | 5. 根据权利要求1所述的方法，其特征在于，所述步骤S4中，所述机理模型为描述特定疾病生理或病理动力学过程的状态空间模型或微分方程组；所述数据驱动模型基于所述标准化患者数据集及
+  [086] st=BodyText           ol=                | 6. 根据权利要求1所述的方法，其特征在于，所述步骤S5包括：设定院外数据回流触发条件；当所述可穿戴设备或院外随访系统上报的生理指标落入数字孪生患者的预测区间之外时，自动启动孪
+  [087] st=BodyText           ol=                | 7. 根据权利要求1所述的方法，其特征在于，所述步骤S6包括：在数字孪生患者上施加多情景仿真，分别输出个体化疗效预测值、不良反应发生概率及预后评分；将所述疗效预测值、不良反应发
+  [088] st=BodyText           ol=                | 8. 一种计算机实现的全病管理数字孪生患者构建与动态决策支持系统，其特征在于，包括：多源数据接入与标准化模块（110），用于对接 EMR、EDC、院外随访系统、可穿戴设备及 L
+  [089] st=BodyText           ol=                | 9. 根据权利要求8所述的系统，其特征在于，所述多源数据接入与标准化模块（110）包括数据源适配单元与术语映射与归一化单元（116）；所述术语映射与归一化单元（116）对来源于
+  [090] st=BodyText           ol=                | 10. 根据权利要求8所述的系统，其特征在于，所述知识图谱模块（130）包括语义推理引擎（134）与一致性约束单元（135）；所述一致性约束单元（135）将所述领域知识图谱用于
+  [091] st=BodyText           ol=                | 11. 根据权利要求8所述的系统，其特征在于，所述动态校准闭环模块（150）包括院外数据回流通道（151）、参数辨识器（152）与反馈推送单元（153）；所述动态校准闭环模块（
+  [092] st=BodyText           ol=                | 12. 根据权利要求8所述的系统，其特征在于，所述决策支持模块（160）包括临床试验入组筛选单元（163），用于将数字孪生患者的仿真结果用于临床试验入组筛选：基于候选受试者的患
+  [093] st=BodyText           ol=                | 13. 根据权利要求8所述的系统，其特征在于，所述决策支持模块（160）包括用药方案推演单元（161）与不良反应预警单元（162），被配置为在数字孪生患者上施加不同的候选用药方
+  [094] st=BodyText           ol=                | 14. 根据权利要求8所述的系统，其特征在于，所述数字孪生体构建模块（140）包括机理模型骨架（141）、数据驱动校准子模型（142）、融合引擎（143）与状态更新器（144）
+  [095] st=BodyText           ol=                | 15. 根据权利要求14所述的系统，其特征在于，所述机理模型骨架（141）包括肿瘤增殖动力学方程和/或骨髓抑制动力学方程；所述数据驱动校准子模型（142）采用粒子滤波或卡尔曼滤
+  [096] st=BodyText           ol=                | 16. 一种计算机可读存储介质，其上存储有计算机程序，其特征在于，所述计算机程序被处理器执行时实现如权利要求1至7中任一项所述的计算机实现的全病管理数字孪生患者构建与动态决策支
+  [097] st=BodyText           ol=                | 17. 根据权利要求16所述的计算机可读存储介质，其特征在于，所述计算机程序被处理器执行时，还实现对数字孪生患者的孪生体状态进行版本化管理，记录每次参数再校准的时间戳、参数取值
+  [098] st=Heading3           ol=                | 布局说明（定稿）
+  [099] st=Heading3           ol=                | 与 D1/D3 的区别技术特征
+  [100] st=Heading3           ol=                | 客体合规与数字三态
+  [101] st=FirstParagraph     ol=                | 全部独立权项表述为"计算机实现的…方法/系统"；决策输出限缩为"作为参考信息提供……不替代医生的诊断与治疗方案决策"（权1 S6、权8、权13）；校准触发为数据监测而非诊断步骤
+  [103] st=Heading1           ol=                | 第三部分 · 说明书
+  [104] st=FirstParagraph     ol=                | 撰稿：王说明版本说明：按李权准定稿 17 项权项与周图成图 1–图 8 修订；权1 S1/S6 按定稿措辞对齐；模块 150 统一为"动态校准闭环模块"；附图说明补入图 8；有
+  [105] st=Heading2           ol=                | 技术领域
+  [106] st=FirstParagraph     ol=                | 本发明属于医疗信息处理技术领域，具体涉及基于多源医疗数据融合、机理—数据混合建模与领域知识图谱的数字孪生患者构建方法，以及基于该数字孪生体进行个体化用药推演、不良反应预警、临床
+  [107] st=Heading2           ol=                | 背景技术
+  [108] st=FirstParagraph     ol=                | 肿瘤等慢病的全程管理长期受四类问题困扰。
+  [109] st=BodyText           ol=                | 第一，数据割裂。医院内的电子病历（EMR，Electronic Medical Record，电子病历）、临床试验用的电子数据采集系统（EDC，Electronic Data 
+  [110] st=BodyText           ol=                | 第二，缺少个体化的疗效与不良反应预测。现有决策支持系统大多基于群体统计或临床指南基线给出推荐，按人群均值配置方案，没有针对单个患者的生理动力学参数做校准，对个体疗效和毒副作用（
+  [111] st=BodyText           ol=                | 第三，院外数据没有形成闭环。患者出院后的患者报告结局（PRO，Patient-Reported Outcome，患者报告结局）和可穿戴生理数据没有被实时回流，孪生体或预测模型的
+  [112] st=BodyText           ol=                | 第四，科研与诊疗脱节。真实世界证据（RWE，Real-World Evidence，真实世界证据）没有反哺到诊疗环节，临床试验入组依赖人工筛选，科研结论和临床决策相互割裂，难以
+  [113] st=BodyText           ol=                | 最接近的现有技术中，公开号 CN122025133A（2026-05-12 公开，检索结论来自本团队查新，以专利文献公开文本为准）公开了一种机理—数据混合的数字孪生结合健康知识
+  [114] st=Heading2           ol=                | 发明内容
+  [115] st=FirstParagraph     ol=                | 本发明要解决的技术问题是：医疗数据跨域割裂、缺乏个体化的疗效/不良反应预测、院外数据未闭环、科研与诊疗相互脱节，导致无法为单个患者提供可解释且随时间校准的动态决策支持。
+  [116] st=BodyText           ol=                | 本发明解决上述技术问题所采用的技术方案是：一种基于全病管理的数字孪生患者构建与动态决策支持系统及方法，包括依次执行的以下步骤：
+  [117] st=BodyText           ol=                | S1 多源数据接入与标准化：接入 EMR、EDC、院外随访、可穿戴、LIS/PACS 五类数据源，其中 EDC 与 EMR/LIS/PACS 按 CDISC/OMOP 标准进行
+  [118] st=BodyText           ol=                | S2 患者画像构建：基于标准化数据生成多维个体化患者画像，涵盖人口学、病史、基因组、用药与生活方式；
+  [119] st=BodyText           ol=                | S3 知识图谱构建：构建疾病—药物—症状—不良反应领域知识图谱，提供语义推理与一致性约束；
+  [120] st=BodyText           ol=                | S4 数字孪生体构建：以机理模型为骨架、以数据驱动模型做个体化参数校准、以知识图谱提供约束与解释，三者融合生成随真实患者状态更新的数字孪生患者；
+  [121] st=BodyText           ol=                | S5 动态校准与闭环：将院外数据实时回流对孪生体参数做再校准，当观测落入预测区间外或触发规则时启动参数辨识；
+  [122] st=BodyText           ol=                | S6 决策支持输出：基于孪生体仿真推演个体化用药方案、预警不良反应、预测预后，并基于孪生仿真进行临床试验入组筛选，将 RWE 反馈至临床试验设计与诊疗决策，形成科研—诊疗双闭环
+  [123] st=BodyText           ol=                | 对应地，系统侧权利要求（权8）以功能模块镜像上述步骤，计算机可读存储介质（权16）存储用于执行上述步骤的指令，孪生体状态版本化作为从权（权17）。
+  [124] st=BodyText           ol=                | 本发明的有益效果是：（1）通过 EDC 与 EMR/LIS/PACS 按 CDISC/OMOP 统一术语映射，使临床试验数据与诊疗数据经同一术语体系打通，解决了科研—诊疗数据割
+  [125] st=Heading2           ol=                | 附图说明
+  [126] st=FirstParagraph     ol=                | 图1：总体架构图。图2：多源数据融合与标准化流程图。图3：数字孪生体构建流程图，示出机理模型骨架 141、数据驱动校准子模型 142 与知识图谱 130 在融合引擎 143 中
+  [127] st=BodyText           ol=                | 各模块参考标记：100 系统；110 数据接入与标准化模块（111 EMR、112 EDC、113 院外随访、114 可穿戴、115 LIS-PACS、116 术语映射与归一化
+  [128] st=Heading2           ol=                | 具体实施方式
+  [129] st=FirstParagraph     ol=                | 下面以乳腺癌全周期管理和结直肠癌围手术期两个场景说明本发明的实施。
+  [130] st=Heading3           ol=                | 实施例一：乳腺癌全周期管理
+  [131] st=FirstParagraph     ol=                | 本例在龙华医院中西医综合癌症专病库场景下实施，以下个体与方案参数仅为示例，需经发明人蔡宇衡确认。
+  [132] st=BodyText           ol=                | 1. 多源数据接入与标准化（对应 110、116，图2）
+  [133] st=BodyText           ol=                | 接入五类源：EMR（111）提供诊断、病理与血常规；EDC（112）记录 AC-T 辅助化疗方案、剂量与周期；院外随访（113）每 3 日采集 PRO，采用 EORTC QLQ
+  [134] st=BodyText           ol=                | 2. 患者画像（对应 120）
+  [135] st=BodyText           ol=                | 构建多维画像：人口学（45 岁女性）、病史（浸润性导管癌，pT2N1M0，IIB 期）、基因组（分子分型 Luminal B、HER2 阴性、激素受体阳性、Ki67 增殖指数标
+  [136] st=BodyText           ol=                | 3. 知识图谱（对应 130、134、135，图6）
+  [137] st=BodyText           ol=                | 实体抽取：从 EMR 文本、EDC 术语表与公开药理文献抽取实体，包括疾病节点"乳腺癌"、药物节点"蒽环类（多柔比星）""紫杉类（紫杉醇）"、症状/不良反应节点"周围神经病变"
+  [138] st=BodyText           ol=                | 4. 数字孪生体构建（对应 140、141、142、143、144，图3）
+  [139] st=BodyText           ol=                | 机理模型骨架 141 包含两部分：
+  [140] st=Compact            ol=   num(0,1009)  | Gompertz 肿瘤增殖方程：dV/dt = α·V·ln(K/V)。其中 V 为靶病灶体积（由 RECIST 径线换算），K 为肿瘤承载容量（取基线体积的倍数，实施例取 K
+  [141] st=Compact            ol=   num(0,1009)  | Friberg 半机理骨髓抑制模型：以四个房室描述造血干细胞（增殖池、静止池、循环池）与外周绝对中性粒细胞计数（ANC，Absolute Neutrophil Count，绝对
+  [142] st=FirstParagraph     ol=                | 数据驱动校准子模型 142 采用粒子滤波（实施例设定 2000 个粒子）做在线参数估计。观测量为血常规 ANC 序列与 RECIST 靶病灶径线；每个滤波周期用观测残差更新粒子
+  [143] st=BodyText           ol=                | 5. 动态校准闭环（对应 150、151、152、153，图4）
+  [144] st=BodyText           ol=                | 动态校准闭环模块 150 的院外回流通道 151 每 3 日回传 PRO、每日回传可穿戴数据。设定触发规则：NRS（Numerical Rating Scale，数字评分法）疲
+  [145] st=BodyText           ol=                | 6. 决策支持与科研—诊疗双闭环（对应 160、161、162、163，图5、图8）
+  [146] st=BodyText           ol=                | 用药方案推演 161：在孪生体上做多情景仿真，对比不同 G-CSF（Granulocyte Colony-Stimulating Factor，粒细胞集落刺激因子）给药时点与剂
+  [147] st=BodyText           ol=                | 如图8 所示，系统 100 中同一数字孪生体同时驱动两条闭环：诊疗闭环由孪生体 140 经决策支持模块 160（161 用药推演、162 预警、163 入组筛选）形成临床决策建
+  [148] st=BodyText           ol=                | 本例取得的效果（假设估算，待临床验证）：个体中性粒细胞动力学参数相对人群先验的 MSE 下降约 40%；因院外 PRO/可穿戴回流与粒子滤波在线校准，较固定周期采血方案提前约 
+  [149] st=BodyText           ol=                | 信息不足：CDK4/6 维持试验的具体纳入/排除阈值、各参数的先验分布与噪声协方差，需发明人蔡宇衡基于真实方案确认。
+  [150] st=Heading3           ol=                | 实施例二：结直肠癌围手术期管理
+  [151] st=FirstParagraph     ol=                | 本例用于 CAPOX（奥沙利铂+卡培他滨）化疗联合中药健脾益气方。实施步骤同实施例一，差异在于：
+  [152] st=Compact            ol=   num(0,1010)  | 机理模型骨架 141 增加奥沙利铂累积神经毒性项：以累积剂量 D_cum 驱动周围神经病变发生率，采用 logistic 关系 P_neuro = 1/(1+exp(-(β0+
+  [153] st=Compact            ol=   num(0,1010)  | 院外回流 151 额外采集手足综合征与神经麻木的 PRO 条目，触发规则除疲乏/步数外，增加"神经麻木评分上升≥2 分"触发 152 下调奥沙利铂敏感度；
+  [154] st=Compact            ol=   num(0,1010)  | 入组筛选 163 匹配辅助化疗后免疫治疗或中药维持研究。
+  [155] st=FirstParagraph     ol=                | 本例同样通过机理外推+数据校准+图谱约束实现个体化预警与双闭环，具体阈值取值为实施例设定，临床截断值待发明人确认。
+  [156] st=Heading2           ol=                | 说明书摘要
+  [157] st=FirstParagraph     ol=                | 本发明公开一种基于全病管理的数字孪生患者构建与动态决策支持系统及方法，属于医疗信息处理领域。针对医疗数据割裂、缺个体化预测、院外未闭环、科研诊疗脱节等问题，本发明接入 EMR/
+  [159] st=Heading1           ol=                | 第四部分 · 附图说明与实施例设计（8 图终稿）
+  [160] st=FirstParagraph     ol=                | 设计人：周图成（附图与实施例设计专家）说明：实施例为示例/假设，待发明人蔡宇衡确认；涉及龙华医院中西医综合癌症专病库、乳腺癌院外日常管理的场景描述用于使内容真实可感，不构成已实
+  [161] st=Heading2           ol=                | 一、附图清单
+  [162] st=Heading2           ol=                | 二、附图说明
+  [163] st=FirstParagraph     ol=                | 图1：数字孪生患者系统总体架构图。该图用于说明系统100的整体分层结构，自上而下依次为数据接入与标准化模块110、患者画像模块120、知识图谱模块130、孪生体构建模块140、
+  [164] st=BodyText           ol=                | 图2：多源数据融合与标准化流程图。该图用于说明五类异构数据源（EMR、EDC、院外随访、可穿戴、LIS/PACS）分别经接入单元111-115采集后，统一进入术语映射与归一化单
+  [165] st=BodyText           ol=                | 图3：数字孪生体构建流程图。该图用于说明孪生体构建模块140内部的工作机理：机理模型骨架141提供生理/疾病动力学方程，数据驱动校准子模型142依据个体纵向观测估计个体化参数，
+------------------------------------------------------------------------------
+PART word/header1.xml TEXT: 数字孪生患者 · 专利申请全案 v1.0
+PART word/footer1.xml TEXT: 第 1 页
+

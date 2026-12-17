@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><style>
+html,body{margin:0;padding:0;box-sizing:border-box}
+*{box-sizing:border-box}
+.phone{width:390px;height:844px;background:#eee;overflow:hidden}
+.card{margin:0 16px;background:#fff;padding:16px}
+.btn{background:teal;color:#fff;padding:8px 16px;float:right}
+</style></head><body>
+<div class="phone" id="p"><div class="card" id="c">hello<button class="btn" id="b">立即填写</button></div></div>
+<script>
+var p=document.getElementById('p').getBoundingClientRect();
+var c=document.getElementById('c').getBoundingClientRect();
+var b=document.getElementById('b').getBoundingClientRect();
+document.title='inner='+window.innerWidth+' phone='+p.width+' cardL='+c.left+' cardR='+c.right+' btnL='+b.left+' btnR='+b.right;
+</script>
+</body></html>

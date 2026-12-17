@@ -1,0 +1,28 @@
+const chapters = [
+  { no: '01', title: '战略定位与价值主张', desc: '为什么吉利适合做健康出行基础设施' },
+  { no: '02', title: '产品形态与用户分层', desc: '车端/场站/边缘/云端，四轴画像与优先人群' },
+  { no: '03', title: '吉利全系车型分层策略', desc: '从星愿、银河到领克、极氪、远程与曹操' },
+  { no: '04', title: '典型场景与消息分级', desc: '充电、换电、家充、网约车四级处理闭环' },
+  { no: '05', title: '技术实现路径与规划', desc: '低压域边界、端边云、RAG、Agent、路线图' },
+  { no: '06', title: '生态合规与面试表达', desc: '伙伴、服务边界、风险红线、差异化与追问' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'flex-start' }}>
+    <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2, marginBottom: 10 }}>CONTENTS</Text>
+    <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#0B3C8C', marginBottom: 8 }}>汇报目录</Text>
+    <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginBottom: 26 }} />
+    <Box style={{ height: 500, justifyContent: 'space-between' }}>
+      {chapters.map((c, i) => (
+        <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', height: 74, gap: 28 }}>
+          <Text style={{ fontSize: 34, fontWeight: 'bold', color: i === 0 ? '#0B3C8C' : '#9DB1C8', width: 70 }}>{c.no}</Text>
+          <Box style={{ width: 2, height: 44, background: i === 0 ? '#168A9C' : '#DCE3EC' }} />
+          <Box style={{ flex: 1 }}>
+            <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2933', marginBottom: 6 }}>{c.title}</Text>
+            <Text style={{ fontSize: 16, color: '#5B6B7B' }}>{c.desc}</Text>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+</Slide>

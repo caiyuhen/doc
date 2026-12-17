@@ -1,0 +1,45 @@
+const payers = [
+  ['C 端用户', '会员权益、健康包、转诊服务', '订阅 / 单次服务'],
+  ['出行平台', '司机福利、乘客等待体验', 'B2B2C 福利采购'],
+  ['车队 / 租赁', '疲劳风控、事故预防、保险折扣', 'SaaS 订阅'],
+  ['充电运营商', '提升停留体验与场地坪效', '驿站分账 / 联合会员'],
+  ['保险机构', '驾驶行为改善与风险减量', '分成合作，健康数据物理隔离'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>06 / 商业模式</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>商业模式与价值闭环</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 32 }}>
+      <Box style={{ width: 730, height: 470 }}>
+        <Table
+          style={{ width: '100%', height: '100%' }}
+          defaultTextStyle={{ fontSize: 15, color: '#1F2933', textAlign: 'left' }}
+          defaultParagraphStyle={{ lineHeight: 1.3 }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 8 }}
+          cells={[
+            [
+              { text: '付费方', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '价值主张', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+              { text: '变现方式', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            ],
+            ...payers,
+          ]}
+        />
+      </Box>
+      <Box style={{ flex: 1, height: 470, background: '#EAF0F8', padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C' }}>增长飞轮</Text>
+        <Text style={{ fontSize: 16, color: '#1F2933', lineHeight: 1.6 }}>充电触点 → 健康复测 → 一页报告 → 转诊/驿站服务 → 用户留存 → 更多车型与站点接入。</Text>
+        <Box style={{ width: 60, height: 2, background: '#B9742E' }} />
+        <Text style={{ fontSize: 15, color: '#5B6B7B', lineHeight: 1.5 }}>铁律：不按健康状态歧视定价；健康数据不得进入 UBI 核保模型，技术侧分库、分权、分审计。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>20 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

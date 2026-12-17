@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "dc-sop",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\01-DataCollection-SOP\\stage2\\formatted-临床试验数据采集标准操作规程.html",
+    "blocks": 49,
+    "bytes": 119840
+  },
+  {
+    "slug": "dc-01-dmp",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-01-dmp\\stage2\\formatted-数据采集计划要点表.html",
+    "blocks": 15,
+    "bytes": 35586
+  },
+  {
+    "slug": "dc-02-crf-design",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-02-crf-design\\stage2\\formatted-CRF\\eCRF 设计审核表.html",
+    "blocks": 13,
+    "bytes": 39263
+  },
+  {
+    "slug": "dc-03-uat",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-03-uat\\stage2\\formatted-数据库 UAT 测试记录.html",
+    "blocks": 15,
+    "bytes": 47073
+  },
+  {
+    "slug": "dc-04-authorization",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-04-authorization\\stage2\\formatted-系统用户授权与培训记录.html",
+    "blocks": 13,
+    "bytes": 38451
+  },
+  {
+    "slug": "dc-05-source-data",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-05-source-data\\stage2\\formatted-源数据采集与记录核查表.html",
+    "blocks": 13,
+    "bytes": 33908
+  },
+  {
+    "slug": "dc-06-entry",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-06-entry\\stage2\\formatted-eCRF 数据录入完成确认表.html",
+    "blocks": 13,
+    "bytes": 34009
+  },
+  {
+    "slug": "dc-07-cleaning",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-07-cleaning\\stage2\\formatted-数据核查执行记录.html",
+    "blocks": 13,
+    "bytes": 36379
+  },
+  {
+    "slug": "dc-08-query",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-08-query\\stage2\\formatted-数据质疑管理与回复台账.html",
+    "blocks": 15,
+    "bytes": 53471
+  },
+  {
+    "slug": "dc-09-coding",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-09-coding\\stage2\\formatted-医学编码核对表.html",
+    "blocks": 13,
+    "bytes": 36278
+  },
+  {
+    "slug": "dc-10-sdv",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-10-sdv\\stage2\\formatted-源数据核查（SDV）记录表.html",
+    "blocks": 13,
+    "bytes": 37427
+  },
+  {
+    "slug": "dc-11-lock",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-11-lock\\stage2\\formatted-数据审核与锁库确认表.html",
+    "blocks": 13,
+    "bytes": 26843
+  },
+  {
+    "slug": "dc-12-ledger",
+    "html": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-12-ledger\\stage2\\formatted-数据采集进度与质量台账.html",
+    "blocks": 13,
+    "bytes": 37804
+  }
+]

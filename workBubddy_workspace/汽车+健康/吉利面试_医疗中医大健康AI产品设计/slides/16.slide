@@ -1,0 +1,42 @@
+const arch = [
+  { t: '车端', c: '#0B3C8C', d: '信号采集 · 端侧安全判定 · 本地 RAG 缓存 · 语音 HMI；高频与隐私敏感任务下沉。' },
+  { t: '边缘 / 充电站', c: '#168A9C', d: '充电即同步窗口 · QoS 分级 · 断点续传 · 场站驿站服务编排；位置时间戳降精度。' },
+  { t: '云端', c: '#1F2933', d: '健康档案 · 长尾知识 · 模型再训练 · B 端群体脱敏看板；不回传原始高压数据。' },
+];
+const states = ['行驶中', '插枪确认', '充电同步', '报告生成', '离场归档'];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>05 / 技术路径</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>技术架构：端—边—云与充电同步窗口</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 32 }}>
+      <Box style={{ width: 700, height: 470, justifyContent: 'space-between', paddingTop: 4, paddingBottom: 4 }}>
+        {arch.map((a, i) => (
+          <Box key={i} style={{ height: 136, background: a.c, padding: 20, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#FFFFFF', marginBottom: 8 }}>{a.t}</Text>
+            <Text style={{ fontSize: 16, color: '#EAF0F8', lineHeight: 1.55 }}>{a.d}</Text>
+          </Box>
+        ))}
+      </Box>
+      <Box style={{ flex: 1, height: 470, background: '#EAF0F8', padding: 22, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#0B3C8C' }}>充电状态机</Text>
+        {states.map((s, i) => (
+          <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <Box style={{ width: 28, height: 28, borderRadius: 14, background: i === 2 ? '#B9742E' : '#2E6FB7', justifyContent: 'center', alignItems: 'center' }}>
+              <Text style={{ fontSize: 14, color: '#FFFFFF' }}>{i + 1}</Text>
+            </Box>
+            <Text style={{ fontSize: 16, color: '#1F2933' }}>{s}</Text>
+          </Box>
+        ))}
+        <Text style={{ fontSize: 14, color: '#5B6B7B', lineHeight: 1.5 }}>安全判定始终在端侧；云端只接收授权后的事件与脱敏特征。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 面试提案</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>16 / 26</Text>
+    </Box>
+  </Box>
+</Slide>

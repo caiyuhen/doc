@@ -1,0 +1,52 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>服务范围与工具链</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 560, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 12 }}>DATA TYPES & TASKS</Text>
+            {[
+                ['影像 · CT / MRI / X 线', '病灶分割、目标检测、分类分级、径线测量、期相判断'],
+                ['病理 · 全切片图像', '区域勾画、图文对齐、病变分级、多病灶实例标注'],
+                ['病历文本 · 非结构化', '实体抽取、关系标注、转归结构化、术语标准化'],
+                ['多模态 · 图文病理', '影像—报告—病理三向校验、跨模态一致性核对'],
+            ].map((r, i) => (
+                <Box key={i} style={{ height: 92, borderTop: '1px solid #D5E0DE', paddingTop: 12, flexDirection: 'column' }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 20, fontWeight: 'bold', color: '#142D33', lineHeight: 1.25, marginBottom: 8 }}>{r[0]}</Text>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.45 }}>{r[1]}</Text>
+                </Box>
+            ))}
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', lineHeight: 1.5, marginTop: 'auto' }}>具体任务按项目标签体系裁剪，不套用通用模板</Text>
+        </Box>
+
+        <Box style={{ width: 560, flexDirection: 'column', gap: 20 }}>
+            <Box style={{ width: '100%', height: 320, flexDirection: 'column' }}>
+                <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 14 }}>TOOLCHAIN</Text>
+                {[
+                    ['标注平台', 'DICOM / WSI 在线浏览，2D / 3D 勾画与属性挂载'],
+                    ['质控系统', '盲审分发、一致性自动计算、争议工单与返工闭环'],
+                    ['脱敏工具', 'DICOM 字段清理、文本去标识、导出前 PHI 复核'],
+                    ['版本管理', '指南版本冻结、修改理由留痕、导出文件校验值'],
+                ].map((r, i) => (
+                    <Box key={i} style={{ height: 68, flexDirection: 'row', alignItems: 'center', borderTop: '1px solid #D5E0DE', gap: 16 }}>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, fontWeight: 'bold', color: '#12505A', width: 100 }}>{r[0]}</Text>
+                        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', flex: 1, lineHeight: 1.4 }}>{r[1]}</Text>
+                    </Box>
+                ))}
+            </Box>
+
+            <Box style={{ width: '100%', height: 160, background: '#12505A', borderRadius: 4, padding: 20, flexDirection: 'column', justifyContent: 'center' }}>
+                <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 16, color: '#9EC2C2', marginBottom: 12 }}>交付格式 / DELIVERABLES</Text>
+                <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 24, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>DICOM · NIfTI · NRRD<br />JSON · CSV · REDCap</Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>16</Text>
+</Slide>

@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 4 }}>03　全周期会议与交付准备</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>启动与入组阶段：把“授权、培训、入组资格”开成证据</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ marginTop: 18, height: 400 }}>
+    <Table
+      style={{ width: '100%', height: '100%' }}
+      defaultTextStyle={{ fontSize: 14, textAlign: 'left', color: '#3B4A5B' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E0E3E6' }, right: { width: 1, color: '#E0E3E6' }, top: { width: 1, color: '#E0E3E6' }, bottom: { width: 1, color: '#E0E3E6' } } }}
+      cells={[
+        [
+          { text: '会议', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+          { text: '核心目的', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+          { text: 'CRC 会前准备', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#237584' } } },
+          { text: 'CRA 会前准备', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#5A7CB7' } } },
+          { text: '会后交付物（编号对齐模板）', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#1F3A5F' } } },
+        ],
+        ['项目启动会\nKick-off', '范围 / 分工 / 里程碑达成一致', '中心资源与人员清单、待决问题', '项目计划、分工矩阵、沟通计划', '启动会纪要、行动项台账（A-SSU-08）'],
+        ['中心启动会\nSIV', '方案培训、设施与物资核查、授权', { text: '场地与人员到位、ISF 建档、药品接收', cellStyle: { background: { color: '#F4F7FB' } } }, { text: '启动前核查（A-SSU-06）、SIV 核查（A-SSU-07）', cellStyle: { background: { color: '#F4F7FB' } } }, '签到表、培训记录、人员授权表、SIV 纪要'],
+        ['方案 / 系统培训会', '现行方案与 eCRF 操作培训', '组织中心人员、确认账号与权限', '培训材料、系统授权（A-DC-04）', '培训签到、考核记录、授权更新'],
+        ['入组启动 / 筛选协调会', '统一入排口径与筛选流程', '预筛登记（A-ENR-01）、筛选核对（A-ENR-03）', '入排要点讲解、资格监查要点（A-ENR-08）', '入排判定表（A-ENR-04）、进度台账（A-ENR-09）'],
+        ['伦理 / 机构沟通会（如需要）', '递交、答疑与批件跟进', '资料核对（A-SSU-03）、回执归档', '递交清单（A-SSU-02）、答疑口径', '沟通纪要、伦理批件、递交回执'],
+      ]}
+    />
+  </Box>
+
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 12 }}>
+    编号指本培训配套的 SSU / 入组 / 数据采集模板；会议纪要须记时间、地点、参会人、议题、决议与行动项（责任人 + 期限），不得事后补记或代签。
+  </Text>
+</Slide>

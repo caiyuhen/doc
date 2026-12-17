@@ -1,0 +1,48 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>指标不是口号，先把口径写清楚</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 320, height: 500, background: '#12505A', borderRadius: 4, padding: 26, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#9EC2C2', letterSpacing: 2, marginBottom: 28 }}>METRICS & DEFINITIONS</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 32, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.35, marginBottom: 24 }}>
+                指标必须<br />绑定口径
+            </Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#DCE8E7', lineHeight: 1.65 }}>
+                同一个 Kappa，按类别算和按病例算，结果可能完全不同。项目启动前，先冻结计算对象、抽样单位与失败阈值。
+            </Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#9EC2C2', lineHeight: 1.5, marginTop: 'auto' }}>阈值均为示例项目口径，不跨项目套用</Text>
+        </Box>
+
+        <Box style={{ width: 800, height: 500, background: '#FFFFFF', border: '1px solid #D5E0DE', borderRadius: 4, padding: 8 }}>
+            <Table
+                style={{ width: '100%', height: '100%' }}
+                defaultTextStyle={{ fontSize: 16, textAlign: 'left', color: '#33535B' }}
+                defaultCellStyle={{
+                    border: { bottom: { width: 1, color: '#D5E0DE' } },
+                }}
+                cells={[
+                    [
+                        { text: '指标', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                        { text: '计算口径', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                        { text: '目标（示例）', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                        { text: '触发动作', textStyle: { bold: true, color: '#FFFFFF', fontSize: 16 }, cellStyle: { background: { color: '#12505A' } } },
+                    ],
+                    ['Dice 相似系数', '3D 掩码体素重叠，按病例逐层计算', { text: '≥ 0.88', textStyle: { bold: true, color: '#12505A' } }, '回查边界规则并复标'],
+                    ['Cohen / Fleiss Kappa', '类别字段，按标签分层统计', { text: '≥ 0.80', textStyle: { bold: true, color: '#12505A' } }, '分歧标签进入专家仲裁'],
+                    ['病理对齐率', '标注结论与病理报告逐例对齐', { text: '100%', textStyle: { bold: true, color: '#E4763C' } }, '不对齐样本剔除训练集'],
+                    ['病灶漏检率', '盲审发现的漏标病例占比', { text: '≤ 1%', textStyle: { bold: true, color: '#12505A' } }, '超阈值整批复检'],
+                    ['抽检不合格率', '专家抽检中失败样本占比', { text: '> 2%', textStyle: { bold: true, color: '#C2523C' } }, '停线、更新指南、全批复标'],
+                ]}
+            />
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>08</Text>
+</Slide>

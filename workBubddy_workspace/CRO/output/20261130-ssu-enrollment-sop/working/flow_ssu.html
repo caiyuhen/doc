@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Microsoft YaHei","微软雅黑",sans-serif; background:#ffffff; color:#1f2937; }
+.canvas { width: 1320px; padding: 34px 40px 40px; background:#fff; }
+.hd { display:flex; align-items:center; justify-content:space-between; border-bottom:4px solid #1e3a8a; padding-bottom:16px; margin-bottom:8px; }
+.hd-l .kicker { font-size:13px; letter-spacing:2px; color:#2563eb; font-weight:700; }
+.hd-l h1 { font-size:30px; color:#1e3a8a; margin-top:6px; }
+.hd-r { text-align:right; font-size:12px; color:#6b7280; line-height:1.7; }
+.hd-r b { color:#374151; }
+.sub { font-size:13px; color:#6b7280; margin:12px 0 20px; line-height:1.6; }
+.legend { display:flex; gap:18px; font-size:12px; color:#4b5563; margin-bottom:20px; flex-wrap:wrap; }
+.legend span { display:inline-flex; align-items:center; gap:6px; }
+.dot { width:12px; height:12px; border-radius:3px; display:inline-block; }
+
+/* swimlane grid */
+.flow { position:relative; }
+.lane-head { display:grid; border:1px solid #d1d5db; border-radius:8px 8px 0 0; overflow:hidden; background:#f3f4f6; }
+.lane-head .role { padding:10px 6px; text-align:center; font-size:12.5px; font-weight:700; color:#374151; border-right:1px solid #d1d5db; }
+.lane-head .role:last-child { border-right:none; }
+.lane-head .step-col { background:#1e3a8a; color:#fff; }
+.row { display:grid; border:1px solid #d1d5db; border-top:none; min-height:118px; }
+.row.alt { background:#fafbfc; }
+.cell { border-right:1px solid #e5e7eb; padding:9px 8px; font-size:12px; line-height:1.5; color:#374151; position:relative; }
+.cell:last-child { border-right:none; }
+.cell .act { color:#4b5563; }
+.cell .deliv { display:inline-block; margin-top:5px; background:#dbeafe; color:#1e40af; border:1px solid #93c5fd; border-radius:4px; padding:2px 6px; font-size:11px; font-weight:700; }
+.cell .deliv.amber { background:#fef3c7; color:#92400e; border-color:#fcd34d; }
+.step-cell { background:#eef2ff; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; border-right:2px solid #c7d2fe; }
+.step-cell .num { width:34px; height:34px; border-radius:50%; background:#1e3a8a; color:#fff; font-size:16px; font-weight:800; display:flex; align-items:center; justify-content:center; margin-bottom:6px; }
+.step-cell .nm { font-size:12px; font-weight:700; color:#1e3a8a; line-height:1.35; }
+.arrow-row { display:flex; justify-content:center; align-items:center; height:20px; }
+.arrow-row .arw { width:2px; height:20px; background:#94a3b8; position:relative; }
+.arrow-row .arw::after { content:""; position:absolute; bottom:-1px; left:-4px; border-left:5px solid transparent; border-right:5px solid transparent; border-top:7px solid #94a3b8; }
+.decision { margin:6px 0; display:flex; align-items:stretch; gap:0; }
+.dbox { background:#fef2f2; border:2px solid #dc2626; color:#991b1b; border-radius:6px; padding:12px 16px; font-size:13px; font-weight:700; display:flex; align-items:center; gap:10px; }
+.dbranch { display:flex; flex-direction:column; justify-content:center; font-size:12px; padding:0 16px; color:#6b7280; }
+.dbranch .yes { color:#15803d; font-weight:700; }
+.dbranch .no { color:#b91c1c; font-weight:700; }
+.foot { margin-top:20px; display:flex; gap:14px; align-items:center; font-size:12px; color:#6b7280; }
+.term { background:#065f46; color:#fff; border-radius:20px; padding:8px 18px; font-size:13px; font-weight:700; }
+.note { margin-top:14px; border-left:4px solid #2563eb; background:#eff6ff; padding:10px 14px; font-size:12px; color:#1e40af; line-height:1.6; }
+</style></head>
+<body><div class="canvas">
+<div class="hd"><div class="hd-l"><div class="kicker">CLINICAL OPERATIONS · STUDY START-UP</div><h1>SSU 中心启动流程图</h1></div>
+<div class="hd-r">文件编号：<b>〔填写〕</b>　版本：<b>V1.0</b><br>流程责任人：<b>〔PM / PI〕</b>　受控状态：<b>受控</b></div></div>
+<div class="sub">读法：每行为一个流程步骤，每列为一个角色泳道；单元格内为该角色在本步骤的动作与产出。带框标签为对应交付物模板名称，与 SOP 第 5 节及附录 A 一致。</div>
+<div class="legend"><span><i class="dot" style="background:#dbeafe"></i>交付物</span><span><i class="dot" style="background:#fef3c7"></i>关键路径交付物</span><span><i class="dot" style="background:#eef2ff"></i>流程步骤</span><span><i class="dot" style="background:#fef2f2"></i>决策/放行点</span></div>
+<div class="flow"><div class="lane-head" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="role step-col">步骤</div><div class="role">PM</div><div class="role">CRA</div><div class="role">SSU 专员</div><div class="role">CRC</div><div class="role">PI</div><div class="role">申办方/法务</div><div class="role">文档管理员</div></div><div class="row" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">1</div><div class="nm">中心筛选与调研</div></div><div class="cell"><div class="act">批准启动评估 → 立项决策</div></div><div class="cell"><div class="act">实地/电话调研</div></div><div class="cell"><div class="act">汇总中心信息</div><div class="deliv">中心可行性调研表</div></div><div class="cell"><div class="act">提供中心流程信息</div></div><div class="cell"><div class="act">评估承接意向与病源</div></div><div class="cell"><div class="act">确认预算与资质</div></div><div class="cell"><div class="act">归档调研件</div></div></div><div class="arrow-row"><div class="arw"></div></div><div class="row alt" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">2</div><div class="nm">机构立项</div></div><div class="cell"><div class="act">跟踪里程碑</div></div><div class="cell"><div class="act">协助材料准备</div></div><div class="cell"><div class="act">逐件核对并递交</div><div class="deliv">机构立项资料递交清单</div></div><div class="cell"><div class="act">协助收集资质与签章</div></div><div class="cell"><div class="act">签署立项文件</div></div><div class="cell"><div class="act">提供资质证明</div></div><div class="cell"><div class="act">登记递交回执</div></div></div><div class="arrow-row"><div class="arw"></div></div><div class="row" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">3</div><div class="nm">伦理审查</div></div><div class="cell"><div class="act">跟踪上会排期</div></div><div class="cell"><div class="act">协助伦理意见回复</div></div><div class="cell"><div class="act">核对并递交</div><div class="deliv">伦理递交资料核对清单</div></div><div class="cell"><div class="act">协助递交与跟进</div></div><div class="cell"><div class="act">确认 ICF 与方案版本</div></div><div class="cell"><div class="act">提供伦理资料</div></div><div class="cell"><div class="act">归档伦理批件</div></div></div><div class="arrow-row"><div class="arw"></div></div><div class="row alt" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">4</div><div class="nm">合同签署</div></div><div class="cell"><div class="act">审批谈判要点</div><div class="deliv amber">合同谈判与签署进度表</div></div><div class="cell"><div class="act">协助费用收集</div></div><div class="cell"><div class="act">起草与流转</div><div class="deliv">合同谈判与签署进度表</div></div><div class="cell"><div class="act">确认 CRC 协议</div></div><div class="cell"><div class="act">确认研究者费</div></div><div class="cell"><div class="act">法务审核并签署</div></div><div class="cell"><div class="act">归档签署版合同</div></div></div><div class="arrow-row"><div class="arw"></div></div><div class="row" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">5</div><div class="nm">遗传办申报</div></div><div class="cell"><div class="act">确认申报路径</div></div><div class="cell"><div class="act">—</div></div><div class="cell"><div class="act">核对材料并递交</div><div class="deliv">人类遗传资源申报材料清单</div></div><div class="cell"><div class="act">协助承诺书盖章</div></div><div class="cell"><div class="act">知悉</div></div><div class="cell"><div class="act">合规确认并出具文件</div></div><div class="cell"><div class="act">归档申报凭证</div></div></div><div class="arrow-row"><div class="arw"></div></div><div class="row alt" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">6</div><div class="nm">启动前准备</div></div><div class="cell"><div class="act">跟踪准备进度</div></div><div class="cell"><div class="act">核查准备到位</div><div class="deliv">中心启动前准备核查表</div></div><div class="cell"><div class="act">协调物资与药品</div></div><div class="cell"><div class="act">落实账号/减免/首款</div></div><div class="cell"><div class="act">确认设备与人员资质</div></div><div class="cell"><div class="act">首款支付</div></div><div class="cell"><div class="act">归档资质文件</div></div></div><div class="arrow-row"><div class="arw"></div></div><div class="row" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">7</div><div class="nm">SIV 启动访视</div></div><div class="cell"><div class="act">出席/授权</div></div><div class="cell"><div class="act">主持 SIV</div><div class="deliv">启动访视(SIV)执行核查表</div></div><div class="cell"><div class="act">协助会务</div></div><div class="cell"><div class="act">安排会议与签到</div></div><div class="cell"><div class="act">主持并签署授权</div></div><div class="cell"><div class="act">知悉</div></div><div class="cell"><div class="act">收集签署件</div></div></div><div class="arrow-row"><div class="arw"></div></div><div class="row alt" style="grid-template-columns:120px 156px 156px 170px 156px 156px 176px 176px"><div class="cell step-cell"><div class="num">8</div><div class="nm">启动确认</div></div><div class="cell"><div class="act">批准启动 → 关闭 SSU</div></div><div class="cell"><div class="act">关闭遗留项</div></div><div class="cell"><div class="act">—</div></div><div class="cell"><div class="act">回填系统状态</div></div><div class="cell"><div class="act">确认可入组</div></div><div class="cell"><div class="act">知悉</div></div><div class="cell"><div class="act">登记里程碑</div><div class="deliv">SSU关键里程碑与文档交付台账</div></div></div><div class="decision"><div class="dbox">◆ 启动放行判定：伦理批件 / 合同 / 遗传办 / 首款 / 授权 是否齐备？</div>
+<div class="dbranch"><span class="yes">是 → 关闭 SSU，进入受试者入组流程</span><span class="no">否 → 遗留项登记，PM 1 个工作日内升级，不得放行入组</span></div></div></div>
+<div class="foot"><span>流程终点</span><span class="term">进入受试者入组流程</span></div>
+<div class="note">任一环节阻塞由 PM 在 1 个工作日内升级；交付物命名与本规程角色—交付物映射表一一对应。步骤 8 放行后方可进入受试者入组流程。</div>
+</div></body></html>

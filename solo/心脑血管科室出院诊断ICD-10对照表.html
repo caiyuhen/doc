@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>心脑血管相关科室出院诊断 — ICD-10 编码分类对照表</title>
+<style>
+  :root{
+    --ink:#1f2733; --sub:#5b6675; --line:#e3e8ef; --bg:#f5f7fa;
+    --card:#ffffff; --brand:#1f5fa8; --brand2:#0e7c6e;
+    --cardio:#eef4fb; --cardio-bd:#1f5fa8;
+    --neuro:#edf8f4; --neuro-bd:#0e7c6e;
+    --rel:#fdf6ec; --rel-bd:#b7791f;
+    --mono:"SFMono-Regular",Consolas,"JetBrains Mono",Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+    line-height:1.6;font-size:15px}
+  .wrap{max-width:1080px;margin:0 auto;padding:32px 24px 80px}
+  header.hero{background:linear-gradient(135deg,#16406f,#1f5fa8 55%,#0e7c6e);
+    color:#fff;border-radius:16px;padding:32px 36px;box-shadow:0 8px 24px rgba(31,95,168,.18)}
+  header.hero h1{margin:0 0 8px;font-size:26px;letter-spacing:.5px}
+  header.hero p{margin:4px 0;color:#dbe7f4;font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:4px 12px;border-radius:999px;font-size:12.5px}
+  .note{background:#fff8ec;border:1px solid #ecd9a8;border-radius:10px;
+    padding:14px 18px;margin:22px 0;font-size:13.5px;color:#6b5320}
+  .note b{color:#8a5a00}
+
+  /* 导航 */
+  nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+  nav.toc a{text-decoration:none;font-size:13px;color:var(--brand);
+    background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:8px}
+  nav.toc a:hover{border-color:var(--brand);background:var(--cardio)}
+
+  section.dept{margin:34px 0}
+  .dept-head{display:flex;align-items:center;gap:12px;margin:0 0 6px}
+  .dept-head .tag{font-size:12px;font-weight:700;letter-spacing:1px;
+    padding:4px 10px;border-radius:6px;color:#fff}
+  .tag.cardio{background:var(--cardio-bd)}
+  .tag.neuro{background:var(--neuro-bd)}
+  .tag.rel{background:var(--rel-bd)}
+  .dept-head h2{margin:0;font-size:20px}
+  .dept-desc{color:var(--sub);font-size:13.5px;margin:0 0 16px}
+
+  .cat{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    margin:14px 0;overflow:hidden;box-shadow:0 2px 6px rgba(31,39,51,.04)}
+  .cat.cardio{border-left:4px solid var(--cardio-bd)}
+  .cat.neuro{border-left:4px solid var(--neuro-bd)}
+  .cat.rel{border-left:4px solid var(--rel-bd)}
+  .cat h3{margin:0;padding:13px 18px;font-size:15.5px;background:#fafbfd;
+    border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+  .cat h3 .range{font-family:var(--mono);font-size:12px;color:var(--sub);
+    font-weight:400;background:#eef1f5;padding:2px 8px;border-radius:6px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:9px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f7f9fc;font-weight:600;color:#3c4656;font-size:13px}
+  tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:#f8fbff}
+  td.code{font-family:var(--mono);font-weight:600;color:#13507f;white-space:nowrap;width:96px}
+  .neuro td.code{color:#0b6457}
+  .rel td.code{color:#92610c}
+  td.primary{color:#0a0f16;font-weight:600}
+  .star{color:#c0392b;font-weight:700;margin-left:4px}
+  .legend{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--sub);
+    margin:10px 2px 0}
+  .legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);
+    color:var(--sub);font-size:12.5px}
+  .stat-row{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0}
+  .stat{flex:1;min-width:150px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:16px 18px}
+  .stat .n{font-size:24px;font-weight:700;color:var(--brand)}
+  .stat .l{font-size:12.5px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>心脑血管相关科室出院诊断 — ICD-10 编码分类对照表</h1>
+    <p>覆盖心血管内科 / 心血管外科 · 神经内科（脑血管病）/ 神经外科 · 及常见共病与危险因素</p>
+    <div class="meta">
+      <span class="chip">编码体系：ICD-10（WHO 2016 版，国家临床 2.0 兼容）</span>
+      <span class="chip">主章节：第 IX 章 循环系统疾病 I00–I99</span>
+      <span class="chip">脑血管：I60–I69</span>
+      <span class="chip">整理日期：2026-10-23</span>
+    </div>
+  </header>
+
+  <div class="note">
+    <b>使用说明：</b>
+    ① 本表为<b>标准疾病分类参考清单</b>，用于科室口径界定与编码对照；环境数据库中暂无医院真实出院病历，故不包含具体患者记录。
+    ② 带 <span class="star">★</span> 为该病种最常用的<b>主要诊断（出院第一诊断）</b>编码；其余为常用亚目/分型。
+    ③ 临床实际编码请以医院 HIS / 病案首页所采用的《国家医保版 ICD-10 编码库》或 ICD-10-CM 细目为准（如 I21.0 前壁 STEMI 等）。
+    ④ 每条诊断与编码一一对应；同一诊断名称对应多个可用编码时已分行列出并注明分型。
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><div class="n">I00–I99</div><div class="l">循环系统疾病章节范围</div></div>
+    <div class="stat"><div class="n">I60–I69</div><div class="l">脑血管病核心编码段</div></div>
+    <div class="stat"><div class="n">3 大组</div><div class="l">心血管 / 脑血管 / 相关共病</div></div>
+    <div class="stat"><div class="n">18 类</div><div class="l">疾病类别分组</div></div>
+  </div>
+
+  <nav class="toc">
+    <a href="#cardio">一、心血管系统疾病（心内科 / 心外科）</a>
+    <a href="#neuro">二、脑血管疾病（神经内科 / 神经外科）</a>
+    <a href="#rel">三、相关共病与危险因素</a>
+    <a href="#legend">图例与编码规则</a>
+  </nav>
+
+  <!-- ================= 心血管 ================= -->
+  <section class="dept" id="cardio">
+    <div class="dept-head"><span class="tag cardio">心内科 / 心外科</span><h2>一、心血管系统疾病诊断（I00–I52、I70–I99）</h2></div>
+    <p class="dept-desc">对应心血管内科、心血管外科（含胸痛中心、CCU、心脏大血管外科）常见出院诊断。</p>
+
+    <div class="cat cardio">
+      <h3>1. 急性风湿热与慢性风湿性心瓣膜病 <span class="range">I00–I09</span></h3>
+      <table><thead><tr><th style="width:110px">ICD-10 编码</th><th>出院诊断名称</th><th style="width:150px">说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I00</td><td class="primary">急性风湿热，未提及心脏受累</td><td>风湿热（无心脏炎）</td></tr>
+        <tr><td class="code">I01.0</td><td>急性风湿性心包炎</td><td>风湿热伴心包炎</td></tr>
+        <tr><td class="code">I01.1</td><td>急性风湿性心内膜炎</td><td>急性风湿性瓣膜炎</td></tr>
+        <tr><td class="code">I01.2</td><td>急性风湿性心肌炎</td><td>急性风湿性心脏炎</td></tr>
+        <tr><td class="code">I05.0</td><td>风湿性二尖瓣狭窄</td><td>二尖瓣狭窄</td></tr>
+        <tr><td class="code">I05.1</td><td>风湿性二尖瓣关闭不全</td><td>二尖瓣反流</td></tr>
+        <tr><td class="code">I05.2</td><td>风湿性二尖瓣狭窄伴关闭不全</td><td>二尖瓣双病变</td></tr>
+        <tr><td class="code">I06.0</td><td>风湿性主动脉瓣狭窄</td><td>—</td></tr>
+        <tr><td class="code">I06.1</td><td>风湿性主动脉瓣关闭不全</td><td>主动脉瓣反流</td></tr>
+        <tr><td class="code">I08.0</td><td>二尖瓣和主动脉瓣同时受累的风湿性疾病</td><td>联合瓣膜病</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat cardio">
+      <h3>2. 高血压病（原发性 / 继发性） <span class="range">I10–I15</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I10</td><td class="primary">特发性（原发性）高血压 <span class="star">★</span></td><td>高血压病（最常用主诊断），含良性高血压</td></tr>
+        <tr><td class="code">I11.0</td><td>高血压性心脏病伴（充血性）心力衰竭</td><td>高心病 + 心衰</td></tr>
+        <tr><td class="code">I11.9</td><td>高血压性心脏病不伴心力衰竭</td><td>高血压性心脏病</td></tr>
+        <tr><td class="code">I12.0</td><td>高血压性肾脏病伴肾衰竭</td><td>—</td></tr>
+        <tr><td class="code">I12.9</td><td>高血压性肾脏病不伴肾衰竭</td><td>高血压肾损害</td></tr>
+        <tr><td class="code">I13.0</td><td>高血压性心肾病伴（充血性）心力衰竭</td><td>心肾联合受累</td></tr>
+        <tr><td class="code">I13.2</td><td>高血压性心肾病，同时伴心衰和肾衰竭</td><td>—</td></tr>
+        <tr><td class="code">I15.0</td><td>肾血管性高血压</td><td>继发性（肾动脉狭窄）</td></tr>
+        <tr><td class="code">I15.1</td><td>继发于其他肾脏疾病的高血压</td><td>肾实质性</td></tr>
+        <tr><td class="code">I15.2</td><td>继发于内分泌疾病的高血压</td><td>嗜铬细胞瘤 / 原醛等</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat cardio">
+      <h3>3. 缺血性心脏病（冠心病） <span class="range">I20–I25</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I20.0</td><td>不稳定性心绞痛 <span class="star">★</span></td><td>含初发、恶化、静息型；UA</td></tr>
+        <tr><td class="code">I20.1</td><td>心绞痛伴痉挛</td><td>变异型（Prinzmetal）</td></tr>
+        <tr><td class="code">I20.8</td><td>其他类型心绞痛</td><td>稳定型劳力性心绞痛</td></tr>
+        <tr><td class="code">I20.9</td><td>心绞痛，未特指</td><td>—</td></tr>
+        <tr><td class="code">I21.0</td><td>前壁急性 ST 段抬高型心肌梗死 <span class="star">★</span></td><td>STEMI（前壁/广泛前壁）</td></tr>
+        <tr><td class="code">I21.1</td><td>下壁急性 ST 段抬高型心肌梗死</td><td>STEMI（下壁/下后壁）</td></tr>
+        <tr><td class="code">I21.2</td><td>其他部位急性 ST 段抬高型心肌梗死</td><td>侧壁、高侧壁等</td></tr>
+        <tr><td class="code">I21.4</td><td>急性非 ST 段抬高型心肌梗死 <span class="star">★</span></td><td>NSTEMI（ICD-10 亚目）</td></tr>
+        <tr><td class="code">I21.9</td><td>急性心肌梗死，未特指</td><td>AMI（部位不明）</td></tr>
+        <tr><td class="code">I22</td><td>随后性心肌梗死（再梗死）</td><td>28 天内再次心梗</td></tr>
+        <tr><td class="code">I23.0</td><td>急性心梗后血心包（Hemopericardium）</td><td>心梗近期并发症</td></tr>
+        <tr><td class="code">I23.8</td><td>急性心梗后其他近期并发症</td><td>室间隔穿孔/乳头肌断裂等</td></tr>
+        <tr><td class="code">I24.0</td><td>冠状动脉血栓形成，未导致心梗</td><td>冠脉栓塞（非梗死）</td></tr>
+        <tr><td class="code">I24.8</td><td>其他类型急性缺血性心脏病</td><td>急性冠脉综合征 NOS</td></tr>
+        <tr><td class="code">I25.1</td><td>动脉粥样硬化性心脏病（冠心病） <span class="star">★</span></td><td>慢性冠脉病/CAD 主诊断</td></tr>
+        <tr><td class="code">I25.2</td><td>陈旧性心肌梗死</td><td>既往心梗史</td></tr>
+        <tr><td class="code">I25.5</td><td>缺血性心肌病</td><td>心衰表现的慢性缺血性心脏病</td></tr>
+        <tr><td class="code">I25.8</td><td>其他慢性缺血性心脏病</td><td>心肌桥等</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat cardio">
+      <h3>4. 肺源性心脏病与肺循环疾病 <span class="range">I26–I28</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I26.0</td><td>肺栓塞伴急性肺源性心脏病 <span class="star">★</span></td><td>急性肺血栓栓塞症（高危）</td></tr>
+        <tr><td class="code">I26.9</td><td>肺栓塞不伴急性肺源性心脏病</td><td>急性 PTE（中低危）</td></tr>
+        <tr><td class="code">I27.0</td><td>原发性肺动脉高压</td><td>特发性肺动脉高压（IPAH）</td></tr>
+        <tr><td class="code">I27.2</td><td>其他继发性肺动脉高压</td><td>—</td></tr>
+        <tr><td class="code">I27.8</td><td>其他特指的肺源性心脏病</td><td>慢性血栓栓塞性肺高压（CTEPH）</td></tr>
+        <tr><td class="code">I27.9</td><td>肺源性心脏病，未特指</td><td>—</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat cardio">
+      <h3>5. 其他类型心脏病（含心力衰竭） <span class="range">I30–I52</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I30.0</td><td>急性非特异性特发性心包炎</td><td>急性心包炎</td></tr>
+        <tr><td class="code">I31.0</td><td>慢性粘连性心包炎</td><td>—</td></tr>
+        <tr><td class="code">I31.1</td><td>慢性缩窄性心包炎</td><td>—</td></tr>
+        <tr><td class="code">I31.3</td><td>心包积液（非炎性）</td><td>心包积液</td></tr>
+        <tr><td class="code">I33.0</td><td>急性和亚急性感染性心内膜炎 <span class="star">★</span></td><td>感染性心内膜炎</td></tr>
+        <tr><td class="code">I34.0</td><td>二尖瓣关闭不全（非风湿性）</td><td>退行性/缺血性 MR</td></tr>
+        <tr><td class="code">I35.0</td><td>非风湿性主动脉瓣狭窄</td><td>退行性 AS</td></tr>
+        <tr><td class="code">I35.1</td><td>非风湿性主动脉瓣关闭不全</td><td>—</td></tr>
+        <tr><td class="code">I40.0</td><td>感染性心肌炎</td><td>病毒性心肌炎</td></tr>
+        <tr><td class="code">I42.0</td><td>扩张型心肌病</td><td>DCM</td></tr>
+        <tr><td class="code">I42.1</td><td>梗阻性肥厚型心肌病</td><td>HOCM</td></tr>
+        <tr><td class="code">I42.2</td><td>其他肥厚型心肌病</td><td>HNCM</td></tr>
+        <tr><td class="code">I42.6</td><td>酒精性心肌病</td><td>—</td></tr>
+        <tr><td class="code">I46.0</td><td>心脏停搏伴复苏成功</td><td>猝死生还者</td></tr>
+        <tr><td class="code">I46.1</td><td>心源性猝死（描述如此）</td><td>—</td></tr>
+        <tr><td class="code">I47.1</td><td>室上性心动过速</td><td>SVT / 房速 / AVNRT</td></tr>
+        <tr><td class="code">I47.2</td><td>室性心动过速</td><td>VT（含特发性）</td></tr>
+        <tr><td class="code">I48</td><td>心房颤动和心房扑动 <span class="star">★</span></td><td>AF / 房扑（临床细分阵发性/持续性/永久性）</td></tr>
+        <tr><td class="code">I49.0</td><td>心室纤颤和扑动</td><td>VF</td></tr>
+        <tr><td class="code">I49.3</td><td>室性期前收缩</td><td>室性早搏（PVC）</td></tr>
+        <tr><td class="code">I49.5</td><td>病态窦房结综合征</td><td>SSS（快慢综合征）</td></tr>
+        <tr><td class="code">I50.0</td><td>充血性心力衰竭</td><td>—</td></tr>
+        <tr><td class="code">I50.1</td><td>左心衰竭</td><td>左心衰/肺水肿</td></tr>
+        <tr><td class="code">I50.9</td><td>心力衰竭，未特指 <span class="star">★</span></td><td>心功能不全（HFrEF/HFpEF 另行描述）</td></tr>
+        <tr><td class="code">I51.4</td><td>心肌炎，未特指</td><td>—</td></tr>
+        <tr><td class="code">I51.5</td><td>心肌变性</td><td>—</td></tr>
+        <tr><td class="code">I52.0</td><td>分类于他处的细菌性疾病引起的心肌炎</td><td>其他病因性</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat cardio">
+      <h3>6. 动脉、小动脉及毛细血管疾病（血管外科相关） <span class="range">I70–I79</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I70.0</td><td>主动脉粥样硬化</td><td>—</td></tr>
+        <tr><td class="code">I70.1</td><td>肾动脉粥样硬化</td><td>可致肾血管性高血压</td></tr>
+        <tr><td class="code">I70.2</td><td>四肢动脉粥样硬化</td><td>下肢动脉硬化闭塞症（ASO/PAD）</td></tr>
+        <tr><td class="code">I70.8</td><td>其他动脉粥样硬化</td><td>—</td></tr>
+        <tr><td class="code">I71.0</td><td>主动脉夹层动脉瘤（任何部位） <span class="star">★</span></td><td>主动脉夹层（Stanford A/B）</td></tr>
+        <tr><td class="code">I71.2</td><td>胸主动脉瘤，未提及破裂</td><td>—</td></tr>
+        <tr><td class="code">I71.4</td><td>腹主动脉瘤，未提及破裂（AAA）</td><td>—</td></tr>
+        <tr><td class="code">I71.5</td><td>腹主动脉瘤破裂</td><td>rAAA</td></tr>
+        <tr><td class="code">I73.0</td><td>雷诺综合征</td><td>—</td></tr>
+        <tr><td class="code">I73.9</td><td>周围血管病，未特指</td><td>PVD</td></tr>
+        <tr><td class="code">I74.0</td><td>腹主动脉栓塞和血栓形成</td><td>动脉栓塞</td></tr>
+        <tr><td class="code">I74.3</td><td>下肢动脉栓塞和血栓形成</td><td>急性下肢缺血</td></tr>
+        <tr><td class="code">I77.6</td><td>动脉炎，未特指</td><td>—</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat cardio">
+      <h3>7. 静脉、淋巴管疾病（含深静脉血栓） <span class="range">I80–I89</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I80.2</td><td>下肢深静脉血栓形成 <span class="star">★</span></td><td>DVT（肺栓塞栓子来源）</td></tr>
+        <tr><td class="code">I80.3</td><td>下肢深静脉血栓形成（未特指部位）</td><td>—</td></tr>
+        <tr><td class="code">I83.9</td><td>下肢静脉曲张，未伴溃疡或炎症</td><td>—</td></tr>
+        <tr><td class="code">I87.1</td><td>静脉受压</td><td>髂静脉受压综合征等</td></tr>
+        <tr><td class="code">I88.9</td><td>非特异性淋巴结炎</td><td>—</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat cardio">
+      <h3>8. 循环系统其他及操作后疾患 <span class="range">I95–I99</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I95.1</td><td>直立性低血压</td><td>体位性低血压</td></tr>
+        <tr><td class="code">I97.0</td><td>心脏手术后心包积液</td><td>术后并发症</td></tr>
+        <tr><td class="code">I97.1</td><td>心脏手术后其他心功能障碍</td><td>低心排等</td></tr>
+        <tr><td class="code">I97.8</td><td>循环系统操作后其他疾患</td><td>介入/起搏器术后</td></tr>
+        <tr><td class="code">I99</td><td>循环系统其他和未特指的疾患</td><td>兜底编码</td></tr>
+      </tbody></table>
+    </div>
+  </section>
+
+  <!-- ================= 脑血管 ================= -->
+  <section class="dept" id="neuro">
+    <div class="dept-head"><span class="tag neuro">神经内科 / 神经外科</span><h2>二、脑血管疾病诊断（I60–I69）</h2></div>
+    <p class="dept-desc">对应神经内科（卒中中心/脑血管病科）、神经外科（出血性卒中手术/介入）常见出院诊断，属循环系统章节下的脑血管病段。</p>
+
+    <div class="cat neuro">
+      <h3>9. 蛛网膜下腔出血 <span class="range">I60</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I60.0</td><td>颈动脉分叉处蛛网膜下腔出血</td><td>颈内动脉来源</td></tr>
+        <tr><td class="code">I60.1</td><td>大脑中动脉蛛网膜下腔出血</td><td>MCA 动脉瘤破裂</td></tr>
+        <tr><td class="code">I60.2</td><td>前交通动脉蛛网膜下腔出血</td><td>ACOM 动脉瘤（最常见部位）</td></tr>
+        <tr><td class="code">I60.3</td><td>后交通动脉蛛网膜下腔出血</td><td>PCOM 动脉瘤</td></tr>
+        <tr><td class="code">I60.4</td><td>基底动脉蛛网膜下腔出血</td><td>—</td></tr>
+        <tr><td class="code">I60.5</td><td>椎动脉蛛网膜下腔出血</td><td>—</td></tr>
+        <tr><td class="code">I60.7</td><td>颅内动脉蛛网膜下腔出血，未特指部位</td><td>动脉瘤性 SAH（部位不明）</td></tr>
+        <tr><td class="code">I60.9</td><td>蛛网膜下腔出血，未特指 <span class="star">★</span></td><td>SAH 主诊断（来源不明）</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat neuro">
+      <h3>10. 脑内（实质）出血 <span class="range">I61</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I61.0</td><td>大脑半球皮质下脑内出血</td><td>基底节/内囊/丘脑（高血压性）</td></tr>
+        <tr><td class="code">I61.1</td><td>大脑半球皮质脑内出血</td><td>脑叶出血</td></tr>
+        <tr><td class="code">I61.2</td><td>大脑半球脑内出血，未特指</td><td>—</td></tr>
+        <tr><td class="code">I61.3</td><td>脑干脑内出血</td><td>脑干出血</td></tr>
+        <tr><td class="code">I61.4</td><td>小脑出血</td><td>—</td></tr>
+        <tr><td class="code">I61.5</td><td>脑室内出血</td><td>IVH</td></tr>
+        <tr><td class="code">I61.6</td><td>脑内出血，多灶性</td><td>多发血肿</td></tr>
+        <tr><td class="code">I61.8</td><td>其他脑内出血</td><td>—</td></tr>
+        <tr><td class="code">I61.9</td><td>脑内出血，未特指 <span class="star">★</span></td><td>脑出血/ICH 主诊断</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat neuro">
+      <h3>11. 其他非创伤性颅内出血 <span class="range">I62</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I62.0</td><td>硬膜下出血（非创伤性）</td><td>自发性硬膜下血肿</td></tr>
+        <tr><td class="code">I62.1</td><td>非创伤性硬膜外出血</td><td>自发性硬膜外血肿</td></tr>
+        <tr><td class="code">I62.9</td><td>颅内出血（非创伤性），未特指</td><td>出血部位不明</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat neuro">
+      <h3>12. 脑梗死（缺血性卒中） <span class="range">I63</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I63.0</td><td>脑动脉血栓形成引起的脑梗死</td><td>脑血栓形成</td></tr>
+        <tr><td class="code">I63.1</td><td>脑动脉栓塞引起的脑梗死</td><td>心源性/动脉源性栓塞</td></tr>
+        <tr><td class="code">I63.2</td><td>脑动脉未特指闭塞或狭窄引起的脑梗死</td><td>大动脉闭塞</td></tr>
+        <tr><td class="code">I63.3</td><td>脑动脉血栓形成引起的脑卒中</td><td>按脑前/中/后动脉细分</td></tr>
+        <tr><td class="code">I63.4</td><td>脑栓塞引起的脑卒中（心源性等）</td><td>房颤相关栓塞常见</td></tr>
+        <tr><td class="code">I63.5</td><td>大脑动脉未特指闭塞或狭窄引起的脑梗死</td><td>—</td></tr>
+        <tr><td class="code">I63.8</td><td>其他脑梗死</td><td>小血管闭塞/腔隙性梗死（细目）</td></tr>
+        <tr><td class="code">I63.9</td><td>脑梗死，未特指 <span class="star">★</span></td><td>缺血性脑梗死/脑梗塞 主诊断</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat neuro">
+      <h3>13. 卒中相关：未特指卒中 / TIA / 脑血管闭塞后综合征 <span class="range">I64–I66</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I64</td><td>脑卒中，未特指为出血或梗死 <span class="star">★</span></td><td>脑血管意外（CVA）NOS；不推荐主用</td></tr>
+        <tr><td class="code">I65.0</td><td>椎动脉闭塞和狭窄（未致脑梗）</td><td>颅内/外段狭窄</td></tr>
+        <tr><td class="code">I65.2</td><td>颈动脉闭塞和狭窄（未致脑梗）</td><td>颈内动脉狭窄（CAS/CEA 指征）</td></tr>
+        <tr><td class="code">I65.8</td><td>其他脑前动脉闭塞和狭窄</td><td>—</td></tr>
+        <tr><td class="code">I65.9</td><td>脑前动脉闭塞和狭窄，未特指</td><td>颅内外动脉狭窄 NOS</td></tr>
+        <tr><td class="code">I66.9</td><td>大脑动脉闭塞和狭窄，未特指</td><td>—</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat neuro">
+      <h3>14. 其他脑血管病及梗死后遗症 <span class="range">I67–I69</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">I67.1</td><td>脑动脉瘤，未破裂</td><td>未破裂颅内动脉瘤</td></tr>
+        <tr><td class="code">I67.2</td><td>大脑动脉粥样硬化</td><td>脑动脉硬化</td></tr>
+        <tr><td class="code">I67.3</td><td>进行性血管性脑白质病</td><td>Binswanger 病</td></tr>
+        <tr><td class="code">I67.8</td><td>其他特指脑血管病</td><td>脑血管痉挛、烟雾病、CADASIL 等</td></tr>
+        <tr><td class="code">I67.9</td><td>脑血管病，未特指</td><td>慢性脑供血不足（慎用）</td></tr>
+        <tr><td class="code">I68.0</td><td>脑淀粉样血管病</td><td>CAA（脑叶出血病因）</td></tr>
+        <tr><td class="code">I68.2</td><td>大脑动脉炎，未分类他处</td><td>原发性中枢神经系统血管炎等</td></tr>
+        <tr><td class="code">I69.0</td><td>蛛网膜下腔出血后遗症</td><td>SAH 后（>1 年/残留）</td></tr>
+        <tr><td class="code">I69.1</td><td>脑内出血后遗症</td><td>脑出血后遗症</td></tr>
+        <tr><td class="code">I69.3</td><td>脑梗死后遗症 <span class="star">★</span></td><td>脑梗死后遗症（偏瘫/失语等）</td></tr>
+        <tr><td class="code">I69.8</td><td>其他和未特指脑血管病后遗症</td><td>卒中后状态 NOS</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat neuro">
+      <h3>15. 与卒中密切相关的神经系统诊断（跨章节） <span class="range">G / I</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">G45.0</td><td>椎-基底动脉综合征</td><td>VBI（后循环）</td></tr>
+        <tr><td class="code">G45.1</td><td>颈动脉综合征（大脑半球）</td><td>前循环 TIA</td></tr>
+        <tr><td class="code">G45.9</td><td>短暂性大脑缺血性发作，未特指 <span class="star">★</span></td><td>TIA / 短暂性脑缺血发作</td></tr>
+        <tr><td class="code">G46.0</td><td>大脑中动脉综合征</td><td>MCA 供血区神经功能缺损</td></tr>
+        <tr><td class="code">G81.9</td><td>偏瘫，未特指</td><td>卒中后偏瘫（功能状态）</td></tr>
+        <tr><td class="code">G93.1</td><td>缺氧性脑损伤</td><td>心脏骤停后脑损伤</td></tr>
+        <tr><td class="code">I67.4</td><td>高血压性脑病</td><td>高血压急症脑病</td></tr>
+      </tbody></table>
+    </div>
+  </section>
+
+  <!-- ================= 相关共病 ================= -->
+  <section class="dept" id="rel">
+    <div class="dept-head"><span class="tag rel">共病 / 危险因素</span><h2>三、心脑血管患者常见共病与危险因素诊断（跨章节）</h2></div>
+    <p class="dept-desc">心脑血管科出院病案首页中作为其他诊断高频出现，影响二级预防与风险分层。</p>
+
+    <div class="cat rel">
+      <h3>16. 内分泌、代谢性疾病（糖尿病、血脂异常） <span class="range">E</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">E11.9</td><td>2 型糖尿病，不伴并发症 <span class="star">★</span></td><td>最常见；有并发症用 E11.2/E11.3/E11.4/E11.5 等</td></tr>
+        <tr><td class="code">E11.2</td><td>2 型糖尿病伴肾并发症</td><td>糖尿病肾病</td></tr>
+        <tr><td class="code">E11.3</td><td>2 型糖尿病伴眼并发症</td><td>糖尿病视网膜病变</td></tr>
+        <tr><td class="code">E11.4</td><td>2 型糖尿病伴神经并发症</td><td>周围神经病变</td></tr>
+        <tr><td class="code">E11.5</td><td>2 型糖尿病伴周围循环并发症</td><td>糖尿病足/周围血管病</td></tr>
+        <tr><td class="code">E78.0</td><td>纯高胆固醇血症</td><td>高 LDL-C</td></tr>
+        <tr><td class="code">E78.1</td><td>纯高甘油三酯血症</td><td>高 TG</td></tr>
+        <tr><td class="code">E78.2</td><td>混合型高脂血症 <span class="star">★</span></td><td>血脂异常（最常用）</td></tr>
+        <tr><td class="code">E78.5</td><td>高脂血症，未特指</td><td>—</td></tr>
+        <tr><td class="code">E66.9</td><td>肥胖，未特指</td><td>—</td></tr>
+        <tr><td class="code">E03.9</td><td>甲状腺功能减退症，未特指</td><td>甲减（继发血脂异常）</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat rel">
+      <h3>17. 慢性肾病、吸烟等其他危险因素 <span class="range">N / F / Z</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">N18.3</td><td>慢性肾脏病 3 期</td><td>CKD G3</td></tr>
+        <tr><td class="code">N18.4</td><td>慢性肾脏病 4 期</td><td>CKD G4</td></tr>
+        <tr><td class="code">N18.5</td><td>慢性肾脏病 5 期</td><td>CKD G5</td></tr>
+        <tr><td class="code">N18.9</td><td>慢性肾衰竭，未特指</td><td>CKD（分期不明）</td></tr>
+        <tr><td class="code">F17.2</td><td>尼古丁依赖</td><td>吸烟状态（依赖）</td></tr>
+        <tr><td class="code">Z72.0</td><td>烟草使用</td><td>吸烟史（非依赖）</td></tr>
+        <tr><td class="code">Z86.7</td><td>循环系统疾病个人史</td><td>既往卒中/心梗史（二级预防）</td></tr>
+        <tr><td class="code">Z95.1</td><td>冠状动脉旁路移植术后状态</td><td>CABG 术后</td></tr>
+        <tr><td class="code">Z95.5</td><td>冠状动脉成形术后植入物存在状态</td><td>冠脉支架（PCI）术后</td></tr>
+        <tr><td class="code">Z95.0</td><td>心脏起搏器植入状态</td><td>起搏器/ICD 术后</td></tr>
+        <tr><td class="code">Z82.4</td><td>缺血性心脏病和脑血管病家族史</td><td>早发心血管病家族史</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="cat rel">
+      <h3>18. 与心脑血管事件相关的其他循环/血液诊断 <span class="range">D / I / R</span></h3>
+      <table><thead><tr><th>ICD-10 编码</th><th>出院诊断名称</th><th>说明 / 分型</th></tr></thead><tbody>
+        <tr><td class="code">D50–D53</td><td>缺铁性及其他营养性贫血</td><td>住院合并贫血</td></tr>
+        <tr><td class="code">D68.9</td><td>凝血缺陷，未特指</td><td>抗凝评估相关</td></tr>
+        <tr><td class="code">I80–I82</td><td>静脉血栓形成 / 血栓性静脉炎</td><td>VTE 风险</td></tr>
+        <tr><td class="code">R55</td><td>晕厥和虚脱</td><td>心源性/神经源性晕厥待查</td></tr>
+        <tr><td class="code">R00.0</td><td>心动过速，未特指</td><td>症状编码（非确诊）</td></tr>
+        <tr><td class="code">R00.1</td><td>心动过缓，未特指</td><td>症状编码（非确诊）</td></tr>
+        <tr><td class="code">R07.9</td><td>胸痛，未特指</td><td>胸痛待查（未确诊冠心病时）</td></tr>
+        <tr><td class="code">R51</td><td>头痛</td><td>神经科常见症状编码</td></tr>
+        <tr><td class="code">R42</td><td>头晕和眩晕</td><td>后循环症状待查</td></tr>
+      </tbody></table>
+    </div>
+  </section>
+
+  <!-- ================= 图例 ================= -->
+  <section id="legend" style="margin-top:36px">
+    <div class="cat" style="border-left:4px solid #1f5fa8">
+      <h3>编码规则与图例</h3>
+      <div style="padding:16px 20px">
+        <div class="legend">
+          <span><span class="dot" style="background:#c0392b"></span>★ = 该病种最常用主要诊断（出院第一诊断）</span>
+          <span><span class="dot" style="background:#1f5fa8"></span>蓝色 = 心血管</span>
+          <span><span class="dot" style="background:#0e7c6e"></span>绿色 = 脑血管</span>
+          <span><span class="dot" style="background:#b7791f"></span>金色 = 共病/危险因素</span>
+        </div>
+        <ul style="margin:14px 0 4px;padding-left:20px;color:#3c4656;font-size:13.5px;line-height:1.9">
+          <li><b>主诊断选择：</b>一次出院只选一个主要诊断，取本次住院主要治疗、消耗医疗资源最多的疾病；如“急性前壁 STEMI 行 PCI”主诊断用 <b>I21.0</b>，冠心病 I25.1、高血压 I10 等作为其他诊断。</li>
+          <li><b>急/慢性区分：</b>急性心肌梗死用 I21（发病 28 天内），超过 28 天用 <b>I25.2 陈旧性心肌梗死</b>；脑梗死后遗症用 <b>I69.3</b> 而非 I63。</li>
+          <li><b>病因明确优先：</b>房颤合并脑栓塞致脑梗，主诊断用 <b>I63.4</b>，房颤 I48 作为其他诊断；高血压性心衰用 I11.0，而非 I50 单独编码。</li>
+          <li><b>避免笼统编码：</b>I64（卒中未特指）、I50.9、I10 等仅在确实无法细化时使用；医保结算与 DRG/DIP 入组要求尽量使用 4–6 位亚目/细目。</li>
+          <li><b>ICD-10 与 ICD-10-CM 差异：</b>NSTEMI 在 ICD-10 为 <b>I21.4</b>，在 ICD-10-CM 中使用 I21.A9 / I21.4 等更细编码；本院应以病案系统内置国家临床版/医保版库为准。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    数据来源：WHO《疾病和有关健康问题的国际统计分类（第10次修订本，ICD-10）》第 IX 章循环系统疾病（I00–I99）及第 VI（G）、IV（E）等相关章节，
+    结合国家临床版 ICD-10 常用亚目整理。本清单为标准化参考，不替代医院病案首页实际编码；患者级真实诊断需对接 HIS / EMR 病案库后按出院记录提取。
+    整理日期：2026-10-23。
+  </footer>
+
+</div>
+</body>
+</html>

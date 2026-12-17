@@ -1,0 +1,21 @@
+PARTS ['word/', 'word/document.xml', 'word/styles.xml', 'word/settings.xml', 'word/fontTable.xml', 'word/theme/', 'word/theme/theme1.xml', 'word/numbering.xml', 'word/footer1.xml', 'docProps/', 'docProps/core.xml', 'docProps/app.xml', 'docProps/custom.xml', '_rels/', '_rels/.rels', 'word/_rels/', 'word/_rels/document.xml.rels', '[Content_Types].xml']
+LEN 993139
+sectPr_count 10 sectPr_type_nextPage 10
+pageBreakBefore 0 br_page 0 lastRenderedPageBreak 0
+headerReference 0 footerReference 8
+ALL sectPr:
+    <w:sectPr><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/><w:pgNumType w:start="1"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="851" w:footer="992" w:gutter="0"/></w:sectPr>
+    <w:sectPr><w:footerReference r:id="rId5" w:type="default"/><w:type w:val="nextPage"/></w:sectPr>
+RELS: <?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId0" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml" /><Relationship Id="rId5" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml" /><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Target="theme/theme1.xml" /><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Target="settings.xml" /><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/fontTable" Target="fontTable.xml" /><Relationship Id="rId4" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/numbering" Target="numbering.xml" /></Relationships>
+CONTENT_TYPES header/footer: ['/word/footer1.xml']
+PSTYLE [('', 331), ('000005', 79), ('000007', 49), ('00000d', 30), ('000004', 8), ('000006', 8), ('000003', 1)]
+HEADINGS:
+TBLPR <w:tblPr><w:tblW w:w="0" w:type="auto"/><w:tblBorders><w:top w:val="none" w:sz="8"/><w:left w:val="none" w:sz="8"/><w:bottom w:val="none" w:sz="8"/><w:right w:val="none" w:sz="8"/></w:tblBorders><w:tblLayout w:type="autofit"/><w:tblCellMar><w:top w:w="15" w:type="dxa"/><w:left w:w="15" w:type="dxa"/><w:bottom w:w="15" w:type="dxa"/><w:right w:w="15" w:type="dxa"/></w:tblCellMar></w:tblPr>

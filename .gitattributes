@@ -1,0 +1,8 @@
+solo/medAg.zip filter=lfs diff=lfs merge=lfs -text
+solo/medAg/build/MedAg/MedAg.pkg filter=lfs diff=lfs merge=lfs -text
+solo/medAg/dist/MedAg.exe filter=lfs diff=lfs merge=lfs -text
+sql/CONCEPT.csv filter=lfs diff=lfs merge=lfs -text
+sql/CONCEPT_ANCESTOR.csv.gz filter=lfs diff=lfs merge=lfs -text
+sql/CONCEPT_RELATIONSHIP.csv filter=lfs diff=lfs merge=lfs -text
+sql/CONCEPT_SYNONYM.csv filter=lfs diff=lfs merge=lfs -text
+sql/DRUG_STRENGTH.csv filter=lfs diff=lfs merge=lfs -text

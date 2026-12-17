@@ -1,0 +1,54 @@
+request_id: 20261130-ssu-enrollment-sop
+title: SSU与入组SOP及角色交付物模板套件
+created: 2026-11-30
+pipeline: 参数化批量生成（config 驱动 md→html→docx）
+
+scope:
+  sop: 2  # SSU SOP + 入组 SOP
+  deliverable_templates: 16  # SSU 8 + 入组 8
+  index: 1
+  total_docx: 19
+
+design:
+  flow_diagram: 表格泳道图（行=流程步骤，列=角色泳道，单元格=动作+交付物）
+  role_deliverable_mapping: SOP 第4节与附录A一一对应，交付物名称=模板文件名
+  ssu_stages: 筛选→立项→伦理→合同→遗传办→启动前准备→SIV→启动确认
+  enrollment_stages: 预筛→知情同意→筛选检查→入排判定→入组确认→随机化→基线→监查核查→台账
+  note: 入组 A-ENR-05 入组确认复用 A-ENR-04 入排标准判定表的入组结论栏，不单独出模板
+
+clarifications:
+  SUU: 用户确认指 SSU（Study Start-Up），行业无 SUU 标准缩写
+  template_granularity: 按角色全套（每份SOP拆8份独立模板）
+  flow_diagram_form: 表格泳道图（Word内可编辑）
+
+deliverables:
+  root: 交付/
+  groups:
+    - 00-index：SSU与入组SOP及交付物模板总索引.docx
+    - 01-SSU-SOP：SSU中心启动标准操作规程.docx
+    - 02-SSU-交付物：8 份
+    - 03-Enrollment-SOP：受试者入组标准操作规程.docx
+    - 04-Enrollment-交付物：8 份
+
+verification:
+  docx_total: 18  # 2 SOP + 16 模板，全通过
+  index_docx: 1
+  xml_wellformed: 18/18
+  sections_3: 18/18
+  toc_field: 18/18
+  page_field: 18/18
+  has_title: 18/18
+  ivrs_residual: 0
+  anomalies: none
+
+scripts:
+  - config.py：18 份文档元数据
+  - render_base.py：已验证版式引擎
+  - build_html.py：配置驱动批量渲染 HTML
+  - convert_all.py：循环调用 convert_doc.main（长超时 480s）
+  - verify_all.py：批量只读核验
+  - gen_templates.py：16 份模板 Markdown 结构化生成
+
+notes:
+  - convert_doc.main() 正常结束抛 SystemExit(0)，convert_all 的 try/except 误判为失败；实际 18 份均 success:true
+  - git bash 退出码异常(-1073740791)不影响产物，以 stdout/日志为准

@@ -1,0 +1,37 @@
+const layers = [
+  { t: '医疗 · 定标准', d: '阈值、禁忌、转诊路径由医学专家与合规团队定义', c: '#0B3C8C' },
+  { t: '中医 · 做调理', d: '体质辨识、节气养生、食疗穴位；不替代治疗', c: '#B9742E' },
+  { t: '大健康 · 管日常', d: '饮食、运动、睡眠、压力处方与运营付费', c: '#168A9C' },
+  { t: 'AI · 做连接与解释', d: 'RAG 接地、引用、拒答；端侧快答、云端长尾', c: '#2E6FB7' },
+  { t: '吉利 · 给载体', d: '座舱感知 + 执行器 + 车机 HMI + 全系覆盖', c: '#071E46' },
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>01 / 定位与价值</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>产品定位与价值主张</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, flexDirection: 'row', gap: 40 }}>
+      <Box style={{ width: 430, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 26, color: '#5B6B7B', lineHeight: 1.6 }}>不是给车加一个健康 App，</Text>
+        <Text style={{ fontSize: 32, fontWeight: 'bold', color: '#0B3C8C', lineHeight: 1.45 }}>而是把座舱<br />变成可执行<br />健康建议的空间。</Text>
+        <Text style={{ fontSize: 14, color: '#5B6B7B', marginTop: 20 }}>【可替换：合作高校 / 医院名称】</Text>
+      </Box>
+      <Box style={{ flex: 1, justifyContent: 'center', gap: 12 }}>
+        {layers.map((l, i) => (
+          <Box key={i} style={{ height: 74, flexDirection: 'row', alignItems: 'center', background: '#FFFFFF', borderRadius: 8, paddingHorizontal: 20, borderLeft: '6px solid ' + l.c, gap: 18 }}>
+            <Text style={{ fontSize: 14, fontWeight: 'bold', color: '#8FB3E8', width: 24 }}>{5 - i}</Text>
+            <Text style={{ fontSize: 20, fontWeight: 'bold', color: l.c, width: 210 }}>{l.t}</Text>
+            <Text style={{ fontSize: 15, color: '#1F2933', flex: 1, lineHeight: 1.4 }}>{l.d}</Text>
+          </Box>
+        ))}
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>05 / 27</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,5 @@
+[2026-10-02 20:41:53] ============================================================
+[2026-10-02 20:41:53] OMOP CDM concept_name LLM translation started
+[2026-10-02 20:41:53] Config: batch=50, rag=True, commit_every=500
+[2026-10-02 20:41:54] Pending: 5,556,445 concepts to translate
+[2026-10-02 20:41:54] Estimated: ~1286h (54d) at 1.2 terms/sec

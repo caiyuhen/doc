@@ -1,0 +1,29 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'relative', width: '100%', height: '100%' }}>
+    {/* 左侧标题区 */}
+    <Box style={{ position: 'absolute', top: 120, left: 72, width: 380 }}>
+      <Text style={{ fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontWeight: 'bold', fontSize: 52, color: '#1D3739', lineHeight: 1.2 }}>目录</Text>
+      <Text style={{ fontSize: 18, color: '#4E8C89', letterSpacing: 3, marginTop: 8 }}>CONTENTS</Text>
+      <Box style={{ width: 48, height: 4, background: '#087F80', marginTop: 28 }} />
+      <Text style={{ fontSize: 16, color: '#5E7B7C', lineHeight: 1.7, marginTop: 28 }}>
+        影像到结构化数据的<br />端到端工程实践
+      </Text>
+    </Box>
+    {/* 右侧章节清单 */}
+    <Box style={{ position: 'absolute', top: 120, left: 520, width: 688 }}>
+      {[
+        { no: '01', name: '流程与架构', page: '03–05' },
+        { no: '02', name: '技术实现方案', page: '07–09' },
+        { no: '03', name: '标注及校验 SOP', page: '11' },
+        { no: '04', name: '计划 · 质量 · 合规 · 展望', page: '12' },
+      ].map((c, i) => (
+        <Box key={i} style={{ flexDirection: 'row', alignItems: 'center', gap: 24, paddingTop: 24, paddingBottom: 24, borderBottom: '1px solid #E2F1ED' }}>
+          <Text style={{ fontFamily: 'Source Han Serif SC', eaFontFamily: 'Source Han Serif SC', fontSize: 34, fontWeight: 'bold', color: '#087F80', width: 70 }}>{c.no}</Text>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1D3739', flex: 1 }}>{c.name}</Text>
+          <Text style={{ fontSize: 16, color: '#5E7B7C' }}>{c.page}</Text>
+        </Box>
+      ))}
+    </Box>
+    <Text style={{ position: 'absolute', bottom: 40, left: 72, fontSize: 14, color: '#5E7B7C' }}>OCR + LNLP · 电子病历结构化</Text>
+  </Box>
+</Slide>

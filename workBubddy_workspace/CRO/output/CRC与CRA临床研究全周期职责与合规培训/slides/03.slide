@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 8, background: '#5A7CB7' }} />
+  <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, letterSpacing: 2, color: '#425C86', marginTop: 8 }}>01　法规基准</Text>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 34, fontWeight: 'bold', color: '#253649', marginTop: 6 }}>现行法规：2026 版 GCP 已施行，培训按新版对齐</Text>
+  <Box style={{ width: 1160, height: 1, background: '#5A7CB7', marginTop: 16 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 28, alignItems: 'stretch', gap: 24 }}>
+    <Box style={{ width: 400, background: '#141E28', borderRadius: 6, padding: 26, justifyContent: 'center' }}>
+      <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 76, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1 }}>2026</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 19, color: '#A1C6EA', marginTop: 10 }}>版《药物临床试验质量管理规范》</Text>
+      <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 15, color: '#B5C4DF', marginTop: 12 }}>2026.09.01 施行 · 2020 版同时废止</Text>
+    </Box>
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
+      {[
+        { k: '发布', v: '四部门 2026 年第 50 号公告，共六章五十四条' },
+        { k: '结构', v: '新增“数据治理”章节；方案/手册/必备文件章节参照 ICH E6(R3)' },
+        { k: '衔接', v: '全文实施 ICH E6(R3)：质量源于设计、风险相称、关键质量因素' },
+        { k: '责任', v: '主要研究者为现场最终责任人；申办者为试验活动最终责任人' },
+      ].map((it, i) => (
+        <Box key={i} style={{ flexDirection: 'row', gap: 14, alignItems: 'flex-start', paddingBottom: 12, borderBottom: '1px solid #E0E3E6' }}>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, fontWeight: 'bold', color: '#5A7CB7', width: 62 }}>{it.k}</Text>
+          <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#3B4A5B', flex: 1, lineHeight: 1.4 }}>{it.v}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+
+  <Box style={{ marginTop: 26, background: '#E8ECEF', borderRadius: 6, padding: '16px 24px', flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+    <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 16, fontWeight: 'bold', color: '#5A7CB7' }}>WHY</Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 17, color: '#253649', lineHeight: 1.45, flex: 1 }}>
+      仍沿用 2020 版口径的培训已过时——CRC / CRA 的职责边界必须落在<span style={{ fontWeight: 'bold', color: '#5A7CB7' }}>现行有效版本</span>上，检查与稽查按现行法规判定。
+    </Text>
+  </Box>
+  <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 14, color: '#87909B', marginTop: 18 }}>
+    依据：国家药监局等《药物临床试验质量管理规范》（2026 年修订）；ICH E6(R3)（2025.01 Step 4）。执行以现行法规、方案与 SOP 为准。
+  </Text>
+</Slide>

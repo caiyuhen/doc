@@ -1,0 +1,44 @@
+const risks = [
+  ['PIPL 合规', '高', '健康数据单独同意、最小必要、可撤回', '产品 + 法务'],
+  ['行踪轨迹敏感', '高', '车内位置 + 时间戳脱敏，不落盘不复用', '数据团队'],
+  ['医疗器械边界', '高', '不做诊断 / 治疗宣称，标注非诊断', '医学 + 合规'],
+  ['驾驶安全分心', '高', '行车中语音免操作，强提示限紧急', '座舱安全'],
+  ['紧急联动责任', '中', '明确触发条件、误报责任、事后告知', '法务 + 运营'],
+  ['B 端数据脱敏', '中', '群体看板不含可识别个人健康信息', '数据团队'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>06 / 生态、合规与表达</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>风险与合规要点</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470 }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 15, color: '#1F2933', textAlign: 'left' }}
+        defaultParagraphStyle={{ lineHeight: 1.2 }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 9 }}
+        cells={[
+          [
+            { text: '风险', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '等级', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '缓解措施', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '责任方', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+          ],
+          ...risks.map((r) => [
+            { text: r[0], textStyle: { bold: true } },
+            { text: r[1], textStyle: { bold: true, color: r[1] === '高' ? '#C0392B' : '#D98A2B' } },
+            { text: r[2] },
+            { text: r[3] },
+          ]),
+        ]}
+      />
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>GEELY × HEALTH · 车机版</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>24 / 27　【法务口径按吉利合规团队更新】</Text>
+    </Box>
+  </Box>
+</Slide>

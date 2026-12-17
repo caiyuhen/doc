@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="docx-page-size" content="A4">
+<title>ePRO 系统技术实现方案</title>
+<style>
+:root {
+  --typography-fontFamily-body: "Microsoft YaHei", "微软雅黑", sans-serif;
+  --typography-fontFamily-heading: "Microsoft YaHei", "微软雅黑", sans-serif;
+  --typography-fontSize-h1: 18pt;
+  --typography-fontSize-h2: 15pt;
+  --typography-fontSize-h3: 13pt;
+  --typography-fontSize-h4: 12pt;
+  --typography-fontSize-body: 12pt;
+  --typography-fontSize-small: 10.5pt;
+  --typography-lineHeight-body: 1.6;
+  --typography-lineHeight-heading: 1.35;
+  --typography-fontWeight-bold: 700;
+  --typography-fontWeight-normal: 400;
+  --fs-h1: var(--typography-fontSize-h1);
+  --fs-h2: var(--typography-fontSize-h2);
+  --fs-h3: var(--typography-fontSize-h3);
+  --fs-h4: var(--typography-fontSize-h4);
+  --fs-body: var(--typography-fontSize-body);
+  --fs-small: var(--typography-fontSize-small);
+  --ff-heading: var(--typography-fontFamily-heading);
+  --ff-body: var(--typography-fontFamily-body);
+  --lh-body: var(--typography-lineHeight-body);
+  --lh-heading: var(--typography-lineHeight-heading);
+  --fw-bold: var(--typography-fontWeight-bold);
+  --fw-normal: var(--typography-fontWeight-normal);
+  --color-primary: #0E7C86;
+  --color-primary-dark: #096069;
+  --color-text: #1F2937;
+  --color-muted: #5B6775;
+  --color-border: #D8E2E8;
+  --color-bg: #F2F7F8;
+  --color-callout-bg: #EAF4F4;
+  --color-soft: #F7FAFB;
+  --color-on-primary: #FFFFFF;
+  --fs-cover-title: 30pt;
+  --fs-cover-sub: 16pt;
+  --spacing-paragraph: 0.8em;
+  --spacing-section: 2em;
+  --spacing-block: 1.1em;
+  --page-content-width: 15.6cm;
+}
+@page {
+  margin: 2.4cm 2.2cm 2.2cm 2.2cm;
+  @bottom-center { content: counter(page); }
+}
+@page cover {
+  @bottom-center { content: none; }
+}
+section[role="cover"] { page: cover; }
+body {
+  max-width: var(--page-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+}
+h1 { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-primary-dark); line-height: var(--lh-heading); margin-top: var(--spacing-section); margin-bottom: var(--spacing-block); border-bottom: 2px solid var(--color-primary); padding-bottom: 6px; }
+h2 { font-family: var(--ff-heading); font-size: var(--fs-h2); font-weight: var(--fw-bold); color: var(--color-primary); line-height: var(--lh-heading); margin-top: var(--spacing-section); margin-bottom: var(--spacing-block); }
+h3 { font-family: var(--ff-heading); font-size: var(--fs-h3); font-weight: var(--fw-bold); color: var(--color-text); line-height: var(--lh-heading); margin-top: var(--spacing-block); margin-bottom: 0.5em; }
+p { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); text-align: justify; text-indent: 2em; margin-top: 0; margin-bottom: var(--spacing-paragraph); }
+ul, ol { margin: 0 0 var(--spacing-paragraph) 2em; }
+li { font-family: var(--ff-body); font-size: var(--fs-body); line-height: var(--lh-body); margin-bottom: 0.35em; }
+table { width: 100%; border-collapse: collapse; margin: var(--spacing-block) 0; font-size: var(--fs-small); }
+caption { font-family: var(--ff-heading); font-size: var(--fs-small); font-weight: var(--fw-bold); color: var(--color-muted); text-align: left; margin-bottom: 6px; }
+th { background: var(--color-primary); color: var(--color-on-primary); font-weight: var(--fw-bold); text-align: left; padding: 7px 9px; border: 1px solid var(--color-border); font-family: var(--ff-heading); }
+td { padding: 6px 9px; border: 1px solid var(--color-border); vertical-align: top; line-height: 1.5; }
+figure { margin: var(--spacing-block) 0; }
+figure p { text-align: center; text-indent: 0; margin: 0; }
+figcaption p { text-align: center; text-indent: 0; font-size: var(--fs-small); color: var(--color-muted); margin-top: 4px; }
+img { max-width: 100%; }
+.note { border-left: 3px solid var(--color-primary); background: var(--color-callout-bg); padding: 8px 12px; }
+.note p { text-indent: 0; margin: 0; font-size: var(--fs-small); }
+.cover-title { font-family: var(--ff-heading); font-size: var(--fs-cover-title); font-weight: var(--fw-bold); color: var(--color-primary-dark); text-align: center; text-indent: 0; line-height: 1.3; margin-top: 3.5cm; margin-bottom: 0.6cm; }
+.cover-sub { font-family: var(--ff-heading); font-size: var(--fs-cover-sub); color: var(--color-primary); text-align: center; text-indent: 0; margin-bottom: 2.5cm; }
+.cover-meta { text-align: center; text-indent: 0; font-size: var(--fs-body); color: var(--color-muted); line-height: 2; }
+.cover-tag { text-align: center; text-indent: 0; font-size: var(--fs-small); color: var(--color-primary); letter-spacing: 2px; margin-top: 1cm; }
+.toc-title { font-family: var(--ff-heading); font-size: var(--fs-h1); font-weight: var(--fw-bold); color: var(--color-primary-dark); text-align: center; text-indent: 0; margin-bottom: 1cm; }
+.toc-list, .toc-list ol, .toc-list ul { list-style: none; }
+.toc-list { margin: 0; }
+.toc-list > li { font-family: var(--ff-body); font-size: var(--fs-body); margin-bottom: 0.5em; font-weight: var(--fw-bold); color: var(--color-text); }
+.toc-list ol { margin: 0.25em 0 0.5em 1.5em; }
+.toc-list ol li { font-size: var(--fs-small); font-weight: var(--fw-normal); color: var(--color-muted); margin-bottom: 0.25em; }
+.toc-list a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<section role="cover">
+  <p class="cover-tag">临 床 研 究 数 字 化 解 决 方 案</p>
+  <p class="cover-title">ePRO 系统<br>技术实现方案</p>
+  <p class="cover-sub">患者报告结局采集管理平台 · 支持 H5 与微信小程序</p>
+  <p class="cover-meta">项目依据：患者信息采集管理系统采购技术参数<br>版本：V1.1<br>日期：2026 年 11 月</p>
+</section>
+
+<section role="cover">
+  <nav class="doc-toc" aria-label="文档目录">
+    <p class="toc-title">目 录</p>
+    <ol class="toc-list">
+      <li><a href="#s1">一、项目理解与建设目标</a></li>
+      <li><a href="#s2">二、总体架构设计</a></li>
+      <li><a href="#s3">三、核心数据模型</a></li>
+      <li><a href="#s4">四、患者端 H5 技术实现</a></li>
+      <li><a href="#s5">五、微信小程序端技术实现</a></li>
+      <li><a href="#s6">六、消息互动体系设计（5 种互动方式）</a></li>
+      <li><a href="#s7">七、研究者端与管理端设计</a></li>
+      <li><a href="#s8">八、AI 智能辅助模块设计</a></li>
+      <li><a href="#s9">九、系统对接与数据迁移</a></li>
+      <li><a href="#s10">十、合规、安全与计算机化系统验证</a></li>
+      <li><a href="#s11">十一、实施计划、运维与交付</a></li>
+      <li><a href="#s12">十二、方案小结</a></li>
+    </ol>
+  </nav>
+</section>
+
+<section role="body" data-page-restart="1">
+
+<h2>摘要</h2>
+<p>本方案针对"患者信息采集管理系统"采购技术参数，给出一套支持 H5 与微信小程序双端的 ePRO（electronic Patient-Reported Outcome，电子患者报告结局）系统的完整技术实现方案。方案以患者端（序号 9）为核心，逐条响应验证码登录与扫码注册、任务列表与倒计时、表单渲染与校验、断网续传与提交防重、关键词预警上报、脱敏个人信息等技术要求；并对三条 ▲ 关键承诺——现有业务数据安全迁移、GAMP5 计算机化系统验证（IQ/OQ/PQ）、与医院现有 CTMS/EDC 对接——给出可落地的实施路径。在此基础上，方案设计了 5 种按隐私风险分级的互动沟通方式，形成"系统自动触达为主力、平台内私信为核心、事件驱动为闭环"的受试者互动体系，兼顾临床研究合规性、数据完整性与受试者体验。</p>
+
+<h1 id="s1">一、项目理解与建设目标</h1>
+
+<h2>（一）项目背景与范围</h2>
+<p>本研究平台面向临床试验场景下的患者报告结局采集。受试者通过 H5 页面或微信小程序，按研究方案设定的访视计划与量表模板，在规定时间窗口内完成症状、生活质量、用药依从性等问卷的在线填写与提交；研究者与护士在管理端实时查看、核查数据，对异常上报进行跟进，并全程留痕以满足稽查与核查要求。</p>
+<p>依据采购技术参数，本系统建设范围包括：患者端 H5 与小程序双端、研究者/护士工作台、系统管理后台、数据采集与预警引擎、消息触达与互动体系、与现有 CTMS/EDC/患者数据采集系统的数据对接与迁移，以及满足 GAMP5 的计算机化系统验证与相关交付文档。</p>
+
+<h2>（二）建设目标</h2>
+<ul>
+  <li>合规：满足 GCP、ICH E6、21 CFR Part 11 及《个人信息保护法》要求，通过 GAMP5 框架下的 CSV 验证（IQ/OQ/PQ）。</li>
+  <li>完整：确保采集数据真实、准确、完整、及时、可追溯；断网不丢数据、重复提交可识别、超期任务可标记。</li>
+  <li>双端一致：H5 与小程序共用一套业务内核与数据模型，体验一致、数据同源。</li>
+  <li>互动闭环：5 种互动方式按风险分级落地，覆盖提醒、沟通、公告、结构化留言与异常触发。</li>
+  <li>开放对接：与医院现有 CTMS/EDC 及患者数据采集系统安全对接，保障业务连续。</li>
+</ul>
+
+<h2>（三）技术参数响应总览</h2>
+<p>下表给出采购技术参数核心条款与本方案章节的对应关系。</p>
+<table>
+  <caption>表 1 技术参数响应对照</caption>
+  <thead><tr><th>技术参数条款</th><th>要求摘要</th><th>方案响应章节</th><th>响应状态</th></tr></thead>
+  <tbody>
+    <tr><td>▲9.1</td><td>H5 形式、验证码登录与扫码注册</td><td>四（一）、五（一）</td><td>完全响应</td></tr>
+    <tr><td>9.2</td><td>任务列表、倒计时、逾期标记、历史记录</td><td>五（二）</td><td>完全响应</td></tr>
+    <tr><td>9.3</td><td>表单渲染、校验、断网提示、数据不丢失</td><td>五（三）、六（三）</td><td>完全响应</td></tr>
+    <tr><td>9.4</td><td>提交防重</td><td>五（四）</td><td>完全响应</td></tr>
+    <tr><td>9.5</td><td>关键词预警上报、患者无感知</td><td>五（五）、六（二）</td><td>完全响应</td></tr>
+    <tr><td>9.6</td><td>脱敏个人信息、退出登录</td><td>五（六）、七（二）</td><td>完全响应</td></tr>
+    <tr><td>▲10.1</td><td>现有业务数据安全迁移</td><td>九（一）</td><td>完全响应</td></tr>
+    <tr><td>▲10.2</td><td>GAMP5 CSV 验证（IQ/OQ/PQ）</td><td>十</td><td>完全响应</td></tr>
+    <tr><td>▲10.3</td><td>与现有 CTMS/EDC 对接</td><td>九（二）</td><td>完全响应</td></tr>
+    <tr><td>维保与售后</td><td>7×24、5×8、SLA、培训、交付文档</td><td>十一</td><td>完全响应</td></tr>
+  </tbody>
+</table>
+
+<h1 id="s2">二、总体架构设计</h1>
+
+<h2>（一）架构分层</h2>
+<p>系统采用前后端分离的分层架构，自下而上分为基础设施层、数据层、服务层、网关与集成层、表现层五层。</p>
+<ul>
+  <li>基础设施层：容器化运行（Kubernetes / Docker），对象存储（附件、影像），消息队列（Kafka/RabbitMQ，承载异步通知与事件驱动），Redis 缓存（会话、验证码、幂等令牌、任务状态）。</li>
+  <li>数据层：PostgreSQL 主库（业务数据，支持事务与审计），只读从库（报表查询），日志库（填写行为与审计留痕），对象存储（量表模板附件）。</li>
+  <li>服务层：包含认证服务、受试者服务、任务调度服务、表单引擎服务、数据采集服务、预警规则引擎、消息服务、审计服务、集成服务。</li>
+  <li>网关与集成层：API 网关（鉴权、限流、灰度）、CTMS/EDC 对接适配器、微信开放平台适配器（服务号模板消息、小程序订阅消息）、医院统一身份认证对接。</li>
+  <li>表现层：患者端 H5（响应式 Web）、微信小程序、研究者工作台（Web）、管理后台（Web）。</li>
+</ul>
+
+<h2>（二）双端一体的技术路线</h2>
+<p>H5 与小程序共用业务内核：将表单渲染引擎、校验规则、任务状态机、提交与幂等逻辑、预警上报逻辑沉淀为一套 TypeScript 领域 SDK，H5 与小程序分别做宿主适配（登录方式、消息通道、文件与存储 API）。由此保证：数据模型与业务规则单点定义、双端一致；量表模板一次配置、双端同源渲染；审计线索统一口径，便于核查。</p>
+
+<h2>（三）核心技术选型</h2>
+<table>
+  <caption>表 2 核心技术选型</caption>
+  <thead><tr><th>层次</th><th>选型</th><th>理由</th></tr></thead>
+  <tbody>
+    <tr><td>患者端 H5</td><td>React + Vite + TypeScript + Ant Design Mobile</td><td>生态成熟、组件丰富、移动端体验好</td></tr>
+    <tr><td>微信小程序</td><td>原生小程序 / Taro 跨端框架</td><td>复用业务逻辑，兼顾订阅消息、扫码等原生能力</td></tr>
+    <tr><td>研究端/管理端</td><td>React + Vite + Ant Design</td><td>表格、表单、看板类后台组件完备</td></tr>
+    <tr><td>后端</td><td>NestJS/Express + TypeScript，或 Java Spring Boot</td><td>DTO 校验、模块化、事务支持成熟</td></tr>
+    <tr><td>数据库</td><td>PostgreSQL + Prisma ORM</td><td>事务可靠、JSON 字段灵活、schema 可版本化</td></tr>
+    <tr><td>缓存/队列</td><td>Redis + Kafka/RabbitMQ</td><td>验证码、幂等、异步通知、事件驱动</td></tr>
+    <tr><td>验证与质量</td><td>Zod、Vitest、Playwright</td><td>与 CSV 验证 IQ/OQ/PQ 形成证据链</td></tr>
+    <tr><td>部署运维</td><td>Docker + Kubernetes、Prometheus + Grafana、ELK</td><td>满足 7×24 稳定与可观测性要求</td></tr>
+  </tbody>
+</table>
+
+<h1 id="s3">三、核心数据模型</h1>
+<p>系统围绕"项目—中心—受试者—访视—任务—表单—提交—预警"建模。核心实体如下。</p>
+<table>
+  <caption>表 3 核心实体与关键字段</caption>
+  <thead><tr><th>实体</th><th>关键字段</th><th>说明</th></tr></thead>
+  <tbody>
+    <tr><td>Study 项目</td><td>id, code, name, status, protocolVersion</td><td>研究项目，含方案版本</td></tr>
+    <tr><td>Site 中心</td><td>id, name, code</td><td>研究中心</td></tr>
+    <tr><td>Subject 受试者</td><td>id, participantCode, siteId, maskedName, status, enrollmentDate</td><td>参与者编号、脱敏姓名、项目状态</td></tr>
+    <tr><td>Visit 访视</td><td>id, studyId, code（如 C2D1）, windowStart, windowEnd</td><td>访视计划与时间窗</td></tr>
+    <tr><td>FormTemplate 模板</td><td>id, studyId, version, schema(JSON), status</td><td>量表模板，JSON Schema 定义题型与校验</td></tr>
+    <tr><td>Task 任务</td><td>id, subjectId, visitId, templateId, dueAt, status</td><td>任务状态机与截止时间</td></tr>
+    <tr><td>Submission 提交</td><td>id, taskId, answers(JSON), submittedAt, idempotencyKey, version</td><td>一次提交，含幂等键与版本号</td></tr>
+    <tr><td>Alert 预警</td><td>id, subjectId, ruleId, level, status, handledAt</td><td>预警与处理状态</td></tr>
+    <tr><td>Message 消息</td><td>id, fromRole, toRole, channel, readAt, createdAt</td><td>私信/公告，全程留痕</td></tr>
+    <tr><td>AuditLog 审计</td><td>id, actor, action, target, timestamp, hash</td><td>电子记录留痕</td></tr>
+  </tbody>
+</table>
+<p>表单模板采用 JSON Schema 描述题型（单选、多选、0–10 评分、文本、日期等）、必填与格式校验规则，实现"按表单题型渲染填写控件，支持必填与格式校验"。提交记录以幂等键与（任务、受试者、时间窗）组合作为唯一约束，从数据库层面保证防重。</p>
+
+<h1 id="s4">四、患者端 H5 技术实现</h1>
+
+<h2>（一）登录与注册（响应 ▲9.1）</h2>
+<ul>
+  <li>验证码登录：手机号输入 → 人机校验 → 短信验证码（Redis 存储，含有效期与频次限制）→ 校验通过后签发 JWT 访问令牌与刷新令牌。</li>
+  <li>扫码注册/绑定：研究护士生成带签名的专属二维码（含研究、中心、一次性令牌与有效期），患者扫码后进入绑定流程，完成注册与受试者档案关联。</li>
+  <li>会话安全：令牌短有效期、刷新令牌轮换、退出登录时服务端失效会话。</li>
+</ul>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p01_login.png" alt="H5 登录与扫码注册" width="300"></p>
+  <figcaption><p>图 1 H5 患者端登录页，支持验证码登录与扫码注册/绑定入口。</p></figcaption>
+</figure>
+
+<h2>（二）首页任务列表与倒计时（响应 9.2）</h2>
+<p>任务列表按访视与截止时间聚合，展示任务名称、访视编码、条目数与预计时长。倒计时基于服务端下发的截止时间与服务器时间基准计算，避免本地时间篡改；逾期任务自动标记"已超期"并关闭填写或进入补录；首页同时展示完成进度，并提供历史提交记录查看。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p02_home.png" alt="H5 首页任务列表" width="300"></p>
+  <figcaption><p>图 2 首页展示待填任务、倒计时与逾期标记，顶部为本周填写进度。</p></figcaption>
+</figure>
+
+<h2>（三）在线填写与校验（响应 9.3）</h2>
+<p>表单渲染引擎读取模板 JSON Schema，动态渲染单选、多选、评分、文本、日期等控件；提交前执行客户端校验，服务端二次校验，双端一致，校验失败定位到具体条目。受试者可对单个条目附加"补充说明"，与条目数据同源提交。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p03_form.png" alt="量表填写与校验" width="300"></p>
+  <figcaption><p>图 3 按题型渲染的量表填写界面，含必填标识、0–10 评分与条目补充说明。</p></figcaption>
+</figure>
+
+<h2>（四）断网续传与提交防重（响应 9.3、9.4）</h2>
+<ul>
+  <li>断网不丢数据：表单作答实时写入本地存储，提交失败（网络中断、超时、5xx）时明确提示并保留草稿，网络恢复后一键重提。</li>
+  <li>提交防重：按钮防连点、幂等键唯一、服务端唯一约束三层机制，命中重复时提示"今日报告已提交"并展示原提交时间与编号。</li>
+</ul>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p05_submit_offline.png" alt="断网暂存提示" width="300"></p>
+  <figcaption><p>图 4 网络异常时明确提示，作答内容本地暂存，数据不丢失。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p06_submit_dup.png" alt="提交防重提示" width="300"></p>
+  <figcaption><p>图 5 同一任务重复提交被识别并提示，展示原提交记录。</p></figcaption>
+</figure>
+
+<h2>（五）预警上报与患者无感知（响应 9.5）</h2>
+<p>提交时由预警规则引擎对答案匹配：数值阈值（评分 ≥ 6 或连续上升）、连续漏报、补充说明中的关键词命中。命中后生成预警事项并推送研究者端，受试者端界面不展示任何预警提示，保持"无感知"；预警分级驱动研究者端处理优先级。</p>
+
+<h2>（六）提交成功与个人信息（响应 9.6）</h2>
+<p>提交成功页展示记录编号、提交时间与状态。个人信息页展示脱敏姓名、参与者编号、所在中心、项目状态与当前访视，不展示身份证、手机号等敏感字段，并支持退出登录。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p04_submit_ok.png" alt="提交成功页" width="300"></p>
+  <figcaption><p>图 6 提交成功页展示记录编号与状态。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p08_profile.png" alt="脱敏个人信息页" width="300"></p>
+  <figcaption><p>图 7 个人信息页仅展示脱敏姓名与必要研究标识，支持退出登录。</p></figcaption>
+</figure>
+
+<h1 id="s5">五、微信小程序端技术实现</h1>
+<h2>（一）小程序能力映射</h2>
+<p>登录采用微信授权登录 + 手机号授权或验证码登录；扫码注册使用小程序扫码 API。订阅消息通过小程序订阅消息能力申请授权（一次性/长期），用于填写提醒与访视通知，内容限定为服务通知，不含敏感健康信息。业务内核（表单引擎、校验、任务状态、提交防重、预警上报）与 H5 共用领域 SDK。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/m01_home.png" alt="小程序首页" width="300"></p>
+  <figcaption><p>图 8 小程序端首页，与 H5 数据同源、体验一致。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/m02_subscribe.png" alt="小程序订阅消息授权" width="300"></p>
+  <figcaption><p>图 9 小程序订阅消息授权，按服务场景申请通知权限。</p></figcaption>
+</figure>
+
+<h1 id="s6">六、消息互动体系设计（5 种互动方式）</h1>
+<p>系统按隐私风险从低到高实现 5 种互动方式，遵循"能自动触达不人工、能去标识不去标识、能留痕不口头"的执行原则。</p>
+<table>
+  <caption>表 4 五种互动方式对照</caption>
+  <thead><tr><th>方式</th><th>名称</th><th>风险</th><th>通道</th><th>典型场景</th><th>关键约束</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>系统自动触达</td><td>低</td><td>服务号模板消息/小程序订阅消息</td><td>访视提醒、填写提醒、复诊通知</td><td>仅服务通知、不含敏感信息、非营销</td></tr>
+    <tr><td>2</td><td>平台内一对一私信</td><td>中</td><td>平台消息中心</td><td>报告不适、用药疑问、个体化提醒</td><td>角色隔离、不进微信聊天列表、留痕</td></tr>
+    <tr><td>3</td><td>一对多公告/群发单显</td><td>中</td><td>平台公告，按研究分组</td><td>窗口开放、流程说明、科普宣教</td><td>彼此不可见、不含个体健康信息</td></tr>
+    <tr><td>4</td><td>结构化互动</td><td>低</td><td>嵌入 ePRO/量表流程</td><td>条目补充说明、需跟进标记</td><td>沟通与采集同源、审计线索完整</td></tr>
+    <tr><td>5</td><td>异常触发式沟通</td><td>高</td><td>事件驱动 + 私信模板</td><td>评分升高、漏报、关键词命中</td><td>阈值触发、研究者跟进、闭环</td></tr>
+  </tbody>
+</table>
+
+<h2>（一）方式 1：系统自动触达</h2>
+<p>主力通道。通过微信服务号模板消息或小程序订阅消息下发，内容限定为"服务通知"性质，不含敏感健康信息。严格遵守微信平台约束：仅向接受过服务的用户下发，不做营销与高频骚扰，标题与内容与服务场景一致；触达策略在管理端配置。</p>
+
+<h2>（二）方式 2：平台内一对一私信</h2>
+<p>受试者在小程序消息中心与授权研究者/护士一对一沟通，消息不进入普通微信聊天列表，发送者、接收者、时间、已读状态全部留痕。支持常用语模板，涉及用药疑问时引导线下处理，不在平台给出医疗结论。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p10_chat.png" alt="平台内私信对话" width="300"></p>
+  <figcaption><p>图 10 平台内一对一私信，消息留痕、角色隔离。</p></figcaption>
+</figure>
+
+<h2>（三）方式 3：一对多公告 / 群发单显</h2>
+<p>用于不含个体健康信息的通知，按研究分组触达，采用"群发单显"：每个受试者只看到发给自己的消息，彼此不可见，规避身份暴露与交叉感染风险。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p11_notice.png" alt="群发单显公告" width="300"></p>
+  <figcaption><p>图 11 群发单显公告，受试者彼此不可见。</p></figcaption>
+</figure>
+
+<h2>（四）方式 4：结构化互动</h2>
+<p>受试者在填写 ePRO 时对条目附加"补充说明"；研究者查看 eClinRO 数据时标记"需跟进"并附注，系统自动生成待办沟通任务。沟通与数据采集同源，审计线索天然完整。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p12_structured.png" alt="条目补充说明" width="300"></p>
+  <figcaption><p>图 12 条目级补充说明与数据同源提交。</p></figcaption>
+</figure>
+
+<h2>（五）方式 5：异常触发式沟通</h2>
+<p>ePRO 命中预设阈值时，系统自动向研究者端推送"需关注"提醒；研究者经平台私信模板发送跟进消息，或标记"已电话随访"，形成"识别—推送—跟进—闭环"的风险管理链路。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/p13_alert_follow.png" alt="异常触发跟进" width="300"></p>
+  <figcaption><p>图 13 异常触发后受试者端收到的健康提醒。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/a01_message_policy.png" alt="消息触达策略配置" width="480"></p>
+  <figcaption><p>图 14 管理端消息触达策略，按风险分级配置 5 种互动方式。</p></figcaption>
+</figure>
+
+<h1 id="s7">七、研究者端与管理端设计</h1>
+<h2>（一）研究者工作台</h2>
+<p>研究概览展示在组受试者、填写完成率、待核查数据、需关注预警等关键指标；预警事项支持分级与处理动作（私信跟进、标记已电话随访）；受试者沟通提供私信会话列表与模板；eClinRO 核查可查看带补充说明的条目并标记"需跟进"。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/r01_dashboard.png" alt="研究者工作台" width="480"></p>
+  <figcaption><p>图 15 研究者工作台研究概览。</p></figcaption>
+</figure>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/r02_alerts.png" alt="研究者预警事项" width="480"></p>
+  <figcaption><p>图 16 研究者端预警事项与处理动作。</p></figcaption>
+</figure>
+<h2>（二）管理后台</h2>
+<p>管理后台提供项目与量表配置、消息触达策略、预警规则配置、用户与权限、合规与验证，以及多中心数据看板。</p>
+<figure>
+  <p><img src="D:/d/workBubddy_workspace/ePro/交付物/screenshots/a02_dashboard.png" alt="管理端数据看板" width="480"></p>
+  <figcaption><p>图 17 管理端多中心数据看板（图中数值为界面示意）。</p></figcaption>
+</figure>
+
+<h1 id="s8">八、AI 智能辅助模块设计</h1>
+<p>在规则驱动的数据采集与预警之上，本方案引入 AI 智能辅助模块，以"辅助而不替代、可解释可追溯"为原则，围绕预警预测、文本理解、数据质量、受试者服务四类场景提供智能化能力。所有 AI 输出均作为研究者的决策参考，不直接给出医疗结论，不改变 21 CFR Part 11 下的责任归属。</p>
+
+<h2>（一）AI 智能预警与风险分层</h2>
+<p>在原有阈值/关键词规则引擎基础上，叠加机器学习风险分层模型：以历史访视的评分趋势、填写及时性、脱落与失访记录为特征，输出受试者"需关注"风险评分与分层（高/中/低），并按周更新。模型采用可解释方法（特征贡献度）给出触发原因，研究者可在预警详情中查看依据并决定跟进方式。规则与模型并行，任一命中即生成预警，避免单点漏报。</p>
+
+<h2>（二）NLP 不良事件与症状自动抽取</h2>
+<p>对 ePRO 条目"补充说明"等非结构化文本，采用医学领域自然语言处理进行实体识别与关系抽取，自动识别不良事件、症状、部位、严重程度与发生时间，并给出 MedDRA 首选术语（PT）编码建议，由研究者确认后写入。抽取结果保留原文片段与置信度，支持人工修正，修正记录纳入审计日志。</p>
+
+<h2>（三）AI 辅助数据质量核查</h2>
+<p>在数据核查环节引入异常检测：识别逻辑矛盾（如评分与用药记录冲突）、离群填写、直线作答与随机作答等模式，以及同一受试者跨访视的异常波动，生成"疑似数据问题"清单供研究者复核。系统仅标记疑点、不自动修改数据，核查结论与操作全程留痕。</p>
+
+<h2>（四）智能随访助手与自适应量表</h2>
+<p>面向受试者提供基于知识库的智能问答助手，回答访视安排、填写方法、系统使用等常见问题；涉及用药与疾病判断的问题一律转人工，不在平台给出医疗建议。量表填写支持计算机自适应测试（CAT）思路：依据受试者前序条目作答，从条目库动态选取最具信息量的后续条目，在保证评估质量的前提下减少填写负担；每次选题与题目版本均记录，保证可追溯。</p>
+
+<h2>（五）AI 模块清单与技术路线</h2>
+<table>
+  <caption>表 5 AI 智能辅助模块清单</caption>
+  <thead><tr><th>模块</th><th>核心能力</th><th>主要技术</th><th>输出与留痕</th></tr></thead>
+  <tbody>
+    <tr><td>智能预警与风险分层</td><td>评分趋势建模、脱落风险预测、风险分级</td><td>梯度提升树 / 时序特征 + 可解释性分析</td><td>风险评分、触发原因、预警事项</td></tr>
+    <tr><td>NLP 不良事件抽取</td><td>实体识别、MedDRA 编码建议、严重程度抽取</td><td>医学领域预训练模型 + 规则词典</td><td>结构化事件、原文片段、置信度</td></tr>
+    <tr><td>AI 数据质量核查</td><td>逻辑矛盾、离群作答、作答模式异常检测</td><td>异常检测算法 + 业务规则</td><td>疑点清单、核查结论、审计日志</td></tr>
+    <tr><td>智能随访助手</td><td>常见问题应答、填写引导、人工转接</td><td>知识库检索增强（RAG）+ 意图识别</td><td>问答记录、转人工记录</td></tr>
+    <tr><td>自适应量表（CAT）</td><td>动态选题、条目库、填写负担优化</td><td>项目反应理论（IRT）+ 选题策略</td><td>选题路径、题目版本、作答记录</td></tr>
+  </tbody>
+</table>
+
+<h2>（六）合规边界与验证策略</h2>
+<p>AI 模块遵循以下边界：①辅助定位——所有输出需研究者确认，不替代医疗判断；②数据合规——模型训练与推理使用去标识化数据，遵循最小必要原则；③可解释与可追溯——输出附带依据与版本信息，纳入审计追踪；④模型验证——在 GAMP5 框架下，将模型版本、训练数据快照、验证集指标与变更控制纳入 CSV 文档体系，模型更新须经评估与再验证后方可上线。</p>
+<p class="note">&nbsp;&nbsp;说明：AI 模块为增强能力，其启用范围、模型选型与验证深度以最终合同及项目配置为准。</p>
+
+<h1 id="s9">九、系统对接与数据迁移</h1>
+<h2>（一）现有业务数据安全迁移（响应 ▲10.1）</h2>
+<p>按"盘点—映射—清洗—试迁移—校验—切换—回退预案"七步实施：梳理现有系统表结构与字段口径；建立源—目标字段映射与脱敏转换规则；清洗脏数据、重复与缺失值并形成报告；在隔离环境试迁移并比对；抽样与全量一致性校验；选择业务低峰窗口正式切换并保留双写对账；保留回退脚本与快照。方案承诺保障数据完整连续、业务不中断，迁移费用由中标方承担，并在验收前提供迁移与校验报告。</p>
+<h2>（二）与现有 CTMS/EDC 对接（响应 ▲10.3）</h2>
+<p>优先采用标准 REST/API 或医院认可的集成方式，必要时提供适配层；对接内容包括受试者档案、访视计划、ePRO 提交数据、预警与处理状态、审计日志摘要；通过接口鉴权、幂等、重试、对账与补偿机制保证数据传输准确。方案承诺配合医院完成对接，对接费用由中标方承担。</p>
+
+<h1 id="s10">十、合规、安全与计算机化系统验证</h1>
+<h2>（一）合规基线</h2>
+<p>满足 GCP / ICH E6（数据真实、准确、完整、及时、可溯源）、21 CFR Part 11（电子记录与电子签名、审计追踪、权限隔离）、《个人信息保护法》（最小必要、告知同意、脱敏展示、权限管控）及网络安全等级保护要求。</p>
+<h2>（二）数据安全</h2>
+<p>传输加密（HTTPS/TLS）、存储加密（敏感字段）、数据库访问控制；患者端与研究端默认展示脱敏姓名与参与者编号；基于角色的访问控制（RBAC），研究护士仅可见授权受试者；关键操作（登录、填写、提交、核查、消息、导出）全程留痕，含时间戳与操作者。</p>
+<h2>（三）GAMP5 计算机化系统验证（响应 ▲10.2）</h2>
+<p>按 GAMP5 风险管理与生命周期方法执行 CSV，交付：验证计划（VP）与用户需求说明（URS）、功能设计说明（FDS）与技术设计说明（TDS）、安装确认 IQ、运行确认 OQ、性能确认 PQ、验证报告（VR）与追溯矩阵（RTM）。承诺验收前完成 IQ/OQ/PQ，确保系统合规性与稳定性，并提供全套验证文档。</p>
+<p class="note">&nbsp;&nbsp;本方案承诺：验收前严格参照 GAMP5 指导规范及临床研究管理规范完成计算机化系统验证（含 IQ/OQ/PQ），相关承诺可出具书面承诺书。</p>
+
+<h1 id="s11">十一、实施计划、运维与交付</h1>
+<h2>（一）实施计划（16 周）</h2>
+<table>
+  <caption>表 6 实施里程碑</caption>
+  <thead><tr><th>阶段</th><th>时间</th><th>主要工作</th><th>里程碑</th></tr></thead>
+  <tbody>
+    <tr><td>启动与调研</td><td>第 1–2 周</td><td>需求调研、URS、方案确认</td><td>需求规格确认</td></tr>
+    <tr><td>设计与配置</td><td>第 3–4 周</td><td>系统设计、模板与规则配置、AI 模型选型</td><td>设计文档评审</td></tr>
+    <tr><td>开发与集成</td><td>第 5–10 周</td><td>双端开发、AI 模块开发、CTMS/EDC 对接、迁移开发</td><td>功能开发完成</td></tr>
+    <tr><td>验证与测试</td><td>第 11–13 周</td><td>IQ/OQ/PQ、AI 模型验证、UAT、安全测试</td><td>验证通过</td></tr>
+    <tr><td>试运行</td><td>第 14–15 周</td><td>上线试运行、培训、问题整改</td><td>试运行报告</td></tr>
+    <tr><td>验收</td><td>第 16 周</td><td>验收测试、文档移交</td><td>验收合格</td></tr>
+  </tbody>
+</table>
+<h2>（二）运维与服务</h2>
+<ul>
+  <li>免费维护期：验收合格之日起 2 年；7×24 小时稳定运行；5×8 小时无限次远程技术支持。</li>
+  <li>响应 SLA：接通知后 2 小时响应；重大故障 24 小时内排除，一般故障 2 个工作日内排除；远程无法解决 48 小时内到场。</li>
+  <li>持续优化：提供功能、流程、对接咨询与报表优化服务，配合新需求改造。</li>
+  <li>安全：对中高危漏洞及时加固封堵，配合等保工作。</li>
+</ul>
+<h2>（三）培训与成果交付</h2>
+<p>面向系统管理员、领导、各类用户提供分层培训与教材。交付物包括：源代码、实施环境配置说明、需求调研说明书、系统设计说明、数据库字典、接口说明书、用户手册、维护说明、系统验证文档（含 IQ/OQ/PQ）、管理员手册、培训资料及管理文档，提供电子化版本与交付清单。</p>
+
+<h1 id="s12">十二、方案小结</h1>
+<p>本方案以合规为底线、以数据完整为核心、以双端一致与互动闭环为抓手，逐条响应采购技术参数，并对三条 ▲ 承诺给出可执行路径；在此之上叠加 AI 智能辅助模块，以风险分层、文本抽取、数据质量核查与智能服务进一步提升研究执行效率，并坚持"辅助不替代、可解释可追溯"的合规边界。系统上线后可满足受试者便捷填报、研究者高效核查、管理者全局可视的诉求，为临床研究数据的真实性与可追溯性提供坚实技术保障。</p>
+<p class="note">&nbsp;&nbsp;说明：文中界面截图为方案阶段制作的高保真原型，界面内数值（如受试者人数、完成率等）为演示数据，最终以系统上线后的真实数据为准。</p>
+
+</section>
+</body>
+</html>

@@ -1,0 +1,82 @@
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\01-DataCollection-SOP\\stage3\\临床试验数据采集标准操作规程.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-01-dmp\\stage3\\数据采集计划要点表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-02-crf-design\\stage3\\CRF\\eCRF 设计审核表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-03-uat\\stage3\\数据库 UAT 测试记录.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-04-authorization\\stage3\\系统用户授权与培训记录.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-05-source-data\\stage3\\源数据采集与记录核查表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-06-entry\\stage3\\eCRF 数据录入完成确认表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-07-cleaning\\stage3\\数据核查执行记录.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-08-query\\stage3\\数据质疑管理与回复台账.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-09-coding\\stage3\\医学编码核对表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-10-sdv\\stage3\\源数据核查（SDV）记录表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-11-lock\\stage3\\数据审核与锁库确认表.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+{"success": true, "docx_path": "D:\\d\\workBubddy_workspace\\CRO\\output\\20261130-data-collection-sop\\docs\\02-DataCollection-交付物\\dc-12-ledger\\stage3\\数据采集进度与质量台账.docx", "chunks": null, "preflight": null, "verify": null, "aigc_tag": true, "error": null}
+=== CONVERT SUMMARY ===
+[
+  {
+    "slug": "dc-sop",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-01-dmp",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-02-crf-design",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-03-uat",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-04-authorization",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-05-source-data",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-06-entry",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-07-cleaning",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-08-query",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-09-coding",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-10-sdv",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-11-lock",
+    "success": false,
+    "error": "SystemExit 0"
+  },
+  {
+    "slug": "dc-12-ledger",
+    "success": false,
+    "error": "SystemExit 0"
+  }
+]
+OK=0/13

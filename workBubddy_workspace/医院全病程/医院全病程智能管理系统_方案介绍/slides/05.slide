@@ -1,0 +1,49 @@
+<Slide style={{
+    width: 1280,
+    height: 720,
+    padding: 60,
+    background: '#082238',
+    flexDirection: 'column',
+    gap: 20,
+    fontFamily: '微软雅黑',
+}}>
+    <Box style={{ height: 230, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 820, flexDirection: 'column', gap: 16, justifyContent: 'center' }}>
+            <Text style={{ fontSize: 18, color: '#2DD4BF', lineHeight: 1.4, fontFamily: '微软雅黑' }}>结语 / 给医院的价值</Text>
+            <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.15, fontFamily: '微软雅黑' }}>把院外管理，</Text>
+            <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.15, fontFamily: '微软雅黑' }}>沉淀为医院自己的能力</Text>
+        </Box>
+        <Box style={{ width: 300, alignItems: 'center', justifyContent: 'center' }}>
+            <svg width={220} height={220} viewBox='0 0 240 240'>
+                <circle cx='120' cy='120' r='110' fill='none' stroke='#1A4A5E' strokeWidth='1' />
+                <circle cx='120' cy='120' r='85' fill='none' stroke='#2A7A7A' strokeWidth='1.5' />
+                <circle cx='120' cy='120' r='62' fill='none' stroke='#1F6270' strokeWidth='1' strokeDasharray='4 8' />
+                <circle cx='120' cy='120' r='38' fill='#0F3D4A' stroke='#2DD4BF' strokeWidth='2' />
+                <path d='M120 105V135M105 120H135' stroke='#2DD4BF' strokeWidth='4' strokeLinecap='round' />
+                <path d='M120 10A110 110 0 0 1 230 120' fill='none' stroke='#2DD4BF' strokeWidth='2' strokeLinecap='round' />
+                <path d='M222 112L230 120L222 128' fill='none' stroke='#2DD4BF' strokeWidth='2' strokeLinecap='round' strokeLinejoin='round' />
+                <circle cx='120' cy='10' r='4' fill='#2DD4BF' />
+                <circle cx='230' cy='120' r='4' fill='#2DD4BF' />
+                <circle cx='120' cy='230' r='4' fill='#12B8A6' />
+                <circle cx='10' cy='120' r='4' fill='#12B8A6' />
+            </svg>
+        </Box>
+    </Box>
+    <Box style={{ width: 1160, height: 1, background: '#2DD4BF', opacity: 0.4 }} />
+    <Text style={{ fontSize: 18, color: '#2DD4BF', lineHeight: 1.5, fontFamily: '微软雅黑' }}>数据资产化 · 降本增效 · 质量可控 · 合规无忧 · 可演进</Text>
+    <Text style={{ fontSize: 18, color: '#7F9CB5', lineHeight: 1.5, fontFamily: '微软雅黑' }}>院内私有化部署 · 数据不出院 · 全程留痕可审计</Text>
+    <Box style={{ height: 210, flexDirection: 'row', gap: 16 }}>
+        <Box style={{ width: 420, height: 210, padding: 24, borderRadius: 8, background: '#123C5A', flexDirection: 'column', gap: 12 }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>一期 · 数据治理</Text>
+            <Text style={{ fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>私有化底座、三类数据源接入<br />OCR / NLP 引擎、标注平台建设</Text>
+        </Box>
+        <Box style={{ width: 360, height: 210, padding: 24, borderRadius: 8, background: '#0E3350', flexDirection: 'column', gap: 12 }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>二期 · 智能引擎</Text>
+            <Text style={{ fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>LLM 计划生成、AI-Agent / MCP<br />任务推送与双通道执行上线</Text>
+        </Box>
+        <Box style={{ width: 348, height: 210, padding: 24, borderRadius: 8, background: '#0A2A44', flexDirection: 'column', gap: 12 }}>
+            <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#2DD4BF', lineHeight: 1.3, fontFamily: '微软雅黑' }}>三期 · 推广优化</Text>
+            <Text style={{ fontSize: 18, color: '#C7D9E8', lineHeight: 1.5, fontFamily: '微软雅黑' }}>全量科室推广、两级预警与七维评估深化<br />依从性与预后指标改善，标准持续迭代</Text>
+        </Box>
+    </Box>
+</Slide>

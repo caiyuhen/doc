@@ -1,0 +1,12 @@
+{
+  "projectSha256": "73837d0e912d68db96cbe862a84ed4600d583594f0c7c4f7bc3065424c04cc96",
+  "operation": "render",
+  "options": {
+    "quality": "high",
+    "fps": 30,
+    "outputName": "final.mp4"
+  },
+  "runtimeFingerprint": null,
+  "endpointFingerprint": "c69b8533836e50f768f174f814fc495ab11acb5cd16a1d22596e2eb40caad6ee",
+  "jobId": "job_91bd1462-0850-4022-89d0-ab8135e93687"
+}

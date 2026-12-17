@@ -1,0 +1,44 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '60px', background: '#F7F9F8', position: 'relative' }}>
+    <Box style={{ height: 44 }}>
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 36, fontWeight: 'bold', color: '#142D33' }}>一套可执行的标注标准，长什么样</Text>
+    </Box>
+    <Box style={{ width: '100%', height: 1, background: '#12505A', marginTop: 12, marginBottom: 22 }} />
+
+    <Box style={{ width: '100%', height: 500, flexDirection: 'row', gap: 40 }}>
+        <Box style={{ width: 720, height: 500, flexDirection: 'column', alignItems: 'center', gap: 8 }}>
+            {[
+                { tag: '05 版本层', w: 320, d: '数据字典 / 工具版本 / 修订记录 / 导出校验值', dark: true },
+                { tag: '04 关系层', w: 400, d: '实例关联 / 多图分组 / 患者级划分', dark: false },
+                { tag: '03 几何层', w: 480, d: '框坐标 / 掩码位置 / 边界规则 / 层间连续性', dark: false },
+                { tag: '02 标签层', w: 560, d: '词表合法性 / 必填字段 / 不可判读状态', dark: false },
+                { tag: '01 来源层', w: 640, d: '授权 / 去标识 / 设备信息 / 全流程可追溯', dark: false },
+            ].map((item, i) => (
+                <Box key={i} style={{ width: item.w, height: 76, background: item.dark ? '#12505A' : '#FFFFFF', border: item.dark ? 'none' : '1px solid #D5E0DE', borderRadius: 4, padding: '10px 18px', flexDirection: 'row', alignItems: 'center', gap: 20 }}>
+                    <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 16, fontWeight: 'bold', color: item.dark ? '#E4763C' : '#E4763C', width: 96 }}>{item.tag}</Text>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: item.dark ? '#FFFFFF' : '#33535B', lineHeight: 1.4 }}>{item.d}</Text>
+                </Box>
+            ))}
+        </Box>
+
+        <Box style={{ width: 400, height: 500, flexDirection: 'column' }}>
+            <Text style={{ fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#E4763C', letterSpacing: 2, marginBottom: 12 }}>STANDARD, NOT SLOGAN</Text>
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 26, fontWeight: 'bold', color: '#142D33', lineHeight: 1.35, marginBottom: 28 }}>验收分五层，不能只看标签填没填满</Text>
+            {[
+                '争议样本保留独立意见与仲裁结论，不强行平均成一个看似整齐的答案。',
+                '两名专家仍无法判定时，标记「不可判断」，而不是人为制造确定轮廓。',
+                '指南版本一旦冻结，修改必须留人、留时、留理由，并同步回写数据字典。',
+            ].map((t, i) => (
+                <Box key={i} style={{ borderTop: '1px solid #D5E0DE', paddingTop: 14, marginBottom: 18 }}>
+                    <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 18, color: '#33535B', lineHeight: 1.55 }}>{t}</Text>
+                </Box>
+            ))}
+            <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B', lineHeight: 1.5, marginTop: 'auto' }}>标准示例，最终以项目签署的标注指南为准</Text>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: 60, bottom: 50, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ width: 8, height: 8, background: '#12505A' }} />
+        <Text style={{ fontFamily: 'Microsoft YaHei, Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>医学数据标注 · 示例方案</Text>
+    </Box>
+    <Text style={{ position: 'absolute', right: 60, bottom: 50, fontFamily: 'Arial, sans-serif', fontSize: 14, color: '#7E979B' }}>09</Text>
+</Slide>

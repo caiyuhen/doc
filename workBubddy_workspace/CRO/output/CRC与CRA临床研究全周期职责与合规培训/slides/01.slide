@@ -1,0 +1,30 @@
+<Slide style={{ width: 1280, height: 720, background: '#141E28', padding: 0, position: 'relative', overflow: 'hidden' }}>
+  <Box style={{ position: 'absolute', top: 0, right: 0, width: 520, height: 720, background: '#5A7CB7', opacity: 0.16 }} />
+  <Box style={{ position: 'absolute', top: 0, right: 0, width: 360, height: 720, background: '#5A7CB7', opacity: 0.10 }} />
+  <Box style={{ position: 'absolute', left: 60, top: 56, width: 52, height: 6, background: '#5A7CB7' }} />
+
+  <Box style={{ position: 'relative', zIndex: 1, paddingLeft: 60, paddingTop: 150, width: 980 }}>
+    <Text style={{ fontFamily: 'Inter, "Source Han Sans SC", sans-serif', fontSize: 15, letterSpacing: 3, color: '#B5C4DF', fontWeight: 'bold' }}>
+      CLINICAL RESEARCH · ROLE &amp; COMPLIANCE TRAINING
+    </Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 74, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.18, marginTop: 26 }}>
+      CRC 与 CRA
+    </Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 52, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.2, marginTop: 6 }}>
+      临床研究全周期职责与合规
+    </Text>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 24, color: '#A1C6EA', marginTop: 22, lineHeight: 1.5 }}>
+      从立项启动到关闭归档 · 责任、产出物、注意事项与法规要求
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, bottom: 92, width: 1160, height: 1, background: '#425C86' }} />
+  <Box style={{ position: 'absolute', left: 60, bottom: 52, flexDirection: 'row', justifyContent: 'space-between', width: 1160, alignItems: 'center' }}>
+    <Text style={{ fontFamily: '"Source Han Sans SC", sans-serif', fontSize: 16, color: '#A9CFE7' }}>
+      培训对象：临床研究协调员（CRC）· 临床监查员（CRA）
+    </Text>
+    <Text style={{ fontFamily: 'Inter, sans-serif', fontSize: 15, color: '#87909B' }}>
+      依据《药物临床试验质量管理规范》（2026 年修订）
+    </Text>
+  </Box>
+</Slide>

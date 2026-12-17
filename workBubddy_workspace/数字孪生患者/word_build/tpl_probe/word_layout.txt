@@ -1,0 +1,15 @@
+﻿PAGESIZE w=595.3 h=841.9 | margin L=89.85 R=89.85 T=72 B=72 hdr=36 ftr=36
+CONTENT_WIDTH_pt = 415.6
+HEADER = ''
+FOOTER = ''
+IMG 1 W=1099.5pt H=2034.8pt page=10
+IMG 2 W=1099.5pt H=2089.5pt page=12
+IMG 3 W=1099.5pt H=1869.8pt page=14
+IMG 4 W=1099.5pt H=1980pt page=16
+IMG 5 W=1099.5pt H=1924.5pt page=18
+IMG 6 W=1099.5pt H=2145pt page=20
+IMG 7 W=1099.5pt H=2364.8pt page=24
+IMG 8 W=1099.5pt H=2310pt page=26
+IMG 9 W=1299.8pt H=1229.2pt page=29
+IMG 10 W=2328pt H=1849.5pt page=31
+IMG 11 W=2244.8pt H=3022.5pt page=34

@@ -1,0 +1,39 @@
+const risks = [
+  ['敏感健康数据', '高', 'L0–L3 分级 + 单独同意 + 最小必要 + 审计留痕', '产品/法务/数据'],
+  ['位置 + 时间戳', '高', '充电位置构成行踪轨迹；降精度、短留存、单独同意', '数据/合规'],
+  ['医疗器械属性', '高', '筛查提示级表述，不做诊断；器械注册与临床验证', '医学/注册'],
+  ['高压域电气安全', '高', '健康域只接低压域；场站急停与资质协议', '工程/场站'],
+  ['驾驶分心与责任', '高', '驻车才服务、不干扰驾驶；提示—确认—记录闭环', '整车/法务'],
+  ['B 端共享与出境', '中', '群体脱敏看板；分库分权分审计；出境评估', '数据/法务'],
+];
+
+<Slide style={{ width: '1280px', height: '720px', padding: 60, background: '#F5F7FA', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ height: '100%', justifyContent: 'space-between' }}>
+    <Box>
+      <Text style={{ fontSize: 14, color: '#2E6FB7', letterSpacing: 2 }}>06 / 风险合规</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0B3C8C', marginTop: 8 }}>风险与合规要点</Text>
+      <Box style={{ width: 1160, height: 1, background: '#DCE3EC', marginTop: 14 }} />
+    </Box>
+    <Box style={{ height: 470, width: '100%' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 15, color: '#1F2933', textAlign: 'left' }}
+        defaultParagraphStyle={{ lineHeight: 1.3 }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#DCE3EC' } }, padding: 8 }}
+        cells={[
+          [
+            { text: '风险', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '等级', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '缓解措施', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+            { text: '责任主体', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#0B3C8C' } } },
+          ],
+          ...risks,
+        ]}
+      />
+    </Box>
+    <Box style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>治理四件套：分类分级 · 单独同意 · 审计留痕 · 伦理审查。</Text>
+      <Text style={{ fontSize: 14, color: '#5B6B7B' }}>23 / 26</Text>
+    </Box>
+  </Box>
+</Slide>
