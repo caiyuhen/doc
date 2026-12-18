@@ -13,3 +13,11 @@
   - `sql/nul`、`workspace/nul` 为 Windows 保留设备名，Git 无法索引，已排除（各约 1KB）。
 - 验证：`git status` 干净；`git lfs fsck` OK；远程 main 与本地 HEAD 相同。
 - 注意：GitHub 上该仓库为 public，包含病历、简历等敏感文件；已提醒用户注意隐私风险。
+
+## 2026-12-19 02:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `908d2222`（14 个文件，+489/-67），已推送 main；本地与远程 HEAD 一致（ahead/behind 0/0），工作区干净。
+- 变更内容：翻译脚本与日志（sql 下 6 个新增 .py/.bat/.log、2 个修改日志、1 个空文件）及 .workbuddy 记忆文件。
+- 无冲突、无遗漏；敏感信息扫描通过；`git lfs fsck` OK。
+- 认证沿用已配置的 SSH 密钥（全局 insteadOf 将 HTTPS 重写为 SSH）。GitHub 自 2021 起不再接受账号密码进行 Git 推送，用户提供的密码未使用、未写入配置。
+- 3.1GB 的 `sql/CONCEPT_ANCESTOR.csv` 仍按既定方案忽略，以 LFS 托管的 gzip 版本替代；`sql/nul`、`workspace/nul` 同样保持忽略。
