@@ -21,3 +21,12 @@
 - 无冲突、无遗漏；敏感信息扫描通过；`git lfs fsck` OK。
 - 认证沿用已配置的 SSH 密钥（全局 insteadOf 将 HTTPS 重写为 SSH）。GitHub 自 2021 起不再接受账号密码进行 Git 推送，用户提供的密码未使用、未写入配置。
 - 3.1GB 的 `sql/CONCEPT_ANCESTOR.csv` 仍按既定方案忽略，以 LFS 托管的 gzip 版本替代；`sql/nul`、`workspace/nul` 同样保持忽略。
+
+## 2026-12-20 02:31 (+0800) — 增量同步
+
+- 结果：成功。提交 `ca07a237`（16 个文件，+709/-88），已推送 main；本地/远程/远程追踪 HEAD 三者一致（ahead/behind 0/0），工作区干净（status 0 行）。
+- 变更内容：翻译脚本与日志（sql 下多个 __check*/check_* 脚本修改、translate_progress.log 等日志更新、5 个新增进度日志、3 个 temp 检查脚本）及 sql__db_check_final.py。
+- 备注：translate_progress_nohup.log 由后台进程持续写入，暂存后发生变更，已重新 add 再提交以捕获一致快照。
+- 无冲突、无遗漏；待提交文件凭据扫描通过（未发现密码）；`git lfs fsck` OK；跟踪文件总数 7459。
+- 认证沿用 SSH 密钥（全局 insteadOf 将 HTTPS 重写为 SSH，ssh -T 验证 caiyuhen 通过）；用户提供的密码未使用、未写入任何文件（GitHub 自 2021 起不接受账号密码推送）。
+- 3.1GB CSV 与两个 nul 文件按既定方案继续忽略；仓库为 public，仍含简历/病历等敏感文件，隐私风险已多次提醒。

@@ -1,21 +1,10 @@
 import psycopg2
-
-conn = psycopg2.connect(
-    host='localhost',
-    port=5432,
-    dbname='omop_cdm_54',
-    user='postgres',
-    password='postgres'
-)
+conn = psycopg2.connect(host='localhost', port=5432, dbname='omop_cdm_54', user='postgres', password='postgres')
 cur = conn.cursor()
-
-# 使用 NULLIF 排除空字符串
-cur.execute('SELECT COUNT(*) AS total, COUNT(NULLIF(concept_name_cn, \'\')) AS actually_translated FROM omop_cdm_54.concept')
+cur.execute("SELECT COUNT(*) AS total, COUNT(concept_name_cn) AS translated, SUM(CASE WHEN concept_name_cn IS NOT NULL AND concept_name_cn != '' THEN 1 ELSE 0 END) AS actual FROM omop_cdm_54.concept")
 row = cur.fetchone()
-
-print(f'Total: {row[0]}')
-print(f'Actually Translated: {row[1]}')
-print(f'Progress: {(row[1]/row[0]*100):.2f}%')
-
-cur.close()
+print(f"TOTAL: {row[0]}")
+print(f"COUNT() includes empty strings: {row[1]}")
+print(f"ACTUAL with translations: {row[2]}")
+print(f"PROGRESS: {row[2]/row[0]*100:.2f}%")
 conn.close()
