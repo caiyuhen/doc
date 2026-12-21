@@ -30,3 +30,12 @@
 - 无冲突、无遗漏；待提交文件凭据扫描通过（未发现密码）；`git lfs fsck` OK；跟踪文件总数 7459。
 - 认证沿用 SSH 密钥（全局 insteadOf 将 HTTPS 重写为 SSH，ssh -T 验证 caiyuhen 通过）；用户提供的密码未使用、未写入任何文件（GitHub 自 2021 起不接受账号密码推送）。
 - 3.1GB CSV 与两个 nul 文件按既定方案继续忽略；仓库为 public，仍含简历/病历等敏感文件，隐私风险已多次提醒。
+
+## 2026-12-21 02:30 (+0800) — 增量同步
+
+- 结果：成功。共 3 次提交：`72cc38db`（13 文件，+528/-137，翻译脚本/日志 + 记忆文件）、`7c012a53`（2 个后台日志 +3 行）、`c01cd196`（1 个后台日志 +1 行）；均已推送 main。
+- 最终状态：本地/远程 HEAD 同为 `c01cd196`，ahead/behind 0/0，工作区干净（status 0 行），跟踪文件 7464，LFS fsck OK。
+- 变更内容：翻译脚本（__quick_check_translate.py 重写、__tmp_check_* 新增、D＞dsqlcheck_progress.py）、多个翻译进度/概念日志、sql/.workbuddy 记忆文件、新增 0 字节 omop_schema.sqlite。
+- 备注：翻译后台进程持续写入 3 个日志文件，暂存后又更新，分两次补提交捕获一致快照后工作区最终干净。
+- 无冲突、无遗漏；新增文件凭据扫描通过（未发现密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），用户提供的密码未使用、未写入任何文件。
+- 3.1GB CONCEPT_ANCESTOR.csv 与两个 nul 文件继续忽略；仓库 public 含敏感文件，隐私风险已多次提醒。
