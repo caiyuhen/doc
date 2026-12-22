@@ -62,3 +62,11 @@
 - 全盘 >2GB 扫描（耗时约 6.5 分钟）确认唯一超限文件为 `sql/CONCEPT_ANCESTOR.csv`（约 3.1GB），继续按既定方案忽略、以 LFS gzip 版本替代，符合用户「不上传 >2GB 文件」要求；LFS 跟踪 8 个文件，跟踪文件总数 7471。
 - 无冲突、无遗漏；凭据扫描通过（未发现密码）；`git lfs fsck` OK。认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过）；用户提供密码未使用、未写入任何文件（GitHub 自 2021 起不接受账号密码推送）。
 - 仓库 public 含简历/病历等敏感文件，隐私风险已多次提醒。
+
+## 2026-12-22 14:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `7fca2996`（3 文件，+15/-1），已推送 main；本地/追踪/远程 HEAD 三者一致，ahead/behind 0/0，工作区干净（status 0 行），跟踪文件 7470。
+- 变更内容：`sql/Ddsqltranslate_bg_new.log` 报错信息更新、`sql/translate_progress.log` 新增 14 行（13:01 重启翻译，14:25 进度 4,500/5,480,885）；工作区中被删除的 0 字节 `医保知识库.zip` 同步为删除。
+- 全盘 >1GB 元数据扫描确认仅 `sql/CONCEPT_ANCESTOR.csv`（3.1GB）与 `sql/CONCEPT_RELATIONSHIP.csv`（1.94GB，LFS 跟踪）两个大文件；仅前者 >2GB，按既定方案忽略并以 LFS gzip 版本替代。
+- 无冲突、无遗漏；凭据扫描通过；`git lfs fsck` OK。提供的 PAT 经 API 验证有效（200），实际推送沿用 SSH 密钥（全局 insteadOf 重写，ssh -T 验证 caiyuhen 通过），密码未使用、未写入任何文件。
+- 远程状态：public，分支 `__auth_probe__`（默认）与 `main`（7fca2996）；默认分支仍为历史探针分支；敏感文件隐私风险已多次提醒。
