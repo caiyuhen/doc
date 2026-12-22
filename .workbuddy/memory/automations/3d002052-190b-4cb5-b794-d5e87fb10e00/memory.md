@@ -47,3 +47,10 @@
 - 新增问题与处理：新出现的 Office 锁文件 `~$R+NLP_电子病历结构化方案.docx`（1024B，被打开文档占用导致 git "short read"）无法索引，已在 .git/info/exclude 增加 `~$*` 规则排除所有 Office 临时锁文件；跟踪中的 2 个旧 `~$` 锁文件删除正常提交。
 - 无凭据泄露（暂存内容扫描通过）；无遗漏冲突；`git lfs fsck` OK；跟踪文件 7470。
 - 认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），用户提供的密码未使用、未写入任何文件。3.1GB CSV 与两个 nul 继续忽略；仓库 public 含敏感文件，隐私风险已多次提醒。
+
+## 2026-12-22 09:58 (+0800) — 增量同步
+
+- 结果：成功。提交 `239d923c`（4 文件，+123），已推送 main；本地/追踪/远程 HEAD 三者一致（239d923c，ahead/behind 0/0），工作区干净（status 0 行）。
+- 变更内容：新增翻译脚本 `sql/D：dsql__check_progress_temp.py`（21 行）、translate_progress.log 与 translate_progress_nohup.log 各 +47 行、本自动化记忆文件 +8 行。
+- 认证沿用 SSH 密钥（全局 insteadOf 重写 HTTPS→SSH，ssh -T 验证 caiyuhen 通过）；用户提供的账号密码未使用、未写入任何文件（GitHub 自 2021 起不接受账号密码推送）。
+- 无冲突、无遗漏；新增内容凭据扫描通过（未发现密码）；`git lfs fsck` OK。3.1GB CONCEPT_ANCESTOR.csv 与两个 nul 文件继续忽略；仓库 public 含简历/病历等敏感文件，隐私风险已多次提醒。
