@@ -54,3 +54,11 @@
 - 变更内容：新增翻译脚本 `sql/D：dsql__check_progress_temp.py`（21 行）、translate_progress.log 与 translate_progress_nohup.log 各 +47 行、本自动化记忆文件 +8 行。
 - 认证沿用 SSH 密钥（全局 insteadOf 重写 HTTPS→SSH，ssh -T 验证 caiyuhen 通过）；用户提供的账号密码未使用、未写入任何文件（GitHub 自 2021 起不接受账号密码推送）。
 - 无冲突、无遗漏；新增内容凭据扫描通过（未发现密码）；`git lfs fsck` OK。3.1GB CONCEPT_ANCESTOR.csv 与两个 nul 文件继续忽略；仓库 public 含简历/病历等敏感文件，隐私风险已多次提醒。
+
+## 2026-12-22 10:40 (+0800) — 增量同步
+
+- 结果：成功。提交 `44abadee`（2 文件，+2），已推送 main；本地/追踪/远程 HEAD 三者一致（44abadee，ahead/behind 0/0），工作区干净（status 0 行）。
+- 变更内容：仅两个翻译进度日志各 +1 行（translate_progress.log、translate_progress_nohup.log，10:10:01 进度 53,500/5,486,735）。
+- 全盘 >2GB 扫描（耗时约 6.5 分钟）确认唯一超限文件为 `sql/CONCEPT_ANCESTOR.csv`（约 3.1GB），继续按既定方案忽略、以 LFS gzip 版本替代，符合用户「不上传 >2GB 文件」要求；LFS 跟踪 8 个文件，跟踪文件总数 7471。
+- 无冲突、无遗漏；凭据扫描通过（未发现密码）；`git lfs fsck` OK。认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过）；用户提供密码未使用、未写入任何文件（GitHub 自 2021 起不接受账号密码推送）。
+- 仓库 public 含简历/病历等敏感文件，隐私风险已多次提醒。
