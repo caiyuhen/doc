@@ -79,3 +79,12 @@
 - 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；`git lfs fsck` OK；跟踪文件 7474，LFS 8 个。
 - 认证沿用 SSH 密钥（全局 insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效但未写入任何文件；账号密码未使用（GitHub 自 2021 起不接受密码推送）。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（已与 main 同为 dacf4664）；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2026-12-24 02:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `b5a29e29`（10 文件，+416/-40），已推送 main；本地/追踪/远程 HEAD 三者一致（b5a29e29，ahead/behind 0/0），工作区干净（status 0 行）。
+- 变更内容：新增 4 个进度检查脚本（sql/__quick_check_progress.py、check_progress_sqlite.py、quick_translate_check.py、sql__check_real_progress.py）、修改 sql/check_progress.py、多个翻译进度/概念日志（translate_progress.log +206 行、translate_progress_new.log、Ddsqltranslate_* 日志）及 sql/.workbuddy 自动化记忆文件。
+- 全盘 >1GB 扫描确认仅 `sql/CONCEPT_ANCESTOR.csv`（2.885GB）与 LFS 跟踪的 `sql/CONCEPT_RELATIONSHIP.csv`（1.811GB）；仅前者 >2GB，按既定方案忽略并以 LFS gzip 版本替代，符合「不上传 >2GB 文件」要求。
+- 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；`git lfs fsck` OK；跟踪文件 7479，LFS 8 个。
+- 认证沿用 SSH 密钥（全局 insteadOf 重写，ssh -T 验证 caiyuhen 通过）；提供的 PAT 经 API 验证有效（admin 权限）但未写入任何文件；账号密码未使用（GitHub 自 2021 起不接受密码推送）。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed，落后于 main），main 为 b5a29e29；仓库含简历/病历等敏感文件，隐私风险持续提醒。
