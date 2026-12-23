@@ -1,2 +1,5 @@
 /usr/bin/bash: line 11: C:UsersAdministratorAppDataLocalProgramsPythonPython314python.exe: command not found
 nohup: failed to run command 'C:UsersAdministratorAppDataLocalProgramsPythonPython314python.exe': No such file or directory
+=== 启动新进程 ===
+2026-12-23 19:03:15
+
