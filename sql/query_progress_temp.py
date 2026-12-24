@@ -10,7 +10,11 @@ try:
         password='postgres'
     )
     cur = conn.cursor()
-    cur.execute('SELECT COUNT(*) AS total, COUNT(concept_name_cn) AS translated FROM omop_cdm_54.concept')
+    cur.execute('''
+        SELECT COUNT(*) AS total, COUNT(*) AS translated 
+        FROM omop_cdm_54.concept 
+        WHERE concept_name_cn IS NOT NULL AND concept_name_cn != ''
+    ''')
     result = cur.fetchone()
     
     total = result[0]
