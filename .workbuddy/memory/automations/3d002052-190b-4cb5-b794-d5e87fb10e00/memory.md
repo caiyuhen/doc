@@ -88,3 +88,12 @@
 - 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；`git lfs fsck` OK；跟踪文件 7479，LFS 8 个。
 - 认证沿用 SSH 密钥（全局 insteadOf 重写，ssh -T 验证 caiyuhen 通过）；提供的 PAT 经 API 验证有效（admin 权限）但未写入任何文件；账号密码未使用（GitHub 自 2021 起不接受密码推送）。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed，落后于 main），main 为 b5a29e29；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2026-12-25 02:30 (+0800) — 增量同步
+
+- 结果：成功。2 次提交：`adcd6d63`（20 文件，+1442/-205）、`491821fc`（1 文件，+1，补捕获后台翻译进程持续写入的进度日志）；均已推送 main。
+- 最终状态：本地/追踪/远程 HEAD 三者一致（491821fc，ahead/behind 0/0），工作区干净（status 0 行），跟踪文件 7492，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：新增 `workBubddy_workspace/报价/科研三件套报价/` 完整目录（3 个 `.ref/spec.mjs`、6 个报价 xlsx、1 个记忆 md）、3 个翻译检查脚本（sql/check_progress_cs.cs、sql/check_translate.py、sql__temp_check_progress.py）、修改 sql/quick_check.py、query_progress_temp.py 及多个翻译进度日志、sql/.workbuddy 记忆文件。
+- 全盘扫描 8369 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885GB），继续按既定方案忽略并以 LFS gzip 版本替代；`sql/nul`、`workspace/nul`、`~$*` 保持排除。
+- 无冲突、无遗漏；凭据扫描通过（未发现 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200，admin）但未写入任何配置，账号密码未使用。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 491821fc；仓库含简历/病历等敏感文件，隐私风险持续提醒。
