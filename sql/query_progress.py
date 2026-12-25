@@ -11,9 +11,10 @@ total = cur.fetchone()[0]
 
 cur.execute("SELECT COUNT(*) AS translated FROM omop_cdm_54.concept WHERE concept_name_cn IS NOT NULL AND concept_name_cn != '';")
 translated = cur.fetchone()[0]
+pending = total - translated
 percentage = (translated / total * 100) if total > 0 else 0
 print(f'Total: {total:,}')
-print(f'Translated: {translated:,}')
-print(f'Progress: {percentage:.2f}%')
+print(f'Translated: {translated:,} ({percentage:.2f}%)')
+print(f'Pending: {pending:,} ({100-percentage:.2f}%)')
 cur.close()
 conn.close()

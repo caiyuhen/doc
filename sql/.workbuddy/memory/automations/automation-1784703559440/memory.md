@@ -110,3 +110,33 @@ Database Query:
 
 === NEXT CHECK ===
 Monitor for duplicate processes and rate stabilization in 60 minutes.
+
+---
+[2026-12-25 23:02] OMOP Translation Script Automation Check #52
+
+=== EXECUTION SUMMARY ===
+Date: 2026-12-25 23:02 GMT+8
+Status: ✅ Script restarted successfully
+
+=== PROCESS STATUS ===
+Previous States:
+- Found 4 Python processes but none running translate_concepts.py
+- Script stopped at 23:01:23 (last log update)
+
+Actions Taken:
+1. ✅ Detected script stopped
+2. ✅ Terminated orphaned processes
+3. ✅ Restarted with Python314 (PID: 35068)
+4. ✅ Verified script running normally
+5. ✅ New logs appearing (23:05:50)
+
+=== CURRENT STATUS ===
+- Translation Progress: 255,420 / 5,710,355 (4.47%)
+- Pending: 5,454,935 concepts
+- Script Status: ✅ Running (PID: 35068)
+- Last Log Update: 23:05:50 (just now)
+- Estimated ETA: ~1263h (53d) at 1.2 terms/sec
+- Rate: 0.8/s (may stabilize to 1.2/s after warm-up)
+
+=== NEXT CHECK ===
+Monitor for rate stabilization in 30 minutes. Watch for deadlock errors.
