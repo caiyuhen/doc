@@ -97,3 +97,11 @@
 - 全盘扫描 8369 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885GB），继续按既定方案忽略并以 LFS gzip 版本替代；`sql/nul`、`workspace/nul`、`~$*` 保持排除。
 - 无冲突、无遗漏；凭据扫描通过（未发现 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200，admin）但未写入任何配置，账号密码未使用。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 491821fc；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2026-12-26 02:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `182a3e67`（24 文件，+502/-1718），已推送 main；本地/追踪/远程 HEAD 三者一致，ahead/behind 0/0，工作区干净（status 0 行），跟踪文件 7506，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：翻译脚本（query_progress.py、start_translate.bat、temp_check_progress.py 修改；新增 Ctempcheck.py、__temp_check_translate.py、check_correct_progress.py、check_process.ps1）、多个翻译进度/概念日志（translate_progress.log 大幅重写 1635 行变动，及 20261225 系列日志）、2 个 sql/.workbuddy 记忆文件。
+- 全盘扫描 8383 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885GB），按既定方案忽略并以 LFS gzip 替代；`sql/nul`、`workspace/nul`、`~$*` 继续排除。
+- 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200，admin）但未写入任何配置，账号密码未使用。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 182a3e67；仓库含简历/病历等敏感文件，隐私风险持续提醒。

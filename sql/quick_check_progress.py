@@ -7,7 +7,7 @@ conn = psycopg2.connect(
     password='postgres'
 )
 cur = conn.cursor()
-cur.execute('SELECT COUNT(*) FROM omop_cdm_54.concept WHERE concept_name_cn IS NOT NULL AND concept_name_cn != \'\''\'')
+cur.execute('SELECT COUNT(*) FROM omop_cdm_54.concept WHERE concept_name_cn IS NOT NULL AND concept_name_cn != ''')
 count = cur.fetchone()[0]
 cur.execute('SELECT COUNT(*) FROM omop_cdm_54.concept')
 total = cur.fetchone()[0]
