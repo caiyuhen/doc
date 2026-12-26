@@ -105,3 +105,11 @@
 - 全盘扫描 8383 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885GB），按既定方案忽略并以 LFS gzip 替代；`sql/nul`、`workspace/nul`、`~$*` 继续排除。
 - 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200，admin）但未写入任何配置，账号密码未使用。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 182a3e67；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2026-12-27 02:30 (+0800) — 增量同步
+
+- 结果：成功。2 次提交：`a1fbd351`（9 文件，+85/-143）、`b74a4a01`（1 文件，补捕获后台翻译进程持续写入的进度日志）；均已推送 main；本地/追踪/远程 HEAD 三者一致（b74a4a01，ahead/behind 0/0），工作区干净（status 0 行），跟踪文件 7510，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：新增 4 个翻译检查脚本（sql/analyze_log.py、check_actual_progress.py、check_quality.py、sql/r/temp_check_db.py）、修改 sql/quick_check_progress.py、sql/Ddsqltranslate_progress.log、sql/translate_progress.log 及 2 个 .workbuddy 记忆文件（sql 下自动化记忆文件大幅精简）。
+- 全盘 >1GB 扫描确认仅 `sql/CONCEPT_ANCESTOR.csv`（3,097,260,518 B ≈ 2.88 GiB）与 LFS 跟踪的 `sql/CONCEPT_RELATIONSHIP.csv`（1,944,818,258 B）；仅前者 >2GB，按既定方案忽略并以 LFS gzip 版本替代，符合「不上传 >2GB 文件」要求。
+- 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 b74a4a01；仓库含简历/病历等敏感文件，隐私风险持续提醒。
