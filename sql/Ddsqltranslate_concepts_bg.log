@@ -1,1 +1,1 @@
-/usr/bin/bash: line 11: D:dsqltranslate_concepts.py: command not found
+C:\Users\Administrator\AppData\Local\Programs\Python\Python314\python.exe: can't open file 'd:\\d\\sql\\dsqltranslate_concepts.py': [Errno 2] No such file or directory
