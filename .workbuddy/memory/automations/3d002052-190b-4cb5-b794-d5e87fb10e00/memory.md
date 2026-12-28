@@ -121,3 +121,11 @@
 - 全盘扫描 8394 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885 GiB），按既定方案忽略并以 LFS gzip 版本替代；`sql/CONCEPT_RELATIONSHIP.csv`（1.811 GiB，LFS 跟踪）未超限；`sql/nul`、`workspace/nul`、`~$*` 继续排除。
 - 无冲突、无遗漏；凭据扫描通过（未发现 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 0f79d226；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2026-12-29 02:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `fa920dcf`（17 文件，+591/-7），已推送 main；本地/追踪/远程 HEAD 三者一致，ahead/behind 0/0，工作区干净（status 0 行），跟踪文件 7530，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：新增 4 个翻译/数据库检查脚本（sql/__check_final_status.py、check_psycopg.py、db_query_check.py、find_psql.py）及 2 个翻译日志（translate_daemon.log、translate_started.log）；修改 3 个翻译进度日志与 sql/.workbuddy 自动化记忆；新增 `workBubddy_workspace/医保/` 功能模块与工期排期资料（.sheet-materials、.workbuddy 记忆、.功能模块与工期排期.ref/spec.mjs、功能模块与工期排期.xlsx）。
+- 全盘扫描 8407 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885 GiB），按既定方案忽略并以 LFS gzip 版本替代；`sql/CONCEPT_RELATIONSHIP.csv`（1.811 GiB，LFS 跟踪）未超限；`sql/nul`、`workspace/nul`、`~$*` 继续排除。
+- 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 fa920dcf；仓库含简历/病历等敏感文件，隐私风险持续提醒。
