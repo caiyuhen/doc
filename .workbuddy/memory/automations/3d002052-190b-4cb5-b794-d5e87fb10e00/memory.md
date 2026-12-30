@@ -129,3 +129,12 @@
 - 全盘扫描 8407 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885 GiB），按既定方案忽略并以 LFS gzip 版本替代；`sql/CONCEPT_RELATIONSHIP.csv`（1.811 GiB，LFS 跟踪）未超限；`sql/nul`、`workspace/nul`、`~$*` 继续排除。
 - 无冲突、无遗漏；凭据扫描通过（仅本地 postgres 默认密码，无 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 fa920dcf；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2026-12-30 09:40 (+0800) — 增量同步
+
+- 结果：成功。提交 `465c3a47`（10 文件，+1002/-14），已推送 main；本地/追踪/远程 HEAD 三者一致（465c3a47，ahead/behind 0/0），工作区干净（status 0 行），跟踪文件 7537，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：新增 5 个翻译守护进程脚本/日志（`sql/check_sqlite_progress.py`、`translate_daemon_20261229.log`、`translate_daemon_start.err.log`、`translate_daemon_start.log`、`translate_daemon_status.py`、`translate_daemon_status.log`）及 `sql/start_script.tmp`；修改 `sql/test_db.py`、`sql/translate_daemon.log`、`sql/translate_progress.log`。
+- 说明：`git status` 初始显示 79 个 Office 文件为 M，经 `git update-index --refresh` 确认仅为 stat/mtime 缓存脏，内容未变化，无需提交。
+- 全盘扫描 8414 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885 GiB），继续按既定方案忽略并以 LFS gzip 版本替代；`sql/CONCEPT_RELATIONSHIP.csv`（1.811 GiB，LFS 跟踪）未超限；`sql/nul`、`workspace/nul`、`~$*` 继续排除。
+- 无冲突、无遗漏；凭据扫描通过（未发现 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 465c3a47；仓库含简历/病历等敏感文件，隐私风险持续提醒。
