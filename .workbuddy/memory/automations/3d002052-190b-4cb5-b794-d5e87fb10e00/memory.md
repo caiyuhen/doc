@@ -146,3 +146,4 @@
 - 全盘扫描确认唯一达到 2GB 门槛的文件为 `sql/CONCEPT_ANCESTOR.csv`（3,097,260,518 B，约 2.885 GiB），继续按既定规则忽略并以 LFS gzip 版本替代；`sql/nul`、`workspace/nul`、`~$*` 保持排除。
 - 无冲突、无遗漏；暂存内容凭据扫描通过（仅本地 postgres 默认密码，无 GitHub 密码/PAT/私钥）。认证沿用 SSH 密钥（`ssh -T` 验证 caiyuhen 成功），用户提供的账号密码与 PAT 未写入任何文件。
 - 远程状态：public，默认分支仍为历史探针分支 `__auth_probe__`（55bd62ed），实际内容分支 main 为 4b1e0683；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+- 补充同步：发现 874 个被忽略的 `sql/dsqltemp_venv/` 文件（约 10.94 MiB），为满足“全部内容”要求已强制纳入，提交 `3e168c30` 并推送。最终本地/追踪/远程 HEAD 同为 `3e168c30`，ahead/behind 0/0，工作区干净；跟踪文件 8413，未跟踪 0，仅剩 3 个既定排除项（>2GB CSV 与两个 nul），LFS fsck OK。
