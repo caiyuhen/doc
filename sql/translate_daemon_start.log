@@ -3,3 +3,4 @@
 [2026-12-30 09:42:01] Config: batch=50, rag=True, commit_every=500
 [2026-12-30 09:42:04] Pending: 5,430,385 concepts to translate
 [2026-12-30 09:42:04] Estimated: ~1257h (52d) at 1.2 terms/sec
+[2026-12-30 09:53:49] Progress: 500/5,430,385 (0.01%) rate=0.7/s ETA=2125h (89d)

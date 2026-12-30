@@ -34,3 +34,17 @@
 - **建议操作**：
   - 需要终止所有进程并重启（建议等待用户确认）
   - 验证 PostgreSQL 服务是否正常
+
+---
+
+## 2026-12-31 00:08 自动检查
+- **发现的问题**：
+  - 日志最后更新：00:00:01（超 8 分钟未更新）
+  - 无 Python 进程在运行 translate_concepts.py
+- **操作**：
+  - ✅ 使用 Python314 重启脚本 (`nohup C:/Users/Administrator/AppData/Local/Programs/Python/Python314/python.exe D:/d/sql/translate_concepts.py`)
+  - ✅ 新进程成功启动，日志立即更新
+- **当前状态**：
+  - 已翻译：37,000/5,430,335 (0.68%)
+  - 速率：0.9/s, ETA 1615h (67d)
+- **结论**：原脚本已停止运行，已重启 ✅
