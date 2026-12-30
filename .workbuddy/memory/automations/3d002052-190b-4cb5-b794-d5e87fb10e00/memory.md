@@ -138,3 +138,11 @@
 - 全盘扫描 8414 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（2.885 GiB），继续按既定方案忽略并以 LFS gzip 版本替代；`sql/CONCEPT_RELATIONSHIP.csv`（1.811 GiB，LFS 跟踪）未超限；`sql/nul`、`workspace/nul`、`~$*` 继续排除。
 - 无冲突、无遗漏；凭据扫描通过（未发现 PAT/GitHub 密码）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），main 为 465c3a47；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2026-12-31 02:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `4b1e0683`（8 文件，+130/-26），已推送 main；本地/追踪/远程 HEAD 三者一致（4b1e0683，ahead/behind 0/0），工作区干净（status 0 行），跟踪文件 7538，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：修改 sql 下自动化记忆、翻译/数据库检查脚本与 4 个翻译日志；新增 `sql__temp_progress_check.py`。
+- 全盘扫描确认唯一达到 2GB 门槛的文件为 `sql/CONCEPT_ANCESTOR.csv`（3,097,260,518 B，约 2.885 GiB），继续按既定规则忽略并以 LFS gzip 版本替代；`sql/nul`、`workspace/nul`、`~$*` 保持排除。
+- 无冲突、无遗漏；暂存内容凭据扫描通过（仅本地 postgres 默认密码，无 GitHub 密码/PAT/私钥）。认证沿用 SSH 密钥（`ssh -T` 验证 caiyuhen 成功），用户提供的账号密码与 PAT 未写入任何文件。
+- 远程状态：public，默认分支仍为历史探针分支 `__auth_probe__`（55bd62ed），实际内容分支 main 为 4b1e0683；仓库含简历/病历等敏感文件，隐私风险持续提醒。
