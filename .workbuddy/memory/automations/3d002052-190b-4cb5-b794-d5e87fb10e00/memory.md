@@ -147,3 +147,12 @@
 - 无冲突、无遗漏；暂存内容凭据扫描通过（仅本地 postgres 默认密码，无 GitHub 密码/PAT/私钥）。认证沿用 SSH 密钥（`ssh -T` 验证 caiyuhen 成功），用户提供的账号密码与 PAT 未写入任何文件。
 - 远程状态：public，默认分支仍为历史探针分支 `__auth_probe__`（55bd62ed），实际内容分支 main 为 4b1e0683；仓库含简历/病历等敏感文件，隐私风险持续提醒。
 - 补充同步：发现 874 个被忽略的 `sql/dsqltemp_venv/` 文件（约 10.94 MiB），为满足“全部内容”要求已强制纳入，提交 `3e168c30` 并推送。最终本地/追踪/远程 HEAD 同为 `3e168c30`，ahead/behind 0/0，工作区干净；跟踪文件 8413，未跟踪 0，仅剩 3 个既定排除项（>2GB CSV 与两个 nul），LFS fsck OK。
+
+## 2027-01-01 02:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `32a10558`（66 文件，+9860/-88），已推送 main；本地/追踪/远程 HEAD 三者一致（32a10558，ahead/behind 0/0），工作区干净，未跟踪文件 0，跟踪文件 8471，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：新增翻译/数据库检查脚本 9 个、翻译日志 4 个、医保目录 `.pdf_read/20261231_pay_report/`（含 10.1MB report.pdf、content.md、structure.json 等 8 个文件）、医保记忆与 2 个 HTML 原型；修改 8 个文件（翻译脚本、进度日志、sql/.workbuddy 自动化记忆）。
+- 全盘扫描 8474 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（3,097,260,518 B，2.885 GiB），继续按既定方案忽略并以 LFS gzip 版本替代；`sql/nul`、`workspace/nul`、`~$*` 保持排除。
+- 为满足“全部内容”要求，另强制纳入 `sql/venv/` 下被 venv/.gitignore 忽略的 34 个 psycopg2 包文件（约 6.9 MiB）。
+- 无冲突、无遗漏；暂存内容凭据扫描通过（未发现 PAT/GitHub 密码/私钥）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），实际内容分支 main 为 32a10558；仓库含简历/病历等敏感文件，隐私风险持续提醒。
