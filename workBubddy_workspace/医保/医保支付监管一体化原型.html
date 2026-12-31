@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>医保支付监管一体化解决方案 · 交互原型</title>
+<style>
+  :root{
+    --bg:#f6f7f9;
+    --card:#ffffff;
+    --ink:#1f2933;
+    --muted:#6b7280;
+    --line:#d0d7de;
+    --primary:#0e5c63;
+    --primary-soft:#e6f3f2;
+    --accent:#4c9a94;
+    --warn:#b45309;
+    --warn-soft:#fff7ed;
+    --danger:#b91c1c;
+    --danger-soft:#fef2f2;
+    --ok:#047857;
+    --ok-soft:#ecfdf5;
+    --radius:12px;
+    --shadow:0 2px 10px rgba(16,24,40,.06);
+    font-size:15px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);
+    display:flex;min-height:100vh;
+  }
+  .sidebar{
+    width:224px;background:#0b3f45;color:#e6f2f2;padding:24px 16px;flex-shrink:0;
+    position:sticky;top:0;height:100vh;overflow:auto;
+  }
+  .logo{font-weight:600;font-size:16px;line-height:1.4;margin-bottom:18px}
+  .logo small{display:block;font-weight:400;font-size:11px;color:#a7c9c6;margin-top:4px}
+  .nav{display:flex;flex-direction:column;gap:4px;margin-top:18px}
+  .nav button{
+    width:100%;text-align:left;padding:10px 12px;border-radius:8px;border:0;background:transparent;
+    color:#d7e9e9;font-size:14px;cursor:pointer;display:flex;align-items:center;gap:8px;
+  }
+  .nav button:hover{background:rgba(255,255,255,.08)}
+  .nav button.active{background:var(--accent);color:#ffffff;font-weight:500}
+  .nav .dot{width:6px;height:6px;border-radius:50%;background:#a7c9c6}
+  .nav button.active .dot{background:#ffffff}
+  .main{flex:1;padding:28px 32px 48px;max-width:1180px;margin:0 auto}
+  .page{display:none}
+  .page.active{display:block;animation:fade .18s ease-out}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .topbar{display:flex;align-items:center;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+  .topbar h1{font-size:20px;font-weight:600}
+  .badge{font-size:11px;padding:4px 8px;border-radius:999px;background:var(--primary-soft);color:var(--primary);border:1px solid #cfe6e4}
+  .note{font-size:12px;color:var(--muted)}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .grid-2{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+  .card h3{font-size:15px;font-weight:600;margin-bottom:8px}
+  .card p{font-size:13px;color:var(--muted);line-height:1.6}
+  .card .meta{font-size:12px;color:var(--muted);margin-top:10px}
+  .btn{
+    display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);
+    background:#ffffff;color:var(--ink);font-size:13px;cursor:pointer;margin-top:10px;
+  }
+  .btn:hover{background:#f3f4f6}
+  .btn.primary{background:var(--primary);border-color:var(--primary);color:#ffffff}
+  .btn.primary:hover{filter:brightness(.95)}
+  .btn.small{padding:5px 8px;font-size:12px;margin-top:0}
+  .btn.ghost{background:transparent;border-color:transparent;color:var(--primary)}
+  .tag{display:inline-flex;align-items:center;font-size:11px;padding:3px 8px;border-radius:999px;background:#f3f4f6;color:#374151;margin-right:6px}
+  .tag.ok{background:var(--ok-soft);color:var(--ok)}
+  .tag.warn{background:var(--warn-soft);color:var(--warn)}
+  .tag.danger{background:var(--danger-soft);color:var(--danger)}
+  .tag.info{background:var(--primary-soft);color:var(--primary)}
+  .tag.muted{background:#f3f4f6;color:#4b5563}
+  .table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .table th,.table td{padding:10px 12px;border-bottom:1px solid #e5e7eb;font-size:13px;text-align:left;vertical-align:top}
+  .table th{background:#f3f4f6;font-weight:500;color:#374151}
+  .table tr:last-child td{border-bottom:0}
+  .table-wrap{overflow:auto}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;margin-bottom:12px}
+  .field{display:flex;flex-direction:column;gap:4px}
+  .field label{font-size:12px;color:var(--muted)}
+  .field input,.field select,.field textarea{
+    padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px;background:#fff;color:var(--ink)
+  }
+  .field textarea{min-height:72px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .modal-bg{position:fixed;inset:0;background:rgba(15,23,42,.45);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+  .modal-bg.open{display:flex}
+  .modal{background:#fff;border-radius:14px;width:min(760px,100%);max-height:88vh;overflow:auto;padding:20px;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+  .modal h4{font-size:16px;font-weight:600;margin-bottom:12px}
+  .modal .close-row{display:flex;justify-content:flex-end;margin-top:16px;gap:8px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .tabs button{padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:13px;cursor:pointer}
+  .tabs button.active{background:var(--primary-soft);border-color:#cfe6e4;color:var(--primary);font-weight:500}
+  .subtab{display:none}
+  .subtab.active{display:block}
+  .kpi{display:flex;flex-direction:column;gap:6px}
+  .kpi .num{font-size:22px;font-weight:600}
+  .kpi .lbl{font-size:12px;color:var(--muted)}
+  .list{display:flex;flex-direction:column;gap:8px}
+  .list-item{display:flex;align-items:flex-start;gap:10px;padding:10px;border:1px solid #e5e7eb;border-radius:10px;background:#fff}
+  .list-item .idx{width:24px;height:24px;border-radius:6px;background:var(--primary-soft);color:var(--primary);font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:500}
+  .list-item .content{flex:1}
+  .list-item .title{font-size:13px;font-weight:500}
+  .list-item .sub{font-size:12px;color:var(--muted);margin-top:2px}
+  .status-pill{display:inline-block;padding:3px 8px;border-radius:999px;font-size:11px}
+  .pill-ok{background:var(--ok-soft);color:var(--ok)}
+  .pill-warn{background:var(--warn-soft);color:var(--warn)}
+  .pill-danger{background:var(--danger-soft);color:var(--danger)}
+  .pill-info{background:var(--primary-soft);color:var(--primary)}
+  .pill-muted{background:#f3f4f6;color:#4b5563}
+  .confirm-box{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;padding:10px 12px;border-radius:10px;font-size:13px;margin-top:12px}
+  .footer-note{font-size:12px;color:var(--muted);margin-top:24px;line-height:1.6}
+  .steps{display:flex;flex-direction:column;gap:10px}
+  .step{display:flex;gap:12px;align-items:flex-start}
+  .step .n{width:26px;height:26px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500}
+  .step .content{flex:1}
+  .step .t{font-size:13px;font-weight:500}
+  .step .s{font-size:12px;color:var(--muted);margin-top:2px}
+  .progress{height:6px;background:#e5e7eb;border-radius:999px;overflow:hidden}
+  .progress span{display:block;height:100%;background:var(--accent);border-radius:999px}
+  .metrics{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+  .metric{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+  .metric .m{font-size:18px;font-weight:600}
+  .metric .l{font-size:12px;color:var(--muted);margin-top:2px}
+  .matrix{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .matrix .cell{padding:14px;border-radius:12px;border:1px dashed var(--line);background:#fff}
+  .matrix .cell h4{font-size:13px;margin-bottom:6px}
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translateX(-50%);
+    background:#111827;color:#fff;padding:10px 14px;border-radius:8px;font-size:13px;
+    box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:.2s;z-index:80
+  }
+  .toast.show{opacity:1;pointer-events:auto}
+  .hidden{display:none}
+  @media(max-width:900px){
+    body{flex-direction:column}
+    .sidebar{width:100%;height:auto;position:relative;padding:16px}
+    .nav{flex-direction:row;flex-wrap:wrap}
+    .main{padding:20px}
+  }
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="logo">医保支付监管一体化<small>交互原型 · 仅基于附件内容</small></div>
+  <nav class="nav">
+    <button data-page="overview" class="active"><span class="dot"></span>概览</button>
+    <button data-page="doctor"><span class="dot"></span>医生工作站</button>
+    <button data-page="record"><span class="dot"></span>病案工作站</button>
+    <button data-page="clearing"><span class="dot"></span>结算清单管理</button>
+    <button data-page="appeal"><span class="dot"></span>医保申诉管理</button>
+    <button data-page="analytics"><span class="dot"></span>运营分析</button>
+    <button data-page="audit"><span class="dot"></span>智审3.0</button>
+    <button data-page="rules"><span class="dot"></span>规则配置</button>
+    <button data-page="service"><span class="dot"></span>实施与服务</button>
+  </nav>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <h1 id="pageTitle">概览</h1>
+    <span class="badge">示例数据，仅用于交互演示</span>
+    <span class="note">未在附件中明确的字段或操作，标注为「待确认」。</span>
+  </div>
+
+  <section class="page active" id="page-overview">
+    <div class="grid">
+      <div class="card">
+        <h3>方案核心</h3>
+        <p>以「MDT（产品 + 服务）」一体化方案，覆盖院端 DRG 支付管理、医保智能审核与项目实施服务，强调从分组预测、费用预警、病案质控、清单上传、申诉到运营分析的闭环管理。</p>
+      </div>
+      <div class="card">
+        <h3>业务目标</h3>
+        <p>1. 分组预测准确；2. 合理入组指导；3. 风险提前预警；4. 运营管理落到实处。</p>
+        <div class="meta">来源：附件第 8 页 DRG 产品解决方案。</div>
+      </div>
+      <div class="card">
+        <h3>关键信息</h3>
+        <p>院端 DRG/DIP/智审市场占有率 50%（中国采招网）；800+ 合作医院；20+ 省份、100+ 城市；本地化部署在医院内网服务器，保障院内数据安全。</p>
+        <div class="meta">来源：附件第 4、5、66 页。</div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>适用场景</h3>
+      <div class="grid">
+        <div class="card"><h4>事前</h4><p>医生开立医嘱/出院医嘱、护士办理出院时触发医保智审与预警。</p></div>
+        <div class="card"><h4>事中</h4><p>在院预警审核、预出院违规审核、病案质控、清单生成与审核。</p></div>
+        <div class="card"><h4>事后</h4><p>违规审核、申诉管理、统计分析、清单成就与运营复盘。</p></div>
+        <div class="card"><h4>管理</h4><p>院长驾驶舱、科室对比、科主任看板、病组与学科发展分析。</p></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>功能清单与交互入口</h3>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>功能</th><th>作用</th><th>对应解决的问题</th><th>关键交互入口</th></tr></thead>
+          <tbody>
+            <tr><td>费用预警</td><td>提示费用异常与超支风险</td><td>费用异常、超支发现滞后</td><td>医生工作站 · 医嘱界面「医保智审」按钮</td></tr>
+            <tr><td>病案质控预警</td><td>提示病历填写问题</td><td>病历填写问题难定位</td><td>医生工作站 · 病案质控预警卡</td></tr>
+            <tr><td>分组预测与调优</td><td>实时预测病例入组、支持分组调优</td><td>分组一致率、合理入组</td><td>医生工作站 · 分组调优 / 费用测算</td></tr>
+            <tr><td>病案首页智能校验</td><td>AI 全量质控、规则配置</td><td>人工抽检效率低、规则难统一</td><td>病案工作站 · 全自动质检 / 规则生效范围</td></tr>
+            <tr><td>整改批注</td><td>快速填写并发送给责任人</td><td>编码与临床协同沟通成本高</td><td>病案工作站 · 整改批注</td></tr>
+            <tr><td>结算清单生成与质控</td><td>生成、映射、质控结算清单</td><td>清单准确性、上报合规</td><td>结算清单管理 · 首页质控 / 清单质控</td></tr>
+            <tr><td>清单上传与预警</td><td>单条/批量重传补传、上传预警</td><td>上传完整性、及时性、局端规则调整</td><td>结算清单管理 · 清单任务总览</td></tr>
+            <tr><td>清单审核流程</td><td>三级审核、审核时限、批注交互</td><td>院内审核流程不统一、时限难控</td><td>结算清单管理 · 初审 / 复审</td></tr>
+            <tr><td>清单质量分析</td><td>多维定位问题</td><td>清单质量问题难追溯</td><td>结算清单管理 · 清单质量分析</td></tr>
+            <tr><td>清单成就分析</td><td>调整前后对比、量化价值</td><td>工作价值难量化</td><td>结算清单管理 · 清单成就分析</td></tr>
+            <tr><td>申诉管理</td><td>一键院内申诉、材料上传、结果统计</td><td>事后申诉被动、举证分散</td><td>医保申诉管理 · 违规单列表 / 申诉表单</td></tr>
+            <tr><td>运营分析</td><td>全院、科室、病组、病例层层下钻</td><td>超支结余原因难定位</td><td>运营分析 · 科室/病组看板</td></tr>
+            <tr><td>学科发展分析</td><td>优势劣势科室、病组分析</td><td>学科布局缺数据支撑</td><td>运营分析 · 科室/病组评价</td></tr>
+            <tr><td>事前/事中/事后违规审核</td><td>违规预警、规则调整、记录追溯</td><td>监管常态化、多维度精细化</td><td>智审3.0 · 全流程监管</td></tr>
+            <tr><td>统计分析</td><td>科室、项目、规则、依从性、违规单分析</td><td>违规数据难汇总</td><td>智审3.0 · 统计分析</td></tr>
+            <tr><td>自查自纠</td><td>发起自查、结果统计、报告下载</td><td>关口前移、源头治理</td><td>智审3.0 · 自查自纠</td></tr>
+            <tr><td>规则灵活配置</td><td>生效时间、个性化配置、历史规则</td><td>规则更新频繁、适配难</td><td>规则配置 · 规则生效时间</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="confirm-box">说明：附件中未提供各页面的完整字段与操作流程细节，具体交互以方案实际系统为准；页面字段如“待确认”处需在需求确认阶段补齐。</div>
+    </div>
+  </section>
+
+  <section class="page" id="page-doctor">
+    <div class="grid">
+      <div class="card">
+        <h3>实时风险预警</h3>
+        <p>针对费用异常、病历填写问题、不合理入院/15天再入院等进行预警。</p>
+        <div class="meta">示例：超支风险 4 条 · 病历质控问题 2 条</div>
+        <button class="btn primary" data-modal="doctor-alerts">医保智审</button>
+      </div>
+      <div class="card">
+        <h3>费用进度条</h3>
+        <p>展示当前病例费用情况及合理范围。</p>
+        <div class="meta">待确认：费用进度条具体阈值与展示字段。</div>
+        <button class="btn" data-modal="fee-bar">查看费用进度</button>
+      </div>
+      <div class="card">
+        <h3>分组调优 + 费用测算</h3>
+        <p>事前模拟分组、事中结合质控结果调整诊断手术、对比费用结构。</p>
+        <div class="meta">待确认：分组调优具体操作步骤。</div>
+        <button class="btn primary" data-modal="group-tuning">分组调优</button>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>医生工作站 · 医嘱场景</h3>
+      <div class="list">
+        <div class="list-item"><div class="idx">1</div><div class="content"><div class="title">医嘱界面「医保智审」按钮</div><div class="sub">查看“医保智能审核疑似违规项目汇总表”。</div></div></div>
+        <div class="list-item"><div class="idx">2</div><div class="content"><div class="title">出院医嘱弹框</div><div class="sub">开具“尸体料理”或包含“出院”字样医嘱时，提示本次住院疑似违规项目汇总表与限定支付项目汇总表。</div></div></div>
+        <div class="list-item"><div class="idx">3</div><div class="content"><div class="title">护士办理出院</div><div class="sub">护士工作站病区管理-出院界面，保存后触发本次住院收费审核。</div></div></div>
+      </div>
+      <div class="confirm-box">附件未给出护士端界面的字段与完整流程，待确认后补充。</div>
+    </div>
+  </section>
+
+  <section class="page" id="page-record">
+    <div class="grid">
+      <div class="card">
+        <h3>病案首页智能校验</h3>
+        <p>内置编码学知识库规则、基于 DRG 大数据规则、基本信息规则三大类，支持自定义规则生效范围。</p>
+        <div class="meta">来源：附件第 14 页。</div>
+        <button class="btn primary" data-modal="record-rules">配置规则范围</button>
+      </div>
+      <div class="card">
+        <h3>AI 全量质控</h3>
+        <p>由 AI 全量自动质检替代传统人工抽检，快速定位影响 DRG 分组的风险病案。</p>
+        <div class="meta">示例数据，仅用于交互演示。</div>
+        <button class="btn primary" id="runAutoQc">发起全量质检</button>
+      </div>
+      <div class="card">
+        <h3>临床实时交互</h3>
+        <p>支持整改批注发送给责任人，实现编码与临床协同。</p>
+        <div class="meta">待确认：批注接收人与反馈流程。</div>
+        <button class="btn" data-modal="record-note">填写整改批注</button>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>病案工作站 · 事后分析</h3>
+      <div class="grid">
+        <div class="card"><h4>医生首页质量分析</h4><p>按科室/医生统计质控问题，支撑临床宣教与 PDCA。</p></div>
+        <div class="card"><h4>病案首页质量分析</h4><p>汇总编码员质量问题，辅助编码能力提升。</p></div>
+        <div class="card"><h4>病案 DRG 数据分析</h4><p>分析影响 DRG 入组的质控问题，量化编码贡献。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page-clearing">
+    <div class="grid">
+      <div class="card">
+        <h3>清单全流程</h3>
+        <p>首页质控 → 清单生成 → 映射 → 质控 → 上传 → 初审 → 复审。</p>
+        <div class="meta">来源：附件第 16 页。</div>
+        <button class="btn primary" data-modal="clearing-flow">查看流程</button>
+      </div>
+      <div class="card">
+        <h3>清单上传服务</h3>
+        <p>上传过程人工监管、单条/批量重传补传、接口可视化配置、自动生成上传预警。</p>
+        <div class="meta">来源：附件第 17 页。</div>
+        <button class="btn" data-modal="clearing-upload">上传配置</button>
+      </div>
+      <div class="card">
+        <h3>清单任务总览</h3>
+        <p>监管全流程任务进展，异常情况及时干预。</p>
+        <div class="meta">示例数据，仅用于交互演示。</div>
+        <button class="btn primary" data-modal="clearing-tasks">任务总览</button>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>清单审核与编辑</h3>
+      <div class="grid">
+        <div class="card"><h4>三级审核流程</h4><p>支持临床医生参与初审，编码员复审，审核时限可按结算时间或上报日期设定。</p><div class="meta">待确认：审核人角色与权限设置。</div></div>
+        <div class="card"><h4>重点问题清单审核</h4><p>按病例类型、质控问题自定义审核重点问题清单。</p></div>
+        <div class="card"><h4>清单编辑与留痕</h4><p>生成-修改-上报日志，支持更多组合推荐、合理分组推荐。</p></div>
+        <div class="card"><h4>清单质量分析</h4><p>多维定位问题，为高质量管理提供数据支撑。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page-appeal">
+    <div class="card">
+      <h3>违规申诉管理</h3>
+      <p>支持根据登录用户权限查看违规单详情、按规则/科室/医生/患者筛选、申诉理由填写、申诉材料上传、手动分配、截止时间调整。</p>
+      <div class="meta">来源：附件第 52 页。</div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>违规单列表</h3>
+      <div class="filters">
+        <div class="field"><label>规则名称</label><select id="appealFilterRule"><option value="">全部</option><option>过度检查</option><option>过度治疗</option><option>药品限支付范围</option></select></div>
+        <div class="field"><label>科室</label><select id="appealFilterDept"><option value="">全部</option><option>呼吸内科</option><option>肿瘤内科</option></select></div>
+        <div class="field"><label>状态</label><select id="appealFilterStatus"><option value="">全部</option><option>待申诉</option><option>已提交</option><option>已处理</option></select></div>
+        <button class="btn small" id="applyAppealFilter">筛选</button>
+      </div>
+      <div class="table-wrap">
+        <table class="table" id="appealTable">
+          <thead><tr><th>违规单</th><th>规则</th><th>科室</th><th>违规项目</th><th>违规金额</th><th>状态</th><th>操作</th></tr></thead>
+          <tbody>
+            <tr data-rule="过度检查" data-dept="呼吸内科" data-status="待申诉"><td>#001</td><td>过度检查</td><td>呼吸内科</td><td>胸部CT</td><td>240</td><td><span class="status-pill pill-warn">待申诉</span></td><td><button class="btn small primary" data-modal="appeal-form">申诉</button></td></tr>
+            <tr data-rule="过度治疗" data-dept="肿瘤内科" data-status="待申诉"><td>#002</td><td>过度治疗</td><td>肿瘤内科</td><td>静脉输液</td><td>180</td><td><span class="status-pill pill-warn">待申诉</span></td><td><button class="btn small primary" data-modal="appeal-form">申诉</button></td></tr>
+            <tr data-rule="药品限支付范围" data-dept="呼吸内科" data-status="已提交"><td>#003</td><td>药品限支付范围</td><td>呼吸内科</td><td>某药品</td><td>320</td><td><span class="status-pill pill-info">已提交</span></td><td><button class="btn small" data-modal="appeal-detail">查看</button></td></tr>
+            <tr data-rule="过度检查" data-dept="呼吸内科" data-status="已处理"><td>#004</td><td>过度检查</td><td>呼吸内科</td><td>血常规</td><td>60</td><td><span class="status-pill pill-ok">已处理</span></td><td><button class="btn small" data-modal="appeal-detail">查看</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="confirm-box">申诉截止时间、上传材料格式、审批流程在附件中未明确，待确认。</div>
+    </div>
+  </section>
+
+  <section class="page" id="page-analytics">
+    <div class="card">
+      <h3>运营分析</h3>
+      <p>支持院长驾驶舱、科室对比、科主任管理看板、科室管理看板（转科）、病组对比分析、病组主页、学科发展分析。</p>
+      <div class="meta">来源：附件第 25–31 页。</div>
+    </div>
+
+    <div class="grid" style="margin-top:20px">
+      <div class="card">
+        <h3>科室对比分析</h3>
+        <p>展示病例数、结余、CMI、高低倍率病例占比、药耗占比、平均住院日、15天再入院等指标。</p>
+        <div class="meta">待确认：具体指标阈值与展示口径。</div>
+        <button class="btn primary" data-modal="dept-analysis">科室对比</button>
+      </div>
+      <div class="card">
+        <h3>病组对比分析</h3>
+        <p>展示病组病例数、结余、时间消耗指数、费用消耗指数等指标，支持下钻。</p>
+        <div class="meta">待确认：具体指标阈值与展示口径。</div>
+        <button class="btn primary" data-modal="group-analysis">病组对比</button>
+      </div>
+      <div class="card">
+        <h3>学科发展分析</h3>
+        <p>通过波士顿矩阵分析优势/劣势科室、优势/劣势病组，支持指标切换与数据下载。</p>
+        <div class="meta">待确认：指标组合维度与原点自定义规则。</div>
+        <button class="btn" data-modal="subject-analysis">学科发展</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="page-audit">
+    <div class="card">
+      <h3>智审3.0</h3>
+      <p>覆盖预出院 AI 文书质控、AI 智能申诉、全流程监管、自动化自查自纠、智能化违规分析。</p>
+      <div class="meta">来源：附件第 37 页。</div>
+    </div>
+
+    <div class="tabs" style="margin-top:20px">
+      <button data-audit="pre" class="active">事前管理端</button>
+      <button data-audit="during">事中管理端</button>
+      <button data-audit="post">事后管理端</button>
+      <button data-audit="stat">统计分析</button>
+      <button data-audit="self">自查自纠</button>
+    </div>
+
+    <div class="card subtab active" data-audit="pre">
+      <h3>事前管理端 · 提醒触发记录</h3>
+      <div class="filters">
+        <div class="field"><label>违规等级</label><select id="preLevel"><option value="">全部</option><option>明确违规</option><option>疑似违规</option></select></div>
+        <div class="field"><label>科室</label><select id="preDept"><option value="">全部</option><option>呼吸内科</option><option>肿瘤内科</option></select></div>
+        <button class="btn small" id="applyPreFilter">筛选</button>
+      </div>
+      <div class="table-wrap">
+        <table class="table" id="preTable">
+          <thead><tr><th>时间</th><th>科室</th><th>医生</th><th>规则</th><th>违规等级</th><th>提醒类型</th></tr></thead>
+          <tbody>
+            <tr data-level="明确违规" data-dept="呼吸内科"><td>2026-12-31</td><td>呼吸内科</td><td>张医生</td><td>过度检查</td><td>明确违规</td><td>医嘱界面提醒</td></tr>
+            <tr data-level="疑似违规" data-dept="呼吸内科"><td>2026-12-31</td><td>呼吸内科</td><td>李医生</td><td>药品限支付范围</td><td>疑似违规</td><td>出院医嘱弹框</td></tr>
+            <tr data-level="疑似违规" data-dept="肿瘤内科"><td>2026-12-31</td><td>肿瘤内科</td><td>王医生</td><td>过度治疗</td><td>疑似违规</td><td>护士出院提醒</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="confirm-box">附件未提供事前管理端具体筛选项与字段命名，待确认。</div>
+    </div>
+
+    <div class="card subtab" data-audit="during">
+      <h3>事中管理端 · 在院预警审核</h3>
+      <div class="grid">
+        <div class="card"><h4>预警记录追溯</h4><p>按违规维度或患者维度查看记录。</p></div>
+        <div class="card"><h4>规则调整</h4><p>可调整预警等级与预警应用场景。</p></div>
+        <div class="card"><h4>规则关闭</h4><p>支持按患者、按科室关闭规则明细。</p></div>
+      </div>
+      <button class="btn primary" data-modal="rule-adjust">调整规则</button>
+    </div>
+
+    <div class="card subtab" data-audit="post">
+      <h3>事后管理端 · 违规审核</h3>
+      <p>支持违规单列表、违规明细查看、违规项目申诉。</p>
+      <button class="btn primary" data-modal="appeal-form">填写申诉</button>
+      <div class="confirm-box">事后管理端具体字段与流程附件未展开，待确认。</div>
+    </div>
+
+    <div class="card subtab" data-audit="stat">
+      <h3>统计分析</h3>
+      <div class="grid">
+        <div class="card"><h4>科室违规分析</h4><p>科室维度违规分布。</p></div>
+        <div class="card"><h4>项目违规分析</h4><p>违规项目分布。</p></div>
+        <div class="card"><h4>规则违规分析</h4><p>规则维度违规分布。</p></div>
+        <div class="card"><h4>依从性分析</h4><p>临床对提醒的响应与依从情况。</p></div>
+        <div class="card"><h4>违规单统计分析</h4><p>违规单分布与处理情况。</p></div>
+      </div>
+    </div>
+
+    <div class="card subtab" data-audit="self">
+      <h3>自查自纠</h3>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><div class="content"><div class="t">发起自查</div><div class="s">在规则范围与时间范围内发起自查任务。</div></div></div>
+        <div class="step"><div class="n">2</div><div class="content"><div class="t">自查结果统计</div><div class="s">统计自查结果与违规分布。</div></div></div>
+        <div class="step"><div class="n">3</div><div class="content"><div class="t">报告下载</div><div class="s">下载自查报告。</div></div></div>
+      </div>
+      <button class="btn primary" id="startSelfCheck">发起自查</button>
+      <div class="confirm-box">自查任务的具体参数、结果指标与报告模板附件未明确，待确认。</div>
+    </div>
+  </section>
+
+  <section class="page" id="page-rules">
+    <div class="card">
+      <h3>火树医保基础规则库</h3>
+      <p>对标国家医保局 2.0 规则库，涵盖医学、医保目录、政策文件。</p>
+      <div class="meta">来源：附件第 39 页。</div>
+    </div>
+
+    <div class="grid" style="margin-top:20px">
+      <div class="card">
+        <h3>医学</h3>
+        <p>《临床诊疗指南与操作规范》</p>
+      </div>
+      <div class="card">
+        <h3>医保目录</h3>
+        <p>《医保药品目录》《医疗服务项目价格目录》《耗材目录》</p>
+      </div>
+      <div class="card">
+        <h3>政策文件</h3>
+        <p>《各地医保负面清单》《各地自查自纠文件》《各医院医保违规单》《飞检检查单》</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>规则灵活配置</h3>
+      <p>规则具备生效时间，支持自定义与个性化配置，符合规则库动态调整的监管现状。</p>
+      <div class="meta">来源：附件第 41 页。</div>
+      <button class="btn primary" data-modal="rule-time">规则生效时间配置</button>
+    </div>
+  </section>
+
+  <section class="page" id="page-service">
+    <div class="card">
+      <h3>项目实施流程与服务</h3>
+      <p>本地化部署在医院内网服务器，保障院内运行数据安全；提供标准服务与增值服务。</p>
+      <div class="meta">来源：附件第 61–67 页。</div>
+    </div>
+
+    <div class="grid" style="margin-top:20px">
+      <div class="card">
+        <h3>标准服务</h3>
+        <p>MDT 对标分析、VIP 定制分析、客户培训、365 在线客服、售后服务保障。</p>
+      </div>
+      <div class="card">
+        <h3>增值服务</h3>
+        <p>规则升级、数据治理、专项咨询。</p>
+      </div>
+      <div class="card">
+        <h3>培训</h3>
+        <p>政策解读培训、数据分析报告解读、科室病案辅助培训、医院管理实践分享。</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>实施节奏（附件页 66–67）</h3>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><div class="content"><div class="t">阶段一：1 天</div><div class="s">项目启动会、需求确认、资源需求。</div></div></div>
+        <div class="step"><div class="n">2</div><div class="content"><div class="t">阶段二：2–15 天 / 15–18 天</div><div class="s">系统对接、数据治理、编码对照、政策适配、部署上线。</div></div></div>
+        <div class="step"><div class="n">3</div><div class="content"><div class="t">阶段三：16–30 天 / 5–8 天</div><div class="s">科室试运行、科室培训、规则校验与适配。</div></div></div>
+        <div class="step"><div class="n">4</div><div class="content"><div class="t">阶段四：2 个月 / 1 个月</div><div class="s">项目验收、正式运行。</div></div></div>
+        <div class="step"><div class="n">5</div><div class="content"><div class="t">阶段五：全周期提供</div><div class="s">规则升级、数据解读、专项咨询、运行维护。</div></div></div>
+      </div>
+      <div class="confirm-box">附件中两处实施流程时间略有差异，待确认统一口径。</div>
+    </div>
+  </section>
+</main>
+
+<div class="modal-bg" id="modal-doctor-alerts">
+  <div class="modal">
+    <h4>医保智能审核疑似违规项目汇总表</h4>
+    <div class="tabs">
+      <button class="active" data-tab="doctor-alerts-pending">待处理违规项目</button>
+      <button data-tab="doctor-alerts-history">既往修改记录</button>
+    </div>
+    <div class="subtab active" data-tab="doctor-alerts-pending">
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>项目</th><th>规则</th><th>违规等级</th><th>金额</th><th>处理</th></tr></thead>
+          <tbody>
+            <tr><td>胸部CT</td><td>过度检查</td><td><span class="status-pill pill-danger">明确违规</span></td><td>240</td><td><button class="btn small" data-modal="appeal-form">申诉</button></td></tr>
+            <tr><td>某药品</td><td>药品限支付范围</td><td><span class="status-pill pill-warn">疑似违规</span></td><td>320</td><td><button class="btn small" data-modal="appeal-form">申诉</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="subtab" data-tab="doctor-alerts-history">
+      <p class="note">展示在新系统里已处理过的疑似违规数据记录。具体字段待确认。</p>
+    </div>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-fee-bar">
+  <div class="modal">
+    <h4>费用进度条（示例）</h4>
+    <p class="note">展示当前病例费用情况与合理范围；具体阈值与字段附件未明确，待确认。</p>
+    <div style="margin-top:16px">
+      <div class="progress"><span style="width:68%"></span></div>
+      <div class="note" style="margin-top:6px">当前费用 68% · 待确认合理范围区间</div>
+    </div>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-group-tuning">
+  <div class="modal">
+    <h4>分组调优 + 费用测算（示例）</h4>
+    <div class="field"><label>诊断</label><input placeholder="待确认：诊断字段"></div>
+    <div class="field" style="margin-top:8px"><label>手术</label><input placeholder="待确认：手术字段"></div>
+    <div class="field" style="margin-top:8px"><label>模拟分组</label><select><option>待确认</option><option>示例分组</option></select></div>
+    <div class="close-row"><button class="btn" data-close>取消</button><button class="btn primary" data-feedback="分组调优结果已更新（示例）">测算</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-record-rules">
+  <div class="modal">
+    <h4>规则生效范围配置</h4>
+    <div class="field"><label>规则类别</label><select><option>编码学知识库规则</option><option>DRG 大数据规则</option><option>基本信息规则</option></select></div>
+    <div class="field" style="margin-top:8px"><label>生效范围</label><select><option>全院</option><option>科室</option><option>医生</option></select></div>
+    <div class="close-row"><button class="btn" data-close>取消</button><button class="btn primary" data-feedback="规则范围已保存（示例）">保存</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-record-note">
+  <div class="modal">
+    <h4>整改批注</h4>
+    <div class="field"><label>接收人</label><input placeholder="待确认：接收人"></div>
+    <div class="field" style="margin-top:8px"><label>批注内容</label><textarea placeholder="填写整改批注"></textarea></div>
+    <div class="close-row"><button class="btn" data-close>取消</button><button class="btn primary" data-feedback="批注已发送（示例）">发送</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-clearing-flow">
+  <div class="modal">
+    <h4>医保结算清单全流程</h4>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div class="content"><div class="t">首页质控</div><div class="s">病案首页质控。</div></div></div>
+      <div class="step"><div class="n">2</div><div class="content"><div class="t">清单生成 / 映射 / 质控</div><div class="s">生成结算清单并映射质控。</div></div></div>
+      <div class="step"><div class="n">3</div><div class="content"><div class="t">清单上传</div><div class="s">原上传系统上传。</div></div></div>
+      <div class="step"><div class="n">4</div><div class="content"><div class="t">初审 / 复审</div><div class="s">清单初审员、清单复审员。</div></div></div>
+    </div>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-clearing-upload">
+  <div class="modal">
+    <h4>清单上传配置</h4>
+    <div class="field"><label>上传方式</label><select><option>单条重传</option><option>批量重传</option><option>补传</option></select></div>
+    <div class="field" style="margin-top:8px"><label>接口可视化配置</label><textarea placeholder="待确认：具体接口参数"></textarea></div>
+    <div class="close-row"><button class="btn" data-close>取消</button><button class="btn primary" data-feedback="上传配置已保存（示例）">保存</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-clearing-tasks">
+  <div class="modal">
+    <h4>清单任务总览</h4>
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>任务</th><th>状态</th><th>异常</th><th>操作</th></tr></thead>
+        <tbody>
+          <tr><td>清单上传</td><td>进行中</td><td>无</td><td><button class="btn small">查看</button></td></tr>
+          <tr><td>清单初审</td><td>待处理</td><td>2 条异常</td><td><button class="btn small primary" data-modal="appeal-form">处理</button></td></tr>
+          <tr><td>清单复审</td><td>已完成</td><td>无</td><td><button class="btn small">查看</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-appeal-form">
+  <div class="modal">
+    <h4>填写申诉理由</h4>
+    <div class="field"><label>申诉理由</label><textarea placeholder="填写申诉理由"></textarea></div>
+    <div class="field" style="margin-top:8px"><label>上传申诉支撑材料</label><input type="file"></div>
+    <div class="close-row"><button class="btn" data-close>取消</button><button class="btn primary" data-feedback="申诉已提交（示例）">提交</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-appeal-detail">
+  <div class="modal">
+    <h4>违规单详情</h4>
+    <p class="note">支持查看违规科室、医生、违规项目、金额、规则名称、申诉状态。</p>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-dept-analysis">
+  <div class="modal">
+    <h4>科室对比分析（示例）</h4>
+    <div class="metrics">
+      <div class="metric"><div class="m">45%</div><div class="l">国考百强占比</div></div>
+      <div class="metric"><div class="m">800+</div><div class="l">合作医院</div></div>
+      <div class="metric"><div class="m">437</div><div class="l">三级医院</div></div>
+    </div>
+    <div class="confirm-box">科室指标的具体字段与阈值附件未明确，待确认。</div>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-group-analysis">
+  <div class="modal">
+    <h4>病组对比分析（示例）</h4>
+    <div class="metrics">
+      <div class="metric"><div class="m">DRG</div><div class="l">466 家（点数法）</div></div>
+      <div class="metric"><div class="m">DRG</div><div class="l">87 家（费率法）</div></div>
+      <div class="metric"><div class="m">DIP</div><div class="l">57 家</div></div>
+      <div class="metric"><div class="m">智审</div><div class="l">190 家</div></div>
+    </div>
+    <div class="confirm-box">病组指标具体字段与阈值附件未明确，待确认。</div>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-subject-analysis">
+  <div class="modal">
+    <h4>学科发展分析（示例）</h4>
+    <div class="matrix">
+      <div class="cell"><h4>优势科室</h4><p class="note">待确认：指标组合维度与原点自定义规则。</p></div>
+      <div class="cell"><h4>劣势科室</h4><p class="note">待确认：指标组合维度与原点自定义规则。</p></div>
+      <div class="cell"><h4>优势病组</h4><p class="note">待确认：指标组合维度与原点自定义规则。</p></div>
+      <div class="cell"><h4>劣势病组</h4><p class="note">待确认：指标组合维度与原点自定义规则。</p></div>
+    </div>
+    <div class="close-row"><button class="btn" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-rule-adjust">
+  <div class="modal">
+    <h4>规则调整</h4>
+    <div class="field"><label>预警等级</label><select><option>明确违规</option><option>疑似违规</option></select></div>
+    <div class="field" style="margin-top:8px"><label>预警应用场景</label><select><option>门诊</option><option>住院</option></select></div>
+    <div class="close-row"><button class="btn" data-close>取消</button><button class="btn primary" data-feedback="规则调整已保存（示例）">保存</button></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modal-rule-time">
+  <div class="modal">
+    <h4>规则生效时间配置</h4>
+    <div class="field"><label>历史规则</label><input value="2024.01–2024.05"></div>
+    <div class="field" style="margin-top:8px"><label>生效中</label><input value="2024.06–2024.11"></div>
+    <div class="field" style="margin-top:8px"><label>待启用</label><input value="2024.12–2025.05"></div>
+    <div class="close-row"><button class="btn" data-close>取消</button><button class="btn primary" data-feedback="规则生效时间已保存（示例）">保存</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  const pages = document.querySelectorAll('.page');
+  const navBtns = document.querySelectorAll('.nav button');
+  const titleMap = {
+    overview:'概览', doctor:'医生工作站', record:'病案工作站', clearing:'结算清单管理',
+    appeal:'医保申诉管理', analytics:'运营分析', audit:'智审3.0', rules:'规则配置', service:'实施与服务'
+  };
+  navBtns.forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const target = btn.dataset.page;
+      pages.forEach(p=>p.classList.toggle('active', p.id === 'page-' + target));
+      navBtns.forEach(b=>b.classList.toggle('active', b === btn));
+      document.getElementById('pageTitle').textContent = titleMap[target] || '';
+    });
+  });
+
+  const modalBg = document.querySelectorAll('.modal-bg');
+  const toast = document.getElementById('toast');
+  function openModal(id){ document.getElementById(id).classList.add('open'); }
+  function closeModal(el){ el.classList.remove('open'); }
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(()=>toast.classList.remove('show'), 1800);
+  }
+  document.addEventListener('click', e=>{
+    const m = e.target.closest('[data-modal]');
+    if(m){ openModal(m.dataset.modal); }
+    const c = e.target.closest('[data-close]');
+    if(c){ closeModal(c.closest('.modal-bg')); }
+    const f = e.target.closest('[data-feedback]');
+    if(f){ showToast(f.dataset.feedback); closeModal(f.closest('.modal-bg')); }
+  });
+  modalBg.forEach(bg=>{
+    bg.addEventListener('click', e=>{ if(e.target === bg) closeModal(bg); });
+  });
+
+  document.addEventListener('click', e=>{
+    const tab = e.target.closest('[data-tab]');
+    if(tab){
+      const group = tab.parentElement.querySelectorAll('[data-tab]');
+      group.forEach(t=>t.classList.toggle('active', t === tab));
+      const parent = tab.closest('.modal');
+      parent.querySelectorAll('.subtab').forEach(s=>s.classList.toggle('active', s.dataset.tab === tab.dataset.tab));
+    }
+    const at = e.target.closest('[data-audit]');
+    if(at){
+      const group = at.parentElement.querySelectorAll('[data-audit]');
+      group.forEach(t=>t.classList.toggle('active', t === at));
+      document.querySelectorAll('#page-audit .subtab').forEach(s=>s.classList.toggle('active', s.dataset.audit === at.dataset.audit));
+    }
+  });
+
+  const appealTable = document.getElementById('appealTable');
+  document.getElementById('applyAppealFilter').addEventListener('click',()=>{
+    const rule = document.getElementById('appealFilterRule').value;
+    const dept = document.getElementById('appealFilterDept').value;
+    const status = document.getElementById('appealFilterStatus').value;
+    appealTable.querySelectorAll('tbody tr').forEach(tr=>{
+      tr.style.display = (!rule || tr.dataset.rule===rule) && (!dept || tr.dataset.dept===dept) && (!status || tr.dataset.status===status) ? '' : 'none';
+    });
+  });
+
+  const preTable = document.getElementById('preTable');
+  document.getElementById('applyPreFilter').addEventListener('click',()=>{
+    const level = document.getElementById('preLevel').value;
+    const dept = document.getElementById('preDept').value;
+    preTable.querySelectorAll('tbody tr').forEach(tr=>{
+      tr.style.display = (!level || tr.dataset.level===level) && (!dept || tr.dataset.dept===dept) ? '' : 'none';
+    });
+  });
+
+  document.getElementById('runAutoQc').addEventListener('click',()=>{
+    showToast('AI 全量质检任务已发起（示例）');
+  });
+  document.getElementById('startSelfCheck').addEventListener('click',()=>{
+    showToast('自查任务已发起（示例）');
+  });
+</script>
+
+</body>
+</html>
