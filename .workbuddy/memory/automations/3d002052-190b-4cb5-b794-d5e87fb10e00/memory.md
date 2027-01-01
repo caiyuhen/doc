@@ -159,7 +159,7 @@
 
 ## 2027-01-02 02:30 (+0800) — 增量同步
 
-- 结果：成功。共 3 次提交：`f028a4d7`（12 文件，+296/-125，工作区变更）、`f6b634c9`（2 文件，同步记忆文件）、`3d03a389`（1 文件，补捕获后台翻译进程持续写入的进度日志）；均已推送 main。最终本地/追踪/远程 HEAD 三者一致（3d03a389，ahead/behind 0/0），工作区干净，未跟踪 0，跟踪文件 8476，LFS 8 个，`git lfs fsck` OK。
+- 结果：成功。共 3 次提交：`f028a4d7`（12 文件，+296/-125，工作区变更）、`f6b634c9`（2 文件，同步记忆文件）、`3d03a389`（1 文件，补捕获后台翻译进程持续写入的进度日志）；均已推送 main。最终本地/追踪/远程 HEAD 三者一致（3d03a389，ahead/behind 0/0），工作区干净，未跟踪 0，跟踪文件 8475，LFS 8 个，`git lfs fsck` OK。
 - 变更内容：新增 3 个翻译查询脚本/日志（`sql/Ddsqltemp_query.py`、`sql/Ddsqltranslate_concepts.log.20270101_070000.log`、`sql/temp_query.py`）；修改 5 个翻译/数据库检查脚本（`sql/__check_db.py`、`__db_check.py`、`check_progress.py` 等）、5 个翻译日志及 `sql/.workbuddy` 自动化记忆文件。
 - 起始 HEAD 为 `0862cc96`（较上次记忆记录的 32a10558 多出 2 次手动/补捕获提交，均已推送）。
 - 全盘扫描 8477 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（3,097,260,518 B，2.885 GiB），继续按既定方案忽略并以 LFS gzip 版本替代；`sql/CONCEPT_RELATIONSHIP.csv`（1.811 GiB，LFS 跟踪）未超限；`sql/nul`、`workspace/nul`、`~$*` 保持排除，忽略文件仅 3 个。
