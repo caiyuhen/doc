@@ -1,0 +1,10 @@
+import psycopg2
+conn = psycopg2.connect(host='localhost', port=5432, dbname='omop_cdm_54', user='postgres', password='postgres')
+cur = conn.cursor()
+cur.execute('SELECT COUNT(*) AS total, COUNT(CASE WHEN concept_name_cn IS NOT NULL AND concept_name_cn != "" THEN 1 END) AS actual FROM omop_cdm_54.concept')
+row = cur.fetchone()
+print(f'Total: {row[0]}')
+print(f'Actual Translated: {row[1]}')
+print(f'Progress: {row[1]/row[0]*100:.2f}%')
+cur.close()
+conn.close()

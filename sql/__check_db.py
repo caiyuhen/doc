@@ -12,7 +12,7 @@ try:
     cur.execute("SELECT COUNT(*) AS total FROM omop_cdm_54.concept")
     total = cur.fetchone()[0]
     
-    cur.execute("SELECT COUNT(*) FROM omop_cdm_54.concept WHERE concept_name_cn IS NOT NULL AND concept_name_cn != ''")
+    cur.execute("SELECT COUNT(concept_name_cn) FROM omop_cdm_54.concept WHERE concept_name_cn IS NOT NULL AND concept_name_cn != ''")
     real = cur.fetchone()[0]
     
     pct = (real/total*100) if total > 0 else 0
