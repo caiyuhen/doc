@@ -156,3 +156,12 @@
 - 为满足“全部内容”要求，另强制纳入 `sql/venv/` 下被 venv/.gitignore 忽略的 34 个 psycopg2 包文件（约 6.9 MiB）。
 - 无冲突、无遗漏；暂存内容凭据扫描通过（未发现 PAT/GitHub 密码/私钥）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
 - 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），实际内容分支 main 为 32a10558；仓库含简历/病历等敏感文件，隐私风险持续提醒。
+
+## 2027-01-02 02:30 (+0800) — 增量同步
+
+- 结果：成功。提交 `f028a4d7`（12 文件，+296/-125），已推送 main；本地/追踪/远程 HEAD 三者一致（f028a4d7，ahead/behind 0/0），工作区干净，未跟踪 0，跟踪文件 8474，LFS 8 个，`git lfs fsck` OK。
+- 变更内容：新增 3 个翻译查询脚本/日志（`sql/Ddsqltemp_query.py`、`sql/Ddsqltranslate_concepts.log.20270101_070000.log`、`sql/temp_query.py`）；修改 5 个翻译/数据库检查脚本（`sql/__check_db.py`、`__db_check.py`、`check_progress.py` 等）、5 个翻译日志及 `sql/.workbuddy` 自动化记忆文件。
+- 起始 HEAD 为 `0862cc96`（较上次记忆记录的 32a10558 多出 2 次手动/补捕获提交，均已推送）。
+- 全盘扫描 8477 个文件，唯一 >2GB 为 `sql/CONCEPT_ANCESTOR.csv`（3,097,260,518 B，2.885 GiB），继续按既定方案忽略并以 LFS gzip 版本替代；`sql/CONCEPT_RELATIONSHIP.csv`（1.811 GiB，LFS 跟踪）未超限；`sql/nul`、`workspace/nul`、`~$*` 保持排除，忽略文件仅 3 个。
+- 无冲突、无遗漏；暂存内容凭据扫描通过（未发现 PAT/GitHub 密码/私钥）；认证沿用 SSH 密钥（insteadOf 重写，ssh -T 验证 caiyuhen 通过），提供的 PAT 经 API 验证有效（200）但未写入任何配置，账号密码未使用。
+- 远程状态：public，默认分支仍为 `__auth_probe__`（55bd62ed），实际内容分支 main 为 f028a4d7；仓库含简历/病历等敏感文件，隐私风险持续提醒。
