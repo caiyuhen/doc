@@ -11,10 +11,11 @@ conn = psycopg2.connect(
 )
 cur = conn.cursor()
 
-cur.execute('SELECT COUNT(*) AS total, COUNT(concept_name_cn) AS translated FROM omop_cdm_54.concept')
-row = cur.fetchone()
-total = row[0]
-translated = row[1]
+cur.execute("SELECT COUNT(*) FROM omop_cdm_54.concept")
+total = cur.fetchone()[0]
+
+cur.execute("SELECT COUNT(*) FROM omop_cdm_54.concept WHERE concept_name_cn IS NOT NULL AND concept_name_cn != ''")
+translated = cur.fetchone()[0]
 progress = (translated / total * 100) if total > 0 else 0
 
 print(f"总计：{total:,}")
